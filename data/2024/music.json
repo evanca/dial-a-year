@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "topic": "music",
+  "contentVersion": "0eba19284648",
+  "generatedAt": "2026-11-06T19:22:20.133Z",
+  "artifacts": [
+    {
+      "id": "mb-71c3eed6-466c-4aef-ad12-65a36d19467a",
+      "category": "music",
+      "title": "THE TORTURED POETS DEPARTMENT — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2024-04-19.",
+      "quality": "verified",
+      "date": "2024-04-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2024-04-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/71c3eed6-466c-4aef-ad12-65a36d19467a",
+      "sources": [
+        {
+          "title": "THE TORTURED POETS DEPARTMENT – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/71c3eed6-466c-4aef-ad12-65a36d19467a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q124426354",
+          "url": "https://www.wikidata.org/wiki/Q124426354",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3NMrVbIVWT3fPXBj0rNDKG",
+      "spotifyAlbumId": "1Mo4aZ8pdj6L1jx8zSwJnt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025076e4160d018e378f488c33"
+    },
+    {
+      "id": "mb-fa566e7b-254a-4fab-8aa5-ebcb7592d7f2",
+      "category": "music",
+      "title": "COWBOY CARTER — Beyoncé",
+      "summary": "Album by Beyoncé, first released 2024-03-29.",
+      "quality": "verified",
+      "date": "2024-03-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2024-03-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fa566e7b-254a-4fab-8aa5-ebcb7592d7f2",
+      "sources": [
+        {
+          "title": "COWBOY CARTER – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fa566e7b-254a-4fab-8aa5-ebcb7592d7f2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q124504661",
+          "url": "https://www.wikidata.org/wiki/Q124504661",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6BzxX6zkDsYKFJ04ziU5xQ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02208e593c3565dae1295b5a26"
+    },
+    {
+      "id": "mb-fb992c06-9807-4ffd-90d8-115db5d513f6",
+      "category": "music",
+      "title": "eternal sunshine — Ariana Grande",
+      "summary": "Album by Ariana Grande, first released 2024-03-08.",
+      "quality": "verified",
+      "date": "2024-03-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ariana Grande"
+        },
+        {
+          "label": "Released",
+          "value": "2024-03-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fb992c06-9807-4ffd-90d8-115db5d513f6",
+      "sources": [
+        {
+          "title": "eternal sunshine – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fb992c06-9807-4ffd-90d8-115db5d513f6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q124253656",
+          "url": "https://www.wikidata.org/wiki/Q124253656",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5EYKrEDnKhhcNxGedaRQeK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4"
+    },
+    {
+      "id": "mb-c8bea388-c195-4177-bf9b-7469f6e695a1",
+      "category": "music",
+      "title": "Short n’ Sweet — Sabrina Carpenter",
+      "summary": "Album by Sabrina Carpenter, first released 2024-08-23.",
+      "quality": "verified",
+      "date": "2024-08-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Sabrina Carpenter"
+        },
+        {
+          "label": "Released",
+          "value": "2024-08-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c8bea388-c195-4177-bf9b-7469f6e695a1",
+      "sources": [
+        {
+          "title": "Short n’ Sweet – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c8bea388-c195-4177-bf9b-7469f6e695a1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q126327826",
+          "url": "https://www.wikidata.org/wiki/Q126327826",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4B4Elma4nNDUyl6D5PvQkj",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025e1ec3f6b114e4e4924f006f"
+    },
+    {
+      "id": "mb-02a544b3-0459-42c7-bd9c-047162e7b67a",
+      "category": "music",
+      "title": "HIT ME HARD AND SOFT — Billie Eilish",
+      "summary": "Album by Billie Eilish, first released 2024-05-17.",
+      "quality": "verified",
+      "date": "2024-05-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Billie Eilish"
+        },
+        {
+          "label": "Released",
+          "value": "2024-05-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/02a544b3-0459-42c7-bd9c-047162e7b67a",
+      "sources": [
+        {
+          "title": "HIT ME HARD AND SOFT – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/02a544b3-0459-42c7-bd9c-047162e7b67a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q125392346",
+          "url": "https://www.wikidata.org/wiki/Q125392346",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7aJuG4TFXa2hmE4z1yxc3n",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0271d62ea7ea8a5be92d3c1f62"
+    },
+    {
+      "id": "mb-e0fdb431-0109-420d-8a37-f99eaeb4d671",
+      "category": "music",
+      "title": "BRAT — Charli xcx",
+      "summary": "Album by Charli xcx, first released 2024-06-07.",
+      "quality": "verified",
+      "date": "2024-06-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Charli xcx"
+        },
+        {
+          "label": "Released",
+          "value": "2024-06-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e0fdb431-0109-420d-8a37-f99eaeb4d671",
+      "sources": [
+        {
+          "title": "BRAT – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e0fdb431-0109-420d-8a37-f99eaeb4d671",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q124691269",
+          "url": "https://www.wikidata.org/wiki/Q124691269",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2lIZef4lzdvZkiiCzvPKj7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f88b43d15fd14e9525338b59"
+    },
+    {
+      "id": "mb-542928ff-70f4-466a-ba04-cf8e77788b40",
+      "category": "music",
+      "title": "Espresso Macchiato — Tommy Cash",
+      "summary": "Single by Tommy Cash, first released 2024-12-07.",
+      "quality": "verified",
+      "date": "2024-12-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tommy Cash"
+        },
+        {
+          "label": "Released",
+          "value": "2024-12-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/542928ff-70f4-466a-ba04-cf8e77788b40",
+      "sources": [
+        {
+          "title": "Espresso Macchiato – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/542928ff-70f4-466a-ba04-cf8e77788b40",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q132308704",
+          "url": "https://www.wikidata.org/wiki/Q132308704",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6i83szVwI1FZFeMQHobNsj",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0255aa88e51262666460342d46"
+    },
+    {
+      "id": "mb-f6e835d9-9b01-4ad9-adeb-dc85b7f72c02",
+      "category": "music",
+      "title": "Die With a Smile — Lady Gaga & Bruno Mars",
+      "summary": "Single by Lady Gaga & Bruno Mars, first released 2024-08-16.",
+      "quality": "verified",
+      "date": "2024-08-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga & Bruno Mars"
+        },
+        {
+          "label": "Released",
+          "value": "2024-08-16"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f6e835d9-9b01-4ad9-adeb-dc85b7f72c02",
+      "sources": [
+        {
+          "title": "Die With a Smile – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f6e835d9-9b01-4ad9-adeb-dc85b7f72c02",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q129169212",
+          "url": "https://www.wikidata.org/wiki/Q129169212",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2plbrEY59IikOBgBGLjaoe",
+      "spotifyAlbumId": "10FLjwfpbxLmW8c25Xyc2N",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0282ea2e9e1858aa012c57cd45"
+    },
+    {
+      "id": "mb-a3159fb4-2ad3-4678-ba51-36fbc8b8430d",
+      "category": "music",
+      "title": "From Zero — Linkin Park",
+      "summary": "Album by Linkin Park, first released 2024-11-15.",
+      "quality": "verified",
+      "date": "2024-11-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2024-11-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a3159fb4-2ad3-4678-ba51-36fbc8b8430d",
+      "sources": [
+        {
+          "title": "From Zero – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a3159fb4-2ad3-4678-ba51-36fbc8b8430d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q130242707",
+          "url": "https://www.wikidata.org/wiki/Q130242707",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4R6FV9NSzhPihHR0h4pI93",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028be9eeb8f19696ef2fd3b6b4"
+    },
+    {
+      "id": "mb-1ab4fa67-3ea3-4c32-b8cc-9d4a1fb64b01",
+      "category": "music",
+      "title": "La noia — Angelina Mango",
+      "summary": "Single by Angelina Mango, first released 2024-02-07.",
+      "quality": "verified",
+      "date": "2024-02-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Angelina Mango"
+        },
+        {
+          "label": "Released",
+          "value": "2024-02-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1ab4fa67-3ea3-4c32-b8cc-9d4a1fb64b01",
+      "sources": [
+        {
+          "title": "La noia – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1ab4fa67-3ea3-4c32-b8cc-9d4a1fb64b01",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q124444683",
+          "url": "https://www.wikidata.org/wiki/Q124444683",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "49R1F3rIdSzuPk7AcHi6d1",
+      "spotifyAlbumId": "3thPAnMavUmX8gGyjOzYFI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f104488c01f09f87a3f4b22d"
+    },
+    {
+      "id": "mb-f5351143-f44f-40d0-83b5-cd61ea389885",
+      "category": "music",
+      "title": "Teresa & Maria — alyona alyona & Jerry Heil",
+      "summary": "Single by alyona alyona & Jerry Heil, first released 2024-01-11.",
+      "quality": "verified",
+      "date": "2024-01-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "alyona alyona & Jerry Heil"
+        },
+        {
+          "label": "Released",
+          "value": "2024-01-11"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f5351143-f44f-40d0-83b5-cd61ea389885",
+      "sources": [
+        {
+          "title": "Teresa & Maria – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f5351143-f44f-40d0-83b5-cd61ea389885",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q124413120",
+          "url": "https://www.wikidata.org/wiki/Q124413120",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7n3Czk07KugPQOWuqCHDmF",
+      "spotifyAlbumId": "0Q3a4oVaiaVAQeq9WPz5aB",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0271f99b38ac1c81d04abc4203"
+    },
+    {
+      "id": "mb-c358634d-b58d-4635-aca3-246cee2577f0",
+      "category": "music",
+      "title": "Radical Optimism — Dua Lipa",
+      "summary": "Album by Dua Lipa, first released 2024-05-03.",
+      "quality": "verified",
+      "date": "2024-05-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dua Lipa"
+        },
+        {
+          "label": "Released",
+          "value": "2024-05-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c358634d-b58d-4635-aca3-246cee2577f0",
+      "sources": [
+        {
+          "title": "Radical Optimism – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c358634d-b58d-4635-aca3-246cee2577f0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:22:24.149Z"
+        },
+        {
+          "title": "Wikidata Q124838319",
+          "url": "https://www.wikidata.org/wiki/Q124838319",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1Mo92916G2mmG7ajpmSVrc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022f8790ed72296c2614607575"
+    }
+  ]
+}

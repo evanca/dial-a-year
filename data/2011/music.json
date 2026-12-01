@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 2011,
+  "topic": "music",
+  "contentVersion": "9b929e17c601",
+  "generatedAt": "2026-11-06T19:15:00.364Z",
+  "artifacts": [
+    {
+      "id": "mb-2e3b231b-ab9f-4d85-950a-48708a1cc2fb",
+      "category": "music",
+      "title": "Born This Way — Lady Gaga",
+      "summary": "Album by Lady Gaga, first released 2011-05-20.",
+      "quality": "partial",
+      "date": "2011-05-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2011-05-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2e3b231b-ab9f-4d85-950a-48708a1cc2fb",
+      "sources": [
+        {
+          "title": "Born This Way – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2e3b231b-ab9f-4d85-950a-48708a1cc2fb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q164646",
+          "url": "https://www.wikidata.org/wiki/Q164646",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "209NkbzmsUa9pAobU7xGyf",
+      "spotifyAlbumId": "2KkMVsxymoNR7hRmBcMttd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024ba15b951a5cff36133ca5bd"
+    },
+    {
+      "id": "mb-a7e9d7d2-3c60-472f-b2ba-829de5034179",
+      "category": "music",
+      "title": "Femme Fatale — Britney Spears",
+      "summary": "Album by Britney Spears, first released 2011-03-25.",
+      "quality": "verified",
+      "date": "2011-03-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "2011-03-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a7e9d7d2-3c60-472f-b2ba-829de5034179",
+      "sources": [
+        {
+          "title": "Femme Fatale – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a7e9d7d2-3c60-472f-b2ba-829de5034179",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q167554",
+          "url": "https://www.wikidata.org/wiki/Q167554",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6cae5JwPtLQSFoGPqqb0Ft",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023923ada8055e34d48dcbb5da"
+    },
+    {
+      "id": "mb-e4174758-d333-4a8e-a31f-dd0edd51518e",
+      "category": "music",
+      "title": "21 — Adele",
+      "summary": "Album by Adele, first released 2011-01-19.",
+      "quality": "partial",
+      "date": "2011-01-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Adele"
+        },
+        {
+          "label": "Released",
+          "value": "2011-01-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e4174758-d333-4a8e-a31f-dd0edd51518e",
+      "sources": [
+        {
+          "title": "21 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e4174758-d333-4a8e-a31f-dd0edd51518e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q155169",
+          "url": "https://www.wikidata.org/wiki/Q155169",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5duyQokC4FMcWPYTV9Gpf9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e63ac9f24aab9acc90f81960"
+    },
+    {
+      "id": "mb-4ddf87cb-29c0-42ef-bb64-c57d617a8b4a",
+      "category": "music",
+      "title": "Goodbye Lullaby — Avril Lavigne",
+      "summary": "Album by Avril Lavigne, first released 2011-03-02.",
+      "quality": "partial",
+      "date": "2011-03-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Avril Lavigne"
+        },
+        {
+          "label": "Released",
+          "value": "2011-03-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4ddf87cb-29c0-42ef-bb64-c57d617a8b4a",
+      "sources": [
+        {
+          "title": "Goodbye Lullaby – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4ddf87cb-29c0-42ef-bb64-c57d617a8b4a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q206334",
+          "url": "https://www.wikidata.org/wiki/Q206334",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3SUtKkjatUCubbgOC8OP4o",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b2793497cae6a68681954e70"
+    },
+    {
+      "id": "mb-efba7763-a237-4bba-85e7-ba94f59f8c2c",
+      "category": "music",
+      "title": "Up All Night — One Direction",
+      "summary": "Album by One Direction, first released 2011-11-18.",
+      "quality": "verified",
+      "date": "2011-11-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "One Direction"
+        },
+        {
+          "label": "Released",
+          "value": "2011-11-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/efba7763-a237-4bba-85e7-ba94f59f8c2c",
+      "sources": [
+        {
+          "title": "Up All Night – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/efba7763-a237-4bba-85e7-ba94f59f8c2c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q650284",
+          "url": "https://www.wikidata.org/wiki/Q650284",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5nVUqrdkEMlWTm9sqjrYBt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bdb6ac69d7eaaa832eb7d3f1"
+    },
+    {
+      "id": "mb-15818ec5-bf34-47de-a4e5-260f98828d64",
+      "category": "music",
+      "title": "Talk That Talk — Rihanna",
+      "summary": "Album by Rihanna, first released 2011-11-18.",
+      "quality": "partial",
+      "date": "2011-11-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rihanna"
+        },
+        {
+          "label": "Released",
+          "value": "2011-11-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/15818ec5-bf34-47de-a4e5-260f98828d64",
+      "sources": [
+        {
+          "title": "Talk That Talk – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/15818ec5-bf34-47de-a4e5-260f98828d64",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q236009",
+          "url": "https://www.wikidata.org/wiki/Q236009",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1Kw1bVd07oRqcjrcjQKC8T",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021c5eacf6965d328c2c795cef"
+    },
+    {
+      "id": "mb-40eaa07b-7542-48e7-887c-b5e686964a7a",
+      "category": "music",
+      "title": "4 — Beyoncé",
+      "summary": "Album by Beyoncé, first released 2011-06-24.",
+      "quality": "verified",
+      "date": "2011-06-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2011-06-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/40eaa07b-7542-48e7-887c-b5e686964a7a",
+      "sources": [
+        {
+          "title": "4 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/40eaa07b-7542-48e7-887c-b5e686964a7a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q238235",
+          "url": "https://www.wikidata.org/wiki/Q238235",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1gIC63gC3B7o7FfpPACZQJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ff5429125128b43572dbdccd"
+    },
+    {
+      "id": "mb-61b7b6cd-86a6-4728-9478-b58c93bca8fd",
+      "category": "music",
+      "title": "Mylo Xyloto — Coldplay",
+      "summary": "Album by Coldplay, first released 2011-10-19.",
+      "quality": "partial",
+      "date": "2011-10-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2011-10-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/61b7b6cd-86a6-4728-9478-b58c93bca8fd",
+      "sources": [
+        {
+          "title": "Mylo Xyloto – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/61b7b6cd-86a6-4728-9478-b58c93bca8fd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q679632",
+          "url": "https://www.wikidata.org/wiki/Q679632",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3vCzHYgSjMuGjFMfJSCx4c",
+      "spotifyAlbumId": "2R7iJz5uaHjLEVnMkloO18",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02de0cd11d7b31c3bd1fd5983d"
+    },
+    {
+      "id": "mb-0eaa9306-e6df-47be-94ce-04bfe3df782c",
+      "category": "music",
+      "title": "Imaginaerum — Nightwish",
+      "summary": "Album by Nightwish, first released 2011-10-27.",
+      "quality": "partial",
+      "date": "2011-10-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nightwish"
+        },
+        {
+          "label": "Released",
+          "value": "2011-10-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0eaa9306-e6df-47be-94ce-04bfe3df782c",
+      "sources": [
+        {
+          "title": "Imaginaerum – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0eaa9306-e6df-47be-94ce-04bfe3df782c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q633074",
+          "url": "https://www.wikidata.org/wiki/Q633074",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0Eam07TtAM8HiITNCF3h9U",
+      "spotifyAlbumId": "1yssEiclrpPwxfzpMyHaHb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027d017544c7b711cbdee95711"
+    },
+    {
+      "id": "mb-2a37cac3-7e78-47b9-9a0a-fbce05af5398",
+      "category": "music",
+      "title": "E.T. — Katy Perry ft. Kanye West",
+      "summary": "Single by Katy Perry ft. Kanye West, first released 2011-02-11.",
+      "quality": "verified",
+      "date": "2011-02-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Katy Perry ft. Kanye West"
+        },
+        {
+          "label": "Released",
+          "value": "2011-02-11"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2a37cac3-7e78-47b9-9a0a-fbce05af5398",
+      "sources": [
+        {
+          "title": "E.T. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2a37cac3-7e78-47b9-9a0a-fbce05af5398",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q124967",
+          "url": "https://www.wikidata.org/wiki/Q124967",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1PesnLrozNsKsWXGW78r8b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02893bd80c74d02faabfff8cec"
+    },
+    {
+      "id": "mb-899b6d09-807e-4c18-a6d4-3642e00d6a3d",
+      "category": "music",
+      "title": "The King of Limbs — Radiohead",
+      "summary": "Album by Radiohead, first released 2011-02-18.",
+      "quality": "verified",
+      "date": "2011-02-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Radiohead"
+        },
+        {
+          "label": "Released",
+          "value": "2011-02-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/899b6d09-807e-4c18-a6d4-3642e00d6a3d",
+      "sources": [
+        {
+          "title": "The King of Limbs – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/899b6d09-807e-4c18-a6d4-3642e00d6a3d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q472918",
+          "url": "https://www.wikidata.org/wiki/Q472918",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3EkYAh7JiJNSUxzhVLJqnL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0267a118f9a8a8797605d8865d"
+    },
+    {
+      "id": "mb-193702aa-54dd-46dd-922e-faa38026bafe",
+      "category": "music",
+      "title": "LOVE? — JLO",
+      "summary": "Album by JLO, first released 2011-04-29.",
+      "quality": "verified",
+      "date": "2011-04-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "JLO"
+        },
+        {
+          "label": "Released",
+          "value": "2011-04-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/193702aa-54dd-46dd-922e-faa38026bafe",
+      "sources": [
+        {
+          "title": "LOVE? – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/193702aa-54dd-46dd-922e-faa38026bafe",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:10.049Z"
+        },
+        {
+          "title": "Wikidata Q1159467",
+          "url": "https://www.wikidata.org/wiki/Q1159467",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2l8HCTHlnWSUwK47umlJ2C",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a9303ea0a84a88eb9294bab8"
+    }
+  ]
+}

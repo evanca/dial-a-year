@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "year": 1985,
+  "topic": "events",
+  "contentVersion": "d3ca9bda9677",
+  "generatedAt": "2026-11-07T19:05:50.395Z",
+  "artifacts": [
+    {
+      "id": "wp-1985-4d8c0a3a35",
+      "category": "events",
+      "title": "Japan Aerospace Exploration Agency launches Sakigake, Japan's first interplanetary spacecraft…",
+      "summary": "Japan Aerospace Exploration Agency launches Sakigake, Japan's first interplanetary spacecraft and the first deep space probe to be launched by any country other than the United States or the Soviet Union.",
+      "quality": "single-source",
+      "date": "1985-01-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-01-07"
+        },
+        {
+          "label": "About",
+          "value": "Sakigake"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sakigake.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Sakigake",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Sakigake.gif",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASakigake.gif",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sakigake",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-b30a0d19c0",
+      "category": "events",
+      "title": "Australia's longest-running soap opera, Neighbours, debuts on Seven Network.",
+      "summary": "Australia's longest-running soap opera, Neighbours, debuts on Seven Network.",
+      "quality": "verified",
+      "date": "1985-03-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-03-18"
+        },
+        {
+          "label": "About",
+          "value": "Neighbours"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Neighbours",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        },
+        {
+          "title": "Wikidata Q908708",
+          "url": "https://www.wikidata.org/wiki/Q908708",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-aa6a47d69d",
+      "category": "events",
+      "title": "The 57th Academy Awards are held in Los Angeles, with Amadeus winning Best Picture.",
+      "summary": "The 57th Academy Awards are held in Los Angeles, with Amadeus winning Best Picture.",
+      "quality": "verified",
+      "date": "1985-03-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-03-25"
+        },
+        {
+          "label": "About",
+          "value": "57th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/57th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        },
+        {
+          "title": "Wikidata Q427425",
+          "url": "https://www.wikidata.org/wiki/Q427425",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-bded233874",
+      "category": "events",
+      "title": "Coca-Cola changes its formula and releases New Coke.",
+      "summary": "Coca-Cola changes its formula and releases New Coke. The response is overwhelmingly negative and the original formula is back on the market in less than three months.",
+      "quality": "single-source",
+      "date": "1985-04-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-04-23"
+        },
+        {
+          "label": "About",
+          "value": "New Coke"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/New_Coke_can.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "New Coke",
+          "rights": "Public domain · Can: The Coca-Cola Company Photo: w:user:Jetijonez",
+          "source": {
+            "title": "File:New_Coke_can.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANew_Coke_can.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/New_Coke",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-ba581e6543",
+      "category": "events",
+      "title": "The 30th Eurovision Song Contest takes place in Gothenburg, Sweden and is won by the Bobbysocks! song La det swinge for Norway.",
+      "summary": "The 30th Eurovision Song Contest takes place in Gothenburg, Sweden and is won by the Bobbysocks! song La det swinge for Norway.",
+      "quality": "verified",
+      "date": "1985-05-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-05-04"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1985"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1985",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        },
+        {
+          "title": "Wikidata Q179853",
+          "url": "https://www.wikidata.org/wiki/Q179853",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-2b7718a223",
+      "category": "events",
+      "title": "Studio Ghibli, an animation studio, is founded in Tokyo.",
+      "summary": "Studio Ghibli, an animation studio, is founded in Tokyo.",
+      "quality": "single-source",
+      "date": "1985-06-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-06-15"
+        },
+        {
+          "label": "About",
+          "value": "Studio Ghibli"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Studio_Ghibli",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-7d2ee49056",
+      "category": "events",
+      "title": "STS-51-G: Space Shuttle Discovery completes its mission, best remembered for having Sultan bin Salman Al Saud…",
+      "summary": "STS-51-G: Space Shuttle Discovery completes its mission, best remembered for having Sultan bin Salman Al Saud, the first Arab and first Muslim in space, as a payload specialist.",
+      "quality": "single-source",
+      "date": "1985-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-06-24"
+        },
+        {
+          "label": "About",
+          "value": "STS-51-G"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/STS-51-G_Morelos_1_deployment.jpg/960px-STS-51-G_Morelos_1_deployment.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "STS-51-G",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:STS-51-G_Morelos_1_deployment.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASTS-51-G_Morelos_1_deployment.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-51-G",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-21b8bb70ff",
+      "category": "events",
+      "title": "Live Aid benefit concerts in London and Philadelphia raise over £50 million for famine relief in Ethiopia.",
+      "summary": "Live Aid benefit concerts in London and Philadelphia raise over £50 million for famine relief in Ethiopia.",
+      "quality": "verified",
+      "date": "1985-07-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-07-13"
+        },
+        {
+          "label": "About",
+          "value": "Live Aid"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Live_Aid",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        },
+        {
+          "title": "Wikidata Q193740",
+          "url": "https://www.wikidata.org/wiki/Q193740",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-a8b7a39a41",
+      "category": "events",
+      "title": "Super Mario Bros by Nintendo, the start of the Mario series, officially comes out.",
+      "summary": "Super Mario Bros by Nintendo, the start of the Mario series, officially comes out.",
+      "quality": "single-source",
+      "date": "1985-09-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-09-13"
+        },
+        {
+          "label": "About",
+          "value": "Super Mario Bros."
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-cfc9dda36c",
+      "category": "events",
+      "title": "The Space Shuttle Atlantis makes its maiden flight.",
+      "summary": "The Space Shuttle Atlantis makes its maiden flight.",
+      "quality": "single-source",
+      "date": "1985-10-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-10-03"
+        },
+        {
+          "label": "About",
+          "value": "Space Shuttle Atlantis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_Atlantis",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-1108f7b2f8",
+      "category": "events",
+      "title": "The Nintendo Entertainment System is released in North America, helping revitalize the home video game industry…",
+      "summary": "The Nintendo Entertainment System is released in North America, helping revitalize the home video game industry after the video game crash of 1983.",
+      "quality": "single-source",
+      "date": "1985-10-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-10-18"
+        },
+        {
+          "label": "About",
+          "value": "Nintendo Entertainment System"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1985-352601e0dc",
+      "category": "events",
+      "title": "Microsoft Corporation releases the first U.S. release of Windows 1.0, as version 1.01.",
+      "summary": "Microsoft Corporation releases the first U.S. release of Windows 1.0, as version 1.01. International support comes with the release of Windows 1.02 in Europe in May 1986.",
+      "quality": "single-source",
+      "date": "1985-11-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-11-20"
+        },
+        {
+          "label": "About",
+          "value": "Windows 1.0"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_1.0",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    }
+  ]
+}

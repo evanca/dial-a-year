@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "year": 1999,
+  "topic": "news",
+  "contentVersion": "cbb03deda48a",
+  "generatedAt": "2026-11-07T19:06:02.434Z",
+  "artifacts": [
+    {
+      "id": "hl-1999-4aac7829b9",
+      "category": "news",
+      "title": "The Mars Polar Lander Launched by NASA",
+      "summary": "The Mars Polar Lander is launched by NASA.",
+      "quality": "single-source",
+      "date": "1999-01-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-01-03"
+        },
+        {
+          "label": "Byline",
+          "value": "January 3, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "Mars Polar Lander"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars_Polar_Lander",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-9fce58b5e1",
+      "category": "news",
+      "title": "Pluto Moves Along Its Eccentric Orbit Further from the Sun than Neptune",
+      "summary": "Pluto moves along its eccentric orbit further from the Sun than Neptune. It had been nearer than Neptune since 1979, and will become again in 2231.",
+      "quality": "single-source",
+      "date": "1999-02-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-02-11"
+        },
+        {
+          "label": "Byline",
+          "value": "February 11, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "Neptune"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Neptune",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-b3aab94216",
+      "category": "news",
+      "title": "Kosovo's Main Border Crossings Closed by Yugoslav Forces to Prevent Kosovo Albanians",
+      "summary": "Kosovo War: Kosovo's main border crossings are closed by Yugoslav forces to prevent Kosovo Albanians from leaving.",
+      "quality": "single-source",
+      "date": "1999-04-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-04-07"
+        },
+        {
+          "label": "Byline",
+          "value": "April 7, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "Kosovo War"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kosovo_War",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-7939943b9a",
+      "category": "news",
+      "title": "The 1999 UEFA Champions League Final Takes Place",
+      "summary": "The 1999 UEFA Champions League final takes place at the Camp Nou Stadium, Barcelona, in which the English side Manchester United defeats the German side Bayern Munich 2–1.",
+      "quality": "verified",
+      "date": "1999-05-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-05-26"
+        },
+        {
+          "label": "Byline",
+          "value": "May 26, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "1999 UEFA Champions League final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q833096",
+          "url": "https://www.wikidata.org/wiki/Q833096",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-b009d799e3",
+      "category": "news",
+      "title": "Yugoslavia and NATO Sign a Peace Treaty to End Their Hostilities",
+      "summary": "Kosovo War: Yugoslavia and NATO sign a peace treaty to end their hostilities.",
+      "quality": "single-source",
+      "date": "1999-06-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-06-09"
+        },
+        {
+          "label": "Byline",
+          "value": "June 9, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "NATO"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/NATO",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-6ec029e676",
+      "category": "news",
+      "title": "American Soccer Player Brandi Chastain Scores the Game Winning Penalty Kick",
+      "summary": "American soccer player Brandi Chastain scores the game winning penalty kick against China in the final of the FIFA Women's World Cup.",
+      "quality": "verified",
+      "date": "1999-07-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-07-10"
+        },
+        {
+          "label": "Byline",
+          "value": "July 10, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "1999 FIFA Women's World Cup final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1999_FIFA_Women's_World_Cup_final",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q4594673",
+          "url": "https://www.wikidata.org/wiki/Q4594673",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-d83ded17cc",
+      "category": "news",
+      "title": "Total Solar Eclipse Seen in Europe and Asia",
+      "summary": "A total solar eclipse is seen in Europe and Asia.",
+      "quality": "verified",
+      "date": "1999-08-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-08-11"
+        },
+        {
+          "label": "Byline",
+          "value": "August 11, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of August 11, 1999"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_11%2C_1999",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q1281799",
+          "url": "https://www.wikidata.org/wiki/Q1281799",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-f94523f32d",
+      "category": "news",
+      "title": "Kiribati, Nauru and Tonga Join the United Nations",
+      "summary": "Kiribati, Nauru and Tonga join the United Nations.",
+      "quality": "single-source",
+      "date": "1999-09-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-09-14"
+        },
+        {
+          "label": "Byline",
+          "value": "September 14, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "United Nations"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-ffb373c8ec",
+      "category": "news",
+      "title": "Centre-Left Labour Party Takes Control of the New Zealand Government",
+      "summary": "The centre-left Labour Party takes control of the New Zealand Government, with leader Helen Clark becoming the second female Prime Minister in New Zealand's history.",
+      "quality": "single-source",
+      "date": "1999-11-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-11-27"
+        },
+        {
+          "label": "Byline",
+          "value": "November 27, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "Helen Clark"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Helen_Clark",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1999-1fcf8427bb",
+      "category": "news",
+      "title": "Bolivian Municipal Elections, the First Election Contested",
+      "summary": "Bolivian municipal elections, the first election contested by Evo Morales' Movimiento al Socialismo.",
+      "quality": "verified",
+      "date": "1999-12-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-12-05"
+        },
+        {
+          "label": "Byline",
+          "value": "December 5, 1999 · Wikipedia, events of 1999"
+        },
+        {
+          "label": "About",
+          "value": "1999 Bolivian municipal elections"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1999_Bolivian_municipal_elections",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q4939656",
+          "url": "https://www.wikidata.org/wiki/Q4939656",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

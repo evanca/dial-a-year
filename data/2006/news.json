@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 2006,
+  "topic": "news",
+  "contentVersion": "027c4c8c246c",
+  "generatedAt": "2026-11-07T19:26:46.202Z",
+  "artifacts": [
+    {
+      "id": "hl-2006-5942a0b8b3",
+      "category": "news",
+      "title": "Hamas Wins the 2006 Palestinian Legislative Election",
+      "summary": "Hamas wins the 2006 Palestinian legislative election.",
+      "quality": "verified",
+      "date": "2006-01-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-01-25"
+        },
+        {
+          "label": "Byline",
+          "value": "January 25, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "2006 Palestinian legislative election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_Palestinian_legislative_election",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q977390",
+          "url": "https://www.wikidata.org/wiki/Q977390",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-99b5622bab",
+      "category": "news",
+      "title": "Stephen Harper Sworn in as the Prime Minister of Canada",
+      "summary": "Stephen Harper is sworn in as the Prime Minister of Canada after winning the federal election on January 23.",
+      "quality": "partial",
+      "date": "2006-02-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-02-06"
+        },
+        {
+          "label": "Byline",
+          "value": "February 6, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "2006 Canadian federal election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_Canadian_federal_election",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q1723544",
+          "url": "https://www.wikidata.org/wiki/Q1723544",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-9e3f561042",
+      "category": "news",
+      "title": "NASA's Mars Reconnaissance Orbiter Enters Orbit Around Mars",
+      "summary": "NASA's Mars Reconnaissance Orbiter enters orbit around Mars.",
+      "quality": "single-source",
+      "date": "2006-03-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-03-10"
+        },
+        {
+          "label": "Byline",
+          "value": "March 10, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "Mars"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-22d7030954",
+      "category": "news",
+      "title": "The European Space Agency's Venus Express Space Probe Enters Venus' Orbit",
+      "summary": "The European Space Agency's Venus Express space probe enters Venus' orbit.",
+      "quality": "single-source",
+      "date": "2006-04-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-04-11"
+        },
+        {
+          "label": "Byline",
+          "value": "April 11, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "Venus"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Venus",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-df86b1214d",
+      "category": "news",
+      "title": "The Human Genome Project Publishes the Final Chromosome Sequence, in Nature",
+      "summary": "The Human Genome Project publishes the final chromosome sequence, in Nature.",
+      "quality": "single-source",
+      "date": "2006-05-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-05-17"
+        },
+        {
+          "label": "Byline",
+          "value": "May 17, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "Nature (journal)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nature_(journal)",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-4ece7564da",
+      "category": "news",
+      "title": "The 2006 Mexican Presidential Election Held",
+      "summary": "The 2006 Mexican presidential election is held. Felipe Calderón is confirmed as the winner on September 5.",
+      "quality": "verified",
+      "date": "2006-07-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-07-02"
+        },
+        {
+          "label": "Byline",
+          "value": "July 2, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "2006 Mexican general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_Mexican_general_election",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q1320832",
+          "url": "https://www.wikidata.org/wiki/Q1320832",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-3749ff7db8",
+      "category": "news",
+      "title": "British Prime Minister Tony Blair Announces His Intention",
+      "summary": "British Prime Minister Tony Blair announces his intention to resign by the end of 2007.",
+      "quality": "single-source",
+      "date": "2006-09-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-09-07"
+        },
+        {
+          "label": "Byline",
+          "value": "September 7, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "Tony Blair"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tony_Blair",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-c0c92c73bb",
+      "category": "news",
+      "title": "South Korean Ban Ki-Moon Elected",
+      "summary": "South Korean Ban Ki-moon is elected as the new Secretary-General of the United Nations, succeeding Kofi Annan.",
+      "quality": "single-source",
+      "date": "2006-10-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-10-13"
+        },
+        {
+          "label": "Byline",
+          "value": "October 13, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "Kofi Annan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kofi_Annan",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-68a0fed21b",
+      "category": "news",
+      "title": "Breakaway State of South Ossetia Holds a Referendum on Independence from Georgia",
+      "summary": "The breakaway state of South Ossetia holds a referendum on independence from Georgia.",
+      "quality": "verified",
+      "date": "2006-11-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-11-12"
+        },
+        {
+          "label": "Byline",
+          "value": "November 12, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "2006 South Ossetian independence referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_South_Ossetian_independence_referendum",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q7568082",
+          "url": "https://www.wikidata.org/wiki/Q7568082",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2006-8a5d13320d",
+      "category": "news",
+      "title": "Military Seizes Power in Fiji",
+      "summary": "The military seizes power in Fiji, in a coup d'état led by Commodore Frank Bainimarama.",
+      "quality": "verified",
+      "date": "2006-12-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-12-05"
+        },
+        {
+          "label": "Byline",
+          "value": "December 5, 2006 · Wikipedia, events of 2006"
+        },
+        {
+          "label": "About",
+          "value": "2006 Fijian coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_Fijian_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q2567468",
+          "url": "https://www.wikidata.org/wiki/Q2567468",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

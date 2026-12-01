@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1958,
+  "topic": "movies",
+  "contentVersion": "d198523330cd",
+  "generatedAt": "2026-11-07T19:13:10.172Z",
+  "artifacts": [
+    {
+      "id": "tmdb-8851",
+      "category": "movies",
+      "horror": true,
+      "title": "The Blob",
+      "summary": "A drive-in favorite, this sci-fi classic follows teenagers Steve and his best girl, Jane, as they try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
+      "quality": "single-source",
+      "date": "1958-09-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-09-10"
+        },
+        {
+          "label": "Director",
+          "value": "Irvin S. Yeaworth Jr."
+        },
+        {
+          "label": "Starring",
+          "value": "Steve McQueen, Aneta Corsaut, Earl Rowe"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ctOwn1Ibg3SjDG4WulvFvSH0PRT.jpg",
+          "alt": "Poster for The Blob",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Blob – TMDB",
+            "url": "https://www.themoviedb.org/movie/8851",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8851",
+      "sources": [
+        {
+          "title": "The Blob – TMDB",
+          "url": "https://www.themoviedb.org/movie/8851",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-426",
+      "category": "movies",
+      "title": "Vertigo",
+      "summary": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.",
+      "quality": "single-source",
+      "date": "1958-05-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-05-28"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "James Stewart, Kim Novak, Barbara Bel Geddes"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+          "alt": "Poster for Vertigo",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Vertigo – TMDB",
+            "url": "https://www.themoviedb.org/movie/426",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/426",
+      "sources": [
+        {
+          "title": "Vertigo – TMDB",
+          "url": "https://www.themoviedb.org/movie/426",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1480",
+      "category": "movies",
+      "title": "Touch of Evil",
+      "summary": "A border-town bombing draws Mexican investigator Miguel Vargas into a corruption-ridden police investigation led by crooked captain Hank Quinlan, setting off a deadly struggle over power, justice, and truth.",
+      "quality": "single-source",
+      "date": "1958-03-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-03-30"
+        },
+        {
+          "label": "Director",
+          "value": "Orson Welles"
+        },
+        {
+          "label": "Starring",
+          "value": "Charlton Heston, Janet Leigh, Orson Welles"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1pvRgmfBaoMczIJBOi9gCOZ4FMC.jpg",
+          "alt": "Poster for Touch of Evil",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Touch of Evil – TMDB",
+            "url": "https://www.themoviedb.org/movie/1480",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1480",
+      "sources": [
+        {
+          "title": "Touch of Evil – TMDB",
+          "url": "https://www.themoviedb.org/movie/1480",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-24382",
+      "category": "movies",
+      "title": "Big Deal on Madonna Street",
+      "summary": "Best friends Peppe and Mario are thieves, but they're not very good at it.",
+      "quality": "single-source",
+      "date": "1958-07-26",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-07-26"
+        },
+        {
+          "label": "Director",
+          "value": "Mario Monicelli"
+        },
+        {
+          "label": "Starring",
+          "value": "Vittorio Gassman, Renato Salvatori, Memmo Carotenuto"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/f5OxD8Nl0pR3DcYHtYhHRfpsmjl.jpg",
+          "alt": "Poster for Big Deal on Madonna Street",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Big Deal on Madonna Street – TMDB",
+            "url": "https://www.themoviedb.org/movie/24382",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/24382",
+      "sources": [
+        {
+          "title": "Big Deal on Madonna Street – TMDB",
+          "url": "https://www.themoviedb.org/movie/24382",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1059",
+      "category": "movies",
+      "title": "The Hidden Fortress",
+      "summary": "In feudal Japan, during a bloody war between clans, two cowardly and greedy peasants, soldiers of a defeated army, stumble upon a mysterious man who guides them to a fortress hidden in the mountains.",
+      "quality": "single-source",
+      "date": "1958-12-28",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-12-28"
+        },
+        {
+          "label": "Director",
+          "value": "Akira Kurosawa"
+        },
+        {
+          "label": "Starring",
+          "value": "Toshirō Mifune, Minoru Chiaki, Kamatari Fujiwara"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uQHej0cFJHwSuaENizIZpYtsuNa.jpg",
+          "alt": "Poster for The Hidden Fortress",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Hidden Fortress – TMDB",
+            "url": "https://www.themoviedb.org/movie/1059",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1059",
+      "sources": [
+        {
+          "title": "The Hidden Fortress – TMDB",
+          "url": "https://www.themoviedb.org/movie/1059",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11868",
+      "category": "movies",
+      "title": "Dracula",
+      "summary": "After Jonathan Harker attacks Dracula at his castle, the vampire travels to a nearby city, where he preys on the family of Harker's fiancée.",
+      "quality": "single-source",
+      "date": "1958-04-21",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-04-21"
+        },
+        {
+          "label": "Director",
+          "value": "Terence Fisher"
+        },
+        {
+          "label": "Starring",
+          "value": "Peter Cushing, Christopher Lee, Michael Gough"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9UHOATvzXQWbElSGygOY1ar3vpp.jpg",
+          "alt": "Poster for Dracula",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dracula – TMDB",
+            "url": "https://www.themoviedb.org/movie/11868",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11868",
+      "sources": [
+        {
+          "title": "Dracula – TMDB",
+          "url": "https://www.themoviedb.org/movie/11868",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1093",
+      "category": "movies",
+      "title": "Elevator to the Gallows",
+      "summary": "A self-assured businessman murders his employer, husband of his mistress, which unintentionally provokes an ill-fated chain of events.",
+      "quality": "single-source",
+      "date": "1958-01-29",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-01-29"
+        },
+        {
+          "label": "Director",
+          "value": "Louis Malle"
+        },
+        {
+          "label": "Starring",
+          "value": "Jeanne Moreau, Maurice Ronet, Georges Poujouly"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jgeZS97po2luaeElfUh07VAbVfV.jpg",
+          "alt": "Poster for Elevator to the Gallows",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Elevator to the Gallows – TMDB",
+            "url": "https://www.themoviedb.org/movie/1093",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1093",
+      "sources": [
+        {
+          "title": "Elevator to the Gallows – TMDB",
+          "url": "https://www.themoviedb.org/movie/1093",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-427",
+      "category": "movies",
+      "title": "Mon Oncle",
+      "summary": "Genial, bumbling Monsieur Hulot loves his top-floor apartment in a grimy corner of the city, and cannot fathom why his sister's family has moved to the suburbs.",
+      "quality": "single-source",
+      "date": "1958-05-10",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-05-10"
+        },
+        {
+          "label": "Director",
+          "value": "Jacques Tati"
+        },
+        {
+          "label": "Starring",
+          "value": "Jacques Tati, Jean-Pierre Zola, Adrienne Servantie"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wH6RyPiXFy8INLbViVkchLVOmBc.jpg",
+          "alt": "Poster for Mon Oncle",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mon Oncle – TMDB",
+            "url": "https://www.themoviedb.org/movie/427",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/427",
+      "sources": [
+        {
+          "title": "Mon Oncle – TMDB",
+          "url": "https://www.themoviedb.org/movie/427",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11815",
+      "category": "movies",
+      "title": "The Fly",
+      "summary": "Industrialist François Delambre is called late at night by his sister-in-law, Helene, who tells him that she has just killed her husband.",
+      "quality": "single-source",
+      "date": "1958-07-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-07-16"
+        },
+        {
+          "label": "Director",
+          "value": "Kurt Neumann"
+        },
+        {
+          "label": "Starring",
+          "value": "David Hedison, Patricia Owens, Vincent Price"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kXdBcDh2EbgSIf4Oo1dxKapZM2f.jpg",
+          "alt": "Poster for The Fly",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Fly – TMDB",
+            "url": "https://www.themoviedb.org/movie/11815",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11815",
+      "sources": [
+        {
+          "title": "The Fly – TMDB",
+          "url": "https://www.themoviedb.org/movie/11815",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12501",
+      "category": "movies",
+      "title": "The Big Country",
+      "summary": "Retired wealthy sea captain Jim McKay arrives in the Old West, where he becomes embroiled in a feud between his future father-in-law, Major Terrill, and the rough and lawless Hannasseys over a valuable patch of land.",
+      "quality": "single-source",
+      "date": "1958-08-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1958-08-13"
+        },
+        {
+          "label": "Director",
+          "value": "William Wyler"
+        },
+        {
+          "label": "Starring",
+          "value": "Gregory Peck, Jean Simmons, Carroll Baker"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aTjIUBmo7qbiu5FuvSoBA0UONWk.jpg",
+          "alt": "Poster for The Big Country",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Big Country – TMDB",
+            "url": "https://www.themoviedb.org/movie/12501",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:10.499Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12501",
+      "sources": [
+        {
+          "title": "The Big Country – TMDB",
+          "url": "https://www.themoviedb.org/movie/12501",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:10.499Z"
+        }
+      ]
+    }
+  ]
+}

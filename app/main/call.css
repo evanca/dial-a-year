@@ -1,0 +1,187 @@
+/* S04–S05: the call. The cards are
+   trunk-call cards from the S02 ticket's exchange, on the share dialogs'
+   shell (share/dialogs.css), with the exit slip's paper buttons
+   (exit/exit.css). Tokens from artifact-panel.css, share/dialogs.css and
+   dare.css. */
+
+/* ---- Shell: beside the phone, never over it. The veil is light and does
+   not blur: the phone and the fallen note stay visible behind. ---- */
+.share-dialog--call {
+  place-items: center end;
+  padding: 24px max(24px, 5vw);
+  overflow: hidden;
+}
+.share-dialog--call .sd-veil {
+  background: rgba(8, 5, 4, 0.35);
+  backdrop-filter: none;
+}
+.share-dialog--call .sd-veil::after {
+  background: radial-gradient(ellipse 30% 46% at 80% 50%, rgba(255, 176, 102, 0.1), transparent 70%);
+}
+.sd-obj--call { width: 340px; }
+.share-dialog--call .ex-btn:focus { outline: 3px solid var(--color-paper-focus); outline-offset: 3px; }
+.share-dialog--call .cl-title:focus { outline: none; }
+.share-dialog--call .utility-cluster :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+/* ---- The card: buff stock, the exchange's red rule, a punched corner. ---- */
+.cl-card {
+  position: relative; padding: 22px 24px 24px;
+  color: var(--color-paper-ink);
+  background:
+    radial-gradient(ellipse 90% 80% at 50% 40%, transparent 60%, rgba(84, 46, 18, 0.2) 100%),
+    linear-gradient(var(--color-ticket), var(--color-ticket-edge));
+  border-radius: 2px; box-shadow: var(--shadow-deep); transform: rotate(0.6deg);
+}
+.cl-card::after {
+  content: ""; position: absolute; right: 14px; top: 14px; width: 10px; height: 10px;
+  border-radius: 50%; background: rgba(12, 8, 22, 0.9); box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+.cl-head {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin: 0 18px 14px 0; padding-bottom: 8px; border-bottom: 2px solid rgba(122, 20, 16, 0.55);
+  font: 700 15px/1.2 var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-wax);
+}
+.cl-exchange { font-weight: 400; letter-spacing: 0.08em; color: var(--color-paper-muted); }
+.cl-year {
+  margin: 0 0 4px; font: 400 44px/1 var(--font-ui); letter-spacing: 0.06em;
+  font-variant-numeric: lining-nums tabular-nums; color: var(--color-paper-ink);
+}
+.cl-title { margin: 0 0 10px; font: 400 24px/1.25 var(--font-super); letter-spacing: 0.01em; }
+.cl-body { margin: 0 0 20px; font: 17px/1.5 var(--font-read); }
+.cl-card--question .cl-title { margin-bottom: 20px; }
+.cl-actions { display: grid; gap: 8px; }
+/* Asked but not yet answerable: the buttons wait, visibly. */
+.cl-card .ex-btn[aria-disabled="true"] { opacity: 0.55; }
+/* DISCONNECTED, stamped across the card between the note and the button. */
+.cl-stamp {
+  width: fit-content; margin: -6px 0 18px auto; padding: 4px 8px;
+  font: 700 15px/1 var(--font-ui); letter-spacing: 0.16em; text-transform: uppercase;
+  color: rgba(122, 20, 16, 0.82); border: 3px solid rgba(122, 20, 16, 0.72); border-radius: 3px;
+  transform: rotate(-9deg); mix-blend-mode: multiply; pointer-events: none;
+}
+
+/* Arrival: an 8 px rise as it fades in (reduced: the shell's plain fade). */
+.cl-card.sd-moves { animation: cl-rise 260ms var(--ease-out) both; }
+@keyframes cl-rise {
+  from { opacity: 0; transform: translateY(8px) rotate(0.6deg); }
+  to { opacity: 1; transform: rotate(0.6deg); }
+}
+
+/* ---- Words: the Operator in the air (an air line, src/air-text/), the
+   status line, and the caption line for the whisper and sounds. The call's
+   lines are smaller than S02's challenge and sit high, clear of the card. ---- */
+.air-line--call { top: 8vh; font-size: clamp(24px, 2.8vw, 40px); text-wrap: balance; }
+.cl-status {
+  position: fixed; left: 50%; top: 14vh; z-index: 2; transform: translateX(-50%);
+  margin: 0; padding: 6px 14px; white-space: nowrap;
+  font: 400 18px/1.3 "IM Fell English SC", Georgia, serif; letter-spacing: 0.08em;
+  color: var(--color-ivory); background: rgba(5, 7, 10, 0.72); border-radius: 2px;
+  pointer-events: none;
+}
+.cl-caption {
+  position: fixed; left: 0; right: 0; bottom: calc(6vh + 64px); z-index: 2;
+  width: fit-content; max-width: min(90vw, 720px); margin: 0 auto; padding: 6px 14px;
+  font: 17px/1.5 var(--font-read); text-align: center;
+  color: var(--color-ivory); background: rgba(5, 7, 10, 0.72); border-radius: 2px;
+  pointer-events: none;
+}
+.cl-caption-tag { color: #c9b9a0; }
+.cl-status[hidden], .cl-caption[hidden] { display: none; }
+
+/* ---- The whisper's line when the room's TV is off camera (a phone) or
+   too small to read (call-entry.js): a small CRT screen of its own in the
+   caption's place, with a dark bezel, curved glass, scanlines and a blue
+   glow. On a laptop the line is on the TV's glass in 3D (room/tv-text.js).
+   Ivory on near-black: contrast over 14:1. It flickers like a weak signal
+   (small opacity steps, never a flash); reduced motion and Gentle: a plain
+   fade. ---- */
+.tv-line {
+  position: fixed; left: 0; right: 0; bottom: calc(6vh + 64px); z-index: 2;
+  width: fit-content; max-width: min(86vw, 300px); margin: 0 auto; padding: 14px 22px;
+  font: 18px/1.4 var(--font-read); text-align: center; text-wrap: balance;
+  color: #eef6fb; pointer-events: none;
+  border: 6px solid #1d1d22; border-radius: 22px / 30px;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.28) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(150, 190, 220, 0.05) 0 1px, transparent 1px 2px),
+    radial-gradient(ellipse at 50% 45%, rgba(24, 40, 58, 0.96) 0%, rgba(6, 10, 16, 0.98) 75%);
+  box-shadow:
+    inset 0 0 18px 6px rgba(0, 0, 0, 0.75), inset 0 0 40px rgba(110, 160, 210, 0.18),
+    0 0 0 1px rgba(150, 190, 210, 0.18), 0 0 26px rgba(110, 160, 210, 0.3);
+  text-shadow: 0 0 8px rgba(160, 205, 235, 0.7);
+  animation: tv-fade 300ms linear both;
+}
+.tv-line[hidden] { display: none; }
+/* A sound caption shown with it (the chuckle) moves down out of its way. */
+body:has(.tv-line:not([hidden])) .cl-caption { translate: 0 72px; }
+.tv-line--moves { animation: tv-tune 420ms steps(6, end) both, tv-flicker 1.7s steps(1, end) 420ms infinite; }
+.tv-line--moves .tv-line__words { animation: tv-roll 2.3s steps(1, end) 420ms infinite; display: inline-block; }
+@keyframes tv-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tv-tune {
+  0% { opacity: 0; filter: blur(3px); }
+  40% { opacity: 0.55; filter: blur(1.5px); }
+  60% { opacity: 0.35; }
+  100% { opacity: 1; filter: none; }
+}
+@keyframes tv-flicker {
+  0%, 100% { opacity: 1; }
+  12% { opacity: 0.86; }
+  18% { opacity: 1; }
+  55% { opacity: 0.9; }
+  61% { opacity: 1; }
+}
+@keyframes tv-roll {
+  0%, 100% { translate: 0 0; }
+  40% { translate: 1px 0; }
+  44% { translate: 0 0; }
+  80% { translate: -1px 0; }
+  83% { translate: 0 0; }
+}
+
+/* ---- Skip, top left in the view button's place. ---- */
+.cl-skip {
+  position: fixed; top: 20px; left: 20px; z-index: 3; min-height: 44px; padding: 10px 16px;
+  font: 15px/1.2 "Special Elite", "Courier New", monospace; color: #b9c4c1;
+  background: rgba(6, 9, 10, 0.72); border: 1px solid rgba(185, 196, 193, 0.35); border-radius: 2px; cursor: pointer;
+}
+.cl-skip:hover { border-color: rgba(185, 196, 193, 0.7); }
+.cl-skip:focus-visible { outline: 2px solid #d8e2df; outline-offset: 3px; }
+.cl-skip[hidden] { display: none; }
+
+/* The room's chrome waits while the call runs; the Operator speaks in the air. */
+body.in-call .view-toggle,
+body.in-call .whisper { visibility: hidden; }
+/* The tunnel and the board cover the room (year-entry.js): it is not drawn,
+   and nothing of it stays in the tab order. */
+body.in-year #scene,
+body.in-year .view-toggle,
+body.in-year .dial-hit,
+body.in-year .dial-panel { visibility: hidden; }
+
+/* ---- Tall screens: the card sits low, phone and note above it. ---- */
+@media (orientation: portrait) {
+  .share-dialog--call {
+    place-items: end center;
+    padding: 16px 12px max(16px, 4vh, calc(env(safe-area-inset-bottom) + 12px));
+  }
+  .sd-obj--call { width: min(380px, 94vw); }
+  .cl-card { display: flex; flex-direction: column; max-height: 52vh; padding: 18px 18px 18px; }
+  .cl-body { overflow: auto; font-size: 16px; margin-bottom: 14px; }
+  .cl-year { font-size: 36px; }
+  .cl-title { font-size: 22px; }
+  .cl-head { font-size: 13px; margin-bottom: 10px; }
+  .air-line--call { top: 76px; font-size: clamp(22px, 6.4vw, 34px); }
+  .cl-status { top: 76px; }
+  .cl-caption { top: 140px; bottom: auto; }
+  .tv-line { top: 140px; bottom: auto; font-size: 16px; }
+}
+@media (orientation: portrait) and (min-width: 700px) {
+  .sd-obj--call { width: min(440px, 80vw); }
+}
+/* Landscape phones: the narrow column, tighter. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .sd-obj--call { width: 300px; }
+  .cl-card { padding: 16px; }
+  .cl-year { font-size: 32px; }
+  .cl-body { margin-bottom: 12px; }
+}

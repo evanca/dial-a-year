@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 2010,
+  "topic": "news",
+  "contentVersion": "c688e053107b",
+  "generatedAt": "2026-11-07T19:06:28.808Z",
+  "artifacts": [
+    {
+      "id": "hl-2010-0af1f99d1b",
+      "category": "news",
+      "title": "Honduras Withdraws from ALBA",
+      "summary": "Honduras withdraws from ALBA.",
+      "quality": "single-source",
+      "date": "2010-01-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-01-15"
+        },
+        {
+          "label": "Byline",
+          "value": "January 15, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "ALBA"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/ALBA",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-87fea37ac5",
+      "category": "news",
+      "title": "President of Niger, Mamadou Tandja, Overthrown",
+      "summary": "The president of Niger, Mamadou Tandja, is overthrown after a group of soldiers storms the presidential palace and form a ruling junta, the Supreme Council for the Restoration of Democracy headed by chef d'escadron Salou Djibo.",
+      "quality": "verified",
+      "date": "2010-02-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-02-18"
+        },
+        {
+          "label": "Byline",
+          "value": "February 18, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "2010 Nigerien coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_Nigerien_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q924625",
+          "url": "https://www.wikidata.org/wiki/Q924625",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-2677705fef",
+      "category": "news",
+      "title": "First iPad Released",
+      "summary": "The first iPad is released.",
+      "quality": "single-source",
+      "date": "2010-04-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-04-03"
+        },
+        {
+          "label": "Byline",
+          "value": "April 3, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "IPad (1st generation)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/IPad_(1st_generation)",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-c2aae67f41",
+      "category": "news",
+      "title": "The 2010 United Kingdom General Election Results in a Hung Parliament",
+      "summary": "The 2010 United Kingdom general election results in a hung parliament, with the Conservative Party twenty seats short of a majority.",
+      "quality": "verified",
+      "date": "2010-05-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-05-06"
+        },
+        {
+          "label": "Byline",
+          "value": "May 6, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "2010 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q215622",
+          "url": "https://www.wikidata.org/wiki/Q215622",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-48b3fcb0ac",
+      "category": "news",
+      "title": "FIA Appointed Pirelli as Official Tyre Partner and Supplier for Formula One",
+      "summary": "FIA appointed Pirelli as official tyre partner and supplier for Formula One from season onwards.",
+      "quality": "single-source",
+      "date": "2010-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-06-24"
+        },
+        {
+          "label": "Byline",
+          "value": "June 24, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "Formula One"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Formula_One",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-e27d5b7e9e",
+      "category": "news",
+      "title": "Microsoft Ends Extended Support for Windows 2000",
+      "summary": "Microsoft ends extended support for Windows 2000.",
+      "quality": "single-source",
+      "date": "2010-07-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-07-13"
+        },
+        {
+          "label": "Byline",
+          "value": "July 13, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "Microsoft"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Microsoft",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-5e70c84136",
+      "category": "news",
+      "title": "Julia Gillard's Labor Government Is Re-Elected",
+      "summary": "2010 Australian federal election: Julia Gillard's Labor government is re-elected, narrowly defeating the Liberal/National Coalition led by Tony Abbott.",
+      "quality": "verified",
+      "date": "2010-08-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-08-21"
+        },
+        {
+          "label": "Byline",
+          "value": "August 21, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "2010 Australian federal election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_Australian_federal_election",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q665929",
+          "url": "https://www.wikidata.org/wiki/Q665929",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-62440d75f4",
+      "category": "news",
+      "title": "2010 Commonwealth Games Takes Place in Delhi, India",
+      "summary": "2010 Commonwealth Games takes place in Delhi, India.",
+      "quality": "verified",
+      "date": "2010-10-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-10-03"
+        },
+        {
+          "label": "Byline",
+          "value": "October 3, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "2010 Commonwealth Games"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_Commonwealth_Games",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q695233",
+          "url": "https://www.wikidata.org/wiki/Q695233",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-85edfdc5a4",
+      "category": "news",
+      "title": "WikiLeaks Releases a Collection of More than 250,000 American Diplomatic Cables",
+      "summary": "WikiLeaks releases a collection of more than 250,000 American diplomatic cables, including 100,000 marked \"secret\" or \"confidential\".",
+      "quality": "verified",
+      "date": "2010-11-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-11-28"
+        },
+        {
+          "label": "Byline",
+          "value": "November 28, 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "United States diplomatic cables leak"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States_diplomatic_cables_leak",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q276441",
+          "url": "https://www.wikidata.org/wiki/Q276441",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2010-cf123f6ac4",
+      "category": "news",
+      "title": "Comet Hale Bopp Was Found Again Around 30.7 AU Away",
+      "summary": "Comet Hale Bopp was found again around 30.7 AU away from the Sun. The previous time the Comet was found was in April 1997.",
+      "quality": "partial",
+      "date": "2010-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-12"
+        },
+        {
+          "label": "Byline",
+          "value": "December 2010 · Wikipedia, events of 2010"
+        },
+        {
+          "label": "About",
+          "value": "1997"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1997",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        }
+      ]
+    }
+  ]
+}

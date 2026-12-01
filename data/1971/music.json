@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "year": 1971,
+  "topic": "music",
+  "contentVersion": "0ccce252da86",
+  "generatedAt": "2026-11-06T18:45:10.827Z",
+  "artifacts": [
+    {
+      "id": "mb-2e61da88-39e9-3473-81d2-c964cb394952",
+      "category": "music",
+      "title": "[Led Zeppelin IV] — Led Zeppelin",
+      "summary": "Album by Led Zeppelin, first released 1971-11-08.",
+      "quality": "verified",
+      "date": "1971-11-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Led Zeppelin"
+        },
+        {
+          "label": "Released",
+          "value": "1971-11-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952",
+      "sources": [
+        {
+          "title": "[Led Zeppelin IV] – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q201940",
+          "url": "https://www.wikidata.org/wiki/Q201940",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-4e98c9b4-92f6-3049-b9da-a1088b623672",
+      "category": "music",
+      "title": "Meddle — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1971-10-30.",
+      "quality": "verified",
+      "date": "1971-10-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1971-10-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4e98c9b4-92f6-3049-b9da-a1088b623672",
+      "sources": [
+        {
+          "title": "Meddle – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4e98c9b4-92f6-3049-b9da-a1088b623672",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q205458",
+          "url": "https://www.wikidata.org/wiki/Q205458",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7yKRvvqspSxfLkr7C7RaAI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fbe325d2c4cdff1416bd31ca"
+    },
+    {
+      "id": "mb-7be633bd-d1f6-3d89-8939-803ae0ed0de8",
+      "category": "music",
+      "title": "L.A. Woman — The Doors",
+      "summary": "Album by The Doors, first released 1971-04.",
+      "quality": "verified",
+      "date": "1971-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Doors"
+        },
+        {
+          "label": "Released",
+          "value": "1971-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7be633bd-d1f6-3d89-8939-803ae0ed0de8",
+      "sources": [
+        {
+          "title": "L.A. Woman – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7be633bd-d1f6-3d89-8939-803ae0ed0de8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q212846",
+          "url": "https://www.wikidata.org/wiki/Q212846",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6DmfWj5kOa1fX8AwN9byOn",
+      "spotifyAlbumId": "7IKUTIc9UWuVngyGPtqNHS",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0211d9db4f0db1e2689ca22c3d"
+    },
+    {
+      "id": "mb-e51e9779-2edc-3b39-959c-299fdb5ed940",
+      "category": "music",
+      "title": "Master of Reality — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1971-07-21.",
+      "quality": "verified",
+      "date": "1971-07-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1971-07-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e51e9779-2edc-3b39-959c-299fdb5ed940",
+      "sources": [
+        {
+          "title": "Master of Reality – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e51e9779-2edc-3b39-959c-299fdb5ed940",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q658926",
+          "url": "https://www.wikidata.org/wiki/Q658926",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "24fNwoIq4NLDf4ARJYAFN9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0295326acf47fb8dd45e61c8d3"
+    },
+    {
+      "id": "mb-743b0b2e-a23a-3182-950e-232f8cb0dfb7",
+      "category": "music",
+      "title": "Hunky Dory — David Bowie",
+      "summary": "Album by David Bowie, first released 1971-12-17.",
+      "quality": "verified",
+      "date": "1971-12-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1971-12-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/743b0b2e-a23a-3182-950e-232f8cb0dfb7",
+      "sources": [
+        {
+          "title": "Hunky Dory – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/743b0b2e-a23a-3182-950e-232f8cb0dfb7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q755988",
+          "url": "https://www.wikidata.org/wiki/Q755988",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6fQElzBNTiEMGdIeY0hy5l",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e464904cc3fed2b40fc55120"
+    },
+    {
+      "id": "mb-f242f304-0f1f-33a5-81a2-7a965b30e3b5",
+      "category": "music",
+      "title": "Imagine — John Lennon",
+      "summary": "Album by John Lennon, first released 1971-09-09.",
+      "quality": "verified",
+      "date": "1971-09-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Lennon"
+        },
+        {
+          "label": "Released",
+          "value": "1971-09-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f242f304-0f1f-33a5-81a2-7a965b30e3b5",
+      "sources": [
+        {
+          "title": "Imagine – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f242f304-0f1f-33a5-81a2-7a965b30e3b5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q333266",
+          "url": "https://www.wikidata.org/wiki/Q333266",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7pKfPomDEeI4TPT6EOYjn9",
+      "spotifyAlbumId": "0xzaemKucrJpYhyl7TltAk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0299581550ef9746ca582bb3cc"
+    },
+    {
+      "id": "mb-9584e28b-66a7-3846-8d52-b3008a283539",
+      "category": "music",
+      "title": "Who’s Next — The Who",
+      "summary": "Album by The Who, first released 1971-08-14.",
+      "quality": "partial",
+      "date": "1971-08-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Who"
+        },
+        {
+          "label": "Released",
+          "value": "1971-08-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9584e28b-66a7-3846-8d52-b3008a283539",
+      "sources": [
+        {
+          "title": "Who’s Next – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9584e28b-66a7-3846-8d52-b3008a283539",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q729387",
+          "url": "https://www.wikidata.org/wiki/Q729387",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3ipneUq3vZhmTXOFZMoHkf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027b32fd29ab8b2def601ab80a"
+    },
+    {
+      "id": "mb-4a4213d0-f224-3d51-bcca-476f61162681",
+      "category": "music",
+      "title": "Sticky Fingers — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1971-04-23.",
+      "quality": "verified",
+      "date": "1971-04-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1971-04-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4a4213d0-f224-3d51-bcca-476f61162681",
+      "sources": [
+        {
+          "title": "Sticky Fingers – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4a4213d0-f224-3d51-bcca-476f61162681",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q745850",
+          "url": "https://www.wikidata.org/wiki/Q745850",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "192SXTtkShFKcmAIZGkSBY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f9c12564f883fd39298aad42"
+    },
+    {
+      "id": "mb-b9547871-240a-3ca4-97d7-9f2dfffe471c",
+      "category": "music",
+      "title": "Fireball — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1971-08.",
+      "quality": "partial",
+      "date": "1971-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1971-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b9547871-240a-3ca4-97d7-9f2dfffe471c",
+      "sources": [
+        {
+          "title": "Fireball – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b9547871-240a-3ca4-97d7-9f2dfffe471c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q215427",
+          "url": "https://www.wikidata.org/wiki/Q215427",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "637jGmJXXruD6DLUwSwKpx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024c9a71ab26c5f2361ddf5887"
+    },
+    {
+      "id": "mb-b1176e7b-fa2e-3b28-959a-d8f55b5b6ccf",
+      "category": "music",
+      "title": "Fragile — Yes",
+      "summary": "Album by Yes, first released 1971-11-12.",
+      "quality": "partial",
+      "date": "1971-11-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Yes"
+        },
+        {
+          "label": "Released",
+          "value": "1971-11-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b1176e7b-fa2e-3b28-959a-d8f55b5b6ccf",
+      "sources": [
+        {
+          "title": "Fragile – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b1176e7b-fa2e-3b28-959a-d8f55b5b6ccf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q835488",
+          "url": "https://www.wikidata.org/wiki/Q835488",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4X6gq5bgpGXcHINlFWzriM",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0256325ff85cba9491cf55c215"
+    },
+    {
+      "id": "mb-c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90",
+      "category": "music",
+      "title": "What’s Going On — Marvin Gaye",
+      "summary": "Album by Marvin Gaye, first released 1971-05-20.",
+      "quality": "partial",
+      "date": "1971-05-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Marvin Gaye"
+        },
+        {
+          "label": "Released",
+          "value": "1971-05-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90",
+      "sources": [
+        {
+          "title": "What’s Going On – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q901648",
+          "url": "https://www.wikidata.org/wiki/Q901648",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4L91WHgbve1OURlKicThQ0",
+      "spotifyAlbumId": "1tIrtPivfbpXp1Fp9fdhsg",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cf9c854790e008c00eeb1cb5"
+    },
+    {
+      "id": "mb-294ffbbb-75bb-3f65-b309-94a99fa3c194",
+      "category": "music",
+      "title": "Islands — King Crimson",
+      "summary": "Album by King Crimson, first released 1971-12-03.",
+      "quality": "verified",
+      "date": "1971-12-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "King Crimson"
+        },
+        {
+          "label": "Released",
+          "value": "1971-12-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/294ffbbb-75bb-3f65-b309-94a99fa3c194",
+      "sources": [
+        {
+          "title": "Islands – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/294ffbbb-75bb-3f65-b309-94a99fa3c194",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:13.918Z"
+        },
+        {
+          "title": "Wikidata Q838970",
+          "url": "https://www.wikidata.org/wiki/Q838970",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6cGEJiBsNzLDDY1hoNgRQs",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bc73d44df336487453124fbe"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+/* The 1990s objects, from the mock's mixtape.css: a CD
+   jewel case, a video-rental clamshell, a fax, a dot-matrix printout, a
+   disposable-camera print and the clipping
+   with a highlighter stroke. Not skin-scoped (faces.js picks them). Every
+   one reads fully with no image. */
+.yb {
+  & .m-sticker {
+    position: absolute; z-index: 3; padding: 3px 10px; border-radius: 3px; rotate: 4deg;
+    background: #ffb066; color: #2b1f17; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+    font: 600 16px/1.2 var(--font-date); font-variant-numeric: lining-nums;
+  }
+
+  /* Music: a jewel case, hinge on the left, the printed insert under the lid. */
+  & .jewel {
+    aspect-ratio: 1.13; padding: 4% 4% 4% 10%; border-radius: 3px; isolation: isolate;
+    background: linear-gradient(90deg, #1b1a20 0 8%, #2e2c36 8% 9%, #111015 9%);
+  }
+  & .jewel::before {
+    content: ""; position: absolute; left: 1.5%; top: 6%; bottom: 6%; width: 5%;
+    background: repeating-linear-gradient(#3d3a46 0 3px, #15141a 3px 6px); border-radius: 2px;
+  }
+  & .jewel::after {
+    content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; border-radius: 3px;
+    background: linear-gradient(115deg, rgba(255, 255, 255, 0.22), transparent 30%, transparent 70%, rgba(255, 255, 255, 0.1));
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);
+  }
+  & .jewel__insert { position: relative; height: 100%; display: flex; flex-direction: column; overflow: hidden; }
+  & .jewel__art { flex: 1; background: linear-gradient(160deg, #2b2356 0 34%, #343a83 34% 58%, #557cba 58% 74%, #eb38d3 74% 80%, #2b2356 80%); }
+  & .jewel__strip { position: relative; z-index: 4; padding: 8px 12px 9px; background: #f4f2ec; }
+  & .jewel__title { font: 700 16px/1.2 var(--font-read); color: #1d1a1f; }
+  & .jewel__artist { font: 15px/1.25 var(--font-read); color: #4a4250; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  & .jewel .m-sticker { right: 6%; top: 9%; }
+
+  /* Movies: a rental clamshell, a lit cover behind the sleeve, the shop's label. */
+  & .clamshell {
+    aspect-ratio: 0.58; display: flex; flex-direction: column; padding: 8px; border-radius: 8px;
+    background: linear-gradient(100deg, #34313c, #24222a 60%, #2e2b35);
+  }
+  & .clamshell__cover {
+    position: relative; flex: 1; border-radius: 3px; overflow: hidden;
+    background: linear-gradient(#557cba, #343a83 60%, #2b2356); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+  }
+  /* The film's poster fills the cover (faces-mixtape.js), cropped to it, so
+     the case never changes size; the sleeve's glare and edge sit over it. */
+  & .clamshell__cover > img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+  & .clamshell__cover:has(> img)::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(105deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0) 34%);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18), inset 0 0 14px rgba(0, 0, 0, 0.55);
+  }
+  & .clamshell__label { margin-top: 8px; padding: 7px 9px 6px; border-radius: 2px; background: #f4f2ec; }
+  & .clamshell__title { font: 800 16px/1.15 var(--font-read); color: #1d1a1f; }
+  & .clamshell__label .date { display: block; margin-top: 2px; color: #4a4250; }
+  & .clamshell__rewind {
+    position: absolute; right: -8px; top: 22%; width: 66px; aspect-ratio: 1; display: grid; place-items: center; rotate: 12deg;
+    border-radius: 50%; background: #ec5109; text-align: center; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    font: 800 15px/1.05 var(--font-read); color: #1d1a1f;
+  }
+  /* With a poster the sticker moves off the poster's title and faces: a
+     little smaller, centred on the case's right edge where the cover meets
+     the label. As a flex item between the two its negative margins cancel
+     its size, so the label and cover keep their sizes (a narrower label
+     would wrap the title and shrink the poster). A poster that fails drops
+     its <img>, and the sticker goes back. */
+  & .clamshell:has(> .clamshell__cover > img) {
+    & .clamshell__label { order: 2; }
+    & .clamshell__rewind {
+      position: relative; order: 1; top: auto; right: auto; align-self: flex-end;
+      width: 54px; margin: -17px -35px -37px 0; font-size: 12px;
+    }
+  }
+
+  /* Events: a fax on thermal paper under its transmit header. */
+  & .fax { padding: 12px 14px 18px; background-color: #f1eee6; background-image: linear-gradient(#f6f4ee, #ebe8df); }
+  & .fax__head {
+    display: flex; justify-content: space-between; gap: 8px; padding-bottom: 6px; margin-bottom: 9px;
+    border-bottom: 1px solid #4a4250; font: 15px/1.2 var(--font-ui); color: #4a4250;
+  }
+  & .fax__head .date { font: 15px/1.2 var(--font-ui); color: #4a4250; white-space: nowrap; }
+  & .fax__page { margin-left: auto; }
+  & .fax__body { font: 16px/1.4 var(--font-ui); color: #1d1a1f; }
+
+  /* Prices: tractor-feed paper from a dot-matrix printer, blue-bar rows. */
+  & .dotmatrix {
+    container-type: inline-size;
+    padding: 12px 22px 14px; box-shadow: none; font: 15px/22px var(--font-ui); color: #1d1a1f;
+    background: repeating-linear-gradient(#f7f6f1 0 22px, #dfe6f1 22px 44px) 0 12px;
+    mask: radial-gradient(circle 4px at 9px 11px, #0000 96%, #000) left top / 18px 22px repeat-y,
+          radial-gradient(circle 4px at 9px 11px, #0000 96%, #000) right top / 18px 22px repeat-y,
+          linear-gradient(#000 0 0) center / calc(100% - 36px) 100% no-repeat;
+  }
+  & .dotmatrix::before, & .dotmatrix::after { content: ""; position: absolute; top: 0; bottom: 0; border-left: 1px dashed rgba(74, 66, 80, 0.45); }
+  & .dotmatrix::before { left: 18px; }
+  & .dotmatrix::after { right: 18px; }
+  & .card:has(.dotmatrix) { filter: drop-shadow(0 12px 12px rgba(8, 3, 2, 0.5)) drop-shadow(0 2px 2px rgba(8, 3, 2, 0.4)); }
+  & .dotmatrix__big { font-weight: 700; }
+  & .dotmatrix__row { display: flex; align-items: baseline; gap: 6px; }
+  & .dotmatrix__dots { flex: 1; min-width: 4px; border-bottom: 2px dotted #4a4250; }
+  & .dotmatrix__price { margin-left: auto; font-variant-numeric: tabular-nums; font-weight: 700; }
+  & .dotmatrix__small { color: #4a4250; }
+  & .dotmatrix .price-note { font: inherit; color: #4a4250; }
+  /* Narrower paper: the leader goes and the price keeps to the right. */
+  @container (max-width: 118px) {
+    & .dotmatrix__row { gap: 2px; }
+    & .dotmatrix__dots { visibility: hidden; }
+  }
+
+  /* People: a disposable-camera print, the date burnt in, the name taped on. */
+  & .dprint { aspect-ratio: 0.72; border-radius: 2px; background: #3a3036; }
+  & .dprint__photo { position: absolute; inset: 0; overflow: hidden; border-radius: 2px; background: #3a3036; }
+  & .dprint__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; filter: saturate(1.1) contrast(1.05); }
+  & .dprint__photo { container-type: inline-size; }
+  & .dprint__photo.no-photo { --np-hi: #f1e7e6; --np-bg: #c2aeb0; --np-ink: #3a3036; }
+  & .dprint::after {
+    content: ""; position: absolute; inset: 0; border-radius: 2px; pointer-events: none;
+    background: linear-gradient(130deg, rgba(255, 255, 255, 0.16), transparent 35%);
+  }
+  & .dprint__stamp {
+    position: absolute; z-index: 1; right: 9px; bottom: 30%; font: 700 15px/1 var(--font-ui); letter-spacing: 0.08em;
+    color: #ff8a3c; text-shadow: 0 0 4px rgba(236, 81, 9, 0.7);
+  }
+  & .dprint__strip {
+    position: absolute; z-index: 2; left: -6px; right: 14%; bottom: 12px; padding: 6px 10px; rotate: -2deg;
+    background: #fbfaf6; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+  }
+  & .dprint__name { font: 700 16px/1.2 var(--font-read); color: #1d1a1f; }
+  & .dprint__strip .date { color: #4a4250; }
+
+  /* News: the clipping, one fluorescent-amber stroke behind the headline. */
+  & .clipping__mark {
+    padding: 0 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+    background: linear-gradient(transparent 14%, rgba(255, 210, 64, 0.85) 14% 90%, transparent 90%);
+  }
+
+  @media (max-width: 600px) {
+    & .fax__page { display: none; }
+    & .dotmatrix {
+      padding: 10px 16px 12px;
+      mask: radial-gradient(circle 3px at 6px 11px, #0000 96%, #000) left top / 12px 22px repeat-y,
+            radial-gradient(circle 3px at 6px 11px, #0000 96%, #000) right top / 12px 22px repeat-y,
+            linear-gradient(#000 0 0) center / calc(100% - 24px) 100% no-repeat;
+    }
+    & .dotmatrix::before { left: 12px; }
+    & .dotmatrix::after { right: 12px; }
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1981,
+  "topic": "people",
+  "contentVersion": "1d7b9f10d092",
+  "generatedAt": "2026-11-07T19:19:04.594Z",
+  "artifacts": [
+    {
+      "id": "wd-q409",
+      "category": "people",
+      "title": "Bob Marley",
+      "summary": "Robert Nesta Marley (6 February 1945 – 11 May 1981) was a Jamaican reggae singer, songwriter, and guitarist. Considered one of the pioneers of the genre, he was renowned for his distinctive vocal and songwriting style. Marley increased the visibility of Jamaican music worldwide and became a global figure in popular culture.",
+      "quality": "verified",
+      "date": "1981-05-11",
+      "country": "JM",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-05-11"
+        },
+        {
+          "label": "Born",
+          "value": "1945"
+        },
+        {
+          "label": "Known as",
+          "value": "Jamaican reggae musician (1945–1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bob_Marley_circa_1976_%28cropped%29.jpg/960px-Bob_Marley_circa_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Bob Marley",
+          "rights": "Public domain · Not credited",
+          "source": {
+            "title": "File:Bob_Marley_circa_1976_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABob_Marley_circa_1976_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bob_Marley",
+      "sources": [
+        {
+          "title": "Wikidata Q409",
+          "url": "https://www.wikidata.org/wiki/Q409",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Bob Marley – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bob_Marley",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q42013",
+      "category": "people",
+      "title": "Anwar Sadat",
+      "summary": "Muhammad Anwar es-Sadat (25 December 1918 – 6 October 1981) was an Egyptian politician and military officer who was the third president of Egypt from 1970 until his assassination in 1981. A former member of the Free Officers movement, Sadat was vice president under Gamal Abdel Nasser on two occasions and assumed the office on Nasser's death in 1970. In his 11 years as president, he changed Egypt's trajectory, departing from many political and economic tenets of Nasserism, reinstituting a multi-party system, and launching the Infitah economic policy.",
+      "quality": "verified",
+      "date": "1981-10-06",
+      "country": "EG",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-10-06"
+        },
+        {
+          "label": "Born",
+          "value": "1918"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Egypt from 1970 to 1981"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Anwar_Sadat_cropped_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Anwar Sadat",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Anwar_Sadat_cropped_(cropped)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnwar_Sadat_cropped_(cropped)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anwar_Sadat",
+      "sources": [
+        {
+          "title": "Wikidata Q42013",
+          "url": "https://www.wikidata.org/wiki/Q42013",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Anwar Sadat – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anwar_Sadat",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83174",
+      "category": "people",
+      "title": "Eugenio Montale",
+      "summary": "Eugenio Montale (12 October 1896 – 12 September 1981) was an Italian poet, prose writer, editor and translator.",
+      "quality": "verified",
+      "date": "1981-09-12",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-09-12"
+        },
+        {
+          "label": "Born",
+          "value": "1896"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian poet (1896-1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eugenio_Montale.jpg/960px-Eugenio_Montale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eugenio Montale",
+          "rights": "Public domain · Kaj Hagman.",
+          "source": {
+            "title": "File:Eugenio_Montale.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEugenio_Montale.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eugenio_Montale",
+      "sources": [
+        {
+          "title": "Wikidata Q83174",
+          "url": "https://www.wikidata.org/wiki/Q83174",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Eugenio Montale – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eugenio_Montale",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q60045",
+      "category": "people",
+      "title": "Albert Speer",
+      "summary": "Berthold Konrad Hermann Albert Speer (19 March 1905 – 1 September 1981) was a German architect who served as Minister of Armaments and War Production in Nazi Germany during most of World War II. A close friend and ally of Adolf Hitler, he was convicted at the Nuremberg trials and served 20 years in prison. An architect by training, Speer joined the Nazi Party in 1931. His architectural skills made him increasingly prominent within the Party, and he became a member of Hitler's inner circle.",
+      "quality": "verified",
+      "date": "1981-09-01",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-09-01"
+        },
+        {
+          "label": "Born",
+          "value": "1905"
+        },
+        {
+          "label": "Known as",
+          "value": "German Nazi architect, Government Minister of Armaments and War Production for Nazi Germany and convicted Nazi War Criminal (1905–1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bundesarchiv_Bild_146II-277%2C_Albert_Speer_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Albert Speer",
+          "rights": "CC BY-SA 3.0 de · Binder (maybe Atelier Binder after Alexander Binders death in 1929)",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_146II-277,_Albert_Speer_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146II-277%2C_Albert_Speer_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Albert_Speer",
+      "sources": [
+        {
+          "title": "Wikidata Q60045",
+          "url": "https://www.wikidata.org/wiki/Q60045",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Albert Speer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Albert_Speer",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q169906",
+      "category": "people",
+      "title": "Jacques Lacan",
+      "summary": "Jacques Marie Émile Lacan (13 April 1901 – 9 September 1981) was a French psychoanalyst and psychiatrist. Described as \"the most controversial psycho-analyst since Freud\", Lacan gave annual seminars in Paris from 1952 to 1980 and published papers that were later collected in the book Écrits. Transcriptions of the seminars 1953–1980 were published.",
+      "quality": "verified",
+      "date": "1981-09-09",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-09-09"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "French psychoanalyst and writer (1901–1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jacques_Lacan_during_an_interview_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jacques Lacan",
+          "rights": "Public domain · Foto Moisio",
+          "source": {
+            "title": "File:Jacques_Lacan_during_an_interview_1969.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJacques_Lacan_during_an_interview_1969.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jacques_Lacan",
+      "sources": [
+        {
+          "title": "Wikidata Q169906",
+          "url": "https://www.wikidata.org/wiki/Q169906",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Jacques Lacan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jacques_Lacan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q188783",
+      "category": "people",
+      "title": "Moshe Dayan",
+      "summary": "Moshe Dayan (20 May 1915 – 16 October 1981) was an Israeli military leader and politician. As commander of the Jerusalem front in the 1948 Arab–Israeli War, Chief of the General Staff of the Israel Defense Forces (1953–1958) during the 1956 Sinai War, and as Defense Minister during the Six-Day War in 1967, he became a worldwide fighting symbol of the state of Israel. In the 1930s, Dayan joined the Haganah, the pre-state Jewish defense force of Mandatory Palestine.",
+      "quality": "verified",
+      "date": "1981-10-16",
+      "country": "IL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-10-16"
+        },
+        {
+          "label": "Born",
+          "value": "1915"
+        },
+        {
+          "label": "Known as",
+          "value": "Israeli military leader and politician (1915–1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Moshe_Dayan%2C_Chief_of_General_Staff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Moshe Dayan",
+          "rights": "CC BY-SA 3.0 · IDF Spokesperson's Unit photographer",
+          "source": {
+            "title": "File:Moshe_Dayan,_Chief_of_General_Staff.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMoshe_Dayan%2C_Chief_of_General_Staff.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Moshe_Dayan",
+      "sources": [
+        {
+          "title": "Wikidata Q188783",
+          "url": "https://www.wikidata.org/wiki/Q188783",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Moshe Dayan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Moshe_Dayan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q173714",
+      "category": "people",
+      "title": "Max Euwe",
+      "summary": "Machgielis \"Max\" Euwe (May 20, 1901 – November 26, 1981) was a Dutch chess player, mathematician, author, and chess administrator. He was the fifth player to become World Chess Champion, a title he held from 1935 until 1937. He served as President of FIDE, the World Chess Federation, from 1970 to 1978.",
+      "quality": "verified",
+      "date": "1981-11-26",
+      "country": "NL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-11-26"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "Dutch chess player and mathematician"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Max_Euwe_1963.jpg/960px-Max_Euwe_1963.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Max Euwe",
+          "rights": "CC BY-SA 3.0 nl · Harry Pot for Anefo ]]",
+          "source": {
+            "title": "File:Max_Euwe_1963.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMax_Euwe_1963.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 nl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Max_Euwe",
+      "sources": [
+        {
+          "title": "Wikidata Q173714",
+          "url": "https://www.wikidata.org/wiki/Q173714",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Max Euwe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Euwe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q179777",
+      "category": "people",
+      "title": "Harold Urey",
+      "summary": "Harold Clayton Urey ( YOOR-ee; April 29, 1893 – January 5, 1981) was an American physical chemist who conducted pioneering work on isotopes. He earned the 1934 Nobel Prize in Chemistry \"for his discovery of heavy hydrogen.\" He played a significant role in the development of the atom bomb, as well as contributing to theories on the development of organic life from non-living matter. Born in Walkerton, Indiana, Urey studied thermodynamics under Gilbert N. Lewis at the University of California, Berkeley.",
+      "quality": "verified",
+      "date": "1981-01-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-01-05"
+        },
+        {
+          "label": "Born",
+          "value": "1893"
+        },
+        {
+          "label": "Known as",
+          "value": "American physical chemist (1893-1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Harold_Urey%2C_1934.jpg/960px-Harold_Urey%2C_1934.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Harold Urey",
+          "rights": "Public domain · Flickr: ENERGY.GOV - Unknown photographer. Restored by Creator:Adam Cuerden",
+          "source": {
+            "title": "File:Harold_Urey,_1934.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHarold_Urey%2C_1934.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Harold_Urey",
+      "sources": [
+        {
+          "title": "Wikidata Q179777",
+          "url": "https://www.wikidata.org/wiki/Q179777",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Harold Urey – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harold_Urey",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q180919",
+      "category": "people",
+      "title": "Natalie Wood",
+      "summary": "Natalie Wood (née Zacharenko; July 20, 1938 – November 29, 1981) was an American actress. She began acting at age four and co-starred at age eight in Miracle on 34th Street (1947). As a teenager, she was nominated for an Academy Award for Best Supporting Actress for her performance in Rebel Without a Cause (1955), followed by a role in John Ford's The Searchers (1956).",
+      "quality": "verified",
+      "date": "1981-11-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-11-29"
+        },
+        {
+          "label": "Born",
+          "value": "1938"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress (1938–1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Natalie_Wood_Allan_Warren.jpg/960px-Natalie_Wood_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Natalie Wood",
+          "rights": "CC BY-SA 3.0 · Allan warren",
+          "source": {
+            "title": "File:Natalie_Wood_Allan_Warren.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANatalie_Wood_Allan_Warren.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Natalie_Wood",
+      "sources": [
+        {
+          "title": "Wikidata Q180919",
+          "url": "https://www.wikidata.org/wiki/Q180919",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "Natalie Wood – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Natalie_Wood",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q95002",
+      "category": "people",
+      "title": "William Holden",
+      "summary": "William Franklin Holden (né Beedle; April 17, 1918 – November 12, 1981) was an American actor. He was an Academy Award and Primetime Emmy Award winner, and one of the biggest box-office draws of the 1950s. He was named one of the \"Top 10 Stars of the Year\" six times (1954–1958, 1961), and appeared as 25th on the American Film Institute's list of 25 greatest male stars of Classical Hollywood cinema.",
+      "quality": "verified",
+      "date": "1981-11-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-11-12"
+        },
+        {
+          "label": "Born",
+          "value": "1918"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1918–1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/WILLIAMHolden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "William Holden",
+          "rights": "Public domain · Studio Publicity",
+          "source": {
+            "title": "File:WILLIAMHolden.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWILLIAMHolden.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/William_Holden",
+      "sources": [
+        {
+          "title": "Wikidata Q95002",
+          "url": "https://www.wikidata.org/wiki/Q95002",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "William Holden – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/William_Holden",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q207356",
+      "category": "people",
+      "title": "William Saroyan",
+      "summary": "William Saroyan (August 31, 1908 – May 18, 1981) was an American novelist, playwright, and short story writer of Armenian descent. He was awarded the Pulitzer Prize for Drama in 1940, and in 1943 won the Academy Award for Best Story for the film The Human Comedy. When the studio rejected his original 240-page treatment, he turned it into a novel, The Human Comedy.",
+      "quality": "verified",
+      "date": "1981-05-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-05-18"
+        },
+        {
+          "label": "Born",
+          "value": "1908"
+        },
+        {
+          "label": "Known as",
+          "value": "Armenian-American novelist, playwright, and short story writer (1908-1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/William_Saroyan_1970s.jpg/960px-William_Saroyan_1970s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "William Saroyan",
+          "rights": "Public domain · Library of Congress",
+          "source": {
+            "title": "File:William_Saroyan_1970s.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWilliam_Saroyan_1970s.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/William_Saroyan",
+      "sources": [
+        {
+          "title": "Wikidata Q207356",
+          "url": "https://www.wikidata.org/wiki/Q207356",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "William Saroyan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/William_Saroyan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q51495",
+      "category": "people",
+      "title": "William Wyler",
+      "summary": "William Wyler (; born Willi Wyler; July 1, 1902 – July 27, 1981) was a German-born American film director and producer. Known for his work in numerous genres over five decades, he received numerous accolades, including the most nominations for the Academy Award for Best Director (12). In addition to three Academy Awards, he also received two BAFTA Awards and one Golden Globe Award.",
+      "quality": "verified",
+      "date": "1981-07-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1981-07-27"
+        },
+        {
+          "label": "Born",
+          "value": "1902"
+        },
+        {
+          "label": "Known as",
+          "value": "Swiss-German-American director and producer (1902–1981)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/William_Wyler_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "William Wyler",
+          "rights": "Public domain · Film studio",
+          "source": {
+            "title": "File:William_Wyler_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWilliam_Wyler_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/William_Wyler",
+      "sources": [
+        {
+          "title": "Wikidata Q51495",
+          "url": "https://www.wikidata.org/wiki/Q51495",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:34.450Z"
+        },
+        {
+          "title": "William Wyler – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/William_Wyler",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "year": 2013,
+  "topic": "events",
+  "contentVersion": "8cbf0cd46fdb",
+  "generatedAt": "2026-11-07T19:29:03.893Z",
+  "artifacts": [
+    {
+      "id": "wp-2013-bcf5222bc2",
+      "category": "events",
+      "title": "An estimated 245 people die in a nightclub fire in Santa Maria, Rio Grande do Sul, Brazil.",
+      "summary": "An estimated 245 people die in a nightclub fire in Santa Maria, Rio Grande do Sul, Brazil.",
+      "quality": "verified",
+      "date": "2013-01-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-01-27"
+        },
+        {
+          "label": "About",
+          "value": "Kiss nightclub fire"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Boate_Kiss_2013.02.04._10.jpg/960px-Boate_Kiss_2013.02.04._10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Kiss nightclub fire",
+          "rights": "CC BY-SA 3.0 · Leandro LV",
+          "source": {
+            "title": "File:Boate_Kiss_2013.02.04._10.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABoate_Kiss_2013.02.04._10.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kiss_nightclub_fire",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q3750271",
+          "url": "https://www.wikidata.org/wiki/Q3750271",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-b1fd248a4c",
+      "category": "events",
+      "title": "A meteor explodes over the Russian city of Chelyabinsk, injuring 1,489–1,492 people and damaging over 4,300 buildings.",
+      "summary": "A meteor explodes over the Russian city of Chelyabinsk, injuring 1,489–1,492 people and damaging over 4,300 buildings. It is the most powerful meteor to strike Earth's atmosphere since the 1908 Tunguska event. The incident, along with a coincidental flyby of a larger asteroid, prompts international concern regarding the vulnerability of the planet to meteor strikes.",
+      "quality": "verified",
+      "date": "2013-02-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-02-15"
+        },
+        {
+          "label": "About",
+          "value": "Chelyabinsk meteor"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Meteorite_explosion_over_Chelyabinsk_on_February_15%2C_2013.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Chelyabinsk meteor",
+          "rights": "CC BY 3.0 · Aleksandr Ivanov, Cropping and conversion to gif: Hike395",
+          "source": {
+            "title": "File:Meteorite_explosion_over_Chelyabinsk_on_February_15,_2013.gif",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMeteorite_explosion_over_Chelyabinsk_on_February_15%2C_2013.gif",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Chelyabinsk_meteor",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q4661508",
+          "url": "https://www.wikidata.org/wiki/Q4661508",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-a57bf18a40",
+      "category": "events",
+      "title": "Benedict XVI resigns as pope, becoming the first to do so since Gregory XII in 1415…",
+      "summary": "Benedict XVI resigns as pope, becoming the first to do so since Gregory XII in 1415, and the first to do so voluntarily since Celestine V in 1294.",
+      "quality": "verified",
+      "date": "2013-02-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-02-28"
+        },
+        {
+          "label": "About",
+          "value": "Resignation of Pope Benedict XVI"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Resignation_of_Pope_Benedict_XVI",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q4451428",
+          "url": "https://www.wikidata.org/wiki/Q4451428",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-db58d15a6d",
+      "category": "events",
+      "title": "Cardinal Jorge Mario Bergoglio of Argentina is elected the 266th pope, whereupon he takes the name Francis…",
+      "summary": "Cardinal Jorge Mario Bergoglio of Argentina is elected the 266th pope, whereupon he takes the name Francis and becomes the first Jesuit pope, the first pope from the Americas, and the first pope from the Southern Hemisphere.",
+      "quality": "verified",
+      "date": "2013-03-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-03-13"
+        },
+        {
+          "label": "About",
+          "value": "2013 conclave"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Template-Cardinal_%28Bishop%29.svg/960px-Template-Cardinal_%28Bishop%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Cardinal (Catholic Church)",
+          "rights": "CC BY-SA 2.5",
+          "source": {
+            "title": "File:Template-Cardinal_(Bishop).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATemplate-Cardinal_(Bishop).svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.5"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2013_conclave",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q4422669",
+          "url": "https://www.wikidata.org/wiki/Q4422669",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-d0e13b0f6e",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2013 takes place in Malmö, Sweden, and is won by Danish entrant Emmelie de Forest…",
+      "summary": "The Eurovision Song Contest 2013 takes place in Malmö, Sweden, and is won by Danish entrant Emmelie de Forest with the song \"Only Teardrops\".",
+      "quality": "verified",
+      "date": "2013-05-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-05-14"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2013"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ESC_2013_Map_2.svg/960px-ESC_2013_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2013",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2013_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2013_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2013",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q10162",
+          "url": "https://www.wikidata.org/wiki/Q10162",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-b1114f4c6e",
+      "category": "events",
+      "title": "The World Health Organization names the novel coronavirus Middle East respiratory syndrome (MERS).",
+      "summary": "The World Health Organization names the novel coronavirus Middle East respiratory syndrome (MERS).",
+      "quality": "single-source",
+      "date": "2013-05-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-05-15"
+        },
+        {
+          "label": "About",
+          "value": "MERS"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/MERS-CoV_electron_micrograph3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "MERS",
+          "rights": "Public domain · Cynthia Goldsmith/Maureen Metcalfe/Azaibi Tamin",
+          "source": {
+            "title": "File:MERS-CoV_electron_micrograph3.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMERS-CoV_electron_micrograph3.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/MERS",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-96e3c5160f",
+      "category": "events",
+      "title": "Amid protests, Egyptian President Mohamed Morsi is deposed in a military coup d'état, leading to widespread violence.",
+      "summary": "Amid protests, Egyptian President Mohamed Morsi is deposed in a military coup d'état, leading to widespread violence.",
+      "quality": "verified",
+      "date": "2013-07-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-07-03"
+        },
+        {
+          "label": "About",
+          "value": "2013 Egyptian coup d'état"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Anti-coup_sit-in_at_Rabaa_Adiweya_mosque_2013.jpg/960px-Anti-coup_sit-in_at_Rabaa_Adiweya_mosque_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2013 Egyptian coup d'état",
+          "rights": "Public domain · H. Elrasam for VOA",
+          "source": {
+            "title": "File:Anti-coup_sit-in_at_Rabaa_Adiweya_mosque_2013.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnti-coup_sit-in_at_Rabaa_Adiweya_mosque_2013.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2013_Egyptian_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q13605743",
+          "url": "https://www.wikidata.org/wiki/Q13605743",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-a43bbff561",
+      "category": "events",
+      "title": "2013 Australian federal election: The Liberal/National Coalition led by Tony Abbott defeats the Labor Government led by Prime Minister…",
+      "summary": "2013 Australian federal election: The Liberal/National Coalition led by Tony Abbott defeats the Labor Government led by Prime Minister Kevin Rudd. Abbott is sworn in on September 18.",
+      "quality": "verified",
+      "date": "2013-09-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-09-07"
+        },
+        {
+          "label": "About",
+          "value": "2013 Australian federal election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prime_Minister_Tony_Abbott_official_portrait.jpg/960px-Prime_Minister_Tony_Abbott_official_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2013 Australian federal election",
+          "rights": "CC BY 3.0 au · Commonwealth of Australia",
+          "source": {
+            "title": "File:Prime_Minister_Tony_Abbott_official_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APrime_Minister_Tony_Abbott_official_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0 au"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2013_Australian_federal_election",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q3915375",
+          "url": "https://www.wikidata.org/wiki/Q3915375",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-d23e816cf0",
+      "category": "events",
+      "title": "The International Olympic Committee awards Tokyo the right to host the 2020 Summer Olympics.",
+      "summary": "The International Olympic Committee awards Tokyo the right to host the 2020 Summer Olympics.",
+      "quality": "single-source",
+      "date": "2013-09-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-09-07"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-657e082135",
+      "category": "events",
+      "title": "Microsoft releases Windows 8.1.",
+      "summary": "Microsoft releases Windows 8.1.",
+      "quality": "single-source",
+      "date": "2013-10-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-10-17"
+        },
+        {
+          "label": "About",
+          "value": "Windows 8.1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_8.1",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-d28bc1553b",
+      "category": "events",
+      "title": "The uncrewed Mars Orbiter Mission is launched by India from its launch pad in Sriharikota.",
+      "summary": "The uncrewed Mars Orbiter Mission is launched by India from its launch pad in Sriharikota.",
+      "quality": "single-source",
+      "date": "2013-11-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-11-05"
+        },
+        {
+          "label": "About",
+          "value": "Mars Orbiter Mission"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2013-ebe4efbf40",
+      "category": "events",
+      "title": "Chinese uncrewed spacecraft Chang'e 3, carrying the Yutu rover, becomes the first spacecraft to \"soft\"-land on the Moon since 1976…",
+      "summary": "Chinese uncrewed spacecraft Chang'e 3, carrying the Yutu rover, becomes the first spacecraft to \"soft\"-land on the Moon since 1976 and the third ever robotic rover to do so.",
+      "quality": "single-source",
+      "date": "2013-12-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-12-14"
+        },
+        {
+          "label": "About",
+          "value": "Chang'e 3"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Chang'e_3",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    }
+  ]
+}

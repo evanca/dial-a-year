@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "year": 2007,
+  "topic": "mystery",
+  "contentVersion": "6c056d4491dd",
+  "generatedAt": "2026-11-06T07:17:11.138Z",
+  "artifacts": [
+    {
+      "id": "ufo-ufo-sightings-in-the-united-kingdom",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Dudley Dorito",
+      "summary": "The \"Dudley Dorito\" refers to a series of black triangle sightings reported in the West Midlands conurbation.",
+      "quality": "single-source",
+      "date": "2007-11-28",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2007-11-28"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United Kingdom; West Midlands conurbation"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UFO_sightings_in_the_United_Kingdom",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "UFO sightings in the United Kingdom – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_the_United_Kingdom",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mystery-kaz-ii",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Kaz II",
+      "summary": "Kaz II, dubbed \"the ghost yacht\", is a 9.8-metre catamaran which was found drifting 88 nautical miles (163 kilometres) off the north-eastern coast of Australia on 20 April 2007. The fate of its three-man crew remains unknown, and the mysterious circumstances in which they disappeared have been compared to that of Mary Celeste in 1872.",
+      "quality": "partial",
+      "date": "2007",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2007"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kaz_II",
+      "sources": [
+        {
+          "title": "Kaz II – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kaz_II",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:44.077Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-2007-alderney-ufo-sighting",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "2007 Alderney UFO sighting",
+      "summary": "On separate flights, two airline pilots and multiple passengers reported a \"sunlight-coloured\" object off the coast of Alderney. One of the pilots, Ray Bowyer, filed a report with Britain’s Civil Aviation Authority upon landing.",
+      "quality": "single-source",
+      "date": "2007-04-23",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2007-04-23"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Bailiwick of Guernsey; Alderney"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2007_Alderney_UFO_sighting",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "2007 Alderney UFO sighting – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007_Alderney_UFO_sighting",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

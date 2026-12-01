@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "year": 2002,
+  "topic": "events",
+  "contentVersion": "7267a8026df3",
+  "generatedAt": "2026-11-07T19:25:33.190Z",
+  "artifacts": [
+    {
+      "id": "wp-2002-adcfa5110c",
+      "category": "events",
+      "title": "The Euro is introduced as the official physical currency in the Eurozone countries.",
+      "summary": "The Euro is introduced as the official physical currency in the Eurozone countries. The first physical transactions are carried out on Réunion. The former currencies of all the countries that use the Euro cease to be legal tender on February 28.",
+      "quality": "verified",
+      "date": "2002-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Euro"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Euro",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q4916",
+          "url": "https://www.wikidata.org/wiki/Q4916",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-3e16e84b90",
+      "category": "events",
+      "title": "American president George W. Bush defines an axis of evil consisting of Iran, Iraq, and North Korea in his State of the Union Address.",
+      "summary": "American president George W. Bush defines an axis of evil consisting of Iran, Iraq, and North Korea in his State of the Union Address.",
+      "quality": "single-source",
+      "date": "2002-01-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-01-29"
+        },
+        {
+          "label": "About",
+          "value": "Axis of evil"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/President_George_W._Bush%E2%80%99s_2002_State_of_the_Union_Address.webm/500px--President_George_W._Bush%E2%80%99s_2002_State_of_the_Union_Address.webm.jpg",
+          "alt": "2002 State of the Union Address",
+          "rights": "Public domain · George W. Bush Presidential Library",
+          "source": {
+            "title": "File:President_George_W._Bush’s_2002_State_of_the_Union_Address.webm",
+            "url": "https://commons.wikimedia.org/wiki/File%3APresident_George_W._Bush%E2%80%99s_2002_State_of_the_Union_Address.webm",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Axis_of_evil",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-5e740b83b6",
+      "category": "events",
+      "title": "The 2002 Winter Olympics are held in Salt Lake City, Utah.",
+      "summary": "The 2002 Winter Olympics are held in Salt Lake City, Utah.",
+      "quality": "verified",
+      "date": "2002-02-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-02-08"
+        },
+        {
+          "label": "About",
+          "value": "2002 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2002_Winter_Olympics",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q9668",
+          "url": "https://www.wikidata.org/wiki/Q9668",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-2eb231a637",
+      "category": "events",
+      "title": "The Envisat environmental satellite is launched, with its purpose being the recording of information on environmental change.",
+      "summary": "The Envisat environmental satellite is launched, with its purpose being the recording of information on environmental change.",
+      "quality": "single-source",
+      "date": "2002-03-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-03-01"
+        },
+        {
+          "label": "About",
+          "value": "Envisat"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Envisat",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-debf7cd3e8",
+      "category": "events",
+      "title": "Sofia Gubaidulina's Johannes-Ostern is premiered, together with her earlier Johannes-Passion, at Hamburg's Michaeliskirche…",
+      "summary": "Sofia Gubaidulina's Johannes-Ostern is premiered, together with her earlier Johannes-Passion, at Hamburg's Michaeliskirche, performed by soloists, choir and orchestra from the Mariinsky Theatre combined with NDR choir and orchestra, conducted by Valery Gergiev.",
+      "quality": "single-source",
+      "date": "2002-03-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-03-16"
+        },
+        {
+          "label": "About",
+          "value": "Sofia Gubaidulina"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sofia_Gubaidulina",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-8abef9c99d",
+      "category": "events",
+      "title": "The 2002 FIFA World Cup begins, taking place in South Korea and Japan.",
+      "summary": "The 2002 FIFA World Cup begins, taking place in South Korea and Japan.",
+      "quality": "verified",
+      "date": "2002-05-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-05-31"
+        },
+        {
+          "label": "About",
+          "value": "2002 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q47735",
+          "url": "https://www.wikidata.org/wiki/Q47735",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-affc467068",
+      "category": "events",
+      "title": "Second Battle of Yeonpyeong: During the 2002 FIFA World Cup in South Korea and Japan, two North Korean patrol boats cross a contested…",
+      "summary": "Second Battle of Yeonpyeong: During the 2002 FIFA World Cup in South Korea and Japan, two North Korean patrol boats cross a contested border in between the two Koreas and attack two South Korean Chamsuri-class patrol boats.",
+      "quality": "verified",
+      "date": "2002-06-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-06-29"
+        },
+        {
+          "label": "About",
+          "value": "Battle of Yeonpyeong (2002)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Battle_of_Yeonpyeong_(2002)",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q487565",
+          "url": "https://www.wikidata.org/wiki/Q487565",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-e489141bf1",
+      "category": "events",
+      "title": "2002 FIFA World Cup: Brazil beats Germany 2–0 in the 2002 FIFA World Cup Final with Ronaldo scoring the two goals; Brazil's captain Cafu…",
+      "summary": "2002 FIFA World Cup: Brazil beats Germany 2–0 in the 2002 FIFA World Cup Final with Ronaldo scoring the two goals; Brazil's captain Cafu, who becomes the first player to appear in three successive World Cup finals, accepts the trophy on behalf of the team.",
+      "quality": "verified",
+      "date": "2002-06-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-06-30"
+        },
+        {
+          "label": "About",
+          "value": "2002 FIFA World Cup final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_final",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q715021",
+          "url": "https://www.wikidata.org/wiki/Q715021",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-1c2d606260",
+      "category": "events",
+      "title": "The Bibliotheca Alexandrina opens in Alexandria, Egypt, in a ceremony attended by several heads of state.",
+      "summary": "The Bibliotheca Alexandrina opens in Alexandria, Egypt, in a ceremony attended by several heads of state.",
+      "quality": "single-source",
+      "date": "2002-10-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-10-16"
+        },
+        {
+          "label": "About",
+          "value": "Bibliotheca Alexandrina"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-9853fa05cd",
+      "category": "events",
+      "title": "The European Space Agency launches the INTEGRAL observatory.",
+      "summary": "The European Space Agency launches the INTEGRAL observatory.",
+      "quality": "single-source",
+      "date": "2002-10-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-10-17"
+        },
+        {
+          "label": "About",
+          "value": "INTEGRAL"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/INTEGRAL",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-3749b896fa",
+      "category": "events",
+      "title": "2002–2004 SARS outbreak: The first case of the Severe acute respiratory syndrome (SARS) epidemic, a zoonosis caused by a coronavirus…",
+      "summary": "2002–2004 SARS outbreak: The first case of the Severe acute respiratory syndrome (SARS) epidemic, a zoonosis caused by a coronavirus, is recorded in Guangdong province of south China.",
+      "quality": "verified",
+      "date": "2002-11-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-11-16"
+        },
+        {
+          "label": "About",
+          "value": "2002–2004 SARS outbreak"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2002%E2%80%932004_SARS_outbreak",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q834456",
+          "url": "https://www.wikidata.org/wiki/Q834456",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2002-773e6ad8d8",
+      "category": "events",
+      "title": "U.S. President George W. Bush signs the Homeland Security Act into law, establishing the Department of Homeland Security…",
+      "summary": "U.S. President George W. Bush signs the Homeland Security Act into law, establishing the Department of Homeland Security, in the largest U.S. government reorganization since the creation of the Department of Defense in 1947. Following a several month-long transitional period, it commences operations the following year.",
+      "quality": "single-source",
+      "date": "2002-11-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-11-25"
+        },
+        {
+          "label": "About",
+          "value": "United States Department of Homeland Security"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States_Department_of_Homeland_Security",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "year": 2016,
+  "topic": "music",
+  "contentVersion": "90cdfb3ee96d",
+  "generatedAt": "2026-11-06T19:17:34.008Z",
+  "artifacts": [
+    {
+      "id": "mb-b3d4aef6-749f-40c1-b8f0-e763bde8cfdc",
+      "category": "music",
+      "title": "Joanne — Lady Gaga",
+      "summary": "Album by Lady Gaga, first released 2016-10-21.",
+      "quality": "verified",
+      "date": "2016-10-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2016-10-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b3d4aef6-749f-40c1-b8f0-e763bde8cfdc",
+      "sources": [
+        {
+          "title": "Joanne – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b3d4aef6-749f-40c1-b8f0-e763bde8cfdc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q26898358",
+          "url": "https://www.wikidata.org/wiki/Q26898358",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2ZUwFxlWo0gwTsvZ6L4Meh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028093238ec0c71ef7c95c8fb1"
+    },
+    {
+      "id": "mb-c1f22e07-7bdf-4a4f-8b50-7747c1091ef6",
+      "category": "music",
+      "title": "Lemonade — Beyoncé",
+      "summary": "Album by Beyoncé, first released 2016-04-23.",
+      "quality": "verified",
+      "date": "2016-04-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2016-04-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c1f22e07-7bdf-4a4f-8b50-7747c1091ef6",
+      "sources": [
+        {
+          "title": "Lemonade – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c1f22e07-7bdf-4a4f-8b50-7747c1091ef6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q23905116",
+          "url": "https://www.wikidata.org/wiki/Q23905116",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7dK54iZuOxXFarGhXwEXfF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028db37bc9a58543471bee78c5"
+    },
+    {
+      "id": "mb-55d8ab42-990b-4c94-93c8-9ca7927b5fc0",
+      "category": "music",
+      "title": "Hardwired… to Self‐Destruct — Metallica",
+      "summary": "Album by Metallica, first released 2016-11-08.",
+      "quality": "partial",
+      "date": "2016-11-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "2016-11-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/55d8ab42-990b-4c94-93c8-9ca7927b5fc0",
+      "sources": [
+        {
+          "title": "Hardwired… to Self‐Destruct – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/55d8ab42-990b-4c94-93c8-9ca7927b5fc0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q24034571",
+          "url": "https://www.wikidata.org/wiki/Q24034571",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4kizef5du9TgAGfNhWbKmt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f2651ad6c2b8c509055f410e"
+    },
+    {
+      "id": "mb-0c482acd-35a2-466b-b833-ef5f2f1297d4",
+      "category": "music",
+      "title": "ANTI — Rihanna",
+      "summary": "Album by Rihanna, first released 2016-01-28.",
+      "quality": "verified",
+      "date": "2016-01-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rihanna"
+        },
+        {
+          "label": "Released",
+          "value": "2016-01-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0c482acd-35a2-466b-b833-ef5f2f1297d4",
+      "sources": [
+        {
+          "title": "ANTI – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0c482acd-35a2-466b-b833-ef5f2f1297d4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q21084500",
+          "url": "https://www.wikidata.org/wiki/Q21084500",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3Q149ZH46Z0f3oDR7vlDYV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0233de8537b313380d4f4c3ca6"
+    },
+    {
+      "id": "mb-dfd582da-ab2e-4009-9365-405bf1ad2c49",
+      "category": "music",
+      "title": "Dangerous Woman — Ariana Grande",
+      "summary": "Album by Ariana Grande, first released 2016-05-20.",
+      "quality": "verified",
+      "date": "2016-05-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ariana Grande"
+        },
+        {
+          "label": "Released",
+          "value": "2016-05-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/dfd582da-ab2e-4009-9365-405bf1ad2c49",
+      "sources": [
+        {
+          "title": "Dangerous Woman – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/dfd582da-ab2e-4009-9365-405bf1ad2c49",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q23035063",
+          "url": "https://www.wikidata.org/wiki/Q23035063",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3pdKKSqqLVIKmRTGw0x2N7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02628d506d5bddb09099db242c"
+    },
+    {
+      "id": "mb-00351ca9-c8e0-4ac3-9f59-b2c485da9be0",
+      "category": "music",
+      "title": "Glory — Britney Spears",
+      "summary": "Album by Britney Spears, first released 2016-08-26.",
+      "quality": "verified",
+      "date": "2016-08-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "2016-08-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/00351ca9-c8e0-4ac3-9f59-b2c485da9be0",
+      "sources": [
+        {
+          "title": "Glory – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/00351ca9-c8e0-4ac3-9f59-b2c485da9be0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q26213106",
+          "url": "https://www.wikidata.org/wiki/Q26213106",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2J4MY6zdu4wzkMbweSziND",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0255775088047cc55a3deefec1"
+    },
+    {
+      "id": "mb-8c18657a-6338-490d-a952-897663596b96",
+      "category": "music",
+      "title": "The Life of Pablo — Kanye West",
+      "summary": "Album by Kanye West, first released 2016-02-14.",
+      "quality": "verified",
+      "date": "2016-02-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kanye West"
+        },
+        {
+          "label": "Released",
+          "value": "2016-02-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8c18657a-6338-490d-a952-897663596b96",
+      "sources": [
+        {
+          "title": "The Life of Pablo – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8c18657a-6338-490d-a952-897663596b96",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q21996865",
+          "url": "https://www.wikidata.org/wiki/Q21996865",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7gsWAHLeT0w7es6FofOXk1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022a7db835b912dc5014bd37f4"
+    },
+    {
+      "id": "mb-1fd18f5b-9a92-41fd-a590-da6b5cc60d85",
+      "category": "music",
+      "title": "★ — David Bowie",
+      "summary": "Album by David Bowie, first released 2016-01-08.",
+      "quality": "verified",
+      "date": "2016-01-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "2016-01-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1fd18f5b-9a92-41fd-a590-da6b5cc60d85",
+      "sources": [
+        {
+          "title": "★ – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1fd18f5b-9a92-41fd-a590-da6b5cc60d85",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q21450442",
+          "url": "https://www.wikidata.org/wiki/Q21450442",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0Fao855T3klV3REFRFHRF3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024ff4ced89fcfe48079c11b37"
+    },
+    {
+      "id": "mb-bbce0087-d386-4246-a51d-dbcdfdbe8fb2",
+      "category": "music",
+      "title": "A Moon Shaped Pool — Radiohead",
+      "summary": "Album by Radiohead, first released 2016-05-08.",
+      "quality": "verified",
+      "date": "2016-05-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Radiohead"
+        },
+        {
+          "label": "Released",
+          "value": "2016-05-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bbce0087-d386-4246-a51d-dbcdfdbe8fb2",
+      "sources": [
+        {
+          "title": "A Moon Shaped Pool – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bbce0087-d386-4246-a51d-dbcdfdbe8fb2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q24037694",
+          "url": "https://www.wikidata.org/wiki/Q24037694",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2ix8vWvvSp2Yo7rKMiWpkg",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0245643f5cf119cbc9d2811c22"
+    },
+    {
+      "id": "mb-ceaa5c39-91c7-4c8a-886c-85b11fa8a1f6",
+      "category": "music",
+      "title": "Starboy — The Weeknd",
+      "summary": "Album by The Weeknd, first released 2016-11-24.",
+      "quality": "partial",
+      "date": "2016-11-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Weeknd"
+        },
+        {
+          "label": "Released",
+          "value": "2016-11-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ceaa5c39-91c7-4c8a-886c-85b11fa8a1f6",
+      "sources": [
+        {
+          "title": "Starboy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ceaa5c39-91c7-4c8a-886c-85b11fa8a1f6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q26980835",
+          "url": "https://www.wikidata.org/wiki/Q26980835",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5aAx2yezTd8zXrkmtKl66Z",
+      "spotifyAlbumId": "09fggMHib4YkOtwQNXEBII",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020c8599cbde51245c128bcea9"
+    },
+    {
+      "id": "mb-831f10e3-32e5-4d22-b001-2f3ab1254be0",
+      "category": "music",
+      "title": "The Getaway — Red Hot Chili Peppers",
+      "summary": "Album by Red Hot Chili Peppers, first released 2016-06-17.",
+      "quality": "verified",
+      "date": "2016-06-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "2016-06-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/831f10e3-32e5-4d22-b001-2f3ab1254be0",
+      "sources": [
+        {
+          "title": "The Getaway – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/831f10e3-32e5-4d22-b001-2f3ab1254be0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q24021025",
+          "url": "https://www.wikidata.org/wiki/Q24021025",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "43otFXrY0bgaq5fB3GrZj6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0258406b3f1ac3ceaff7a64fef"
+    },
+    {
+      "id": "mb-96ad7a58-71b2-46ad-944f-cfd683568773",
+      "category": "music",
+      "title": "CAN’T STOP THE FEELING! — Justin Timberlake",
+      "summary": "Single by Justin Timberlake, first released 2016-05-06.",
+      "quality": "verified",
+      "date": "2016-05-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Justin Timberlake"
+        },
+        {
+          "label": "Released",
+          "value": "2016-05-06"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/96ad7a58-71b2-46ad-944f-cfd683568773",
+      "sources": [
+        {
+          "title": "CAN’T STOP THE FEELING! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/96ad7a58-71b2-46ad-944f-cfd683568773",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:51.041Z"
+        },
+        {
+          "title": "Wikidata Q24032253",
+          "url": "https://www.wikidata.org/wiki/Q24032253",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6JV2JOEocMgcZxYSZelKcc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ef37416970812293c08e8a78"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "year": 1990,
+  "topic": "news",
+  "contentVersion": "da7543b2b576",
+  "generatedAt": "2026-11-07T19:21:57.414Z",
+  "artifacts": [
+    {
+      "id": "hl-1990-00eaf150fb",
+      "category": "news",
+      "title": "US Graduate Student Robert Tappan Morris Convicted of Releasing the Morris Worm",
+      "summary": "US graduate student Robert Tappan Morris is convicted of releasing the Morris worm onto the internet.",
+      "quality": "single-source",
+      "date": "1990-01-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-01-22"
+        },
+        {
+          "label": "Byline",
+          "value": "January 22, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "Internet"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Internet",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-688764e668",
+      "category": "news",
+      "title": "The ADtranz Low Floor Tram Introduced in Bremen",
+      "summary": "The ADtranz low floor tram, the world's first completely low-floor tram, is introduced in Bremen.",
+      "quality": "single-source",
+      "date": "1990-02-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-02-09"
+        },
+        {
+          "label": "Byline",
+          "value": "February 9, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "Low-floor tram"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Low-floor_tram",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-78b7dc7365",
+      "category": "news",
+      "title": "Steve Jackson Games Raided by the U.S. Secret Service",
+      "summary": "Steve Jackson Games is raided by the U.S. Secret Service, prompting the later formation of the Electronic Frontier Foundation.",
+      "quality": "single-source",
+      "date": "1990-03-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-03-01"
+        },
+        {
+          "label": "Byline",
+          "value": "March 1, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "Electronic Frontier Foundation"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Electronic_Frontier_Foundation",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-33c81cb841",
+      "category": "news",
+      "title": "Conservative New Democracy Wins the Most Seats in the Hellenic Parliament",
+      "summary": "In the Greek legislative election, the conservative New Democracy wins the most seats in the Hellenic Parliament; its leader, Konstantinos Mitsotakis, becomes Prime Minister of Greece on April 11.",
+      "quality": "verified",
+      "date": "1990-04-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-04-08"
+        },
+        {
+          "label": "Byline",
+          "value": "April 8, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "1990 Greek parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1990_Greek_parliamentary_election",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        },
+        {
+          "title": "Wikidata Q2532458",
+          "url": "https://www.wikidata.org/wiki/Q2532458",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-b787faf1ac",
+      "category": "news",
+      "title": "First post-Communist Presidential and Parliamentary Elections Held in Romania",
+      "summary": "Cold War: The first post-Communist presidential and parliamentary elections are held in Romania.",
+      "quality": "verified",
+      "date": "1990-05-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-05-20"
+        },
+        {
+          "label": "Byline",
+          "value": "May 20, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "1990 Romanian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1990_Romanian_general_election",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        },
+        {
+          "title": "Wikidata Q1702253",
+          "url": "https://www.wikidata.org/wiki/Q1702253",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-7ce917e11e",
+      "category": "news",
+      "title": "The Congress of People's Deputies of Russia Formally Declares Its Sovereignty",
+      "summary": "Cold War: The Congress of People's Deputies of Russia formally declares its sovereignty.",
+      "quality": "single-source",
+      "date": "1990-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-06-12"
+        },
+        {
+          "label": "Byline",
+          "value": "June 12, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "Congress of People's Deputies of Russia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Congress_of_People's_Deputies_of_Russia",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-8e6439114b",
+      "category": "news",
+      "title": "President of Bulgaria Petar Mladenov Resigns over Accusations that He Ordered Tanks",
+      "summary": "President of Bulgaria Petar Mladenov resigns over accusations that he ordered tanks to disperse anti-government protests in December 1989.",
+      "quality": "single-source",
+      "date": "1990-07-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-07-06"
+        },
+        {
+          "label": "Byline",
+          "value": "July 6, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "President of Bulgaria"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/President_of_Bulgaria",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-3bcf43d383",
+      "category": "news",
+      "title": "Prime Minister Bhutto's Pakistan People's Party Loses Power",
+      "summary": "In the Pakistani general election, Prime Minister Bhutto's Pakistan People's Party loses power to a center-right coalition government led by the Islami Jamhoori Ittehad party.",
+      "quality": "verified",
+      "date": "1990-10-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-10-24"
+        },
+        {
+          "label": "Byline",
+          "value": "October 24, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "1990 Pakistani general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1990_Pakistani_general_election",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        },
+        {
+          "title": "Wikidata Q3587223",
+          "url": "https://www.wikidata.org/wiki/Q3587223",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-5143fed8f3",
+      "category": "news",
+      "title": "Space Shuttle Atlantis Launched on a Classified U.S. Military Mission",
+      "summary": "STS-38: Space Shuttle Atlantis is launched on a classified U.S. military mission.",
+      "quality": "single-source",
+      "date": "1990-11-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-11-15"
+        },
+        {
+          "label": "Byline",
+          "value": "November 15, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "STS-38"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-38",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1990-9c7dac5222",
+      "category": "news",
+      "title": "The German Federal Election Won by Helmut Kohl",
+      "summary": "The German federal election (the first election held since German reunification) is won by Helmut Kohl, who remains Chancellor of Germany.",
+      "quality": "verified",
+      "date": "1990-12-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-12-02"
+        },
+        {
+          "label": "Byline",
+          "value": "December 2, 1990 · Wikipedia, events of 1990"
+        },
+        {
+          "label": "About",
+          "value": "1990 German federal election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1990_German_federal_election",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        },
+        {
+          "title": "Wikidata Q704648",
+          "url": "https://www.wikidata.org/wiki/Q704648",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

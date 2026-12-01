@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "year": 2004,
+  "topic": "prices",
+  "contentVersion": "6a3ecf3f45d7",
+  "generatedAt": "2026-11-02T14:44:53.041Z",
+  "reference": {
+    "year": 2026,
+    "through": "2026-09",
+    "months": 9,
+    "source": {
+      "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, Jan–Sep 2026 average",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "license": "Public domain (U.S. government work)"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "bls-cpi-2004",
+      "category": "prices",
+      "title": "$1 in 2004 = $1.76 in 2026",
+      "summary": "By the US consumer price index (CPI-U, US city average, all items), what cost $1 in 2004 cost $1.76 in 2026. This is inflation equivalence in US dollars, not the price of any one thing.",
+      "quality": "single-source",
+      "date": "2004",
+      "country": "US",
+      "facts": [
+        {
+          "label": "CPI-U 2004 average",
+          "value": "188.9"
+        },
+        {
+          "label": "CPI-U 2026 average",
+          "value": "332.2"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "CUUR0000SA0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, not seasonally adjusted",
+          "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:52.697Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-eggs-2004",
+      "category": "prices",
+      "title": "A dozen eggs: $1.34",
+      "summary": "The average US price of a dozen grade A large eggs in 2004, from BLS monthly price surveys; in 2026 it was $2.30.",
+      "quality": "single-source",
+      "date": "2004",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2004 average",
+          "value": "$1.34"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$2.36"
+        },
+        {
+          "label": "2026 average",
+          "value": "$2.30"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000708111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000708111: average price, a dozen grade A large eggs, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000708111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:52.697Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bread-2004",
+      "category": "prices",
+      "title": "A pound of white bread: $0.97",
+      "summary": "The average US price of a pound of white bread in 2004, from BLS monthly price surveys; in 2026 it was $1.83.",
+      "quality": "single-source",
+      "date": "2004",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2004 average",
+          "value": "$0.97"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$1.71"
+        },
+        {
+          "label": "2026 average",
+          "value": "$1.83"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000702111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000702111: average price, a pound of white bread, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000702111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:52.697Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-milk-2004",
+      "category": "prices",
+      "title": "A gallon of milk: $3.16",
+      "summary": "The average US price of a gallon of whole milk in 2004, from BLS monthly price surveys; in 2026 it was $4.17.",
+      "quality": "single-source",
+      "date": "2004",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2004 average",
+          "value": "$3.16"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$5.55"
+        },
+        {
+          "label": "2026 average",
+          "value": "$4.17"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000709112"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000709112: average price, a gallon of whole milk, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000709112",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:52.697Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-gas-2004",
+      "category": "prices",
+      "title": "A gallon of gas: $1.88",
+      "summary": "The average US price of a gallon of unleaded regular gasoline in 2004, from BLS monthly price surveys; in 2026 it was $3.97.",
+      "quality": "single-source",
+      "date": "2004",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2004 average",
+          "value": "$1.88"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$3.31"
+        },
+        {
+          "label": "2026 average",
+          "value": "$3.97"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU000074714"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU000074714: average price, a gallon of unleaded regular gasoline, US city average",
+          "url": "https://data.bls.gov/timeseries/APU000074714",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:52.697Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-coffee-2004",
+      "category": "prices",
+      "title": "A pound of coffee: $2.85",
+      "summary": "The average US price of a pound of ground coffee in 2004, from BLS monthly price surveys; in 2026 it was $9.45.",
+      "quality": "single-source",
+      "date": "2004",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2004 average",
+          "value": "$2.85"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$5.01"
+        },
+        {
+          "label": "2026 average",
+          "value": "$9.45"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000717311"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000717311: average price, a pound of ground coffee, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000717311",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:52.697Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bananas-2004",
+      "category": "prices",
+      "title": "A pound of bananas: $0.50",
+      "summary": "The average US price of a pound of bananas in 2004, from BLS monthly price surveys; in 2026 it was $0.65.",
+      "quality": "single-source",
+      "date": "2004",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2004 average",
+          "value": "$0.50"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$0.87"
+        },
+        {
+          "label": "2026 average",
+          "value": "$0.65"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000711211"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000711211: average price, a pound of bananas, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000711211",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:52.697Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-usa-2004-05-01",
+      "category": "prices",
+      "title": "Big Mac in the United States: $2.47",
+      "summary": "A Big Mac cost 2.47 USD in the United States in The Economist's May 2004 Big Mac index survey.",
+      "quality": "single-source",
+      "date": "2004-05-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "2.47 USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2004-05-01"
+        },
+        {
+          "label": "Country",
+          "value": "United States"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-euz-2004-05-01",
+      "category": "prices",
+      "title": "Big Mac in the Euro area: 2.74 EUR ($3.29)",
+      "summary": "A Big Mac cost 2.74 EUR in the Euro area in The Economist's May 2004 Big Mac index survey, about $3.29 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2004-05-01",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "2.74 EUR"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$3.29"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "0.8333 EUR per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2004-05-01"
+        },
+        {
+          "label": "Country",
+          "value": "Euro area"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-gbr-2004-05-01",
+      "category": "prices",
+      "title": "Big Mac in Britain: 1.88 GBP ($3.37)",
+      "summary": "A Big Mac cost 1.88 GBP in Britain in The Economist's May 2004 Big Mac index survey, about $3.37 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2004-05-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "1.88 GBP"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$3.37"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "0.5587 GBP per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2004-05-01"
+        },
+        {
+          "label": "Country",
+          "value": "Britain"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-jpn-2004-05-01",
+      "category": "prices",
+      "title": "Big Mac in Japan: 262 JPY ($2.32)",
+      "summary": "A Big Mac cost 262 JPY in Japan in The Economist's May 2004 Big Mac index survey, about $2.32 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2004-05-01",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "262 JPY"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$2.32"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "113.0 JPY per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2004-05-01"
+        },
+        {
+          "label": "Country",
+          "value": "Japan"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-chn-2004-05-01",
+      "category": "prices",
+      "title": "Big Mac in China: 10.40 CNY ($1.26)",
+      "summary": "A Big Mac cost 10.40 CNY in China in The Economist's May 2004 Big Mac index survey, about $1.26 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2004-05-01",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "10.40 CNY"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$1.26"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "8.280 CNY per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2004-05-01"
+        },
+        {
+          "label": "Country",
+          "value": "China"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-bra-2004-05-01",
+      "category": "prices",
+      "title": "Big Mac in Brazil: 5.40 BRL ($1.70)",
+      "summary": "A Big Mac cost 5.40 BRL in Brazil in The Economist's May 2004 Big Mac index survey, about $1.70 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2004-05-01",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "5.40 BRL"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$1.70"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "3.180 BRL per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2004-05-01"
+        },
+        {
+          "label": "Country",
+          "value": "Brazil"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    }
+  ]
+}

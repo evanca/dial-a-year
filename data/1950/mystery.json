@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "year": 1950,
+  "topic": "mystery",
+  "contentVersion": "6a4934fb5cc7",
+  "generatedAt": "2026-11-06T07:16:52.844Z",
+  "artifacts": [
+    {
+      "id": "ufo-mcminnville-ufo-photographs",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "McMinnville UFO photographs",
+      "summary": "A farmer took pictures of a purported \"flying saucer\". These were the first flying saucer photographs since the coining of the term.",
+      "quality": "single-source",
+      "date": "1950-05-11",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1950-05-11"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; a farm near McMinnville, Oregon"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/UFO_picture_taken_by_Paul_Trent_in_McMinnville%2C_Oregon.jpg/960px-UFO_picture_taken_by_Paul_Trent_in_McMinnville%2C_Oregon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "McMinnville UFO photographs",
+          "rights": "Public domain · Paul Trent",
+          "source": {
+            "title": "File:UFO_picture_taken_by_Paul_Trent_in_McMinnville,_Oregon.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUFO_picture_taken_by_Paul_Trent_in_McMinnville%2C_Oregon.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/McMinnville_UFO_photographs",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "McMinnville UFO photographs – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/McMinnville_UFO_photographs",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-mariana-ufo-film",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Mariana UFO incident",
+      "summary": "The manager of Great Falls' pro baseball team took color film of two UFOs flying over Great Falls. The film was extensively analyzed by the US Air Force and several independent investigators.",
+      "quality": "single-source",
+      "date": "1950-08-15",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1950-08-15"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Great Falls, Montana"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Nick_Mariana_UFO_Footage_1950_Great_Falls_Montana.webm/330px--Nick_Mariana_UFO_Footage_1950_Great_Falls_Montana.webm.jpg",
+          "alt": "Mariana UFO film",
+          "rights": "Public domain · parkerdonaldmusic",
+          "source": {
+            "title": "File:Nick_Mariana_UFO_Footage_1950_Great_Falls_Montana.webm",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANick_Mariana_UFO_Footage_1950_Great_Falls_Montana.webm",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mariana_UFO_film",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Mariana UFO film – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mariana_UFO_film",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

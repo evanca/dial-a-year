@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1951,
+  "topic": "people",
+  "contentVersion": "b706d921842a",
+  "generatedAt": "2026-11-07T19:11:53.787Z",
+  "artifacts": [
+    {
+      "id": "wd-q9391",
+      "category": "people",
+      "title": "Ludwig Wittgenstein",
+      "summary": "Ludwig Josef Johann Wittgenstein ( VIT-gən-s(h)tyne; Austrian German: [ˈluːdvɪk ˈjoːsɛf ˈjoːhan ˈvɪtɡn̩ʃtaɪn]; 26 April 1889 – 29 April 1951) was an Austro-British philosopher who worked in logic, philosophy of mathematics, philosophy of mind, and philosophy of language. Wittgenstein was born in Vienna into one of Europe's richest families. From 1911 to 1913, he studied at the University of Cambridge under Bertrand Russell and interacted closely with John Maynard Keynes and G. E. Moore, among others.",
+      "quality": "verified",
+      "date": "1951-04-29",
+      "country": "AT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-04-29"
+        },
+        {
+          "label": "Born",
+          "value": "1889"
+        },
+        {
+          "label": "Known as",
+          "value": "Austrian philosopher and logician (1889–1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ludwig_Wittgenstein_1929.jpg/960px-Ludwig_Wittgenstein_1929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ludwig Wittgenstein",
+          "rights": "Public domain · Moritz Nähr",
+          "source": {
+            "title": "File:Ludwig_Wittgenstein_1929.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALudwig_Wittgenstein_1929.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ludwig_Wittgenstein",
+      "sources": [
+        {
+          "title": "Wikidata Q9391",
+          "url": "https://www.wikidata.org/wiki/Q9391",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Ludwig Wittgenstein – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ludwig_Wittgenstein",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47484",
+      "category": "people",
+      "title": "André Gide",
+      "summary": "André Paul Guillaume Gide (22 November 1869 – 19 February 1951) was a French author whose writing spanned a wide variety of styles and topics. He was awarded the 1947 Nobel Prize in Literature. Gide's career ranged from his beginnings in the symbolist movement to criticising imperialism in the interwar period.",
+      "quality": "verified",
+      "date": "1951-02-19",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-02-19"
+        },
+        {
+          "label": "Born",
+          "value": "1869"
+        },
+        {
+          "label": "Known as",
+          "value": "French author and Nobel laureate (1869–1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Andr%C3%A9_Gide.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "André Gide",
+          "rights": "Public domain · unknow. uploader Claudio Elias",
+          "source": {
+            "title": "File:André_Gide.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAndr%C3%A9_Gide.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Andr%C3%A9_Gide",
+      "sources": [
+        {
+          "title": "Wikidata Q47484",
+          "url": "https://www.wikidata.org/wiki/Q47484",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "André Gide – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Gide",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q123469",
+      "category": "people",
+      "title": "Sinclair Lewis",
+      "summary": "Harry Sinclair Lewis (February 7, 1885 – January 10, 1951) was an American novelist, short-story writer, and playwright. In 1930, he became the first author from the United States (and the first from the Americas) to receive the Nobel Prize in Literature, which was awarded \"for his vigorous and graphic art of description and his ability to create, with wit and humor, new types of characters.\" Lewis wrote six popular novels: Main Street (1920), Babbitt (1922), Arrowsmith (1925), Elmer Gantry (1927), Dodsworth (1929), and It Can't Happen Here (1935). Several of his notable works were critical of American capitalism and materialism during the interwar period.",
+      "quality": "verified",
+      "date": "1951-01-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-01-10"
+        },
+        {
+          "label": "Born",
+          "value": "1885"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer and playwright (1885–1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Sinclair_Lewis_1930.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Sinclair Lewis",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Sinclair_Lewis_1930.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASinclair_Lewis_1930.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sinclair_Lewis",
+      "sources": [
+        {
+          "title": "Wikidata Q123469",
+          "url": "https://www.wikidata.org/wiki/Q123469",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Sinclair Lewis – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sinclair_Lewis",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q5721",
+      "category": "people",
+      "title": "Philippe Pétain",
+      "summary": "Henri Philippe Benoni Omar Joseph Pétain (24 April 1856 – 23 July 1951), also known as Marshal Pétain, was a French military officer, dictator, and politician who commanded the French Army in World War I and later became the head of the Axis-collaborationist regime of Vichy France, from 1940 to 1944, during World War II. Pétain was admitted to the Saint-Cyr Military Academy in 1876 and pursued a career in the military, achieving the rank of colonel by the outbreak of World War I. He led the French Army to victory at the nine-month-long Battle of Verdun, for which he was called \"the Lion of Verdun\" (le lion de Verdun). After the failed Nivelle Offensive and subsequent mutinies, he was appointed Commander-in-Chief and succeeded in restoring control. Pétain remained in command for the rest of the war and emerged as a national hero.",
+      "quality": "verified",
+      "date": "1951-07-23",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-07-23"
+        },
+        {
+          "label": "Born",
+          "value": "1856"
+        },
+        {
+          "label": "Known as",
+          "value": "French military and political leader (1856–1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/P%C3%A9tain_-_portrait_photographique.jpg/960px-P%C3%A9tain_-_portrait_photographique.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Philippe Pétain",
+          "rights": "Public domain · Imprimerie Draeger à Montrouge en région parisienne",
+          "source": {
+            "title": "File:Pétain_-_portrait_photographique.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AP%C3%A9tain_-_portrait_photographique.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Philippe_P%C3%A9tain",
+      "sources": [
+        {
+          "title": "Wikidata Q5721",
+          "url": "https://www.wikidata.org/wiki/Q5721",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Philippe Pétain – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Philippe_P%C3%A9tain",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q152306",
+      "category": "people",
+      "title": "Carl Gustaf Emil Mannerheim",
+      "summary": "Baron Carl Gustaf Emil Mannerheim was a Finnish military commander and statesman. He served as the military leader of the Whites in the Finnish Civil War (1918), as regent of Finland (1918–1919), as commander-in-chief of the Finnish Defence Forces during World War II (1939–1945), and as the president of Finland (1944–1946). He became Finland's only field marshal in 1933 and was appointed honorary Marshal of Finland in 1942.",
+      "quality": "single-source",
+      "date": "1951-01-27",
+      "country": "FI",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-01-27"
+        },
+        {
+          "label": "Born",
+          "value": "1867"
+        },
+        {
+          "label": "Known as",
+          "value": "Finnish military leader and statesman (1867–1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mannerheim1940.jpg/960px-Mannerheim1940.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Carl Gustaf Emil Mannerheim",
+          "rights": "Public domain · sa-kuva",
+          "source": {
+            "title": "File:Mannerheim1940.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMannerheim1940.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Carl_Gustaf_Emil_Mannerheim",
+      "sources": [
+        {
+          "title": "Wikidata Q152306",
+          "url": "https://www.wikidata.org/wiki/Q152306",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Carl Gustaf Emil Mannerheim – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carl_Gustaf_Emil_Mannerheim",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q154770",
+      "category": "people",
+      "title": "Arnold Schoenberg",
+      "summary": "Arnold Schoenberg or Schönberg (13 September 1874 – 13 July 1951) was an Austrian and US modernist composer, music theorist, and teacher associated with developing variation, the emancipation of the dissonance, and twelve-tone composition. He taught composition in Vienna and at the Prussian Academy of Arts (1925–1933), resigning in anticipation of Nazi Germany's civil–service restrictions. He defiantly reaffirmed his Judaism before immigrating to the United States, where he taught at the University of California, Los Angeles (1936–1944).",
+      "quality": "verified",
+      "date": "1951-07-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-07-13"
+        },
+        {
+          "label": "Born",
+          "value": "1874"
+        },
+        {
+          "label": "Known as",
+          "value": "Austrian-Jewish American composer (1874-1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%E9%98%BF%E8%AF%BA%E5%BE%B7%C2%B7%E5%8B%8B%E4%BC%AF%E6%A0%BC%E8%82%96%E5%83%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Arnold Schoenberg",
+          "rights": "CC BY-SA 2.0 · Man Ray",
+          "source": {
+            "title": "File:阿诺德·勋伯格肖像.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%E9%98%BF%E8%AF%BA%E5%BE%B7%C2%B7%E5%8B%8B%E4%BC%AF%E6%A0%BC%E8%82%96%E5%83%8F.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Arnold_Schoenberg",
+      "sources": [
+        {
+          "title": "Wikidata Q154770",
+          "url": "https://www.wikidata.org/wiki/Q154770",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Arnold Schoenberg – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schoenberg",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q77078",
+      "category": "people",
+      "title": "Arnold Sommerfeld",
+      "summary": "Arnold Johannes Wilhelm Sommerfeld (5 December 1868 – 26 April 1951) was a German theoretical physicist who pioneered developments in both atomic and quantum physics, and also educated and mentored many students for the new era of theoretical physics. Sommerfeld served as doctoral advisor and postdoctoral advisor to seven Nobel Prize winners and supervised at least 30 other famous physicists and chemists. Sommerfeld introduced the second quantum number, azimuthal quantum number, and the third quantum number, magnetic quantum number.",
+      "quality": "verified",
+      "date": "1951-04-26",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-04-26"
+        },
+        {
+          "label": "Born",
+          "value": "1868"
+        },
+        {
+          "label": "Known as",
+          "value": "German physicist (1868-1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/A._Sommerfeld_LCCN2014715010.jpg/960px-A._Sommerfeld_LCCN2014715010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Arnold Sommerfeld",
+          "rights": "Public domain · Bain News Service, publisher",
+          "source": {
+            "title": "File:A._Sommerfeld_LCCN2014715010.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AA._Sommerfeld_LCCN2014715010.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Arnold_Sommerfeld",
+      "sources": [
+        {
+          "title": "Wikidata Q77078",
+          "url": "https://www.wikidata.org/wiki/Q77078",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Arnold Sommerfeld – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arnold_Sommerfeld",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q184565",
+      "category": "people",
+      "title": "Charles G. Dawes",
+      "summary": "Charles Gates Dawes (August 27, 1865 – April 23, 1951) was the 30th vice president of the United States from 1925 to 1929 under President Calvin Coolidge. He was a co-recipient of the Nobel Peace Prize in 1925 for his work on the Dawes Plan for World War I reparations, and a member of the Republican Party. Born in Marietta, Ohio, Dawes attended Cincinnati Law School before beginning a legal career in Lincoln, Nebraska.",
+      "quality": "verified",
+      "date": "1951-04-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-04-23"
+        },
+        {
+          "label": "Born",
+          "value": "1865"
+        },
+        {
+          "label": "Known as",
+          "value": "vice president of the United States from 1925 to 1929"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Chas_G_Dawes-H%26E_%283x4%29_%28cropped%29.jpg/960px-Chas_G_Dawes-H%26E_%283x4%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Charles G. Dawes",
+          "rights": "Public domain · Harris Ewing",
+          "source": {
+            "title": "File:Chas_G_Dawes-H&E_(3x4)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AChas_G_Dawes-H%26E_(3x4)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Charles_G._Dawes",
+      "sources": [
+        {
+          "title": "Wikidata Q184565",
+          "url": "https://www.wikidata.org/wiki/Q184565",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Charles G. Dawes – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_G._Dawes",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q192780",
+      "category": "people",
+      "title": "Abdullah I of Jordan",
+      "summary": "Abdullah I (né Abdullah bin Hussein al-Hashimi; 2 February 1882 – 20 July 1951) was the ruler of Jordan from 11 April 1921 until his assassination in 1951. He was the Emir of Transjordan, a British protectorate, until 25 May 1946, after which he was king of an independent Jordan. As a member of the Hashemite dynasty, the royal family of Jordan since 1921, Abdullah was a 38th-generation direct descendant of Muhammad.",
+      "quality": "verified",
+      "date": "1951-07-20",
+      "country": "JO",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-07-20"
+        },
+        {
+          "label": "Born",
+          "value": "1882"
+        },
+        {
+          "label": "Known as",
+          "value": "Ruler of Transjordan and Jordan from 1921 to 1951"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cecil_Beaton_Photographs-_Political_and_Military_Personalities%3B_Abdullah%2C_King_of_Jordan%3B_Abdullah%2C_King_of_Jordan_CBM1666.jpg/960px-Cecil_Beaton_Photographs-_Political_and_Military_Personalities%3B_Abdullah%2C_King_of_Jordan%3B_Abdullah%2C_King_of_Jordan_CBM1666.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Abdullah I of Jordan",
+          "rights": "Public domain · Cecil Beaton",
+          "source": {
+            "title": "File:Cecil_Beaton_Photographs-_Political_and_Military_Personalities;_Abdullah,_King_of_Jordan;_Abdullah,_King_of_Jordan_CBM1666.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACecil_Beaton_Photographs-_Political_and_Military_Personalities%3B_Abdullah%2C_King_of_Jordan%3B_Abdullah%2C_King_of_Jordan_CBM1666.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Abdullah_I_of_Jordan",
+      "sources": [
+        {
+          "title": "Wikidata Q192780",
+          "url": "https://www.wikidata.org/wiki/Q192780",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Abdullah I of Jordan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abdullah_I_of_Jordan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q319934",
+      "category": "people",
+      "title": "Soh Jaipil",
+      "summary": "Seo Jae-pil (January 7, 1864 – January 5, 1951), better known by his English name Philip Jaisohn, was a Korean American politician, physician, and Korean independence activist. He was the first Korean to become a naturalized citizen of the United States. He also founded the Tongnip sinmun, the first Korean newspaper written entirely in Hangul.",
+      "quality": "verified",
+      "date": "1951-01-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-01-05"
+        },
+        {
+          "label": "Born",
+          "value": "1866"
+        },
+        {
+          "label": "Known as",
+          "value": "Korean-American independence activist and journalist (1864–1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C%EC%9D%98_%EC%84%9C%EC%9E%AC%ED%95%84_%EB%B0%95%EC%82%AC.jpg/960px-%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C%EC%9D%98_%EC%84%9C%EC%9E%AC%ED%95%84_%EB%B0%95%EC%82%AC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Philip Jaisohn",
+          "rights": "Public domain · 독립기념관",
+          "source": {
+            "title": "File:미국에서의_서재필_박사.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C%EC%9D%98_%EC%84%9C%EC%9E%AC%ED%95%84_%EB%B0%95%EC%82%AC.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Philip_Jaisohn",
+      "sources": [
+        {
+          "title": "Wikidata Q319934",
+          "url": "https://www.wikidata.org/wiki/Q319934",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Philip Jaisohn – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Philip_Jaisohn",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57249",
+      "category": "people",
+      "title": "Ferdinand Porsche",
+      "summary": "Ferdinand Porsche (3 September 1875 – 30 January 1951) was an Austrian-German automotive engineer and founder of the Porsche AG. He is best known for creating the first gasoline-electric hybrid vehicle (Lohner-Porsche), the Volkswagen Beetle, the Auto Union racing cars, the Mercedes-Benz SS/SSK, and several other important developments and Porsche automobiles. An important contributor to the war effort of Nazi Germany during World War II, Porsche was involved in the production of advanced tanks such as the VK 45.01 (P), the Elefant (initially called \"Ferdinand\") self-propelled gun, and the Panzer VIII Maus super-heavy tank, as well as other weapon systems, including the V-1 flying bomb. Porsche was a member of the Nazi Party and an honorary Oberführer of the Allgemeine SS. He was a recipient of the German National Prize for Art and Science, the SS-Ehrenring and the War Merit Cross.",
+      "quality": "verified",
+      "date": "1951-01-30",
+      "country": "AT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-01-30"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "Austrian-born German automotive engineer, inventor (1875–1951)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bundesarchiv_Bild_183-2005-1017-525%2C_Dr._Ferdinand_Porsche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ferdinand Porsche",
+          "rights": "CC BY-SA 3.0 de · Unknown author Unknown author",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_183-2005-1017-525,_Dr._Ferdinand_Porsche.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-2005-1017-525%2C_Dr._Ferdinand_Porsche.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ferdinand_Porsche",
+      "sources": [
+        {
+          "title": "Wikidata Q57249",
+          "url": "https://www.wikidata.org/wiki/Q57249",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Ferdinand Porsche – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ferdinand_Porsche",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q295713",
+      "category": "people",
+      "title": "Liaquat Ali Khan",
+      "summary": "Liaquat Ali Khan (1 October 1895 – 16 October 1951) was a Pakistani lawyer, politician and statesman who served as the first prime minister of Pakistan from 1947 until his assassination in 1951. He played a key role in consolidating the state of Pakistan, much as Muhammad Ali Jinnah did in founding it. A leading figure in the Pakistan Movement, he is revered as Quaid-e-Millat (\"Leader of the Nation\") and Shaheed-e-Millat (\"Martyr of the Nation\").",
+      "quality": "verified",
+      "date": "1951-10-16",
+      "country": "PK",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1951-10-16"
+        },
+        {
+          "label": "Born",
+          "value": "1895"
+        },
+        {
+          "label": "Known as",
+          "value": "1st Prime Minister of Pakistan from 1947 to 1951"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Liaquat_Ali_Khan_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Liaquat Ali Khan",
+          "rights": "Public domain · Unknown author Unknown author - but due to age, image in public domain",
+          "source": {
+            "title": "File:Liaquat_Ali_Khan_1945.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALiaquat_Ali_Khan_1945.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Liaquat_Ali_Khan",
+      "sources": [
+        {
+          "title": "Wikidata Q295713",
+          "url": "https://www.wikidata.org/wiki/Q295713",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:55.250Z"
+        },
+        {
+          "title": "Liaquat Ali Khan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Liaquat_Ali_Khan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

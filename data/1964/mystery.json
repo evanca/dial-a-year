@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "year": 1964,
+  "topic": "mystery",
+  "contentVersion": "f74bb929203f",
+  "generatedAt": "2026-11-06T07:16:56.115Z",
+  "artifacts": [
+    {
+      "id": "ufo-solway-firth-spaceman",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Solway Firth Spaceman",
+      "summary": "While on a day trip with his family, fireman Jim Templeton took a photo of his daughter, that when developed showed a mysterious figure in the background. Templeton believed it to be a \"spaceman\", but later analysis showed it was most likely his wife.",
+      "quality": "single-source",
+      "date": "1964-05-23",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1964-05-23"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United Kingdom; Cumbria, England"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solway_Firth_Spaceman",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Solway Firth Spaceman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Solway_Firth_Spaceman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-lonnie-zamora-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Lonnie Zamora incident",
+      "summary": "Police officer Lonnie Zamora investigated a roaring sound. Zamora and a nearby tourist found a craft that took off shortly after their arrival.",
+      "quality": "single-source",
+      "date": "1964-04-24",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1964-04-24"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Socorro, New Mexico"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lonnie_Zamora_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Lonnie Zamora incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lonnie_Zamora_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

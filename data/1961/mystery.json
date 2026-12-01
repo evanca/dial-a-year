@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "year": 1961,
+  "topic": "mystery",
+  "contentVersion": "a70b34a7316d",
+  "generatedAt": "2026-11-06T07:16:56.003Z",
+  "artifacts": [
+    {
+      "id": "ufo-barney-and-betty-hill-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Betty and Barney Hill abduction",
+      "summary": "The Hills reported the first alien abduction experience to be widely spread in English-language publications. While driving home, they observed a light move through the sky and land ahead of them.",
+      "quality": "single-source",
+      "date": "1961-09-19",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1961-09-19"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; South of Lancaster on Route 3, New Hampshire"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Barney_and_Betty_Hill_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Barney and Betty Hill incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Barney_and_Betty_Hill_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-eagle-river-encounter",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Eagle River encounter",
+      "summary": "Plumber Joe Simonton reported three men in an unidentified craft landed outside his home. He reported giving the men water and in exchange receiving pancakes.",
+      "quality": "single-source",
+      "date": "1961-04-18",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1961-04-18"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States, Eagle River, Wisconsin"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eagle_River_encounter",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Eagle River encounter – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eagle_River_encounter",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

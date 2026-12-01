@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "year": 1970,
+  "topic": "music",
+  "contentVersion": "e892b90d6ee4",
+  "generatedAt": "2026-11-06T18:44:46.747Z",
+  "artifacts": [
+    {
+      "id": "mb-bff544a7-56e0-3ed6-9e0f-3b676cca9111",
+      "category": "music",
+      "title": "Let It Be — The Beatles",
+      "summary": "Album by The Beatles, first released 1970-05-08.",
+      "quality": "verified",
+      "date": "1970-05-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beatles"
+        },
+        {
+          "label": "Released",
+          "value": "1970-05-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bff544a7-56e0-3ed6-9e0f-3b676cca9111",
+      "sources": [
+        {
+          "title": "Let It Be – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bff544a7-56e0-3ed6-9e0f-3b676cca9111",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q199585",
+          "url": "https://www.wikidata.org/wiki/Q199585",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0jTGHV5xqHPvEcwL8f6YU5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0284243a01af3c77b56fe01ab1"
+    },
+    {
+      "id": "mb-53f80f76-f8af-3558-bfd5-e7221e055c75",
+      "category": "music",
+      "title": "Led Zeppelin III — Led Zeppelin",
+      "summary": "Album by Led Zeppelin, first released 1970-10-05.",
+      "quality": "verified",
+      "date": "1970-10-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Led Zeppelin"
+        },
+        {
+          "label": "Released",
+          "value": "1970-10-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/53f80f76-f8af-3558-bfd5-e7221e055c75",
+      "sources": [
+        {
+          "title": "Led Zeppelin III – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/53f80f76-f8af-3558-bfd5-e7221e055c75",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q207438",
+          "url": "https://www.wikidata.org/wiki/Q207438",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4xGEiQ7La4japmGrREeLlw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024f08944b5cb3be8ca14ba705"
+    },
+    {
+      "id": "mb-e2f503d7-5488-3fe1-b3ac-f236d9f1b44c",
+      "category": "music",
+      "title": "Atom Heart Mother — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1970-10-10.",
+      "quality": "verified",
+      "date": "1970-10-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1970-10-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e2f503d7-5488-3fe1-b3ac-f236d9f1b44c",
+      "sources": [
+        {
+          "title": "Atom Heart Mother – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e2f503d7-5488-3fe1-b3ac-f236d9f1b44c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q210122",
+          "url": "https://www.wikidata.org/wiki/Q210122",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5c1ZTzT4oSkiiFS4wmEuOe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a1e9ff73dae4f4599bdb6f09"
+    },
+    {
+      "id": "mb-deee6f92-2662-3095-8aea-6892b10b8265",
+      "category": "music",
+      "title": "Morrison Hotel — The Doors",
+      "summary": "Album by The Doors, first released 1970-02-20.",
+      "quality": "partial",
+      "date": "1970-02-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Doors"
+        },
+        {
+          "label": "Released",
+          "value": "1970-02-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/deee6f92-2662-3095-8aea-6892b10b8265",
+      "sources": [
+        {
+          "title": "Morrison Hotel – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/deee6f92-2662-3095-8aea-6892b10b8265",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q214139",
+          "url": "https://www.wikidata.org/wiki/Q214139",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6AFLOkpJjFF652jevcSOZX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025a395a75b03347163aa8dab9"
+    },
+    {
+      "id": "mb-826c9743-a3f0-3479-bf06-8df2e140ef1d",
+      "category": "music",
+      "title": "Black Sabbath — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1970-02-13.",
+      "quality": "verified",
+      "date": "1970-02-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1970-02-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/826c9743-a3f0-3479-bf06-8df2e140ef1d",
+      "sources": [
+        {
+          "title": "Black Sabbath – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/826c9743-a3f0-3479-bf06-8df2e140ef1d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q328482",
+          "url": "https://www.wikidata.org/wiki/Q328482",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1udmPvJoBnqitbeYKKc9mc",
+      "spotifyAlbumId": "4ZLy3U2q17Yjw7jkjXPJQj",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83"
+    },
+    {
+      "id": "mb-c39f7f80-d42f-3669-9653-230f8e922083",
+      "category": "music",
+      "title": "Bridge Over Troubled Water — Simon and Garfunkel",
+      "summary": "Album by Simon and Garfunkel, first released 1970-01-26.",
+      "quality": "verified",
+      "date": "1970-01-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Simon and Garfunkel"
+        },
+        {
+          "label": "Released",
+          "value": "1970-01-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c39f7f80-d42f-3669-9653-230f8e922083",
+      "sources": [
+        {
+          "title": "Bridge Over Troubled Water – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c39f7f80-d42f-3669-9653-230f8e922083",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q655502",
+          "url": "https://www.wikidata.org/wiki/Q655502",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0JwHz5SSvpYWuuCNbtYZoV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028453b853c2cc9c077828eefb"
+    },
+    {
+      "id": "mb-ebdb53c3-fbae-34b1-81cb-f825c9a56822",
+      "category": "music",
+      "title": "Deep Purple in Rock — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1970-06-03.",
+      "quality": "partial",
+      "date": "1970-06-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1970-06-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ebdb53c3-fbae-34b1-81cb-f825c9a56822",
+      "sources": [
+        {
+          "title": "Deep Purple in Rock – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ebdb53c3-fbae-34b1-81cb-f825c9a56822",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q211193",
+          "url": "https://www.wikidata.org/wiki/Q211193",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3llL1qaL2RvtyQAthAuRFS",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c093f46ed58856808fef4c8d"
+    },
+    {
+      "id": "mb-8be83468-4917-390d-82b6-d890f058cd22",
+      "category": "music",
+      "title": "John Lennon/Plastic Ono Band — John Lennon / Plastic Ono Band",
+      "summary": "Album by John Lennon / Plastic Ono Band, first released 1970-12-11.",
+      "quality": "verified",
+      "date": "1970-12-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Lennon / Plastic Ono Band"
+        },
+        {
+          "label": "Released",
+          "value": "1970-12-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8be83468-4917-390d-82b6-d890f058cd22",
+      "sources": [
+        {
+          "title": "John Lennon/Plastic Ono Band – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8be83468-4917-390d-82b6-d890f058cd22",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q603000",
+          "url": "https://www.wikidata.org/wiki/Q603000",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-ef9dfb95-3217-3006-84e2-92037460eb27",
+      "category": "music",
+      "title": "In the Wake of Poseidon — King Crimson",
+      "summary": "Album by King Crimson, first released 1970-05-15.",
+      "quality": "verified",
+      "date": "1970-05-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "King Crimson"
+        },
+        {
+          "label": "Released",
+          "value": "1970-05-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ef9dfb95-3217-3006-84e2-92037460eb27",
+      "sources": [
+        {
+          "title": "In the Wake of Poseidon – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ef9dfb95-3217-3006-84e2-92037460eb27",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q521754",
+          "url": "https://www.wikidata.org/wiki/Q521754",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4dgsjsPIogKXhFlPZSYjvT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e76e3b1e100a5a5a054a3130"
+    },
+    {
+      "id": "mb-2536a41d-fde9-35d5-a6c6-cd4d94ffd916",
+      "category": "music",
+      "title": "The Man Who Sold the World — David Bowie",
+      "summary": "Album by David Bowie, first released 1970-11-04.",
+      "quality": "verified",
+      "date": "1970-11-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1970-11-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2536a41d-fde9-35d5-a6c6-cd4d94ffd916",
+      "sources": [
+        {
+          "title": "The Man Who Sold the World – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2536a41d-fde9-35d5-a6c6-cd4d94ffd916",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q1129202",
+          "url": "https://www.wikidata.org/wiki/Q1129202",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4mWahKerLaVddUjb8d1Q4Q",
+      "spotifyAlbumId": "4h9rWFWhgCSSrvIEQ0YhYG",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0246926e777bd6665f03128d29"
+    },
+    {
+      "id": "mb-d6a52dc7-f4fa-4d10-89d9-5a99d178dae9",
+      "category": "music",
+      "title": "McCartney — Paul McCartney",
+      "summary": "Album by Paul McCartney, first released 1970-04-17.",
+      "quality": "verified",
+      "date": "1970-04-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Paul McCartney"
+        },
+        {
+          "label": "Released",
+          "value": "1970-04-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d6a52dc7-f4fa-4d10-89d9-5a99d178dae9",
+      "sources": [
+        {
+          "title": "McCartney – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d6a52dc7-f4fa-4d10-89d9-5a99d178dae9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q836684",
+          "url": "https://www.wikidata.org/wiki/Q836684",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "24lX0YfUlQfqb2T2GioLji",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c511c6b8a8568aee99ddf18b"
+    },
+    {
+      "id": "mb-06eada6a-7bff-34ef-8311-a0435833061f",
+      "category": "music",
+      "title": "Band of Gypsys — Jimi Hendrix",
+      "summary": "Album by Jimi Hendrix, first released 1970-03-25.",
+      "quality": "partial",
+      "date": "1970-03-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jimi Hendrix"
+        },
+        {
+          "label": "Released",
+          "value": "1970-03-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/06eada6a-7bff-34ef-8311-a0435833061f",
+      "sources": [
+        {
+          "title": "Band of Gypsys – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/06eada6a-7bff-34ef-8311-a0435833061f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:50.807Z"
+        },
+        {
+          "title": "Wikidata Q769971",
+          "url": "https://www.wikidata.org/wiki/Q769971",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

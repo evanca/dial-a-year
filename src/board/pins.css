@@ -1,0 +1,80 @@
+/* Pin anatomy: object, title tag, stamp and year card.
+   Ported from the mock's card.css. The pin is an <article>; only its title
+   is a <button>, so the face text stays selectable. */
+.yb {
+  & .card {
+    position: relative; display: block; width: 100%; rotate: var(--r, 0deg); cursor: pointer;
+    transition: translate 180ms var(--ease-out), rotate 180ms var(--ease-out);
+  }
+  & .card:has(.open:hover), & .card:hover, & .card:focus-within { translate: 0 -8px; rotate: calc(var(--r, 0deg) * 0.4); }
+  & .card:is(:hover, :focus-within) .paper { box-shadow: var(--shadow-lift); }
+  & .paper { position: relative; box-shadow: var(--shadow-obj); transition: box-shadow 180ms var(--ease-out); }
+
+  /* Title tag: the pin's name (PIN_*). Skins draw it (Dymo tape, typed strip). */
+  & .tag { position: absolute; z-index: 5; bottom: -26px; left: -12px; rotate: -2.5deg; font: inherit; white-space: nowrap; }
+  & .open {
+    display: block; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+    text-transform: inherit; letter-spacing: inherit; white-space: nowrap;
+  }
+  & .open::after { content: ""; position: absolute; inset: -6px; }
+  & .open:focus-visible { outline: none; }
+  & .tag:has(.open:focus-visible) { outline: 3px solid var(--color-focus); outline-offset: 4px; }
+  & .card:has(.open:focus-visible) .paper { outline: 3px solid var(--color-focus); outline-offset: 6px; }
+
+  & .date { font: 600 17px/1.15 var(--font-date); font-variant-numeric: lining-nums; color: var(--color-paper-muted); }
+  & :is(.clamp2, .clamp3, .clamp4) { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+  & .clamp2 { -webkit-line-clamp: 2; }
+  & .clamp3 { -webkit-line-clamp: 3; }
+  & .clamp4 { -webkit-line-clamp: 4; }
+
+  /* Sample stamp. */
+  & .stamp {
+    position: absolute; z-index: 5; right: -8px; bottom: 18%; rotate: -8deg; padding: 2px 8px;
+    font: 700 15px/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--color-stamp); background: rgba(236, 226, 203, 0.94); border: 2px solid var(--color-stamp); border-radius: 3px;
+  }
+
+  /* Year card: the board's h1 and the data age. */
+  & .year { position: relative; padding: 18px 20px 16px; box-shadow: var(--shadow-obj); rotate: -1.5deg; }
+  & .year h1 { font: 600 clamp(56px, 5.4cqw, 84px)/0.9 var(--font-date); font-variant-numeric: lining-nums; letter-spacing: 0.01em; }
+  & .year h1:focus { outline: none; }
+  & .year h1:focus-visible { outline: 3px solid var(--color-paper-focus); outline-offset: 4px; }
+  & .age { margin-top: 10px; font: 15px/1.3 var(--font-ui); color: var(--color-paper-muted); }
+
+  /* Per-slot tilt, the same for every year (the scatter). */
+  & .slot--music { --r: -2.4deg; }
+  & .slot--news { --r: 3deg; }
+  & .slot--movies { --r: 2deg; }
+  & .slot--events { --r: -1.6deg; }
+  & .slot--prices { --r: 1.4deg; }
+  & .slot--people { --r: -3deg; }
+  & .slot--mystery { --r: 4deg; }
+
+  /* A pile: the topic's next objects peek out under the face object. */
+  & .stack { position: relative; }
+  & .stack__under { position: absolute; inset: 0; box-shadow: var(--shadow-obj); }
+  & .stack__under:nth-child(1) { rotate: -9deg; translate: -14px 6px; }
+  & .stack__under:nth-child(2) { rotate: 7deg; translate: 16px 2px; }
+
+  /* A line may be narrower than its longest word: fit.js then sets it
+     smaller, and hyphenates what still does not fit (.is-squeezed). */
+  & .paper p { min-width: 0; }
+  & .paper p.is-squeezed { hyphens: auto; overflow-wrap: break-word; }
+
+  /* No photo (no-photo.js): a light print in the object's tint, with the
+     person's monogram inside an oval cameo line; never a black box. Each
+     skin sets the three colours on its photo class. */
+  & div.no-photo { /* div: wins over each skin's photo-box background */
+    --np-hi: #f4e8d0; --np-bg: #dcc6a0; --np-ink: #5a2e22;
+    display: grid; place-items: center;
+    background:
+      radial-gradient(ellipse 40% 36% at 50% 47%, transparent 97%, color-mix(in srgb, var(--np-ink) 45%, transparent) 98% 99.5%, transparent 100%),
+      radial-gradient(ellipse 75% 70% at 45% 35%, var(--np-hi), var(--np-bg) 85%);
+  }
+  & .no-photo img { display: none; }
+  & .no-photo__mark::before {
+    content: attr(data-initials); display: block;
+    font: 400 clamp(26px, 34cqi, 64px)/1 var(--font-super); letter-spacing: 0.04em;
+    color: color-mix(in srgb, var(--np-ink) 82%, transparent);
+  }
+}

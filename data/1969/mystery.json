@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 1969,
+  "topic": "mystery",
+  "contentVersion": "1247e8a0173a",
+  "generatedAt": "2026-11-06T07:16:58.863Z",
+  "artifacts": [
+    {
+      "id": "ufo-jimmy-carter-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Jimmy Carter UFO incident",
+      "summary": "While governor of Georgia, future president Jimmy Carter filed a written report of a \"luminous, not solid\" light over Leary, Georgia in 1969.",
+      "quality": "single-source",
+      "date": "1969-01-06",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1969-01-06"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Leary, Georgia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jimmy_Carter_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Jimmy Carter UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jimmy_Carter_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

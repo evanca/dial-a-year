@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "year": 1948,
+  "topic": "mystery",
+  "contentVersion": "28e6db49a304",
+  "generatedAt": "2026-11-06T07:24:30.059Z",
+  "artifacts": [
+    {
+      "id": "ufo-aztec-crashed-saucer-hoax",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Aztec, New Mexico UFO hoax",
+      "summary": "Conmen Silas Newton and Leo Gebauer sold \"magnetic oil-detecting machines\" based on the story that they had replicated technology from a crashed spaceship. The pair were convicted of fraud in 1953.",
+      "quality": "single-source",
+      "date": "1948-03-25",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1948-03-25"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; New Mexico"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aztec_crashed_saucer_hoax",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Aztec crashed saucer hoax – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aztec_crashed_saucer_hoax",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-gorman-dogfight",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Gorman dogfight",
+      "summary": "A US Air Force pilot sighted and pursued a UFO for 27 minutes over Fargo, North Dakota. According to US Air Force officer Edward J. Ruppelt, this was one of three cases, along with the Mantell incident and Chiles-Whitted encounter, that shifted the Air Force's attitude about UFO reports leading to the creation of Project Blue Book.",
+      "quality": "single-source",
+      "date": "1948-10-01",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1948-10-01"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; North Dakota"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gorman_dogfight",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Gorman dogfight – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gorman_dogfight",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-chiles-whitted-ufo-encounter",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Chiles-Whitted UFO encounter",
+      "summary": "The Chiles-Whitted UFO encounter occurred at approximately 2:45 am on July 24, 1948, in the skies near Montgomery, Alabama, United States. Two commercial pilots, Clarence S. Chiles and John B. Whitted, claimed to have observed a \"glowing object\" pass by their plane before it appeared to pull up into a cloud and travel out of sight.",
+      "quality": "single-source",
+      "date": "1948-07-24",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1948-07-24"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Chiles-Whitted_UFO_encounter",
+      "sources": [
+        {
+          "title": "Chiles-Whitted UFO encounter – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chiles-Whitted_UFO_encounter",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:51.228Z"
+        },
+        {
+          "title": "Wikidata Q2791513",
+          "url": "https://www.wikidata.org/wiki/Q2791513",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:24:47.215Z"
+        }
+      ]
+    }
+  ]
+}

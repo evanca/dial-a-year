@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "year": 2011,
+  "topic": "events",
+  "contentVersion": "b20b487b5d31",
+  "generatedAt": "2026-11-07T19:28:28.304Z",
+  "artifacts": [
+    {
+      "id": "wp-2011-8d478dc6be",
+      "category": "events",
+      "title": "The 2011 Egyptian revolution begins.",
+      "summary": "The 2011 Egyptian revolution begins.",
+      "quality": "verified",
+      "date": "2011-01-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-01-25"
+        },
+        {
+          "label": "About",
+          "value": "2011 Egyptian revolution"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Tahrir_Square_during_8_February_2011.jpg/960px-Tahrir_Square_during_8_February_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2011 Egyptian revolution",
+          "rights": "CC BY 2.0 · Mona",
+          "source": {
+            "title": "File:Tahrir_Square_during_8_February_2011.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATahrir_Square_during_8_February_2011.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2011_Egyptian_revolution",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        },
+        {
+          "title": "Wikidata Q29198",
+          "url": "https://www.wikidata.org/wiki/Q29198",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-23e9c1b326",
+      "category": "events",
+      "title": "The First Libyan Civil War starts.",
+      "summary": "The First Libyan Civil War starts.",
+      "quality": "verified",
+      "date": "2011-02-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-02-15"
+        },
+        {
+          "label": "About",
+          "value": "Libyan civil war (2011)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Libyan_Civil_War_in_October_2011_%2809%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Libyan civil war (2011)",
+          "rights": "CC BY 4.0 · Diar Aladnani",
+          "source": {
+            "title": "File:Libyan_Civil_War_in_October_2011_(09).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALibyan_Civil_War_in_October_2011_(09).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2011)",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        },
+        {
+          "title": "Wikidata Q81545",
+          "url": "https://www.wikidata.org/wiki/Q81545",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-306c69bbe9",
+      "category": "events",
+      "title": "The Nintendo 3DS has its first release in Japan, following later releases in Europe on March 25, North America on March 27…",
+      "summary": "The Nintendo 3DS has its first release in Japan, following later releases in Europe on March 25, North America on March 27, and Australia on March 31.",
+      "quality": "single-source",
+      "date": "2011-02-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-02-26"
+        },
+        {
+          "label": "About",
+          "value": "Nintendo 3DS"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Nintendo-3DS-AquaOpen.png/960px-Nintendo-3DS-AquaOpen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Nintendo 3DS",
+          "rights": "Public domain · Evan-Amos",
+          "source": {
+            "title": "File:Nintendo-3DS-AquaOpen.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANintendo-3DS-AquaOpen.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-1e7da0d2fc",
+      "category": "events",
+      "title": "An estimated two billion people watch the wedding of Prince William, Duke of Cambridge and Catherine Middleton at Westminster Abbey…",
+      "summary": "An estimated two billion people watch the wedding of Prince William, Duke of Cambridge and Catherine Middleton at Westminster Abbey in London.",
+      "quality": "single-source",
+      "date": "2011-04-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-04-29"
+        },
+        {
+          "label": "About",
+          "value": "Catherine, Princess of Wales"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/All_smiles_Wedding_of_Prince_William_of_Wales_and_Kate_Middleton.jpg/960px-All_smiles_Wedding_of_Prince_William_of_Wales_and_Kate_Middleton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Wedding of Prince William and Catherine Middleton",
+          "rights": "CC BY-SA 2.0 · Robbie Dale",
+          "source": {
+            "title": "File:All_smiles_Wedding_of_Prince_William_of_Wales_and_Kate_Middleton.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAll_smiles_Wedding_of_Prince_William_of_Wales_and_Kate_Middleton.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Catherine%2C_Princess_of_Wales",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-198a71c038",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2011 takes place in Düsseldorf, Germany, and is won by Azeri entrants Ell & Nikki…",
+      "summary": "The Eurovision Song Contest 2011 takes place in Düsseldorf, Germany, and is won by Azeri entrants Ell & Nikki with the song \"Running Scared\".",
+      "quality": "verified",
+      "date": "2011-05-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-05-10"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2011"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/ESC_2011_Map_2.svg/960px-ESC_2011_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2011",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2011_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2011_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2011",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        },
+        {
+          "title": "Wikidata Q10160",
+          "url": "https://www.wikidata.org/wiki/Q10160",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-c81b103a91",
+      "category": "events",
+      "title": "Twitch.tv, a video game-focused live streaming service, is launched as a spinoff from Justin.tv.",
+      "summary": "Twitch.tv, a video game-focused live streaming service, is launched as a spinoff from Justin.tv.",
+      "quality": "single-source",
+      "date": "2011-06-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-06-06"
+        },
+        {
+          "label": "About",
+          "value": "Twitch (service)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Twitch_(service)",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-c78fc637f7",
+      "category": "events",
+      "title": "The 2011 FIFA Women's World Cup takes place in Germany, and is won by Japan.",
+      "summary": "The 2011 FIFA Women's World Cup takes place in Germany, and is won by Japan.",
+      "quality": "verified",
+      "date": "2011-06-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-06-26"
+        },
+        {
+          "label": "About",
+          "value": "2011 FIFA Women's World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2011_FIFA_Women's_World_Cup",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        },
+        {
+          "title": "Wikidata Q108183",
+          "url": "https://www.wikidata.org/wiki/Q108183",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-995e7eb681",
+      "category": "events",
+      "title": "The International Olympic Committee awards Pyeongchang the right to host the 2018 Winter Olympics.",
+      "summary": "The International Olympic Committee awards Pyeongchang the right to host the 2018 Winter Olympics.",
+      "quality": "single-source",
+      "date": "2011-07-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-07-06"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-8237c22f29",
+      "category": "events",
+      "title": "South Sudan secedes from Sudan, per the result of the independence referendum held in January.",
+      "summary": "South Sudan secedes from Sudan, per the result of the independence referendum held in January.",
+      "quality": "single-source",
+      "date": "2011-07-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-07-09"
+        },
+        {
+          "label": "About",
+          "value": "South Sudan"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/South_Sudan_independence_celebration_-_Flickr_-_Al_Jazeera_English.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "2011 South Sudanese independence referendum",
+          "rights": "CC BY-SA 2.0 · Al Jazeera English",
+          "source": {
+            "title": "File:South_Sudan_independence_celebration_-_Flickr_-_Al_Jazeera_English.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASouth_Sudan_independence_celebration_-_Flickr_-_Al_Jazeera_English.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/South_Sudan",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-54eac49319",
+      "category": "events",
+      "title": "Juno, the first solar-powered spacecraft on a mission to Jupiter, is launched from Cape Canaveral Air Force Station.",
+      "summary": "Juno, the first solar-powered spacecraft on a mission to Jupiter, is launched from Cape Canaveral Air Force Station.",
+      "quality": "single-source",
+      "date": "2011-08-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-08-05"
+        },
+        {
+          "label": "About",
+          "value": "Juno (spacecraft)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Juno_spacecraft_model_1.png/960px-Juno_spacecraft_model_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Juno (spacecraft)",
+          "rights": "Public domain · National Aeronautics and Space Administration (NASA)",
+          "source": {
+            "title": "File:Juno_spacecraft_model_1.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJuno_spacecraft_model_1.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Juno_(spacecraft)",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-b9ad0405fa",
+      "category": "events",
+      "title": "Snapchat was launched.",
+      "summary": "Snapchat was launched.",
+      "quality": "single-source",
+      "date": "2011-09-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-09-16"
+        },
+        {
+          "label": "About",
+          "value": "Snapchat"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Snapchat",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2011-29f3077604",
+      "category": "events",
+      "title": "Mojang Studios of Sweden officially release the video game Minecraft, which becomes the best-selling video game of all time.",
+      "summary": "Mojang Studios of Sweden officially release the video game Minecraft, which becomes the best-selling video game of all time.",
+      "quality": "single-source",
+      "date": "2011-11-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-11-18"
+        },
+        {
+          "label": "About",
+          "value": "Minecraft"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Alexey_Pajitnov_January_2008_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "List of best-selling video games",
+          "rights": "CC BY 2.0 · Alexey_Pajitnov_January_2008.jpg : Jordi Sabaté derivative work: Prime Blue ( talk )",
+          "source": {
+            "title": "File:Alexey_Pajitnov_January_2008_cropped.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlexey_Pajitnov_January_2008_cropped.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Minecraft",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    }
+  ]
+}

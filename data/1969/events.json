@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "year": 1969,
+  "topic": "events",
+  "contentVersion": "56c4475e9f47",
+  "generatedAt": "2026-11-07T19:05:38.806Z",
+  "artifacts": [
+    {
+      "id": "wp-1969-197629adc0",
+      "category": "events",
+      "title": "January 12 – The New York Jets defeat the Baltimore Colts 16–7 in Super Bowl III.",
+      "summary": "January 12 – The New York Jets defeat the Baltimore Colts 16–7 in Super Bowl III.",
+      "quality": "verified",
+      "date": "1969-01-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-01-12"
+        },
+        {
+          "label": "About",
+          "value": "Super Bowl III"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Super_Bowl_III",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        },
+        {
+          "title": "Wikidata Q939846",
+          "url": "https://www.wikidata.org/wiki/Q939846",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-3fc9bc1e23",
+      "category": "events",
+      "title": "The Boeing 747 \"jumbo jet\" is flown for the first time, taking off from the Boeing airfield at Everett, Washington.",
+      "summary": "The Boeing 747 \"jumbo jet\" is flown for the first time, taking off from the Boeing airfield at Everett, Washington.",
+      "quality": "single-source",
+      "date": "1969-02-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-02-09"
+        },
+        {
+          "label": "About",
+          "value": "Boeing 747"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Boeing_747",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-092a63ce99",
+      "category": "events",
+      "title": "In Toulouse, France the first Concorde test flight is conducted.",
+      "summary": "In Toulouse, France the first Concorde test flight is conducted.",
+      "quality": "single-source",
+      "date": "1969-03-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-03-02"
+        },
+        {
+          "label": "About",
+          "value": "Concorde"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Concorde",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-a5cf717f3f",
+      "category": "events",
+      "title": "The Eurovision Song Contest 1969 is held in Madrid, and results in four co-winners, with 18 votes each, from Spain, the United Kingdom…",
+      "summary": "The Eurovision Song Contest 1969 is held in Madrid, and results in four co-winners, with 18 votes each, from Spain, the United Kingdom, the Netherlands, and France.",
+      "quality": "verified",
+      "date": "1969-03-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-03-29"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1969"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/ESC_1969_Map_2.svg/960px-ESC_1969_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 1969",
+          "rights": "Public domain · ImStevan",
+          "source": {
+            "title": "File:ESC_1969_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_1969_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1969",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        },
+        {
+          "title": "Wikidata Q203329",
+          "url": "https://www.wikidata.org/wiki/Q203329",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-81b3085f59",
+      "category": "events",
+      "title": "The Stonewall riots, a milestone in the modern gay rights movement in the United States, began in New York City.",
+      "summary": "The Stonewall riots, a milestone in the modern gay rights movement in the United States, began in New York City.",
+      "quality": "partial",
+      "date": "1969-06-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-06-28"
+        },
+        {
+          "label": "About",
+          "value": "Stonewall riots"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Stonewall_riots",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        },
+        {
+          "title": "Wikidata Q51402",
+          "url": "https://www.wikidata.org/wiki/Q51402",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-f12138fd28",
+      "category": "events",
+      "title": "Apollo program Moon landing: At 3:17 pm ET (20:17 UTC) Apollo 11's Lunar Module Eagle lands on the Moon's surface.",
+      "summary": "Apollo program Moon landing: At 3:17 pm ET (20:17 UTC) Apollo 11's Lunar Module Eagle lands on the Moon's surface. At 10:56 pm ET (02:56 UTC July 21), an estimated 650 million people worldwide, the largest television audience for a live broadcast at this time, watch in awe as Neil Armstrong takes his first historic steps on the surface.",
+      "quality": "single-source",
+      "date": "1969-07-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-07-20"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 11"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg/960px-A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Apollo 11",
+          "rights": "Public domain · Neil A. Armstrong",
+          "source": {
+            "title": "File:A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AA_Man_on_the_Moon%2C_AS11-40-5903_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_11",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-83af79b360",
+      "category": "events",
+      "title": "1969 Tour de France: Belgian Eddy Merckx wins the cycle race for the first time.",
+      "summary": "1969 Tour de France: Belgian Eddy Merckx wins the cycle race for the first time.",
+      "quality": "partial",
+      "date": "1969-07-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-07-20"
+        },
+        {
+          "label": "About",
+          "value": "1969 Tour de France"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Route_of_the_1969_Tour_de_France.png/960px-Route_of_the_1969_Tour_de_France.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1969 Tour de France",
+          "rights": "CC BY-SA 4.0 · Andrei I. Loas",
+          "source": {
+            "title": "File:Route_of_the_1969_Tour_de_France.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARoute_of_the_1969_Tour_de_France.png",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1969_Tour_de_France",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        },
+        {
+          "title": "Wikidata Q836884",
+          "url": "https://www.wikidata.org/wiki/Q836884",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-1d40dd8903",
+      "category": "events",
+      "title": "The Woodstock Festival is held near White Lake, New York, featuring some of the top rock musicians of the era.",
+      "summary": "The Woodstock Festival is held near White Lake, New York, featuring some of the top rock musicians of the era.",
+      "quality": "verified",
+      "date": "1969-08-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-08-15"
+        },
+        {
+          "label": "About",
+          "value": "Woodstock"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Woodstock_poster.jpg/960px-Woodstock_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Woodstock",
+          "rights": "Public domain · Arnold Skolnick",
+          "source": {
+            "title": "File:Woodstock_poster.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWoodstock_poster.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Woodstock",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        },
+        {
+          "title": "Wikidata Q164815",
+          "url": "https://www.wikidata.org/wiki/Q164815",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-d50a0806d3",
+      "category": "events",
+      "title": "1969 Libyan coup d'état: A bloodless coup in Libya ousts King Idris and brings Colonel Muammar Gaddafi to power.",
+      "summary": "1969 Libyan coup d'état: A bloodless coup in Libya ousts King Idris and brings Colonel Muammar Gaddafi to power.",
+      "quality": "single-source",
+      "date": "1969-09-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-09-01"
+        },
+        {
+          "label": "About",
+          "value": "Libya"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/960px-Flag_of_Libya.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Libya",
+          "rights": "Public domain · Various The SVG code is valid . This vector image was created with a text editor .",
+          "source": {
+            "title": "File:Flag_of_Libya.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Libya.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Libya",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-11f94c52c2",
+      "category": "events",
+      "title": "Scooby-Doo, Where Are You! premieres on CBS, starting the Scooby-Doo franchise.",
+      "summary": "Scooby-Doo, Where Are You! premieres on CBS, starting the Scooby-Doo franchise.",
+      "quality": "single-source",
+      "date": "1969-09-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-09-13"
+        },
+        {
+          "label": "About",
+          "value": "Scooby-Doo"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Scooby-Doo",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-b45f4c41b5",
+      "category": "events",
+      "title": "The first electronic message is sent between two computers connected via ARPANET between University of California…",
+      "summary": "The first electronic message is sent between two computers connected via ARPANET between University of California, Los Angeles and SRI International in California at around 10:30pm local time, the initial forerunning technology to the Internet.",
+      "quality": "single-source",
+      "date": "1969-10-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-10-29"
+        },
+        {
+          "label": "About",
+          "value": "Internet"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Internet",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1969-ed873da2b0",
+      "category": "events",
+      "title": "Apollo program: NASA launches Apollo 12 (Pete Conrad, Richard Gordon, Alan Bean), the second crewed mission to the Moon.",
+      "summary": "Apollo program: NASA launches Apollo 12 (Pete Conrad, Richard Gordon, Alan Bean), the second crewed mission to the Moon.",
+      "quality": "single-source",
+      "date": "1969-11-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-11-14"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 12"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Surveyor_3-Apollo_12.jpg/960px-Surveyor_3-Apollo_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Apollo 12",
+          "rights": "Public domain · NASA, Alan L. Bean",
+          "source": {
+            "title": "File:Surveyor_3-Apollo_12.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASurveyor_3-Apollo_12.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_12",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    }
+  ]
+}

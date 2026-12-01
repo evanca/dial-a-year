@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "year": 2009,
+  "topic": "music",
+  "contentVersion": "3bb483a15e75",
+  "generatedAt": "2026-11-06T19:13:55.815Z",
+  "artifacts": [
+    {
+      "id": "mb-20b4c8b3-e922-44a3-90e8-fa00acad8ed4",
+      "category": "music",
+      "title": "The Fame Monster — Lady Gaga",
+      "summary": "EP by Lady Gaga, first released 2009-11-23.",
+      "quality": "partial",
+      "date": "2009-11-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2009-11-23"
+        },
+        {
+          "label": "Type",
+          "value": "EP"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/20b4c8b3-e922-44a3-90e8-fa00acad8ed4",
+      "sources": [
+        {
+          "title": "The Fame Monster – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/20b4c8b3-e922-44a3-90e8-fa00acad8ed4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q164621",
+          "url": "https://www.wikidata.org/wiki/Q164621",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "67j3NJodNRI8USUwKwTZA6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029bc57d66a2e1c9ed8ddc18f1"
+    },
+    {
+      "id": "mb-37608ff2-3168-3e7c-a77e-04a4b7300c1b",
+      "category": "music",
+      "title": "21st Century Breakdown — Green Day",
+      "summary": "Album by Green Day, first released 2009-04.",
+      "quality": "partial",
+      "date": "2009-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Green Day"
+        },
+        {
+          "label": "Released",
+          "value": "2009-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/37608ff2-3168-3e7c-a77e-04a4b7300c1b",
+      "sources": [
+        {
+          "title": "21st Century Breakdown – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/37608ff2-3168-3e7c-a77e-04a4b7300c1b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q207502",
+          "url": "https://www.wikidata.org/wiki/Q207502",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1AHZd3C3S8m8fFrhFxyk79",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c2ced39899b0d67cd5a724fa"
+    },
+    {
+      "id": "mb-8411a4db-e104-4e45-995f-24b2f1849437",
+      "category": "music",
+      "title": "The Resistance — Muse",
+      "summary": "Album by Muse, first released 2009-09-10.",
+      "quality": "partial",
+      "date": "2009-09-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muse"
+        },
+        {
+          "label": "Released",
+          "value": "2009-09-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8411a4db-e104-4e45-995f-24b2f1849437",
+      "sources": [
+        {
+          "title": "The Resistance – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8411a4db-e104-4e45-995f-24b2f1849437",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q205168",
+          "url": "https://www.wikidata.org/wiki/Q205168",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0eFHYz8NmK75zSplL5qlfM",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b6d4566db0d12894a1a3b7a2"
+    },
+    {
+      "id": "mb-ea1d0073-b586-3545-8607-f2632d53b0c0",
+      "category": "music",
+      "title": "Relapse — Eminem",
+      "summary": "Album by Eminem, first released 2009-05-15.",
+      "quality": "verified",
+      "date": "2009-05-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eminem"
+        },
+        {
+          "label": "Released",
+          "value": "2009-05-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ea1d0073-b586-3545-8607-f2632d53b0c0",
+      "sources": [
+        {
+          "title": "Relapse – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ea1d0073-b586-3545-8607-f2632d53b0c0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q245353",
+          "url": "https://www.wikidata.org/wiki/Q245353",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4nxU4EF8PCuqD1VXdkvMgv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0201ffecc6ada4ee1622642098"
+    },
+    {
+      "id": "mb-fe099423-cd18-4b5b-aa9e-9895992138e2",
+      "category": "music",
+      "title": "Bass Generation — Basshunter",
+      "summary": "Album by Basshunter, first released 2009-09-25.",
+      "quality": "verified",
+      "date": "2009-09-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Basshunter"
+        },
+        {
+          "label": "Released",
+          "value": "2009-09-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fe099423-cd18-4b5b-aa9e-9895992138e2",
+      "sources": [
+        {
+          "title": "Bass Generation – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fe099423-cd18-4b5b-aa9e-9895992138e2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q791231",
+          "url": "https://www.wikidata.org/wiki/Q791231",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4tZuqYM8aTMY9GTGAHi1nZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c8e3427a47f843ac83558c36"
+    },
+    {
+      "id": "mb-06fda337-5c4b-42e0-a96c-a349c786965f",
+      "category": "music",
+      "title": "Rated R — Rihanna",
+      "summary": "Album by Rihanna, first released 2009-11-16.",
+      "quality": "partial",
+      "date": "2009-11-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rihanna"
+        },
+        {
+          "label": "Released",
+          "value": "2009-11-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/06fda337-5c4b-42e0-a96c-a349c786965f",
+      "sources": [
+        {
+          "title": "Rated R – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/06fda337-5c4b-42e0-a96c-a349c786965f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q212915",
+          "url": "https://www.wikidata.org/wiki/Q212915",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2JpdgLJPRkNPE0GyIJhKJU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e408913a5e494f69eac24d52"
+    },
+    {
+      "id": "mb-2deca8cb-40f6-4580-a5b3-e234a1b26728",
+      "category": "music",
+      "title": "Halo — Beyoncé",
+      "summary": "Single by Beyoncé, first released 2009-01-20.",
+      "quality": "verified",
+      "date": "2009-01-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2009-01-20"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2deca8cb-40f6-4580-a5b3-e234a1b26728",
+      "sources": [
+        {
+          "title": "Halo – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2deca8cb-40f6-4580-a5b3-e234a1b26728",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q147734",
+          "url": "https://www.wikidata.org/wiki/Q147734",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0DCdMiGUOlZM8YRRF2kzR7",
+      "spotifyAlbumId": "1OklUMpj1q0UWjQDgMqZSV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0205799873e44561b771d21ea9"
+    },
+    {
+      "id": "mb-acaa5e04-685c-3e47-af62-1cd3012008b6",
+      "category": "music",
+      "title": "No Line on the Horizon — U2",
+      "summary": "Album by U2, first released 2009-02-25.",
+      "quality": "partial",
+      "date": "2009-02-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "2009-02-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/acaa5e04-685c-3e47-af62-1cd3012008b6",
+      "sources": [
+        {
+          "title": "No Line on the Horizon – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/acaa5e04-685c-3e47-af62-1cd3012008b6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q290949",
+          "url": "https://www.wikidata.org/wiki/Q290949",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5yqMA7IvahYJc53ewRAMnP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0227c7f13365fc06dddaa5d91d"
+    },
+    {
+      "id": "mb-da9fcca3-7dfc-45ee-b94e-54d898fe5bf3",
+      "category": "music",
+      "title": "Liebe ist für alle da — Rammstein",
+      "summary": "Album by Rammstein, first released 2009-10-16.",
+      "quality": "verified",
+      "date": "2009-10-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "2009-10-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/da9fcca3-7dfc-45ee-b94e-54d898fe5bf3",
+      "sources": [
+        {
+          "title": "Liebe ist für alle da – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/da9fcca3-7dfc-45ee-b94e-54d898fe5bf3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q155342",
+          "url": "https://www.wikidata.org/wiki/Q155342",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "29J0MchD0OWNeiMNbPDwfa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02952d246fd1eac33a1a2c2603"
+    },
+    {
+      "id": "mb-9106c01e-b3f3-3c4b-bf18-b058a5819605",
+      "category": "music",
+      "title": "Sounds of the Universe — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 2009-04-17.",
+      "quality": "partial",
+      "date": "2009-04-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "2009-04-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9106c01e-b3f3-3c4b-bf18-b058a5819605",
+      "sources": [
+        {
+          "title": "Sounds of the Universe – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9106c01e-b3f3-3c4b-bf18-b058a5819605",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q746889",
+          "url": "https://www.wikidata.org/wiki/Q746889",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2KMxOl9SL0tKfOv6sQrV4K",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a723de6cf7ea4798378a2b37"
+    },
+    {
+      "id": "mb-70d97b9e-8eec-4ae1-a301-81e530fc389d",
+      "category": "music",
+      "title": "3 — Britney Spears",
+      "summary": "Single by Britney Spears, first released 2009-10-02.",
+      "quality": "partial",
+      "date": "2009-10-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "2009-10-02"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/70d97b9e-8eec-4ae1-a301-81e530fc389d",
+      "sources": [
+        {
+          "title": "3 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/70d97b9e-8eec-4ae1-a301-81e530fc389d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q229553",
+          "url": "https://www.wikidata.org/wiki/Q229553",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6pymOcrCnMuCWdgGVTvUgP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cc8fa71a43ad87783b3f64be"
+    },
+    {
+      "id": "mb-bb022fc8-55f5-4f4d-82d9-0b504099a3b1",
+      "category": "music",
+      "title": "The E•N•D — The Black Eyed Peas",
+      "summary": "Album by The Black Eyed Peas, first released 2009-06-02.",
+      "quality": "partial",
+      "date": "2009-06-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Black Eyed Peas"
+        },
+        {
+          "label": "Released",
+          "value": "2009-06-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bb022fc8-55f5-4f4d-82d9-0b504099a3b1",
+      "sources": [
+        {
+          "title": "The E•N•D – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bb022fc8-55f5-4f4d-82d9-0b504099a3b1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:03.757Z"
+        },
+        {
+          "title": "Wikidata Q158326",
+          "url": "https://www.wikidata.org/wiki/Q158326",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

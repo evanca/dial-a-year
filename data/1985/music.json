@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "year": 1985,
+  "topic": "music",
+  "contentVersion": "368fa07515f9",
+  "generatedAt": "2026-11-06T19:02:12.461Z",
+  "artifacts": [
+    {
+      "id": "mb-85480bb3-40dc-34d8-b106-0a9470f13a73",
+      "category": "music",
+      "title": "We Are the World — USA for Africa",
+      "summary": "Single by USA for Africa, first released 1985-03-07.",
+      "quality": "partial",
+      "date": "1985-03-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "USA for Africa"
+        },
+        {
+          "label": "Released",
+          "value": "1985-03-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/85480bb3-40dc-34d8-b106-0a9470f13a73",
+      "sources": [
+        {
+          "title": "We Are the World – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/85480bb3-40dc-34d8-b106-0a9470f13a73",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q308895",
+          "url": "https://www.wikidata.org/wiki/Q308895",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3Z2tPWiNiIpg8UMMoowHIk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02920f421260033ee54865d673"
+    },
+    {
+      "id": "mb-5410e871-d248-384b-ad73-0cb23a543cef",
+      "category": "music",
+      "title": "Killing Is My Business… and Business Is Good! — Megadeth",
+      "summary": "Album by Megadeth, first released 1985-05.",
+      "quality": "partial",
+      "date": "1985-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Megadeth"
+        },
+        {
+          "label": "Released",
+          "value": "1985-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5410e871-d248-384b-ad73-0cb23a543cef",
+      "sources": [
+        {
+          "title": "Killing Is My Business… and Business Is Good! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5410e871-d248-384b-ad73-0cb23a543cef",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q7464881",
+          "url": "https://www.wikidata.org/wiki/Q7464881",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0TFQuO4m3XR5pTJCFS88Qk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022df329bfcee1cbf47dfc7032"
+    },
+    {
+      "id": "mb-b02f651e-32a1-30ae-bc23-070b59170278",
+      "category": "music",
+      "title": "Brothers in Arms — Dire Straits",
+      "summary": "Album by Dire Straits, first released 1985-05-15.",
+      "quality": "partial",
+      "date": "1985-05-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dire Straits"
+        },
+        {
+          "label": "Released",
+          "value": "1985-05-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b02f651e-32a1-30ae-bc23-070b59170278",
+      "sources": [
+        {
+          "title": "Brothers in Arms – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b02f651e-32a1-30ae-bc23-070b59170278",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q258609",
+          "url": "https://www.wikidata.org/wiki/Q258609",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3elV4E1GOKfF0MVRgdp6eU",
+      "spotifyAlbumId": "1NF8WUbdC632SIwixiWrLh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0248cd811e6c34abd3ff00d15f"
+    },
+    {
+      "id": "mb-e179dc23-7db6-3506-a01c-ae70210134f0",
+      "category": "music",
+      "title": "Mr. Bad Guy — Freddie Mercury",
+      "summary": "Album by Freddie Mercury, first released 1985-04-29.",
+      "quality": "verified",
+      "date": "1985-04-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Freddie Mercury"
+        },
+        {
+          "label": "Released",
+          "value": "1985-04-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e179dc23-7db6-3506-a01c-ae70210134f0",
+      "sources": [
+        {
+          "title": "Mr. Bad Guy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e179dc23-7db6-3506-a01c-ae70210134f0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q640902",
+          "url": "https://www.wikidata.org/wiki/Q640902",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5FfDjZOCUOH4viaDqB6ZPF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02eb9b9159e1ecb0614c2fc945"
+    },
+    {
+      "id": "mb-9118a7ea-ad1f-3728-98c1-eb78438f4760",
+      "category": "music",
+      "title": "Freaky Styley — The Red Hot Chili Peppers",
+      "summary": "Album by The Red Hot Chili Peppers, first released 1985-08-16.",
+      "quality": "verified",
+      "date": "1985-08-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "1985-08-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9118a7ea-ad1f-3728-98c1-eb78438f4760",
+      "sources": [
+        {
+          "title": "Freaky Styley – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9118a7ea-ad1f-3728-98c1-eb78438f4760",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q279093",
+          "url": "https://www.wikidata.org/wiki/Q279093",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "10Oqhoq2akSJnurJOPk8xT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d95ea73fb482cde5129fe739"
+    },
+    {
+      "id": "mb-09ac3f31-dd03-36b8-8749-24fcae31bbc3",
+      "category": "music",
+      "title": "Live After Death — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1985-10-14.",
+      "quality": "verified",
+      "date": "1985-10-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1985-10-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/09ac3f31-dd03-36b8-8749-24fcae31bbc3",
+      "sources": [
+        {
+          "title": "Live After Death – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/09ac3f31-dd03-36b8-8749-24fcae31bbc3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q725244",
+          "url": "https://www.wikidata.org/wiki/Q725244",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5jerDBRhUh7bfuSXW1Lfgt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0273270624da2084a8cb8a46b5"
+    },
+    {
+      "id": "mb-131d12c0-e720-31df-a2f9-d9abd868ceaf",
+      "category": "music",
+      "title": "Whitney Houston — Whitney Houston",
+      "summary": "Album by Whitney Houston, first released 1985-02-14.",
+      "quality": "verified",
+      "date": "1985-02-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Whitney Houston"
+        },
+        {
+          "label": "Released",
+          "value": "1985-02-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/131d12c0-e720-31df-a2f9-d9abd868ceaf",
+      "sources": [
+        {
+          "title": "Whitney Houston – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/131d12c0-e720-31df-a2f9-d9abd868ceaf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q220749",
+          "url": "https://www.wikidata.org/wiki/Q220749",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2MH37enG6IPvNK5QFLyKes",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02350d160de3e3d3dc08af545d"
+    },
+    {
+      "id": "mb-8c555763-bc95-3176-a6bb-1c0651e06b41",
+      "category": "music",
+      "title": "The 1st Album — Modern Talking",
+      "summary": "Album by Modern Talking, first released 1985-03.",
+      "quality": "partial",
+      "date": "1985-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Modern Talking"
+        },
+        {
+          "label": "Released",
+          "value": "1985-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8c555763-bc95-3176-a6bb-1c0651e06b41",
+      "sources": [
+        {
+          "title": "The 1st Album – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8c555763-bc95-3176-a6bb-1c0651e06b41",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q878857",
+          "url": "https://www.wikidata.org/wiki/Q878857",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-f3000d1b-935c-3872-a1c5-4c5aae663b33",
+      "category": "music",
+      "title": "Hell Awaits — Slayer",
+      "summary": "Album by Slayer, first released 1985-05.",
+      "quality": "partial",
+      "date": "1985-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Slayer"
+        },
+        {
+          "label": "Released",
+          "value": "1985-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f3000d1b-935c-3872-a1c5-4c5aae663b33",
+      "sources": [
+        {
+          "title": "Hell Awaits – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f3000d1b-935c-3872-a1c5-4c5aae663b33",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q841066",
+          "url": "https://www.wikidata.org/wiki/Q841066",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3UKGPk85EhjqJSqePrSYeR",
+      "spotifyAlbumId": "5g0QIKPHDAIVwiq03UeJpN",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025340c85cf8c382368ee63292"
+    },
+    {
+      "id": "mb-63d759cc-eec6-3db5-933c-3f210627806a",
+      "category": "music",
+      "title": "7800° Fahrenheit — Bon Jovi",
+      "summary": "Album by Bon Jovi, first released 1985-06-05.",
+      "quality": "partial",
+      "date": "1985-06-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bon Jovi"
+        },
+        {
+          "label": "Released",
+          "value": "1985-06-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/63d759cc-eec6-3db5-933c-3f210627806a",
+      "sources": [
+        {
+          "title": "7800° Fahrenheit – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/63d759cc-eec6-3db5-933c-3f210627806a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q268762",
+          "url": "https://www.wikidata.org/wiki/Q268762",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-0d56a04c-045a-37db-bcc3-6c7099e94f16",
+      "category": "music",
+      "title": "Meat Is Murder — The Smiths",
+      "summary": "Album by The Smiths, first released 1985-02-11.",
+      "quality": "verified",
+      "date": "1985-02-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Smiths"
+        },
+        {
+          "label": "Released",
+          "value": "1985-02-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0d56a04c-045a-37db-bcc3-6c7099e94f16",
+      "sources": [
+        {
+          "title": "Meat Is Murder – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0d56a04c-045a-37db-bcc3-6c7099e94f16",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q1065599",
+          "url": "https://www.wikidata.org/wiki/Q1065599",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1vAvRteHbPcnq7fTTROnNB",
+      "spotifyAlbumId": "6oi4mGQhn5ANx1rXP7aHda",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fb445de5342fe354bece8105"
+    },
+    {
+      "id": "mb-af7347df-ef5a-3c41-826d-d884f8916c17",
+      "category": "music",
+      "title": "Hunting High and Low — a‐ha",
+      "summary": "Album by a‐ha, first released 1985-06-01.",
+      "quality": "partial",
+      "date": "1985-06-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "a‐ha"
+        },
+        {
+          "label": "Released",
+          "value": "1985-06-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/af7347df-ef5a-3c41-826d-d884f8916c17",
+      "sources": [
+        {
+          "title": "Hunting High and Low – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/af7347df-ef5a-3c41-826d-d884f8916c17",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:19.266Z"
+        },
+        {
+          "title": "Wikidata Q426283",
+          "url": "https://www.wikidata.org/wiki/Q426283",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1ER3B6zev5JEAaqhnyyfbf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e8dd4db47e7177c63b0b7d53"
+    }
+  ]
+}

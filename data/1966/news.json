@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 1966,
+  "topic": "news",
+  "contentVersion": "379e042db389",
+  "generatedAt": "2026-11-07T19:14:51.329Z",
+  "artifacts": [
+    {
+      "id": "hl-1966-df8e833122",
+      "category": "news",
+      "title": "President Maurice Yaméogo Deposed by a Military Coup",
+      "summary": "1966 Upper Voltan coup d'état: President Maurice Yaméogo is deposed by a military coup in the Republic of Upper Volta (modern-day Burkina Faso).",
+      "quality": "verified",
+      "date": "1966-01-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-01-03"
+        },
+        {
+          "label": "Byline",
+          "value": "January 3, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "1966 Upper Voltan coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1966_Upper_Voltan_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        },
+        {
+          "title": "Wikidata Q18609298",
+          "url": "https://www.wikidata.org/wiki/Q18609298",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-bcbf0c2b8c",
+      "category": "news",
+      "title": "Unmanned Soviet Luna 9 Spacecraft Makes the First Controlled Rocket-Assisted Landing on the Moon",
+      "summary": "The unmanned Soviet Luna 9 spacecraft makes the first controlled rocket-assisted landing on the Moon.",
+      "quality": "single-source",
+      "date": "1966-02-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-02-03"
+        },
+        {
+          "label": "Byline",
+          "value": "February 3, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "Luna 9"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luna_9",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-5da3c50ec5",
+      "category": "news",
+      "title": "The Soviet Union Launches Luna 10, Which Becomes the First Space Probe",
+      "summary": "The Soviet Union launches Luna 10, which becomes the first space probe to enter orbit around the Moon.",
+      "quality": "single-source",
+      "date": "1966-03-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-03-31"
+        },
+        {
+          "label": "Byline",
+          "value": "March 31, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "Luna 10"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luna_10",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-324657af17",
+      "category": "news",
+      "title": "Surveyor 1 Lands in Oceanus Procellarum on the Moon",
+      "summary": "Surveyor program: Surveyor 1 lands in Oceanus Procellarum on the Moon, becoming the first U.S. spacecraft to soft-land on another world.",
+      "quality": "verified",
+      "date": "1966-06-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-06-02"
+        },
+        {
+          "label": "Byline",
+          "value": "June 2, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "Surveyor program"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Surveyor_program",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        },
+        {
+          "title": "Wikidata Q339963",
+          "url": "https://www.wikidata.org/wiki/Q339963",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-4c129a6468",
+      "category": "news",
+      "title": "Junta Takes over Argentine Universities",
+      "summary": "La Noche de los Bastones Largos: Junta takes over Argentine universities.",
+      "quality": "verified",
+      "date": "1966-07-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-07-29"
+        },
+        {
+          "label": "Byline",
+          "value": "July 29, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "La Noche de los Bastones Largos"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/La_Noche_de_los_Bastones_Largos",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        },
+        {
+          "title": "Wikidata Q6464157",
+          "url": "https://www.wikidata.org/wiki/Q6464157",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-01b4ee6235",
+      "category": "news",
+      "title": "The Salazar Bridge Opens in Lisbon, Portugal",
+      "summary": "The Salazar Bridge (later the 25 de Abril Bridge) opens in Lisbon, Portugal.",
+      "quality": "single-source",
+      "date": "1966-08-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-08-06"
+        },
+        {
+          "label": "Byline",
+          "value": "August 6, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "25 de Abril Bridge"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/25_de_Abril_Bridge",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-aaa59bb8cc",
+      "category": "news",
+      "title": "The Metropolitan Opera House Opens at Lincoln Center in New York City",
+      "summary": "The Metropolitan Opera House opens at Lincoln Center in New York City with the world premiere of Samuel Barber's opera Antony and Cleopatra.",
+      "quality": "single-source",
+      "date": "1966-09-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-09-16"
+        },
+        {
+          "label": "Byline",
+          "value": "September 16, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "Antony and Cleopatra (Barber)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Antony_and_Cleopatra_(Barber)",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-6c4cabe4da",
+      "category": "news",
+      "title": "Bobby Seale and Huey P. Newton Found the Black Panther Party",
+      "summary": "Bobby Seale and Huey P. Newton found the Black Panther Party in the United States.",
+      "quality": "single-source",
+      "date": "1966-10-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-10-15"
+        },
+        {
+          "label": "Byline",
+          "value": "October 15, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "Black Panther Party"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Black_Panther_Party",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-f1798c23d7",
+      "category": "news",
+      "title": "Gemini 12 Splashes Down Safely in the Atlantic Ocean",
+      "summary": "Gemini 12 (James A. Lovell, Buzz Aldrin) splashes down safely in the Atlantic Ocean, 600 km east of the Bahamas.",
+      "quality": "single-source",
+      "date": "1966-11-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-11-15"
+        },
+        {
+          "label": "Byline",
+          "value": "November 15, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "Gemini 12"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gemini_12",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1966-ec07c5f9a7",
+      "category": "news",
+      "title": "Barbados Admitted to the United Nations",
+      "summary": "Barbados is admitted to the United Nations.",
+      "quality": "single-source",
+      "date": "1966-12-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-12-07"
+        },
+        {
+          "label": "Byline",
+          "value": "December 7, 1966 · Wikipedia, events of 1966"
+        },
+        {
+          "label": "About",
+          "value": "United Nations Security Council Resolution 230"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_230",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    }
+  ]
+}

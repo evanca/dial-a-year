@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1997,
+  "topic": "movies",
+  "contentVersion": "e7bdfdc63741",
+  "generatedAt": "2026-11-07T19:24:33.241Z",
+  "artifacts": [
+    {
+      "id": "tmdb-1813",
+      "category": "movies",
+      "horror": true,
+      "title": "The Devil's Advocate",
+      "summary": "Aspiring Florida defense lawyer Kevin Lomax accepts a job at a New York law firm.",
+      "quality": "single-source",
+      "date": "1997-10-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-10-17"
+        },
+        {
+          "label": "Director",
+          "value": "Taylor Hackford"
+        },
+        {
+          "label": "Starring",
+          "value": "Keanu Reeves, Al Pacino, Charlize Theron"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5ZzBGpxy55OQzHxKVY11IpY6a0o.jpg",
+          "alt": "Poster for The Devil's Advocate",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Devil's Advocate – TMDB",
+            "url": "https://www.themoviedb.org/movie/1813",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1813",
+      "sources": [
+        {
+          "title": "The Devil's Advocate – TMDB",
+          "url": "https://www.themoviedb.org/movie/1813",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-597",
+      "category": "movies",
+      "title": "Titanic",
+      "summary": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later.",
+      "quality": "single-source",
+      "date": "1997-12-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "James Cameron"
+        },
+        {
+          "label": "Starring",
+          "value": "Leonardo DiCaprio, Kate Winslet, Billy Zane"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+          "alt": "Poster for Titanic",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Titanic – TMDB",
+            "url": "https://www.themoviedb.org/movie/597",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/597",
+      "sources": [
+        {
+          "title": "Titanic – TMDB",
+          "url": "https://www.themoviedb.org/movie/597",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-607",
+      "category": "movies",
+      "title": "Men in Black",
+      "summary": "After a police chase with an otherworldly being, a New York City cop is recruited as an agent in a top-secret organization established to monitor and police alien activity on Earth: the Men in Black.",
+      "quality": "single-source",
+      "date": "1997-07-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-07-02"
+        },
+        {
+          "label": "Director",
+          "value": "Barry Sonnenfeld"
+        },
+        {
+          "label": "Starring",
+          "value": "Tommy Lee Jones, Will Smith, Linda Fiorentino"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg",
+          "alt": "Poster for Men in Black",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Men in Black – TMDB",
+            "url": "https://www.themoviedb.org/movie/607",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/607",
+      "sources": [
+        {
+          "title": "Men in Black – TMDB",
+          "url": "https://www.themoviedb.org/movie/607",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-489",
+      "category": "movies",
+      "title": "Good Will Hunting",
+      "summary": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life.",
+      "quality": "single-source",
+      "date": "1997-12-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-12-05"
+        },
+        {
+          "label": "Director",
+          "value": "Gus Van Sant"
+        },
+        {
+          "label": "Starring",
+          "value": "Matt Damon, Robin Williams, Ben Affleck"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg",
+          "alt": "Poster for Good Will Hunting",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Good Will Hunting – TMDB",
+            "url": "https://www.themoviedb.org/movie/489",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/489",
+      "sources": [
+        {
+          "title": "Good Will Hunting – TMDB",
+          "url": "https://www.themoviedb.org/movie/489",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-637",
+      "category": "movies",
+      "title": "Life Is Beautiful",
+      "summary": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale.",
+      "quality": "single-source",
+      "date": "1997-12-20",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-12-20"
+        },
+        {
+          "label": "Director",
+          "value": "Roberto Benigni"
+        },
+        {
+          "label": "Starring",
+          "value": "Roberto Benigni, Nicoletta Braschi, Giorgio Cantarini"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+          "alt": "Poster for Life Is Beautiful",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Life Is Beautiful – TMDB",
+            "url": "https://www.themoviedb.org/movie/637",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/637",
+      "sources": [
+        {
+          "title": "Life Is Beautiful – TMDB",
+          "url": "https://www.themoviedb.org/movie/637",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-18",
+      "category": "movies",
+      "title": "The Fifth Element",
+      "summary": "In 2263, a taxi driver is unintentionally given the task of saving a young girl who is part of the key that will ensure the survival of humanity.",
+      "quality": "single-source",
+      "date": "1997-05-02",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-05-02"
+        },
+        {
+          "label": "Director",
+          "value": "Luc Besson"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Willis, Milla Jovovich, Gary Oldman"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fPtlCO1yQtnoLHOwKtWz7db6RGU.jpg",
+          "alt": "Poster for The Fifth Element",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Fifth Element – TMDB",
+            "url": "https://www.themoviedb.org/movie/18",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/18",
+      "sources": [
+        {
+          "title": "The Fifth Element – TMDB",
+          "url": "https://www.themoviedb.org/movie/18",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-128",
+      "category": "movies",
+      "title": "Princess Mononoke",
+      "summary": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure.",
+      "quality": "single-source",
+      "date": "1997-07-12",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-07-12"
+        },
+        {
+          "label": "Director",
+          "value": "Hayao Miyazaki"
+        },
+        {
+          "label": "Starring",
+          "value": "Yoji Matsuda, Yuriko Ishida, Yuko Tanaka"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+          "alt": "Poster for Princess Mononoke",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Princess Mononoke – TMDB",
+            "url": "https://www.themoviedb.org/movie/128",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/128",
+      "sources": [
+        {
+          "title": "Princess Mononoke – TMDB",
+          "url": "https://www.themoviedb.org/movie/128",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11970",
+      "category": "movies",
+      "title": "Hercules",
+      "summary": "Bestowed with superhuman strength, a young mortal named Hercules sets out to prove himself a hero in the eyes of his father, the great god Zeus.",
+      "quality": "single-source",
+      "date": "1997-06-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-06-13"
+        },
+        {
+          "label": "Director",
+          "value": "Ron Clements"
+        },
+        {
+          "label": "Starring",
+          "value": "Tate Donovan, Josh Keaton, Roger Bart"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dK9rNoC97tgX3xXg5zdxFisdfcp.jpg",
+          "alt": "Poster for Hercules",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Hercules – TMDB",
+            "url": "https://www.themoviedb.org/movie/11970",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11970",
+      "sources": [
+        {
+          "title": "Hercules – TMDB",
+          "url": "https://www.themoviedb.org/movie/11970",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2649",
+      "category": "movies",
+      "title": "The Game",
+      "summary": "In honor of his birthday, San Francisco banker Nicholas Van Orton, a financial genius and a cold-hearted loner, receives an unusual present from his younger brother, Conrad: a gift certificate to play a unique kind of game.",
+      "quality": "single-source",
+      "date": "1997-09-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-09-12"
+        },
+        {
+          "label": "Director",
+          "value": "David Fincher"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael Douglas, Sean Penn, Deborah Kara Unger"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4UOa079915QjiTA2u5hT2yKVgUu.jpg",
+          "alt": "Poster for The Game",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Game – TMDB",
+            "url": "https://www.themoviedb.org/movie/2649",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2649",
+      "sources": [
+        {
+          "title": "The Game – TMDB",
+          "url": "https://www.themoviedb.org/movie/2649",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-782",
+      "category": "movies",
+      "title": "Gattaca",
+      "summary": "Vincent is an all-too-human man who dares to defy a system obsessed with genetic perfection.",
+      "quality": "single-source",
+      "date": "1997-07-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1997-07-09"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Niccol"
+        },
+        {
+          "label": "Starring",
+          "value": "Ethan Hawke, Uma Thurman, Jude Law"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eSKr5Fl1MEC7zpAXaLWBWSBjgJq.jpg",
+          "alt": "Poster for Gattaca",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gattaca – TMDB",
+            "url": "https://www.themoviedb.org/movie/782",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:33.544Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/782",
+      "sources": [
+        {
+          "title": "Gattaca – TMDB",
+          "url": "https://www.themoviedb.org/movie/782",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:33.544Z"
+        }
+      ]
+    }
+  ]
+}

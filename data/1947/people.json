@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "year": 1947,
+  "topic": "people",
+  "contentVersion": "80398b879496",
+  "generatedAt": "2026-11-07T19:10:44.157Z",
+  "artifacts": [
+    {
+      "id": "wd-q8768",
+      "category": "people",
+      "title": "Henry Ford",
+      "summary": "Henry Ford (July 30, 1863 – April 7, 1947) was an American industrialist and business magnate. As the founder of the Ford Motor Company, he is credited as a pioneer in making automobiles affordable for middle-class Americans through the system that came to be known as Fordism. In 1911, he was awarded a patent for the transmission mechanism that would be used in the Ford Model T and other automobiles.",
+      "quality": "verified",
+      "date": "1947-04-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-04-07"
+        },
+        {
+          "label": "Born",
+          "value": "1863"
+        },
+        {
+          "label": "Known as",
+          "value": "American business magnate (1863–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Henry_ford_1919.jpg/960px-Henry_ford_1919.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Henry Ford",
+          "rights": "Public domain · Fred Hartsook",
+          "source": {
+            "title": "File:Henry_ford_1919.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHenry_ford_1919.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Henry_Ford",
+      "sources": [
+        {
+          "title": "Wikidata Q8768",
+          "url": "https://www.wikidata.org/wiki/Q8768",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Henry Ford – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Henry_Ford",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q9021",
+      "category": "people",
+      "title": "Max Planck",
+      "summary": "Max Karl Ernst Ludwig Planck (23 April 1858 – 4 October 1947) was a German theoretical physicist. Planck made many contributions to theoretical physics, primarily in his role as the originator of quantum theory and one of the founders of modern physics, which revolutionized understanding of atomic and subatomic processes. He is known for the Planck constant, h, which is of foundational importance for quantum physics, and which he used to derive a set of units, now called Planck units, expressed in terms of physical constants.",
+      "quality": "verified",
+      "date": "1947-10-04",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-10-04"
+        },
+        {
+          "label": "Born",
+          "value": "1858"
+        },
+        {
+          "label": "Known as",
+          "value": "German theoretical physicist (1858–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg/960px-Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Max Planck",
+          "rights": "Public domain · Hugo Erfurth",
+          "source": {
+            "title": "File:Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMax_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Max_Planck",
+      "sources": [
+        {
+          "title": "Wikidata Q9021",
+          "url": "https://www.wikidata.org/wiki/Q9021",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Max Planck – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Planck",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q80048",
+      "category": "people",
+      "title": "Al Capone",
+      "summary": "Alphonse Gabriel Capone (, kə-POHN; January 17, 1899 – January 25, 1947), sometimes known by the nickname \"Scarface\", was an American gangster and businessman who attained notoriety during the Prohibition era as the co-founder and boss of the Chicago Outfit from 1925 to 1931. His seven-year reign as a crime boss ended when he was imprisoned at the age of 33. Capone was born in New York City in 1899 to Italian immigrants.",
+      "quality": "verified",
+      "date": "1947-01-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-01-25"
+        },
+        {
+          "label": "Born",
+          "value": "1899"
+        },
+        {
+          "label": "Known as",
+          "value": "American gangster (1899–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Al_Capone_in_1930_%28manually_dusted%29.jpg/960px-Al_Capone_in_1930_%28manually_dusted%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Al Capone",
+          "rights": "Public domain · Chicago Bureau (Federal Bureau of Investigation) - Wide World Photos.",
+          "source": {
+            "title": "File:Al_Capone_in_1930_(manually_dusted).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAl_Capone_in_1930_(manually_dusted).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Al_Capone",
+      "sources": [
+        {
+          "title": "Wikidata Q80048",
+          "url": "https://www.wikidata.org/wiki/Q80048",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Al Capone – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Al_Capone",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q183372",
+      "category": "people",
+      "title": "Alfred North Whitehead",
+      "summary": "Alfred North Whitehead (15 February 1861 – 30 December 1947) was an English mathematician and philosopher. He created the philosophical school known as process philosophy, which has been applied in a wide variety of disciplines, including ecology, theology, education, physics, biology, economics, and psychology. In his early career Whitehead wrote primarily on mathematics, logic, and physics.",
+      "quality": "verified",
+      "date": "1947-12-30",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-12-30"
+        },
+        {
+          "label": "Born",
+          "value": "1861"
+        },
+        {
+          "label": "Known as",
+          "value": "English mathematician and philosopher (1861–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/ANWhitehead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Alfred North Whitehead",
+          "rights": "Public domain · unknown",
+          "source": {
+            "title": "File:ANWhitehead.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AANWhitehead.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alfred_North_Whitehead",
+      "sources": [
+        {
+          "title": "Wikidata Q183372",
+          "url": "https://www.wikidata.org/wiki/Q183372",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Alfred North Whitehead – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_North_Whitehead",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57063",
+      "category": "people",
+      "title": "Philipp Lenard",
+      "summary": "Philipp Eduard Anton von Lenard (7 June 1862 – 20 May 1947) was a German experimental physicist who received the Nobel Prize in Physics in 1905 for his work on cathode rays. This work led to his experimental realization of the photoelectric effect, discovering that the energy (speed) of the electrons ejected from a cathode depends only on the frequency and not the intensity of light. As an active proponent of the Nazi ideology, Lenard supported Adolf Hitler in the 1920s and was an important role model for the Deutsche Physik movement during the Nazi period.",
+      "quality": "verified",
+      "date": "1947-05-20",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-05-20"
+        },
+        {
+          "label": "Born",
+          "value": "1862"
+        },
+        {
+          "label": "Known as",
+          "value": "German physicist (1862–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lenard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Philipp Lenard",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Lenard.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALenard.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Philipp_Lenard",
+      "sources": [
+        {
+          "title": "Wikidata Q57063",
+          "url": "https://www.wikidata.org/wiki/Q57063",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Philipp Lenard – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Philipp_Lenard",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q184337",
+      "category": "people",
+      "title": "G.H. Hardy",
+      "summary": "Godfrey Harold Hardy (7 February 1877 – 1 December 1947) was an English mathematician, known for his achievements in number theory and mathematical analysis. In biology, he is known for the Hardy–Weinberg principle, a basic principle of population genetics. Hardy is famed for his 1940 essay A Mathematician's Apology, often considered one of the best insights into the mind of a working mathematician written for the layperson.",
+      "quality": "verified",
+      "date": "1947-12-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-12-01"
+        },
+        {
+          "label": "Born",
+          "value": "1877"
+        },
+        {
+          "label": "Known as",
+          "value": "British mathematician (1877–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Ghhardy%4072.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "G. H. Hardy",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Ghhardy@72.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGhhardy%4072.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/G._H._Hardy",
+      "sources": [
+        {
+          "title": "Wikidata Q184337",
+          "url": "https://www.wikidata.org/wiki/Q184337",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "G. H. Hardy – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/G._H._Hardy",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q166635",
+      "category": "people",
+      "title": "Stanley Baldwin",
+      "summary": "Stanley Baldwin, 1st Earl Baldwin of Bewdley (3 August 1867 – 14 December 1947), was a British statesman and Conservative politician who was prominent in the political leadership of the United Kingdom between the world wars. He was prime minister on three occasions, from May 1923 to January 1924, from November 1924 to June 1929 and from June 1935 to May 1937. Born to a prosperous family in Bewdley, Worcestershire, Baldwin was educated at Harrow School and Trinity College, Cambridge.",
+      "quality": "verified",
+      "date": "1947-12-14",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-12-14"
+        },
+        {
+          "label": "Born",
+          "value": "1867"
+        },
+        {
+          "label": "Known as",
+          "value": "British statesman (1867–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Stanley_Baldwin_1932.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Stanley Baldwin",
+          "rights": "Public domain · Bassano Ltd",
+          "source": {
+            "title": "File:Stanley_Baldwin_1932.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStanley_Baldwin_1932.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Stanley_Baldwin",
+      "sources": [
+        {
+          "title": "Wikidata Q166635",
+          "url": "https://www.wikidata.org/wiki/Q166635",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Stanley Baldwin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stanley_Baldwin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q172684",
+      "category": "people",
+      "title": "Aleister Crowley",
+      "summary": "Aleister Crowley (born Edward Alexander Crowley; 12 October 1875 – 1 December 1947) was an English occultist, ceremonial magician, poet, novelist, mountaineer, and painter. As the founder of the religion of Thelema in the early 20th century, he identified as its prophet, entrusted with guiding humanity into the Æon of Horus. A prolific writer, he published widely—composing the \"Libri\" of Thelema—over the course of his life.",
+      "quality": "verified",
+      "date": "1947-12-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-12-01"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "English occultist (1875–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Aleister_Crowley%2C_thinker.jpg/960px-Aleister_Crowley%2C_thinker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Aleister Crowley",
+          "rights": "Public domain · Aleister Crowley",
+          "source": {
+            "title": "File:Aleister_Crowley,_thinker.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAleister_Crowley%2C_thinker.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aleister_Crowley",
+      "sources": [
+        {
+          "title": "Wikidata Q172684",
+          "url": "https://www.wikidata.org/wiki/Q172684",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Aleister Crowley – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aleister_Crowley",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q150642",
+      "category": "people",
+      "title": "Victor Emmanuel III of Italy",
+      "summary": "Victor Emmanuel III (11 November 1869 – 28 December 1947) was King of Italy from 29 July 1900 until his abdication on 9 May 1946. A member of the House of Savoy, he proclaimed himself, with little legitimacy and international recognition, as Emperor of Ethiopia from 1936 to 1941 and King of the Albanians from 1939 to 1943, following the Second Italo-Ethiopian War and the Italian invasion of Albania. During his reign of nearly 46 years, which began after the assassination of his father Umberto I, the Kingdom of Italy became involved in World War I and in World War II. His reign also encompassed the birth, rise, and fall of the Fascist regime.",
+      "quality": "verified",
+      "date": "1947-12-28",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-12-28"
+        },
+        {
+          "label": "Born",
+          "value": "1869"
+        },
+        {
+          "label": "Known as",
+          "value": "King of Italy from 1900 to 1946"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Vitorio_Emanuel_III_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Victor Emmanuel III",
+          "rights": "Public domain · Mario Nunes Vais",
+          "source": {
+            "title": "File:Vitorio_Emanuel_III_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AVitorio_Emanuel_III_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Victor_Emmanuel_III",
+      "sources": [
+        {
+          "title": "Wikidata Q150642",
+          "url": "https://www.wikidata.org/wiki/Q150642",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Victor Emmanuel III – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Victor_Emmanuel_III",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q208993",
+      "category": "people",
+      "title": "Nicholas Roerich",
+      "summary": "Nikolai Konstantinovich Rerikh, better known as Nicholas Roerich (October 9, 1874 – December 13, 1947), was a Russian painter, writer, archaeologist, theosophist, philosopher, and public figure. He is best known for his prolific body of artwork, which spans over 7,000 paintings, and his contributions to a wide array of cultural, political, intellectual, and artistic movements and causes. The Government of India has recognized him as a Navaratna, one of India's nine great artists whose work is protected as a national treasure.",
+      "quality": "verified",
+      "date": "1947-12-13",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-12-13"
+        },
+        {
+          "label": "Born",
+          "value": "1874"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian painter, writer, archaeologist and philosopher (1874–1947)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/N_Roerich.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Nicholas Roerich",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:N_Roerich.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AN_Roerich.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nicholas_Roerich",
+      "sources": [
+        {
+          "title": "Wikidata Q208993",
+          "url": "https://www.wikidata.org/wiki/Q208993",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Nicholas Roerich – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nicholas_Roerich",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q233976",
+      "category": "people",
+      "title": "Frederick Hopkins",
+      "summary": "Sir Frederick Gowland Hopkins (20 June 1861 – 16 May 1947) was an English biochemist who was awarded the Nobel Prize in Physiology or Medicine in 1929, with Christiaan Eijkman, for the discovery of vitamins. He also discovered the amino acid tryptophan, in 1901. He was President of the Royal Society from 1930 to 1935.",
+      "quality": "verified",
+      "date": "1947-05-16",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-05-16"
+        },
+        {
+          "label": "Born",
+          "value": "1861"
+        },
+        {
+          "label": "Known as",
+          "value": "English biochemist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Frederick_Gowland_Hopkins_nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Frederick Gowland Hopkins",
+          "rights": "Public domain · John Palmer Clarke (active 1890-1909)",
+          "source": {
+            "title": "File:Frederick_Gowland_Hopkins_nobel.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFrederick_Gowland_Hopkins_nobel.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Frederick_Gowland_Hopkins",
+      "sources": [
+        {
+          "title": "Wikidata Q233976",
+          "url": "https://www.wikidata.org/wiki/Q233976",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Frederick Gowland Hopkins – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frederick_Gowland_Hopkins",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q156617",
+      "category": "people",
+      "title": "Christian X of Denmark",
+      "summary": "Christian X (26 September 1870 – 20 April 1947) was King of Denmark from 1912 until his death in 1947, and the only King of Iceland as Kristján X, holding the title as a result of the personal union between Denmark and independent Iceland between 1918 and 1944. He was a member of the House of Glücksburg, a branch of the House of Oldenburg, and the first monarch since King Frederik VII born into the Danish royal family; both his father and his grandfather were born as princes of a ducal family from Schleswig. Among his siblings was King Haakon VII of Norway.",
+      "quality": "verified",
+      "date": "1947-04-20",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1947-04-20"
+        },
+        {
+          "label": "Born",
+          "value": "1870"
+        },
+        {
+          "label": "Known as",
+          "value": "King of Denmark (1912–1947) and Iceland (1918–1944)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Christian_X_of_Denmark_circa_1915.jpg/960px-Christian_X_of_Denmark_circa_1915.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Christian X",
+          "rights": "Public domain · {{Creator: https://www.loc.gov/pictures/related/?fi=name q=Bain%20News%20Service ; publisher; Bain News Service}}",
+          "source": {
+            "title": "File:Christian_X_of_Denmark_circa_1915.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AChristian_X_of_Denmark_circa_1915.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Christian_X",
+      "sources": [
+        {
+          "title": "Wikidata Q156617",
+          "url": "https://www.wikidata.org/wiki/Q156617",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:52.986Z"
+        },
+        {
+          "title": "Christian X – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christian_X",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "year": 1967,
+  "topic": "events",
+  "contentVersion": "b83ae146571d",
+  "generatedAt": "2026-11-07T19:15:06.952Z",
+  "artifacts": [
+    {
+      "id": "wp-1967-cadc2c377d",
+      "category": "events",
+      "title": "The first Boeing 737 (A-100 series) takes its maiden flight.",
+      "summary": "The first Boeing 737 (A-100 series) takes its maiden flight.",
+      "quality": "single-source",
+      "date": "1967-04-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-04-09"
+        },
+        {
+          "label": "About",
+          "value": "Boeing 737"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Boeing_737",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-6fddf7193d",
+      "category": "events",
+      "title": "Moscow's 537 m tall TV tower is finished.",
+      "summary": "Moscow's 537 m tall TV tower is finished.",
+      "quality": "single-source",
+      "date": "1967-04-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-04-30"
+        },
+        {
+          "label": "About",
+          "value": "Ostankino Tower"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ostankino_Tower",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-ce4265b75e",
+      "category": "events",
+      "title": "The Philippine province of Davao is split into three: Davao del Norte, Davao del Sur, and Davao Oriental.",
+      "summary": "The Philippine province of Davao is split into three: Davao del Norte, Davao del Sur, and Davao Oriental.",
+      "quality": "single-source",
+      "date": "1967-05-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-05-08"
+        },
+        {
+          "label": "About",
+          "value": "Davao Oriental"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Davao_Oriental",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-091e8cb1cb",
+      "category": "events",
+      "title": "Biafra, in eastern Nigeria, announces its independence, which is not recognized.",
+      "summary": "Biafra, in eastern Nigeria, announces its independence, which is not recognized.",
+      "quality": "single-source",
+      "date": "1967-05-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-05-30"
+        },
+        {
+          "label": "About",
+          "value": "Biafra"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Biafra",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-cc4296116b",
+      "category": "events",
+      "title": "The first UK colour television broadcasts begin on BBC2. The first one is from the Wimbledon tennis championships.",
+      "summary": "The first UK colour television broadcasts begin on BBC2. The first one is from the Wimbledon tennis championships. A full colour service begins on BBC2 on December 2.",
+      "quality": "single-source",
+      "date": "1967-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-07-01"
+        },
+        {
+          "label": "About",
+          "value": "BBC Two"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/BBC_Two",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-26ad9dd425",
+      "category": "events",
+      "title": "New Zealand decimalises its currency from pound to dollar at £1 to $2 ($1 = 10/-).",
+      "summary": "New Zealand decimalises its currency from pound to dollar at £1 to $2 ($1 = 10/-).",
+      "quality": "verified",
+      "date": "1967-07-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-07-10"
+        },
+        {
+          "label": "About",
+          "value": "New Zealand dollar"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/New_Zealand_dollar",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        },
+        {
+          "title": "Wikidata Q1472704",
+          "url": "https://www.wikidata.org/wiki/Q1472704",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-74c050c5d8",
+      "category": "events",
+      "title": "A pulsar is noted by Jocelyn Bell and Antony Hewish.",
+      "summary": "A pulsar is noted by Jocelyn Bell and Antony Hewish. The discovery is first recorded in print in 1968: \"An entirely novel kind of star came to light on Aug. 6 last year [...]\".",
+      "quality": "single-source",
+      "date": "1967-08-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-08-06"
+        },
+        {
+          "label": "About",
+          "value": "Pulsar"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pulsar",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-cc57aa123a",
+      "category": "events",
+      "title": "Thirty-nine people, including singer-activist Joan Baez, are arrested in Oakland, California…",
+      "summary": "Thirty-nine people, including singer-activist Joan Baez, are arrested in Oakland, California, for blocking the entrance of that city's military induction center.",
+      "quality": "single-source",
+      "date": "1967-10-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-10-16"
+        },
+        {
+          "label": "About",
+          "value": "Joan Baez"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Joan_Baez",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-2de9b7ae87",
+      "category": "events",
+      "title": "Walt Disney's 19th full-length animated feature The Jungle Book, the last animated film personally supervised by Disney…",
+      "summary": "Walt Disney's 19th full-length animated feature The Jungle Book, the last animated film personally supervised by Disney, is released and becomes an enormous box-office and critical success. On a double bill with the film is the (now) much less well-known true-life adventure, Charlie the Lonesome Cougar.",
+      "quality": "single-source",
+      "date": "1967-10-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-10-18"
+        },
+        {
+          "label": "About",
+          "value": "The Jungle Book (1967 film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Jungle_Book_(1967_film)",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-2fc439150d",
+      "category": "events",
+      "title": "Apollo program: NASA launches the first Saturn V rocket…",
+      "summary": "Apollo program: NASA launches the first Saturn V rocket, successfully carrying the Apollo 4 test spacecraft from Cape Kennedy into Earth orbit.",
+      "quality": "single-source",
+      "date": "1967-11-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-11-09"
+        },
+        {
+          "label": "About",
+          "value": "Saturn V"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Apollo_4_Launch_-_GPN-2000-000044.jpg/960px-Apollo_4_Launch_-_GPN-2000-000044.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Apollo 4",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Apollo_4_Launch_-_GPN-2000-000044.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AApollo_4_Launch_-_GPN-2000-000044.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saturn_V",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-852e859925",
+      "category": "events",
+      "title": "Zulfikar Ali Bhutto founds the Pakistan People's Party and becomes its first chairman.",
+      "summary": "Zulfikar Ali Bhutto founds the Pakistan People's Party and becomes its first chairman. It has gone on to become one of Pakistan's major political parties (alongside the Pakistan Muslim League) that is broken into many factions, bearing the same name under different leaders, such as the Pakistan's Peoples Party Parliamentarians (PPPP).",
+      "quality": "single-source",
+      "date": "1967-11-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-11-30"
+        },
+        {
+          "label": "About",
+          "value": "Pakistan People's Party"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pakistan_People's_Party",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1967-3e80aeef5c",
+      "category": "events",
+      "title": "Jim Morrison is arrested on stage in New Haven, Connecticut for attempting to spark a riot in the audience during a concert.",
+      "summary": "Jim Morrison is arrested on stage in New Haven, Connecticut for attempting to spark a riot in the audience during a concert.",
+      "quality": "single-source",
+      "date": "1967-12-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-12-09"
+        },
+        {
+          "label": "About",
+          "value": "Jim Morrison"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Jim_Morrison_-_Young_Lion_%281967%29_%281%29.jpg/960px-Jim_Morrison_-_Young_Lion_%281967%29_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jim Morrison",
+          "rights": "Public domain · Joel Brodsky, Distributed by Elektra Records",
+          "source": {
+            "title": "File:Jim_Morrison_-_Young_Lion_(1967)_(1).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJim_Morrison_-_Young_Lion_(1967)_(1).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jim_Morrison",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    }
+  ]
+}

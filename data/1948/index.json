@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "year": 1948,
+  "theme": "1940s",
+  "generatedAt": "2026-11-20T12:05:48.133Z",
+  "topics": [
+    {
+      "topic": "music",
+      "file": "music.json",
+      "contentVersion": "07c8d1fd3649",
+      "generatedAt": "2026-11-06T18:35:29.247Z",
+      "count": 8
+    },
+    {
+      "topic": "news",
+      "file": "news.json",
+      "contentVersion": "7217229d6923",
+      "generatedAt": "2026-11-20T12:05:48.133Z",
+      "count": 8
+    },
+    {
+      "topic": "movies",
+      "file": "movies.json",
+      "contentVersion": "3f14a67636c0",
+      "generatedAt": "2026-11-07T19:10:56.064Z",
+      "count": 10
+    },
+    {
+      "topic": "events",
+      "file": "events.json",
+      "contentVersion": "87d0e490e44e",
+      "generatedAt": "2026-11-07T19:10:56.064Z",
+      "count": 12
+    },
+    {
+      "topic": "prices",
+      "file": "prices.json",
+      "contentVersion": "d708cdd8bf1e",
+      "generatedAt": "2026-11-02T14:44:40.796Z",
+      "count": 1
+    },
+    {
+      "topic": "people",
+      "file": "people.json",
+      "contentVersion": "ed151c4a05de",
+      "generatedAt": "2026-11-07T19:10:56.064Z",
+      "count": 12
+    },
+    {
+      "topic": "mystery",
+      "file": "mystery.json",
+      "contentVersion": "28e6db49a304",
+      "generatedAt": "2026-11-06T07:24:30.059Z",
+      "count": 3
+    }
+  ],
+  "unavailable": [],
+  "images": true
+}

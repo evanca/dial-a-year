@@ -1,0 +1,56 @@
+/* Air text (src/air-text/): words hanging in the room's air. Warm
+   ivory letters in the supernatural face, with a dark under-shadow for
+   legibility on any frame. No glow halo, no flash: the shimmer is specks on
+   the canvas, never a light wash. The layer never takes a pointer. */
+.air-layer {
+  position: fixed; inset: 0; z-index: 4;
+  pointer-events: none;
+}
+.air-field { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; }
+
+.air-line {
+  position: absolute; left: 50%; margin: 0; width: min(92vw, 1180px);
+  translate: -50% 0; /* `transform` stays free for the line's own moves */
+  font: 400 clamp(30px, 4.6vw, 66px)/1.15 var(--font-super, Georgia, serif);
+  letter-spacing: 0.05em; text-align: center; color: #f1e7d2;
+  /* A dark edge hugging each letter, then a deep under-shadow, so the words
+     hold even over the lit lamp shade and bulb. Dark only: no halo. */
+  text-shadow:
+    0 0 2px #0a040e, 0 0 3px #0a040e, 0 1px 5px #0a040e, 0 1px 5px #0a040e,
+    0 2px 10px #0a040e, 0 2px 10px #0a040e, 0 3px 18px #0a040e, 0 4px 30px rgba(10, 4, 14, 0.9);
+}
+.air-line[hidden] { display: none; }
+.air-line--top { top: 13vh; }
+
+.air-glyphs { display: inline; }
+/* Words spread through the air like breath, not set like a heading. */
+.air-word { display: inline-block; margin: 0 0.24em; white-space: nowrap; }
+.air-glyph { display: inline-block; transform-origin: 50% 60%; will-change: transform, opacity; }
+
+/* The mirror a screen reader reads; the glyphs are aria-hidden. */
+.air-mirror {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+
+/* S02: the seven words, scattered a little in depth and height. */
+.air-line--dare { top: 9vh; }
+.air-line--dare .air-word:nth-child(1) { translate: 0 0.10em; font-size: 0.86em; }
+.air-line--dare .air-word:nth-child(2) { translate: 0 -0.12em; }
+.air-line--dare .air-word:nth-child(3) { translate: 0 0.16em; font-size: 1.1em; }
+.air-line--dare .air-word:nth-child(4) { translate: 0 -0.06em; font-size: 0.8em; }
+.air-line--dare .air-word:nth-child(5) { translate: 0 0.12em; }
+.air-line--dare .air-word:nth-child(6) { translate: 0 -0.14em; font-size: 0.86em; }
+.air-line--dare .air-word:nth-child(7) { translate: 0 0.08em; font-size: 1.18em; }
+
+@media (orientation: portrait) {
+  .air-line { font-size: clamp(28px, 8.4vw, 54px); }
+  .air-line--top { top: 10vh; }
+  .air-line--dare { top: 9vh; }
+}
+
+/* Short landscape (phones on their side, 200% zoom): the lines hang under
+   the one-row utility cluster (16 + 44 + 8) rather than behind it. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .air-line--top, .air-line--dare { top: 68px; }
+}

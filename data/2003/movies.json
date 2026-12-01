@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2003,
+  "topic": "movies",
+  "contentVersion": "37258dd7ce47",
+  "generatedAt": "2026-11-07T19:25:59.995Z",
+  "artifacts": [
+    {
+      "id": "tmdb-9358",
+      "category": "movies",
+      "horror": true,
+      "title": "Final Destination 2",
+      "summary": "When Kimberly has a violent premonition of a highway pileup she blocks the freeway, keeping a few others meant to die, safe...Or are they?",
+      "quality": "single-source",
+      "date": "2003-01-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-01-31"
+        },
+        {
+          "label": "Director",
+          "value": "David R. Ellis"
+        },
+        {
+          "label": "Starring",
+          "value": "A.J. Cook, Ali Larter, Michael Landes"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vnFgxRlLTA9fDNcGXLiHmgwmIEo.jpg",
+          "alt": "Poster for Final Destination 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Final Destination 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/9358",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9358",
+      "sources": [
+        {
+          "title": "Final Destination 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/9358",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-122",
+      "category": "movies",
+      "title": "The Lord of the Rings: The Return of the King",
+      "summary": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men.",
+      "quality": "single-source",
+      "date": "2003-12-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-12-17"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Jackson"
+        },
+        {
+          "label": "Starring",
+          "value": "Elijah Wood, Ian McKellen, Viggo Mortensen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+          "alt": "Poster for The Lord of the Rings: The Return of the King",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Lord of the Rings: The Return of the King – TMDB",
+            "url": "https://www.themoviedb.org/movie/122",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/122",
+      "sources": [
+        {
+          "title": "The Lord of the Rings: The Return of the King – TMDB",
+          "url": "https://www.themoviedb.org/movie/122",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-22",
+      "category": "movies",
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "summary": "When wily pirate Captain Barbossa seizes Jack Sparrow’s beloved ship, the Black Pearl, and kidnaps the governor’s daughter, Elizabeth Swann, blacksmith Will Turner reluctantly teams up with the unpredictable pirate Jack to rescue her—only to uncover a terrifying curse…",
+      "quality": "single-source",
+      "date": "2003-07-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-07-09"
+        },
+        {
+          "label": "Director",
+          "value": "Gore Verbinski"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Geoffrey Rush, Orlando Bloom"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/poHwCZeWzJCShH7tOjg8RIoyjcw.jpg",
+          "alt": "Poster for Pirates of the Caribbean: The Curse of the Black Pearl",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pirates of the Caribbean: The Curse of the Black Pearl – TMDB",
+            "url": "https://www.themoviedb.org/movie/22",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/22",
+      "sources": [
+        {
+          "title": "Pirates of the Caribbean: The Curse of the Black Pearl – TMDB",
+          "url": "https://www.themoviedb.org/movie/22",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12",
+      "category": "movies",
+      "title": "Finding Nemo",
+      "summary": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium.",
+      "quality": "single-source",
+      "date": "2003-05-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-05-30"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Stanton"
+        },
+        {
+          "label": "Starring",
+          "value": "Albert Brooks, Ellen DeGeneres, Alexander Gould"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+          "alt": "Poster for Finding Nemo",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Finding Nemo – TMDB",
+            "url": "https://www.themoviedb.org/movie/12",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12",
+      "sources": [
+        {
+          "title": "Finding Nemo – TMDB",
+          "url": "https://www.themoviedb.org/movie/12",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-24",
+      "category": "movies",
+      "title": "Kill Bill: Vol. 1",
+      "summary": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
+      "quality": "single-source",
+      "date": "2003-10-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-10-10"
+        },
+        {
+          "label": "Director",
+          "value": "Quentin Tarantino"
+        },
+        {
+          "label": "Starring",
+          "value": "Uma Thurman, Lucy Liu, Vivica A. Fox"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+          "alt": "Poster for Kill Bill: Vol. 1",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Kill Bill: Vol. 1 – TMDB",
+            "url": "https://www.themoviedb.org/movie/24",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/24",
+      "sources": [
+        {
+          "title": "Kill Bill: Vol. 1 – TMDB",
+          "url": "https://www.themoviedb.org/movie/24",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-604",
+      "category": "movies",
+      "title": "The Matrix Reloaded",
+      "summary": "The Resistance builds in numbers as humans are freed from the Matrix and brought to the city of Zion.",
+      "quality": "single-source",
+      "date": "2003-05-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-05-15"
+        },
+        {
+          "label": "Director",
+          "value": "Lana Wachowski"
+        },
+        {
+          "label": "Starring",
+          "value": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+          "alt": "Poster for The Matrix Reloaded",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Matrix Reloaded – TMDB",
+            "url": "https://www.themoviedb.org/movie/604",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/604",
+      "sources": [
+        {
+          "title": "The Matrix Reloaded – TMDB",
+          "url": "https://www.themoviedb.org/movie/604",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-310",
+      "category": "movies",
+      "title": "Bruce Almighty",
+      "summary": "Bruce Nolan toils as a \"human interest\" television reporter in Buffalo, NY, but despite his high ratings and the love of his beautiful girlfriend, Bruce remains unfulfilled.",
+      "quality": "single-source",
+      "date": "2003-05-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-05-23"
+        },
+        {
+          "label": "Director",
+          "value": "Tom Shadyac"
+        },
+        {
+          "label": "Starring",
+          "value": "Jim Carrey, Morgan Freeman, Jennifer Aniston"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wqkWrOFtYnZSvIMu8Lsmz7WIvKC.jpg",
+          "alt": "Poster for Bruce Almighty",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bruce Almighty – TMDB",
+            "url": "https://www.themoviedb.org/movie/310",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/310",
+      "sources": [
+        {
+          "title": "Bruce Almighty – TMDB",
+          "url": "https://www.themoviedb.org/movie/310",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-605",
+      "category": "movies",
+      "title": "The Matrix Revolutions",
+      "summary": "The human city of Zion defends itself against the massive invasion of the machines as Neo fights to end the war at another front while also opposing the rogue Agent Smith.",
+      "quality": "single-source",
+      "date": "2003-11-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-11-05"
+        },
+        {
+          "label": "Director",
+          "value": "Lana Wachowski"
+        },
+        {
+          "label": "Starring",
+          "value": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+          "alt": "Poster for The Matrix Revolutions",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Matrix Revolutions – TMDB",
+            "url": "https://www.themoviedb.org/movie/605",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/605",
+      "sources": [
+        {
+          "title": "The Matrix Revolutions – TMDB",
+          "url": "https://www.themoviedb.org/movie/605",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-670",
+      "category": "movies",
+      "title": "Oldboy",
+      "summary": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
+      "quality": "single-source",
+      "date": "2003-11-21",
+      "country": "KR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-11-21"
+        },
+        {
+          "label": "Director",
+          "value": "Park Chan-wook"
+        },
+        {
+          "label": "Starring",
+          "value": "Choi Min-sik, Yoo Ji-tae, Kang Hye-jung"
+        },
+        {
+          "label": "Country",
+          "value": "KR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+          "alt": "Poster for Oldboy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Oldboy – TMDB",
+            "url": "https://www.themoviedb.org/movie/670",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/670",
+      "sources": [
+        {
+          "title": "Oldboy – TMDB",
+          "url": "https://www.themoviedb.org/movie/670",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-153",
+      "category": "movies",
+      "title": "Lost in Translation",
+      "summary": "Two lost souls visiting Tokyo -- the young, neglected wife of a photographer and a washed-up movie star shooting a TV commercial -- find an odd solace and pensive freedom to be real in each other's company, away from their lives in America.",
+      "quality": "single-source",
+      "date": "2003-09-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2003-09-18"
+        },
+        {
+          "label": "Director",
+          "value": "Sofia Coppola"
+        },
+        {
+          "label": "Starring",
+          "value": "Bill Murray, Scarlett Johansson, Giovanni Ribisi"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg",
+          "alt": "Poster for Lost in Translation",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lost in Translation – TMDB",
+            "url": "https://www.themoviedb.org/movie/153",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:00.410Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/153",
+      "sources": [
+        {
+          "title": "Lost in Translation – TMDB",
+          "url": "https://www.themoviedb.org/movie/153",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:00.410Z"
+        }
+      ]
+    }
+  ]
+}

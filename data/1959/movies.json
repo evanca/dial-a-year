@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1959,
+  "topic": "movies",
+  "contentVersion": "1a13d0a1deec",
+  "generatedAt": "2026-11-07T19:13:21.640Z",
+  "artifacts": [
+    {
+      "id": "tmdb-15856",
+      "category": "movies",
+      "horror": true,
+      "title": "House on Haunted Hill",
+      "summary": "Frederick Loren invites five strangers to the party of a lifetime and offers each of them $10,000 if they can stay the night in the reportedly haunted house.",
+      "quality": "single-source",
+      "date": "1959-01-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-01-01"
+        },
+        {
+          "label": "Director",
+          "value": "William Castle"
+        },
+        {
+          "label": "Starring",
+          "value": "Vincent Price, Carol Ohmart, Richard Long"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/g5kdFt3piV3w1pG65W9sSToJ7HB.jpg",
+          "alt": "Poster for House on Haunted Hill",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "House on Haunted Hill – TMDB",
+            "url": "https://www.themoviedb.org/movie/15856",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/15856",
+      "sources": [
+        {
+          "title": "House on Haunted Hill – TMDB",
+          "url": "https://www.themoviedb.org/movie/15856",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10882",
+      "category": "movies",
+      "title": "Sleeping Beauty",
+      "summary": "Cursed to die by the evil fairy Maleficent when she was a baby, Princess Aurora is sent into hiding under protection from three good fairies.",
+      "quality": "single-source",
+      "date": "1959-02-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-02-17"
+        },
+        {
+          "label": "Director",
+          "value": "Clyde Geronimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Mary Costa, Bill Shirley, Eleanor Audley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pO9YMLSmj3essVSWSGygjGxX6Kw.jpg",
+          "alt": "Poster for Sleeping Beauty",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Sleeping Beauty – TMDB",
+            "url": "https://www.themoviedb.org/movie/10882",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10882",
+      "sources": [
+        {
+          "title": "Sleeping Beauty – TMDB",
+          "url": "https://www.themoviedb.org/movie/10882",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-213",
+      "category": "movies",
+      "title": "North by Northwest",
+      "summary": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase.",
+      "quality": "single-source",
+      "date": "1959-08-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-08-06"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Grant, Eva Marie Saint, James Mason"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
+          "alt": "Poster for North by Northwest",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "North by Northwest – TMDB",
+            "url": "https://www.themoviedb.org/movie/213",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/213",
+      "sources": [
+        {
+          "title": "North by Northwest – TMDB",
+          "url": "https://www.themoviedb.org/movie/213",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-239",
+      "category": "movies",
+      "title": "Some Like It Hot",
+      "summary": "In Prohibition-era Chicago, musicians Joe and Jerry witness a mob hit, and flee the state in an all-female band disguised as Josephine and Daphne, but further complications set in.",
+      "quality": "single-source",
+      "date": "1959-03-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-03-19"
+        },
+        {
+          "label": "Director",
+          "value": "Billy Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "Tony Curtis, Jack Lemmon, Marilyn Monroe"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hVIKyTK13AvOGv7ICmJjK44DTzp.jpg",
+          "alt": "Poster for Some Like It Hot",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Some Like It Hot – TMDB",
+            "url": "https://www.themoviedb.org/movie/239",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/239",
+      "sources": [
+        {
+          "title": "Some Like It Hot – TMDB",
+          "url": "https://www.themoviedb.org/movie/239",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-665",
+      "category": "movies",
+      "title": "Ben-Hur",
+      "summary": "In ancient Judea, a Jewish aristocrat opposing Roman occupation of his homeland reunites with his childhood friend, now a Roman commander — setting in motion a saga of betrayal, adventure, tragedy, revenge, and faith.",
+      "quality": "single-source",
+      "date": "1959-11-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-11-18"
+        },
+        {
+          "label": "Director",
+          "value": "William Wyler"
+        },
+        {
+          "label": "Starring",
+          "value": "Charlton Heston, Stephen Boyd, Hugh Griffith"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/m4WQ1dBIrEIHZNCoAjdpxwSKWyH.jpg",
+          "alt": "Poster for Ben-Hur",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ben-Hur – TMDB",
+            "url": "https://www.themoviedb.org/movie/665",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/665",
+      "sources": [
+        {
+          "title": "Ben-Hur – TMDB",
+          "url": "https://www.themoviedb.org/movie/665",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-147",
+      "category": "movies",
+      "title": "The 400 Blows",
+      "summary": "For young Parisian boy Antoine Doinel, life is one difficult situation after another.",
+      "quality": "single-source",
+      "date": "1959-06-03",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-06-03"
+        },
+        {
+          "label": "Director",
+          "value": "François Truffaut"
+        },
+        {
+          "label": "Starring",
+          "value": "Jean-Pierre Léaud, Claire Maurier, Albert Rémy"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/12PuU23kkDLvTd0nb8hMlE3oShB.jpg",
+          "alt": "Poster for The 400 Blows",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The 400 Blows – TMDB",
+            "url": "https://www.themoviedb.org/movie/147",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/147",
+      "sources": [
+        {
+          "title": "The 400 Blows – TMDB",
+          "url": "https://www.themoviedb.org/movie/147",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-301",
+      "category": "movies",
+      "title": "Rio Bravo",
+      "summary": "A small-town sheriff in the American West enlists the help of a disabled man, a drunk, and a young gunfighter in his efforts to hold in jail the brother of the local bad guy.",
+      "quality": "single-source",
+      "date": "1959-03-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-03-08"
+        },
+        {
+          "label": "Director",
+          "value": "Howard Hawks"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Dean Martin, Ricky Nelson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4gI4KKmoi0d3yfsF71YU3S0I5t8.jpg",
+          "alt": "Poster for Rio Bravo",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rio Bravo – TMDB",
+            "url": "https://www.themoviedb.org/movie/301",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/301",
+      "sources": [
+        {
+          "title": "Rio Bravo – TMDB",
+          "url": "https://www.themoviedb.org/movie/301",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5544",
+      "category": "movies",
+      "title": "Hiroshima Mon Amour",
+      "summary": "The deep conversation between a Japanese architect and a French actress forms the basis of this celebrated French film, considered one of the vanguard productions of the French New Wave.",
+      "quality": "single-source",
+      "date": "1959-06-10",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-06-10"
+        },
+        {
+          "label": "Director",
+          "value": "Alain Resnais"
+        },
+        {
+          "label": "Starring",
+          "value": "Emmanuelle Riva, Eiji Okada, Stella Dassas"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zieczjWnvalaxwX5EQASEx0on5f.jpg",
+          "alt": "Poster for Hiroshima Mon Amour",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Hiroshima Mon Amour – TMDB",
+            "url": "https://www.themoviedb.org/movie/5544",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5544",
+      "sources": [
+        {
+          "title": "Hiroshima Mon Amour – TMDB",
+          "url": "https://www.themoviedb.org/movie/5544",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-690",
+      "category": "movies",
+      "title": "Pickpocket",
+      "summary": "Michel takes up pickpocketing on a lark and is arrested soon after.",
+      "quality": "single-source",
+      "date": "1959-12-16",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Bresson"
+        },
+        {
+          "label": "Starring",
+          "value": "Martin LaSalle, Marika Green, Jean Pélégri"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/szulf6uQyZp0QPVOvzavETdVYXI.jpg",
+          "alt": "Poster for Pickpocket",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pickpocket – TMDB",
+            "url": "https://www.themoviedb.org/movie/690",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/690",
+      "sources": [
+        {
+          "title": "Pickpocket – TMDB",
+          "url": "https://www.themoviedb.org/movie/690",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11571",
+      "category": "movies",
+      "title": "Journey to the Center of the Earth",
+      "summary": "An Edinburgh professor and assorted colleagues follow an explorer's trail down an extinct Icelandic volcano to the earth's center.",
+      "quality": "single-source",
+      "date": "1959-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1959-12-15"
+        },
+        {
+          "label": "Director",
+          "value": "Henry Levin"
+        },
+        {
+          "label": "Starring",
+          "value": "James Mason, Arlene Dahl, Pat Boone"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nWn9MRFkC1M13hVf17mT0BfYKbg.jpg",
+          "alt": "Poster for Journey to the Center of the Earth",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Journey to the Center of the Earth – TMDB",
+            "url": "https://www.themoviedb.org/movie/11571",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:21.930Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11571",
+      "sources": [
+        {
+          "title": "Journey to the Center of the Earth – TMDB",
+          "url": "https://www.themoviedb.org/movie/11571",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:21.930Z"
+        }
+      ]
+    }
+  ]
+}

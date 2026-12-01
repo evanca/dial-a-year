@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2020,
+  "topic": "movies",
+  "contentVersion": "d0aa7e765427",
+  "generatedAt": "2026-11-07T19:32:35.686Z",
+  "artifacts": [
+    {
+      "id": "tmdb-443791",
+      "category": "movies",
+      "horror": true,
+      "title": "Underwater",
+      "summary": "After an earthquake destroys their underwater station, six researchers must navigate two miles along the dangerous, unknown depths of the ocean floor to make it to safety in a race against time.",
+      "quality": "single-source",
+      "date": "2020-01-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-01-08"
+        },
+        {
+          "label": "Director",
+          "value": "William Eubank"
+        },
+        {
+          "label": "Starring",
+          "value": "Kristen Stewart, Vincent Cassel, Mamoudou Athie"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gzlbb3yeVISpQ3REd3Ga1scWGTU.jpg",
+          "alt": "Poster for Underwater",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Underwater – TMDB",
+            "url": "https://www.themoviedb.org/movie/443791",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/443791",
+      "sources": [
+        {
+          "title": "Underwater – TMDB",
+          "url": "https://www.themoviedb.org/movie/443791",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-508442",
+      "category": "movies",
+      "title": "Soul",
+      "summary": "Joe Gardner is a middle school teacher with a love for jazz music.",
+      "quality": "single-source",
+      "date": "2020-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Pete Docter"
+        },
+        {
+          "label": "Starring",
+          "value": "Jamie Foxx, Tina Fey, Graham Norton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
+          "alt": "Poster for Soul",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Soul – TMDB",
+            "url": "https://www.themoviedb.org/movie/508442",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/508442",
+      "sources": [
+        {
+          "title": "Soul – TMDB",
+          "url": "https://www.themoviedb.org/movie/508442",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-577922",
+      "category": "movies",
+      "title": "Tenet",
+      "summary": "Armed with only one word - Tenet - and fighting for the survival of the entire world, the Protagonist journeys through a twilight world of international espionage on a mission that will unfold in something beyond real time.",
+      "quality": "single-source",
+      "date": "2020-08-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-08-22"
+        },
+        {
+          "label": "Director",
+          "value": "Christopher Nolan"
+        },
+        {
+          "label": "Starring",
+          "value": "John David Washington, Robert Pattinson, Elizabeth Debicki"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rrKH3VhHssGTCfPuaEQkxvEoElv.jpg",
+          "alt": "Poster for Tenet",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Tenet – TMDB",
+            "url": "https://www.themoviedb.org/movie/577922",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/577922",
+      "sources": [
+        {
+          "title": "Tenet – TMDB",
+          "url": "https://www.themoviedb.org/movie/577922",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-495764",
+      "category": "movies",
+      "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+      "summary": "Harley Quinn joins forces with a singer, an assassin and a police detective to help a young girl who had a hit placed on her after she stole a rare diamond from a crime lord.",
+      "quality": "single-source",
+      "date": "2020-02-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-02-05"
+        },
+        {
+          "label": "Director",
+          "value": "Cathy Yan"
+        },
+        {
+          "label": "Starring",
+          "value": "Margot Robbie, Rosie Perez, Mary Elizabeth Winstead"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/h4VB6m0RwcicVEZvzftYZyKXs6K.jpg",
+          "alt": "Poster for Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) – TMDB",
+            "url": "https://www.themoviedb.org/movie/495764",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/495764",
+      "sources": [
+        {
+          "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) – TMDB",
+          "url": "https://www.themoviedb.org/movie/495764",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-454626",
+      "category": "movies",
+      "title": "Sonic the Hedgehog",
+      "summary": "Powered with incredible speed, Sonic The Hedgehog embraces his new home on Earth.",
+      "quality": "single-source",
+      "date": "2020-02-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-02-12"
+        },
+        {
+          "label": "Director",
+          "value": "Jeff Fowler"
+        },
+        {
+          "label": "Starring",
+          "value": "Ben Schwartz, James Marsden, Tika Sumpter"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aQvJ5WPzZgYVDrxLX4R6cLJCEaQ.jpg",
+          "alt": "Poster for Sonic the Hedgehog",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Sonic the Hedgehog – TMDB",
+            "url": "https://www.themoviedb.org/movie/454626",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/454626",
+      "sources": [
+        {
+          "title": "Sonic the Hedgehog – TMDB",
+          "url": "https://www.themoviedb.org/movie/454626",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-664413",
+      "category": "movies",
+      "title": "365 Days",
+      "summary": "A woman falls victim to a dominant mafia boss, who imprisons her and gives her one year to fall in love with him.",
+      "quality": "single-source",
+      "date": "2020-02-07",
+      "country": "PL",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-02-07"
+        },
+        {
+          "label": "Director",
+          "value": "Barbara Białowąs"
+        },
+        {
+          "label": "Starring",
+          "value": "Anna-Maria Sieklucka, Michele Morrone, Bronisław Wrocławski"
+        },
+        {
+          "label": "Country",
+          "value": "PL"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6KwrHucIE3CvNT7kTm2MAlZ4fYF.jpg",
+          "alt": "Poster for 365 Days",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "365 Days – TMDB",
+            "url": "https://www.themoviedb.org/movie/664413",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/664413",
+      "sources": [
+        {
+          "title": "365 Days – TMDB",
+          "url": "https://www.themoviedb.org/movie/664413",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-464052",
+      "category": "movies",
+      "title": "Wonder Woman 1984",
+      "summary": "A botched store robbery places Wonder Woman in a global battle against a powerful and mysterious ancient force that puts her powers in jeopardy.",
+      "quality": "single-source",
+      "date": "2020-12-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "Patty Jenkins"
+        },
+        {
+          "label": "Starring",
+          "value": "Gal Gadot, Chris Pine, Kristen Wiig"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg",
+          "alt": "Poster for Wonder Woman 1984",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Wonder Woman 1984 – TMDB",
+            "url": "https://www.themoviedb.org/movie/464052",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/464052",
+      "sources": [
+        {
+          "title": "Wonder Woman 1984 – TMDB",
+          "url": "https://www.themoviedb.org/movie/464052",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-38700",
+      "category": "movies",
+      "title": "Bad Boys for Life",
+      "summary": "Marcus and Mike are forced to confront new threats, career changes, and midlife crises as they join the newly created elite team AMMO of the Miami police department to take down the ruthless Armando Armas, the vicious leader of a Miami drug cartel.",
+      "quality": "single-source",
+      "date": "2020-01-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-01-15"
+        },
+        {
+          "label": "Director",
+          "value": "Bilall Fallah"
+        },
+        {
+          "label": "Starring",
+          "value": "Will Smith, Martin Lawrence, Vanessa Hudgens"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/y95lQLnuNKdPAzw9F9Ab8kJ80c3.jpg",
+          "alt": "Poster for Bad Boys for Life",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bad Boys for Life – TMDB",
+            "url": "https://www.themoviedb.org/movie/38700",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/38700",
+      "sources": [
+        {
+          "title": "Bad Boys for Life – TMDB",
+          "url": "https://www.themoviedb.org/movie/38700",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-337401",
+      "category": "movies",
+      "title": "Mulan",
+      "summary": "When the Emperor of China issues a decree that one man per family must serve in the Imperial Chinese Army to defend the country from Huns, Hua Mulan, the eldest daughter of an honored warrior, steps in to take the place of her ailing father.",
+      "quality": "single-source",
+      "date": "2020-09-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-09-04"
+        },
+        {
+          "label": "Director",
+          "value": "Niki Caro"
+        },
+        {
+          "label": "Starring",
+          "value": "Liu Yifei, Donnie Yen, Gong Li"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aKx1ARwG55zZ0GpRvU2WrGrCG9o.jpg",
+          "alt": "Poster for Mulan",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mulan – TMDB",
+            "url": "https://www.themoviedb.org/movie/337401",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/337401",
+      "sources": [
+        {
+          "title": "Mulan – TMDB",
+          "url": "https://www.themoviedb.org/movie/337401",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-522627",
+      "category": "movies",
+      "title": "The Gentlemen",
+      "summary": "American expat Mickey Pearson has built a highly profitable marijuana empire in London.",
+      "quality": "single-source",
+      "date": "2020-01-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2020-01-01"
+        },
+        {
+          "label": "Director",
+          "value": "Guy Ritchie"
+        },
+        {
+          "label": "Starring",
+          "value": "Matthew McConaughey, Charlie Hunnam, Michelle Dockery"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jtrhTYB7xSrJxR1vusu99nvnZ1g.jpg",
+          "alt": "Poster for The Gentlemen",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Gentlemen – TMDB",
+            "url": "https://www.themoviedb.org/movie/522627",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:32:36.004Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/522627",
+      "sources": [
+        {
+          "title": "The Gentlemen – TMDB",
+          "url": "https://www.themoviedb.org/movie/522627",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:32:36.004Z"
+        }
+      ]
+    }
+  ]
+}

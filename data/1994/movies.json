@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1994,
+  "topic": "movies",
+  "contentVersion": "5cbec2453f4d",
+  "generatedAt": "2026-11-07T19:23:57.177Z",
+  "artifacts": [
+    {
+      "id": "tmdb-628",
+      "category": "movies",
+      "horror": true,
+      "title": "Interview with the Vampire",
+      "summary": "A vampire relates his epic life story of love, betrayal, loneliness, and dark hunger to an over-curious reporter.",
+      "quality": "single-source",
+      "date": "1994-11-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-11-11"
+        },
+        {
+          "label": "Director",
+          "value": "Neil Jordan"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Cruise, Brad Pitt, Antonio Banderas"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/t7NU8IcmcNBrlunCxiycX9JV7Rp.jpg",
+          "alt": "Poster for Interview with the Vampire",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Interview with the Vampire – TMDB",
+            "url": "https://www.themoviedb.org/movie/628",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/628",
+      "sources": [
+        {
+          "title": "Interview with the Vampire – TMDB",
+          "url": "https://www.themoviedb.org/movie/628",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-278",
+      "category": "movies",
+      "title": "The Shawshank Redemption",
+      "summary": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden.",
+      "quality": "single-source",
+      "date": "1994-09-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-09-23"
+        },
+        {
+          "label": "Director",
+          "value": "Frank Darabont"
+        },
+        {
+          "label": "Starring",
+          "value": "Tim Robbins, Morgan Freeman, Bob Gunton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+          "alt": "Poster for The Shawshank Redemption",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Shawshank Redemption – TMDB",
+            "url": "https://www.themoviedb.org/movie/278",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/278",
+      "sources": [
+        {
+          "title": "The Shawshank Redemption – TMDB",
+          "url": "https://www.themoviedb.org/movie/278",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-680",
+      "category": "movies",
+      "title": "Pulp Fiction",
+      "summary": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper.",
+      "quality": "single-source",
+      "date": "1994-09-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-09-10"
+        },
+        {
+          "label": "Director",
+          "value": "Quentin Tarantino"
+        },
+        {
+          "label": "Starring",
+          "value": "John Travolta, Samuel L. Jackson, Uma Thurman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+          "alt": "Poster for Pulp Fiction",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pulp Fiction – TMDB",
+            "url": "https://www.themoviedb.org/movie/680",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/680",
+      "sources": [
+        {
+          "title": "Pulp Fiction – TMDB",
+          "url": "https://www.themoviedb.org/movie/680",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13",
+      "category": "movies",
+      "title": "Forrest Gump",
+      "summary": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do.",
+      "quality": "single-source",
+      "date": "1994-06-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-06-23"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Zemeckis"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hanks, Robin Wright, Gary Sinise"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
+          "alt": "Poster for Forrest Gump",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Forrest Gump – TMDB",
+            "url": "https://www.themoviedb.org/movie/13",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13",
+      "sources": [
+        {
+          "title": "Forrest Gump – TMDB",
+          "url": "https://www.themoviedb.org/movie/13",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8587",
+      "category": "movies",
+      "title": "The Lion King",
+      "summary": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself.",
+      "quality": "single-source",
+      "date": "1994-06-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-06-15"
+        },
+        {
+          "label": "Director",
+          "value": "Roger Allers"
+        },
+        {
+          "label": "Starring",
+          "value": "Matthew Broderick, Moira Kelly, Jeremy Irons"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+          "alt": "Poster for The Lion King",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Lion King – TMDB",
+            "url": "https://www.themoviedb.org/movie/8587",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8587",
+      "sources": [
+        {
+          "title": "The Lion King – TMDB",
+          "url": "https://www.themoviedb.org/movie/8587",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-101",
+      "category": "movies",
+      "title": "Léon: The Professional",
+      "summary": "Léon, the top hit man in New York, has earned a rep as an effective \"cleaner\".",
+      "quality": "single-source",
+      "date": "1994-09-14",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-09-14"
+        },
+        {
+          "label": "Director",
+          "value": "Luc Besson"
+        },
+        {
+          "label": "Starring",
+          "value": "Jean Reno, Natalie Portman, Gary Oldman"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bxB2q91nKYp8JNzqE7t7TWBVupB.jpg",
+          "alt": "Poster for Léon: The Professional",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Léon: The Professional – TMDB",
+            "url": "https://www.themoviedb.org/movie/101",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/101",
+      "sources": [
+        {
+          "title": "Léon: The Professional – TMDB",
+          "url": "https://www.themoviedb.org/movie/101",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-854",
+      "category": "movies",
+      "title": "The Mask",
+      "summary": "Timid bank clerk Stanley Ipkiss discovers a magical mask infused with the spirit of the Norse god Loki.",
+      "quality": "single-source",
+      "date": "1994-07-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-07-29"
+        },
+        {
+          "label": "Director",
+          "value": "Chuck Russell"
+        },
+        {
+          "label": "Starring",
+          "value": "Jim Carrey, Peter Riegert, Peter Greene"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jPC2eYub74zwf2tPGVtzSlBW6Oy.jpg",
+          "alt": "Poster for The Mask",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Mask – TMDB",
+            "url": "https://www.themoviedb.org/movie/854",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/854",
+      "sources": [
+        {
+          "title": "The Mask – TMDB",
+          "url": "https://www.themoviedb.org/movie/854",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1637",
+      "category": "movies",
+      "title": "Speed",
+      "summary": "Tensions run high when a crazed bomber rigs a Los Angeles bus with a device that will kill everyone on board if the vehicle's speed dips below fifty miles per hour.",
+      "quality": "single-source",
+      "date": "1994-06-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-06-09"
+        },
+        {
+          "label": "Director",
+          "value": "Jan de Bont"
+        },
+        {
+          "label": "Starring",
+          "value": "Keanu Reeves, Dennis Hopper, Sandra Bullock"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/82PkCE4R95KhHICUDF7G4Ly2z3l.jpg",
+          "alt": "Poster for Speed",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Speed – TMDB",
+            "url": "https://www.themoviedb.org/movie/1637",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1637",
+      "sources": [
+        {
+          "title": "Speed – TMDB",
+          "url": "https://www.themoviedb.org/movie/1637",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8467",
+      "category": "movies",
+      "title": "Dumb and Dumber",
+      "summary": "Lloyd and Harry are two men whose stupidity is really indescribable.",
+      "quality": "single-source",
+      "date": "1994-12-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Farrelly"
+        },
+        {
+          "label": "Starring",
+          "value": "Jim Carrey, Jeff Daniels, Lauren Holly"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4LdpBXiCyGKkR8FGHgjKlphrfUc.jpg",
+          "alt": "Poster for Dumb and Dumber",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dumb and Dumber – TMDB",
+            "url": "https://www.themoviedb.org/movie/8467",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8467",
+      "sources": [
+        {
+          "title": "Dumb and Dumber – TMDB",
+          "url": "https://www.themoviedb.org/movie/8467",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3049",
+      "category": "movies",
+      "title": "Ace Ventura: Pet Detective",
+      "summary": "He's Ace Ventura: Pet Detective. The Ace is on the case to find the Miami Dolphins' missing mascot and quarterback Dan Marino.",
+      "quality": "single-source",
+      "date": "1994-02-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1994-02-04"
+        },
+        {
+          "label": "Director",
+          "value": "Tom Shadyac"
+        },
+        {
+          "label": "Starring",
+          "value": "Jim Carrey, Courteney Cox, Sean Young"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pqiRuETmuSybfnVZ7qyeoXhQyN1.jpg",
+          "alt": "Poster for Ace Ventura: Pet Detective",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ace Ventura: Pet Detective – TMDB",
+            "url": "https://www.themoviedb.org/movie/3049",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:57.526Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3049",
+      "sources": [
+        {
+          "title": "Ace Ventura: Pet Detective – TMDB",
+          "url": "https://www.themoviedb.org/movie/3049",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:57.526Z"
+        }
+      ]
+    }
+  ]
+}

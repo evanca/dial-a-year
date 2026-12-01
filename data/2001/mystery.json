@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "year": 2001,
+  "topic": "mystery",
+  "contentVersion": "85bd20180f6d",
+  "generatedAt": "2026-11-06T07:17:10.944Z",
+  "artifacts": [
+    {
+      "id": "mystery-monkey-man-of-delhi",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Monkey-man of Delhi",
+      "summary": "The Monkey-man of Delhi, also known as the Face Scratcher or the Black Monkey, is an unknown anomaly which was reported to be roaming Delhi in mid-2001. The entire incident has been described as an example of mass hysteria in India.",
+      "quality": "partial",
+      "date": "2001",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2001"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Monkey-man_of_Delhi",
+      "sources": [
+        {
+          "title": "Monkey-man of Delhi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Monkey-man_of_Delhi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:41.838Z"
+        }
+      ]
+    }
+  ]
+}

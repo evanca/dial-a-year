@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "year": 2000,
+  "topic": "events",
+  "contentVersion": "43266ac9cf67",
+  "generatedAt": "2026-11-07T19:25:02.855Z",
+  "artifacts": [
+    {
+      "id": "wp-2000-a55326920c",
+      "category": "events",
+      "title": "Millennium celebrations are held around the world to celebrate the beginning of the 3rd millennium.",
+      "summary": "Millennium celebrations are held around the world to celebrate the beginning of the 3rd millennium.",
+      "quality": "verified",
+      "date": "2000-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Millennium celebrations"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Countdown_1999_noch_11_Stunden_bis_zum_Jahr_2000_am_Eiffelturm_in_Paris_Foto_1999_Wolfgang_Pehlemann_Wiesbaden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Millennium celebrations",
+          "rights": "CC BY-SA 3.0 de · Wolfgang Pehlemann Wiesbaden Germany",
+          "source": {
+            "title": "File:Countdown_1999_noch_11_Stunden_bis_zum_Jahr_2000_am_Eiffelturm_in_Paris_Foto_1999_Wolfgang_Pehlemann_Wiesbaden.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACountdown_1999_noch_11_Stunden_bis_zum_Jahr_2000_am_Eiffelturm_in_Paris_Foto_1999_Wolfgang_Pehlemann_Wiesbaden.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Millennium_celebrations",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        },
+        {
+          "title": "Wikidata Q24905949",
+          "url": "https://www.wikidata.org/wiki/Q24905949",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-f7b09e84bb",
+      "category": "events",
+      "title": "The year 2000 problem, a time formatting and storage bug, takes effect, but is successfully mitigated in many cases.",
+      "summary": "The year 2000 problem, a time formatting and storage bug, takes effect, but is successfully mitigated in many cases.",
+      "quality": "verified",
+      "date": "2000-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Year 2000 problem"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bug_de_l%27an_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Year 2000 problem",
+          "rights": "CC BY-SA 3.0 · Bug de l'an 2000",
+          "source": {
+            "title": "File:Bug_de_l'an_2000.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABug_de_l'an_2000.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Year_2000_problem",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        },
+        {
+          "title": "Wikidata Q218941",
+          "url": "https://www.wikidata.org/wiki/Q218941",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-def4f6693b",
+      "category": "events",
+      "title": "Microsoft releases Windows 2000.",
+      "summary": "Microsoft releases Windows 2000.",
+      "quality": "single-source",
+      "date": "2000-02-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-02-17"
+        },
+        {
+          "label": "About",
+          "value": "Windows 2000"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_2000",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-bf51de982c",
+      "category": "events",
+      "title": "UNESCO holds the inaugural celebration of International Mother Language Day.",
+      "summary": "UNESCO holds the inaugural celebration of International Mother Language Day.",
+      "quality": "single-source",
+      "date": "2000-02-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-02-21"
+        },
+        {
+          "label": "About",
+          "value": "International Mother Language Day"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Mother_Language_Day",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-fed1691d2d",
+      "category": "events",
+      "title": "After originating in the Philippines, the ILOVEYOU computer virus spreads quickly throughout the world.",
+      "summary": "After originating in the Philippines, the ILOVEYOU computer virus spreads quickly throughout the world.",
+      "quality": "single-source",
+      "date": "2000-05-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-05-05"
+        },
+        {
+          "label": "About",
+          "value": "ILOVEYOU"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/ILOVEYOU",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-6c969fb8c6",
+      "category": "events",
+      "title": "Real Madrid C.F. defeats Valencia CF 3–0 in the UEFA Champions League Final at Stade de France to win their second title between 1998…",
+      "summary": "Real Madrid C.F. defeats Valencia CF 3–0 in the UEFA Champions League Final at Stade de France to win their second title between 1998 and 2002, and their eighth overall.",
+      "quality": "verified",
+      "date": "2000-05-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-05-24"
+        },
+        {
+          "label": "About",
+          "value": "2000 UEFA Champions League final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2000_UEFA_Champions_League_final",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        },
+        {
+          "title": "Wikidata Q927188",
+          "url": "https://www.wikidata.org/wiki/Q927188",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-6fb74acf81",
+      "category": "events",
+      "title": "The Øresund Bridge between Denmark and Sweden is officially opened for traffic.",
+      "summary": "The Øresund Bridge between Denmark and Sweden is officially opened for traffic.",
+      "quality": "single-source",
+      "date": "2000-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-07-01"
+        },
+        {
+          "label": "About",
+          "value": "Øresund Bridge"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/%C3%98resund_Bridge",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-02e0af48cd",
+      "category": "events",
+      "title": "France defeats Italy 2–1 after extra time in the final of the UEFA Euro 2000 Championship in Association football…",
+      "summary": "France defeats Italy 2–1 after extra time in the final of the UEFA Euro 2000 Championship in Association football, becoming the first team to win the World Cup and European Championship consecutively.",
+      "quality": "verified",
+      "date": "2000-07-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-07-02"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 2000"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2000",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        },
+        {
+          "title": "Wikidata Q131239",
+          "url": "https://www.wikidata.org/wiki/Q131239",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-02cb4312d0",
+      "category": "events",
+      "title": "The 2000 Summer Olympics, held in Sydney, Australia, is the first Olympic Games of the 2000s.",
+      "summary": "The 2000 Summer Olympics, held in Sydney, Australia, is the first Olympic Games of the 2000s.",
+      "quality": "verified",
+      "date": "2000-09-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-09-15"
+        },
+        {
+          "label": "About",
+          "value": "2000 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2000_Summer_Olympics",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        },
+        {
+          "title": "Wikidata Q8544",
+          "url": "https://www.wikidata.org/wiki/Q8544",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-2dd5c8baec",
+      "category": "events",
+      "title": "Israeli opposition leader Ariel Sharon visits the Temple Mount in East Jerusalem, sparking an uprising that becomes the Second Intifada.",
+      "summary": "Israeli opposition leader Ariel Sharon visits the Temple Mount in East Jerusalem, sparking an uprising that becomes the Second Intifada.",
+      "quality": "verified",
+      "date": "2000-09-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-09-28"
+        },
+        {
+          "label": "About",
+          "value": "Second Intifada"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Second_Intifada",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        },
+        {
+          "title": "Wikidata Q49106",
+          "url": "https://www.wikidata.org/wiki/Q49106",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-d1c7892488",
+      "category": "events",
+      "title": "Mass demonstrations in Belgrade lead to resignation of Yugoslavia's president Slobodan Milošević.",
+      "summary": "Mass demonstrations in Belgrade lead to resignation of Yugoslavia's president Slobodan Milošević.",
+      "quality": "verified",
+      "date": "2000-10-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-10-05"
+        },
+        {
+          "label": "About",
+          "value": "Overthrow of Slobodan Milošević"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Petooktobarska_revolucija.png/960px-Petooktobarska_revolucija.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Overthrow of Slobodan Milošević",
+          "rights": "CC BY 4.0 · WagingNonViolence/Viktor Sekularac",
+          "source": {
+            "title": "File:Petooktobarska_revolucija.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3APetooktobarska_revolucija.png",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Overthrow_of_Slobodan_Milo%C5%A1evi%C4%87",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        },
+        {
+          "title": "Wikidata Q640607",
+          "url": "https://www.wikidata.org/wiki/Q640607",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2000-f4b03c7299",
+      "category": "events",
+      "title": "2000 United States presidential election: No winner can be declared, prompting a controversial recount in Florida.",
+      "summary": "2000 United States presidential election: No winner can be declared, prompting a controversial recount in Florida.",
+      "quality": "verified",
+      "date": "2000-11-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2000-11-07"
+        },
+        {
+          "label": "About",
+          "value": "2000 United States presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Butterfly_Ballot%2C_Florida_2000_%28large%29.jpg/960px-Butterfly_Ballot%2C_Florida_2000_%28large%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2000 United States presidential election recount in Florida",
+          "rights": "Public domain · User:Anthony at en.wikipedia",
+          "source": {
+            "title": "File:Butterfly_Ballot,_Florida_2000_(large).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AButterfly_Ballot%2C_Florida_2000_(large).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2000_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "2000 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2000",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:03.388Z"
+        },
+        {
+          "title": "Wikidata Q327959",
+          "url": "https://www.wikidata.org/wiki/Q327959",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

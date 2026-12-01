@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1992,
+  "topic": "music",
+  "contentVersion": "d544ba4eee0f",
+  "generatedAt": "2026-11-06T19:25:25.551Z",
+  "artifacts": [
+    {
+      "id": "mb-99dad07d-7d20-3c43-b188-d8e3976f14d4",
+      "category": "music",
+      "title": "Nothing Else Matters — Metallica",
+      "summary": "Single by Metallica, first released 1992-04-20.",
+      "quality": "verified",
+      "date": "1992-04-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "1992-04-20"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/99dad07d-7d20-3c43-b188-d8e3976f14d4",
+      "sources": [
+        {
+          "title": "Nothing Else Matters – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/99dad07d-7d20-3c43-b188-d8e3976f14d4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q66057506",
+          "url": "https://www.wikidata.org/wiki/Q66057506",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2CtemffYhT0DJWcT1XW047",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021f9edf15e43f4c2f4938b869"
+    },
+    {
+      "id": "mb-153c0331-41b2-33b9-b86e-c6717761aa80",
+      "category": "music",
+      "title": "Fear of the Dark — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1992-05-11.",
+      "quality": "partial",
+      "date": "1992-05-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1992-05-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/153c0331-41b2-33b9-b86e-c6717761aa80",
+      "sources": [
+        {
+          "title": "Fear of the Dark – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/153c0331-41b2-33b9-b86e-c6717761aa80",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q477065",
+          "url": "https://www.wikidata.org/wiki/Q477065",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6p8eFfPw3nQkf37aT3AkmK",
+      "spotifyAlbumId": "16Su3EUFLPqWVyrwN1q5wO",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020dda9c11454b9053d07f585a"
+    },
+    {
+      "id": "mb-7a6a2e9f-c699-3da5-a2d7-144d6ccba3e6",
+      "category": "music",
+      "title": "Erotica — Madonna",
+      "summary": "Album by Madonna, first released 1992-10-19.",
+      "quality": "partial",
+      "date": "1992-10-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1992-10-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7a6a2e9f-c699-3da5-a2d7-144d6ccba3e6",
+      "sources": [
+        {
+          "title": "Erotica – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7a6a2e9f-c699-3da5-a2d7-144d6ccba3e6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q478324",
+          "url": "https://www.wikidata.org/wiki/Q478324",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1a2NoE9makqEWb1uUogxFQ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f0ef8ce0db61b981468f7db7"
+    },
+    {
+      "id": "mb-ee30c026-b4f4-3e2a-94cf-7e586f1ccae0",
+      "category": "music",
+      "title": "Images and Words — Dream Theater",
+      "summary": "Album by Dream Theater, first released 1992-07-06.",
+      "quality": "partial",
+      "date": "1992-07-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dream Theater"
+        },
+        {
+          "label": "Released",
+          "value": "1992-07-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ee30c026-b4f4-3e2a-94cf-7e586f1ccae0",
+      "sources": [
+        {
+          "title": "Images and Words – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ee30c026-b4f4-3e2a-94cf-7e586f1ccae0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q643906",
+          "url": "https://www.wikidata.org/wiki/Q643906",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1v4pc6NTV08a8jjBFWdBre",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02010a6059f7352b0e8373791b"
+    },
+    {
+      "id": "mb-01cf1391-141b-3c87-8650-45ade6e59070",
+      "category": "music",
+      "title": "Incesticide — Nirvana",
+      "summary": "Album by Nirvana, first released 1992-12-14.",
+      "quality": "verified",
+      "date": "1992-12-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nirvana"
+        },
+        {
+          "label": "Released",
+          "value": "1992-12-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/01cf1391-141b-3c87-8650-45ade6e59070",
+      "sources": [
+        {
+          "title": "Incesticide – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/01cf1391-141b-3c87-8650-45ade6e59070",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q652087",
+          "url": "https://www.wikidata.org/wiki/Q652087",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2QkjMzi7VUlN3cu0kpxJSb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02004c0c422b5fc38ea541807b"
+    },
+    {
+      "id": "mb-471b4ff5-004f-4a7b-b0ba-a0837c41da14",
+      "category": "music",
+      "title": "Creep — Radiohead",
+      "summary": "EP by Radiohead, first released 1992-09-21.",
+      "quality": "verified",
+      "date": "1992-09-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Radiohead"
+        },
+        {
+          "label": "Released",
+          "value": "1992-09-21"
+        },
+        {
+          "label": "Type",
+          "value": "EP"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/471b4ff5-004f-4a7b-b0ba-a0837c41da14",
+      "sources": [
+        {
+          "title": "Creep – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/471b4ff5-004f-4a7b-b0ba-a0837c41da14",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q863433",
+          "url": "https://www.wikidata.org/wiki/Q863433",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "70LcF31zb1H0PyJoS1Sx1r",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ec548c00d3ac2f10be73366d"
+    },
+    {
+      "id": "mb-ad444843-7160-33d7-b0c9-fc99f2c14a99",
+      "category": "music",
+      "title": "The Chronic — Dr. Dre",
+      "summary": "Album by Dr. Dre, first released 1992-12-15.",
+      "quality": "verified",
+      "date": "1992-12-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dr. Dre"
+        },
+        {
+          "label": "Released",
+          "value": "1992-12-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ad444843-7160-33d7-b0c9-fc99f2c14a99",
+      "sources": [
+        {
+          "title": "The Chronic – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ad444843-7160-33d7-b0c9-fc99f2c14a99",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q749154",
+          "url": "https://www.wikidata.org/wiki/Q749154",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6vdFSyhPjL4dZFkgRtToXH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dc20ba099bc933674f58ebae"
+    },
+    {
+      "id": "mb-372f535d-a06d-35f4-a171-5f63e27c3f8d",
+      "category": "music",
+      "title": "Live at Wembley ’86 — Queen",
+      "summary": "Album by Queen, first released 1992-05-26.",
+      "quality": "partial",
+      "date": "1992-05-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1992-05-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/372f535d-a06d-35f4-a171-5f63e27c3f8d",
+      "sources": [
+        {
+          "title": "Live at Wembley ’86 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/372f535d-a06d-35f4-a171-5f63e27c3f8d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q731305",
+          "url": "https://www.wikidata.org/wiki/Q731305",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-92d8f0c4-8c64-3bee-bee1-812a70e77efa",
+      "category": "music",
+      "title": "Dirt — Alice in Chains",
+      "summary": "Album by Alice in Chains, first released 1992-09-29.",
+      "quality": "verified",
+      "date": "1992-09-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Alice in Chains"
+        },
+        {
+          "label": "Released",
+          "value": "1992-09-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/92d8f0c4-8c64-3bee-bee1-812a70e77efa",
+      "sources": [
+        {
+          "title": "Dirt – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/92d8f0c4-8c64-3bee-bee1-812a70e77efa",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q835555",
+          "url": "https://www.wikidata.org/wiki/Q835555",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6S9fYYEVfADbjj95KXPSmc",
+      "spotifyAlbumId": "58NXIEYqmq5dQHg9nV9duM",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022d1447994ec24301429681cb"
+    },
+    {
+      "id": "mb-04785b90-87cb-3d5d-a9a9-7f465e327bb4",
+      "category": "music",
+      "title": "Countdown to Extinction — Megadeth",
+      "summary": "Album by Megadeth, first released 1992-07-06.",
+      "quality": "verified",
+      "date": "1992-07-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Megadeth"
+        },
+        {
+          "label": "Released",
+          "value": "1992-07-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/04785b90-87cb-3d5d-a9a9-7f465e327bb4",
+      "sources": [
+        {
+          "title": "Countdown to Extinction – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/04785b90-87cb-3d5d-a9a9-7f465e327bb4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q725754",
+          "url": "https://www.wikidata.org/wiki/Q725754",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1w9opfGdFtR3ulNHxnnO1e",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027b178f928742be1492c6fba2"
+    },
+    {
+      "id": "mb-76c2eeac-ce3e-3caf-aaa1-7427aea7a590",
+      "category": "music",
+      "title": "Greatest Hits — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 1992-08-22.",
+      "quality": "partial",
+      "date": "1992-08-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "1992-08-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/76c2eeac-ce3e-3caf-aaa1-7427aea7a590",
+      "sources": [
+        {
+          "title": "Greatest Hits – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/76c2eeac-ce3e-3caf-aaa1-7427aea7a590",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q722680",
+          "url": "https://www.wikidata.org/wiki/Q722680",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0hezEgbzVu7KPvefT0mFvg",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020ab521e6253ac3e2a031c56e"
+    },
+    {
+      "id": "mb-2f182da3-9297-3d20-a1c2-651dab872ff4",
+      "category": "music",
+      "title": "One — U2",
+      "summary": "Single by U2, first released 1992-02-24.",
+      "quality": "partial",
+      "date": "1992-02-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "1992-02-24"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2f182da3-9297-3d20-a1c2-651dab872ff4",
+      "sources": [
+        {
+          "title": "One – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2f182da3-9297-3d20-a1c2-651dab872ff4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:29.029Z"
+        },
+        {
+          "title": "Wikidata Q1165194",
+          "url": "https://www.wikidata.org/wiki/Q1165194",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2zBirMmlQAIzHGLEfWkYT9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021aa69db93ccf406b7fdaa911"
+    }
+  ]
+}

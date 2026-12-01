@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "year": 1966,
+  "topic": "mystery",
+  "contentVersion": "a8a87264f3ea",
+  "generatedAt": "2026-11-06T07:16:56.843Z",
+  "artifacts": [
+    {
+      "id": "mystery-mothman",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Mothman",
+      "summary": "Mothman is the name given to a humanoid creature that was purportedly seen around Point Pleasant, West Virginia, from November 15, 1966, to December 15, 1967. Despite its name, the original sightings of the creature described avian, not lepidopteran, features.",
+      "quality": "partial",
+      "date": "1966",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1966"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mothman",
+      "sources": [
+        {
+          "title": "Mothman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mothman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:41.838Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-michigan-swamp-gas-ufo-reports",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Michigan \"swamp gas\" UFO reports",
+      "summary": "Two mass sightings above wetlands were dismissed at a press conference as \"marsh gas\".",
+      "quality": "single-source",
+      "date": "1966-03-20",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1966-03-20"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Dexter, Michigan and Hillsdale, Michigan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Michigan_%22swamp_gas%22_UFO_reports",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Michigan \"swamp gas\" UFO reports – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michigan_%22swamp_gas%22_UFO_reports",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-westall-ufo",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Westall UFO",
+      "summary": "Several hundred students and school faculty from Westall High School watched an object land at the nearby Grange Reserve.",
+      "quality": "single-source",
+      "date": "1966-04-06",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1966-04-06"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Australia; Clayton South, Victoria"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Westall_UFO",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Westall UFO – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Westall_UFO",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

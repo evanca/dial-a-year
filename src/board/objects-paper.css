@@ -1,0 +1,59 @@
+/* The 1940s–50s objects, from the mock's faded.css, plus
+   the two every skin shares: the telegram (sentence-case body)
+   and the newspaper clipping. */
+.yb {
+  & .sleeve78 { aspect-ratio: 1; background: linear-gradient(160deg, #c49a62, #a87c46); box-shadow: var(--shadow-obj), inset 0 -12px 28px rgba(70, 40, 10, 0.3); }
+  & .sleeve78__hole {
+    position: absolute; left: 50%; top: 40%; width: 46%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%;
+    background: radial-gradient(circle, #e9dcc0 0 4%, #1b2a3e 4.5% 58%, #111 59% 100%);
+    box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.6), 0 0 0 4px rgba(140, 100, 50, 0.6);
+  }
+  & .sleeve78__hole::after { content: ""; position: absolute; inset: 22%; border-radius: 50%; border: 1px solid rgba(210, 180, 110, 0.7); }
+  & .sleeve78__strip { position: absolute; z-index: 4; left: 7%; right: 7%; bottom: 7%; padding: 7px 10px 8px; background: #efe4c4; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35); }
+  & .sleeve78__title { font: 700 15px/1.25 var(--font-read); color: var(--color-paper-ink); }
+  & .sleeve78__artist { font: 15px/1.25 var(--font-read); color: var(--color-paper-muted); }
+  & .sleeve78__artist .date { font: inherit; color: inherit; }
+
+  & .ticket {
+    display: grid; grid-template-rows: 1fr auto; aspect-ratio: 0.62; background: linear-gradient(#e2cfa4, #d4bd8c);
+    mask: radial-gradient(circle 9px at 0 76%, #0000 96%, #000 100%), radial-gradient(circle 9px at 100% 76%, #0000 96%, #000 100%);
+    mask-composite: intersect;
+  }
+  & .ticket__body { padding: 16px 14px 10px; display: grid; align-content: start; gap: 8px; text-align: center; }
+  & .ticket__house { font: 700 15px/1.2 var(--font-ui); letter-spacing: 0.2em; color: #5c3a2a; border-bottom: 1px solid rgba(92, 58, 42, 0.5); padding-bottom: 8px; }
+  & .ticket__title { font: 24px/1.05 var(--font-super); color: var(--color-paper-ink); }
+  & .ticket__stub { height: 24%; min-height: 54px; display: grid; place-items: center; border-top: 2px dashed rgba(92, 72, 56, 0.6); font: 700 15px/1.1 var(--font-ui); color: #5c3a2a; letter-spacing: 0.24em; }
+
+  & .telegram { padding: 12px 14px 16px; background: #e6d49c; }
+  & .telegram__head { font: 700 15px/1 var(--font-ui); letter-spacing: 0.32em; color: #4a2310; padding-bottom: 7px; border-bottom: 2px solid #4a2310; }
+  & .telegram .date { margin: 8px 0; color: #4a2310; }
+  & .telegram__body { font: 700 15px/1.75 var(--font-ui); color: var(--color-paper-ink); }
+  & .strip-tape { background: #f7f0da; padding: 2px 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+  & .shiptag {
+    padding: 34px 10px 16px; background: linear-gradient(170deg, #cfa874, #b88d55); text-align: center;
+    clip-path: polygon(16% 0, 84% 0, 100% 12%, 100% 100%, 0 100%, 0 12%);
+  }
+  & :is(.shiptag, .ticket) { box-shadow: none; }
+  & .card:has(.shiptag, .ticket) { filter: drop-shadow(0 12px 12px rgba(8, 3, 2, 0.5)) drop-shadow(0 2px 2px rgba(8, 3, 2, 0.4)); }
+  & .shiptag::before {
+    content: ""; position: absolute; left: calc(50% - 9px); top: 10px; width: 18px; height: 18px; border-radius: 50%;
+    background: radial-gradient(circle, #3a2414 0 4px, #e9dcc0 4.5px 8px, transparent 8.5px);
+  }
+  & .shiptag__big { font: 600 21px/1.12 var(--font-date); font-variant-numeric: lining-nums; color: #2b1f17; }
+  & .shiptag__small { margin-top: 6px; font: 15px/1.35 var(--font-ui); color: #3a2618; }
+
+  & .print { padding: 9% 9% 10%; background: #f2ecdc; box-shadow: var(--shadow-obj); }
+  & .print__photo { position: relative; aspect-ratio: 0.8; overflow: hidden; background: #2a2420; container-type: inline-size; }
+  & .print__photo.no-photo { --np-hi: #f1e6cc; --np-bg: #cdb68c; --np-ink: #4a3526; }
+  & .print__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; filter: grayscale(1) sepia(0.35) contrast(1.05) brightness(0.95); }
+  & .print__photo::before, & .print__photo::after { content: ""; position: absolute; z-index: 1; width: 22%; aspect-ratio: 1; background: #1a1412; }
+  & .print__photo::before { left: 0; top: 0; clip-path: polygon(0 0, 100% 0, 0 100%); }
+  & .print__photo::after { right: 0; bottom: 0; clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+  & .print__name { margin-top: 8px; font: 18px/1.5 var(--font-hand); color: #2b2a3e; }
+
+  & .clipping { padding: 14px 14px 16px; background: #ddd3bd; }
+  & .clipping__date { font: 400 15px/1.2 var(--font-ui); text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 1px solid #5c4838; padding-bottom: 4px; }
+  & .clipping__head { margin-top: 8px; font: 19px/1.2 var(--font-super); color: var(--color-paper-ink); }
+  & .clipping__cols { height: 34px; margin-top: 10px; background: repeating-linear-gradient(90deg, transparent 0 4px, rgba(92, 72, 56, 0.22) 4px 30%, transparent 30% 34%); mask: repeating-linear-gradient(transparent 0 3px, #000 3px 7px); }
+}

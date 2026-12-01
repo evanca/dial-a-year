@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "year": 2021,
+  "topic": "music",
+  "contentVersion": "130f7ccf7771",
+  "generatedAt": "2026-11-06T19:25:29.516Z",
+  "artifacts": [
+    {
+      "id": "mb-9077617d-b73f-4498-b415-175d5b843790",
+      "category": "music",
+      "title": "Voyage — ABBA",
+      "summary": "Album by ABBA, first released 2021-11-05.",
+      "quality": "verified",
+      "date": "2021-11-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "ABBA"
+        },
+        {
+          "label": "Released",
+          "value": "2021-11-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9077617d-b73f-4498-b415-175d5b843790",
+      "sources": [
+        {
+          "title": "Voyage – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9077617d-b73f-4498-b415-175d5b843790",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q108384663",
+          "url": "https://www.wikidata.org/wiki/Q108384663",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0uUtGVj0y9FjfKful7cABY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02225d9c1b06ca69aec9b08381"
+    },
+    {
+      "id": "mb-2ae2e504-7116-4b4f-b632-9748bb18ccd2",
+      "category": "music",
+      "title": "SOUR — Olivia Rodrigo",
+      "summary": "Album by Olivia Rodrigo, first released 2021-05-21.",
+      "quality": "verified",
+      "date": "2021-05-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Olivia Rodrigo"
+        },
+        {
+          "label": "Released",
+          "value": "2021-05-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2ae2e504-7116-4b4f-b632-9748bb18ccd2",
+      "sources": [
+        {
+          "title": "SOUR – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2ae2e504-7116-4b4f-b632-9748bb18ccd2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q106316694",
+          "url": "https://www.wikidata.org/wiki/Q106316694",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6s84u2TUpR3wdUv4NgKA2j",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a91c10fe9472d9bd89802e5a"
+    },
+    {
+      "id": "mb-d8a99910-33c2-481d-9b96-085ece5545f6",
+      "category": "music",
+      "title": "30 — Adele",
+      "summary": "Album by Adele, first released 2021-11-19.",
+      "quality": "verified",
+      "date": "2021-11-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Adele"
+        },
+        {
+          "label": "Released",
+          "value": "2021-11-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d8a99910-33c2-481d-9b96-085ece5545f6",
+      "sources": [
+        {
+          "title": "30 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d8a99910-33c2-481d-9b96-085ece5545f6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q108773286",
+          "url": "https://www.wikidata.org/wiki/Q108773286",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "21jF5jlMtzo94wbxmJ18aa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c6b577e4c4a6d326354a89f7"
+    },
+    {
+      "id": "mb-3ac5236a-3bd8-44c6-ab60-69b013594ae6",
+      "category": "music",
+      "title": "Happier Than Ever — Billie Eilish",
+      "summary": "Album by Billie Eilish, first released 2021-07-30.",
+      "quality": "verified",
+      "date": "2021-07-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Billie Eilish"
+        },
+        {
+          "label": "Released",
+          "value": "2021-07-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3ac5236a-3bd8-44c6-ab60-69b013594ae6",
+      "sources": [
+        {
+          "title": "Happier Than Ever – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3ac5236a-3bd8-44c6-ab60-69b013594ae6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q106634897",
+          "url": "https://www.wikidata.org/wiki/Q106634897",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4RVwu0g32PAqgUiJoXsdF8",
+      "spotifyAlbumId": "0JGOiO34nwfUdDrD612dOp",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022a038d3bf875d23e4aeaa84e"
+    },
+    {
+      "id": "mb-7f4792fe-b563-4554-849a-95a89be71f84",
+      "category": "music",
+      "title": "Donda — Kanye West",
+      "summary": "Album by Kanye West, first released 2021-08-29.",
+      "quality": "verified",
+      "date": "2021-08-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kanye West"
+        },
+        {
+          "label": "Released",
+          "value": "2021-08-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7f4792fe-b563-4554-849a-95a89be71f84",
+      "sources": [
+        {
+          "title": "Donda – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7f4792fe-b563-4554-849a-95a89be71f84",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q85771140",
+          "url": "https://www.wikidata.org/wiki/Q85771140",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "340MjPcVdiQRnMigrPybZA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026ba1cffc9b2c5469503430b3"
+    },
+    {
+      "id": "mb-542a86ba-fcdf-4133-99e3-07a462743162",
+      "category": "music",
+      "title": "Senjutsu — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 2021-09-03.",
+      "quality": "verified",
+      "date": "2021-09-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "2021-09-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/542a86ba-fcdf-4133-99e3-07a462743162",
+      "sources": [
+        {
+          "title": "Senjutsu – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/542a86ba-fcdf-4133-99e3-07a462743162",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q107579768",
+          "url": "https://www.wikidata.org/wiki/Q107579768",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5aCPxXIBHYa2t6BXhKA6o7",
+      "spotifyAlbumId": "3TymcPWXqsCRA5oSL0TkPU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d651f19c9f8b28c0bbbea574"
+    },
+    {
+      "id": "mb-c169f440-90bf-4a0b-aa6a-c83072bd7eed",
+      "category": "music",
+      "title": "Music of the Spheres — Coldplay",
+      "summary": "Album by Coldplay, first released 2021-10-15.",
+      "quality": "verified",
+      "date": "2021-10-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2021-10-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c169f440-90bf-4a0b-aa6a-c83072bd7eed",
+      "sources": [
+        {
+          "title": "Music of the Spheres – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c169f440-90bf-4a0b-aa6a-c83072bd7eed",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q107597380",
+          "url": "https://www.wikidata.org/wiki/Q107597380",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1a3G9SNslcKsPAOuIikaxd",
+      "spotifyAlbumId": "06mXfvDsRZNfnsGZvX2zpb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d5d34557fa33c03782d3e730"
+    },
+    {
+      "id": "mb-b76289b0-605e-495e-b9f4-80437b70c94e",
+      "category": "music",
+      "title": "Chemtrails Over the Country Club — Lana Del Rey",
+      "summary": "Album by Lana Del Rey, first released 2021-03-19.",
+      "quality": "verified",
+      "date": "2021-03-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lana Del Rey"
+        },
+        {
+          "label": "Released",
+          "value": "2021-03-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b76289b0-605e-495e-b9f4-80437b70c94e",
+      "sources": [
+        {
+          "title": "Chemtrails Over the Country Club – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b76289b0-605e-495e-b9f4-80437b70c94e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q80126984",
+          "url": "https://www.wikidata.org/wiki/Q80126984",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7bPWdJgx8vek7S5i5yAtvG",
+      "spotifyAlbumId": "6QeosPQpJckkW0Obir5RT8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ca929c6e766cb8591a286e0d"
+    },
+    {
+      "id": "mb-51182052-d6d4-49a0-bd87-a88cdb211bed",
+      "category": "music",
+      "title": "= — Ed Sheeran",
+      "summary": "Album by Ed Sheeran, first released 2021-10-29.",
+      "quality": "verified",
+      "date": "2021-10-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ed Sheeran"
+        },
+        {
+          "label": "Released",
+          "value": "2021-10-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/51182052-d6d4-49a0-bd87-a88cdb211bed",
+      "sources": [
+        {
+          "title": "= – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/51182052-d6d4-49a0-bd87-a88cdb211bed",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q108152382",
+          "url": "https://www.wikidata.org/wiki/Q108152382",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "32iAEBstCjauDhyKpGjTuq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dc806722f6802a8ea9953c89"
+    },
+    {
+      "id": "mb-67727253-f1c0-4243-9270-f9f1401c3b8c",
+      "category": "music",
+      "title": "Red (Taylor’s version) — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2021-11-11.",
+      "quality": "partial",
+      "date": "2021-11-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2021-11-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/67727253-f1c0-4243-9270-f9f1401c3b8c",
+      "sources": [
+        {
+          "title": "Red (Taylor’s version) – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/67727253-f1c0-4243-9270-f9f1401c3b8c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q107289459",
+          "url": "https://www.wikidata.org/wiki/Q107289459",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6kZ42qRrzov54LcAk4onW9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02318443aab3531a0558e79a4d"
+    },
+    {
+      "id": "mb-c23a7995-9f2a-4716-8812-3b35d05eddd3",
+      "category": "music",
+      "title": "STAY — The Kid LAROI & Justin Bieber",
+      "summary": "Single by The Kid LAROI & Justin Bieber, first released 2021-07-09.",
+      "quality": "verified",
+      "date": "2021-07-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Kid LAROI & Justin Bieber"
+        },
+        {
+          "label": "Released",
+          "value": "2021-07-09"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c23a7995-9f2a-4716-8812-3b35d05eddd3",
+      "sources": [
+        {
+          "title": "STAY – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c23a7995-9f2a-4716-8812-3b35d05eddd3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q107439752",
+          "url": "https://www.wikidata.org/wiki/Q107439752",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "567e29TDzLwZwfDuEpGTwo",
+      "spotifyAlbumId": "4QLAtpLNUsHEYrcHXmMIZZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02aed1660585c1e3c9ffb50b6a"
+    },
+    {
+      "id": "mb-0b890d94-75ab-40a2-a64e-47f12f79665c",
+      "category": "music",
+      "title": "Love for Sale — Tony Bennett & Lady Gaga",
+      "summary": "Album by Tony Bennett & Lady Gaga, first released 2021-10-01.",
+      "quality": "verified",
+      "date": "2021-10-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tony Bennett & Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2021-10-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0b890d94-75ab-40a2-a64e-47f12f79665c",
+      "sources": [
+        {
+          "title": "Love for Sale – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0b890d94-75ab-40a2-a64e-47f12f79665c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:20:38.651Z"
+        },
+        {
+          "title": "Wikidata Q107821953",
+          "url": "https://www.wikidata.org/wiki/Q107821953",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4biVNJdcVpAljZjpiO9B4Z",
+      "spotifyAlbumId": "6hBQkPnq5u1BwZncSEDEgs",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02574feb25f2b0f16dee365ab2"
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1951,
+  "topic": "movies",
+  "contentVersion": "3c2d11dd228d",
+  "generatedAt": "2026-11-07T19:11:53.787Z",
+  "artifacts": [
+    {
+      "id": "tmdb-33475",
+      "category": "movies",
+      "horror": true,
+      "title": "Bud Abbott and Lou Costello Meet the Invisible Man",
+      "summary": "As novice detectives, Bud and Lou come face to face with the Invisible Man.",
+      "quality": "single-source",
+      "date": "1951-03-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-03-14"
+        },
+        {
+          "label": "Director",
+          "value": "Charles Lamont"
+        },
+        {
+          "label": "Starring",
+          "value": "Bud Abbott, Lou Costello, Nancy Guild"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qNsAGXUy2j3pyCc72YntENPUdef.jpg",
+          "alt": "Poster for Bud Abbott and Lou Costello Meet the Invisible Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bud Abbott and Lou Costello Meet the Invisible Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/33475",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/33475",
+      "sources": [
+        {
+          "title": "Bud Abbott and Lou Costello Meet the Invisible Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/33475",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12092",
+      "category": "movies",
+      "title": "Alice in Wonderland",
+      "summary": "On a golden afternoon, wildly curious young Alice tumbles into the burrow and enters the merry, madcap world of Wonderland full of whimsical escapades.",
+      "quality": "single-source",
+      "date": "1951-08-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-08-09"
+        },
+        {
+          "label": "Director",
+          "value": "Clyde Geronimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Kathryn Beaumont, Ed Wynn, Richard Haydn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/20cvfwfaFqNbe9Fc3VEHJuPRxmn.jpg",
+          "alt": "Poster for Alice in Wonderland",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Alice in Wonderland – TMDB",
+            "url": "https://www.themoviedb.org/movie/12092",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12092",
+      "sources": [
+        {
+          "title": "Alice in Wonderland – TMDB",
+          "url": "https://www.themoviedb.org/movie/12092",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-845",
+      "category": "movies",
+      "title": "Strangers on a Train",
+      "summary": "A charming psychopath tries to coerce a tennis star into his theory that two strangers can commit the perfect crime by exchanging murders—each killing the other’s most-hated person.",
+      "quality": "single-source",
+      "date": "1951-06-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-06-27"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Farley Granger, Ruth Roman, Robert Walker"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ihC083U7ef56Ui4x0P0dobojrZ1.jpg",
+          "alt": "Poster for Strangers on a Train",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Strangers on a Train – TMDB",
+            "url": "https://www.themoviedb.org/movie/845",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/845",
+      "sources": [
+        {
+          "title": "Strangers on a Train – TMDB",
+          "url": "https://www.themoviedb.org/movie/845",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-702",
+      "category": "movies",
+      "title": "A Streetcar Named Desire",
+      "summary": "A disturbed, aging Southern belle moves in with her sister for solace — but being face-to-face with her brutish brother-in-law accelerates her downward spiral.",
+      "quality": "single-source",
+      "date": "1951-09-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-09-18"
+        },
+        {
+          "label": "Director",
+          "value": "Elia Kazan"
+        },
+        {
+          "label": "Starring",
+          "value": "Vivien Leigh, Marlon Brando, Kim Hunter"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aicdlO5vt7z2ARm279eGzJeYCLQ.jpg",
+          "alt": "Poster for A Streetcar Named Desire",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Streetcar Named Desire – TMDB",
+            "url": "https://www.themoviedb.org/movie/702",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/702",
+      "sources": [
+        {
+          "title": "A Streetcar Named Desire – TMDB",
+          "url": "https://www.themoviedb.org/movie/702",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-828",
+      "category": "movies",
+      "title": "The Day the Earth Stood Still",
+      "summary": "An alien and a robot land on Earth after World War II and tell mankind to be peaceful or face destruction.",
+      "quality": "single-source",
+      "date": "1951-09-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-09-18"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Wise"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael Rennie, Patricia Neal, Billy Gray"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eslDNzf0LF1m9GsgUXlmyfTcC6Y.jpg",
+          "alt": "Poster for The Day the Earth Stood Still",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Day the Earth Stood Still – TMDB",
+            "url": "https://www.themoviedb.org/movie/828",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/828",
+      "sources": [
+        {
+          "title": "The Day the Earth Stood Still – TMDB",
+          "url": "https://www.themoviedb.org/movie/828",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-25364",
+      "category": "movies",
+      "title": "Ace in the Hole",
+      "summary": "An arrogant reporter exploits a story about a man trapped in a cave to revitalize his career.",
+      "quality": "single-source",
+      "date": "1951-06-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-06-29"
+        },
+        {
+          "label": "Director",
+          "value": "Billy Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "Kirk Douglas, Jan Sterling, Robert Arthur"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gPVPzHEsJBX02HtBtIQgYnfeqNQ.jpg",
+          "alt": "Poster for Ace in the Hole",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ace in the Hole – TMDB",
+            "url": "https://www.themoviedb.org/movie/25364",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/25364",
+      "sources": [
+        {
+          "title": "Ace in the Hole – TMDB",
+          "url": "https://www.themoviedb.org/movie/25364",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10785",
+      "category": "movies",
+      "title": "The Thing from Another World",
+      "summary": "Scientists and US Air Force officials fend off a blood-thirsty alien organism while investigating at a remote arctic outpost.",
+      "quality": "single-source",
+      "date": "1951-04-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-04-05"
+        },
+        {
+          "label": "Director",
+          "value": "Christian Nyby"
+        },
+        {
+          "label": "Starring",
+          "value": "Kenneth Tobey, Margaret Sheridan, Robert Cornthwaite"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rm2w8dEhOGDuckB6i0Spz9lTzpR.jpg",
+          "alt": "Poster for The Thing from Another World",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Thing from Another World – TMDB",
+            "url": "https://www.themoviedb.org/movie/10785",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10785",
+      "sources": [
+        {
+          "title": "The Thing from Another World – TMDB",
+          "url": "https://www.themoviedb.org/movie/10785",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2769",
+      "category": "movies",
+      "title": "An American in Paris",
+      "summary": "Jerry Mulligan is an exuberant American expatriate in Paris trying to make a reputation as a painter.",
+      "quality": "single-source",
+      "date": "1951-09-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-09-26"
+        },
+        {
+          "label": "Director",
+          "value": "Vincente Minnelli"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Kelly, Leslie Caron, Oscar Levant"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lyDXkvG53ldz6Cf7dbjJl7TaoP5.jpg",
+          "alt": "Poster for An American in Paris",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "An American in Paris – TMDB",
+            "url": "https://www.themoviedb.org/movie/2769",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2769",
+      "sources": [
+        {
+          "title": "An American in Paris – TMDB",
+          "url": "https://www.themoviedb.org/movie/2769",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-25673",
+      "category": "movies",
+      "title": "A Place in the Sun",
+      "summary": "A young social climber wins the heart of a beautiful heiress but his former girlfriend's pregnancy stands in the way of his ambition.",
+      "quality": "single-source",
+      "date": "1951-06-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-06-12"
+        },
+        {
+          "label": "Director",
+          "value": "George Stevens"
+        },
+        {
+          "label": "Starring",
+          "value": "Montgomery Clift, Elizabeth Taylor, Shelley Winters"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tkaFbPy8kEQ06xggPqhdiGJuVA4.jpg",
+          "alt": "Poster for A Place in the Sun",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Place in the Sun – TMDB",
+            "url": "https://www.themoviedb.org/movie/25673",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/25673",
+      "sources": [
+        {
+          "title": "A Place in the Sun – TMDB",
+          "url": "https://www.themoviedb.org/movie/25673",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13188",
+      "category": "movies",
+      "title": "Scrooge",
+      "summary": "Ebenezer Scrooge malcontentedly shuffles through life as a cruel, miserly businessman, until he is visited by three spirits on Christmas Eve who show him how his unhappy childhood and adult behavior has left him a selfish, lonely old man.",
+      "quality": "single-source",
+      "date": "1951-11-30",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1951-11-30"
+        },
+        {
+          "label": "Director",
+          "value": "Brian Desmond Hurst"
+        },
+        {
+          "label": "Starring",
+          "value": "Alastair Sim, Mervyn Johns, Glyn Dearman"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sxLRt2u5xgUgkrIAPyE0KiiSVnX.jpg",
+          "alt": "Poster for Scrooge",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Scrooge – TMDB",
+            "url": "https://www.themoviedb.org/movie/13188",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:54.148Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13188",
+      "sources": [
+        {
+          "title": "Scrooge – TMDB",
+          "url": "https://www.themoviedb.org/movie/13188",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:54.148Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 1970,
+  "topic": "news",
+  "contentVersion": "de5bd4025802",
+  "generatedAt": "2026-11-07T19:15:45.163Z",
+  "artifacts": [
+    {
+      "id": "hl-1970-b96afc219c",
+      "category": "news",
+      "title": "Ohsumi, Japan's First Satellite, Launched on a Lambda-4 Rocket",
+      "summary": "Ohsumi, Japan's first satellite, is launched on a Lambda-4 rocket.",
+      "quality": "single-source",
+      "date": "1970-02-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-02-11"
+        },
+        {
+          "label": "Byline",
+          "value": "February 11, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "Ohsumi (satellite)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ohsumi_(satellite)",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-7fb28c9b77",
+      "category": "news",
+      "title": "Citroën Introduces the Citroën SM at the Annual Geneva Motor Show",
+      "summary": "Citroën introduces the Citroën SM, the world's fastest front-wheel drive auto at this time, at the annual Geneva Motor Show in Switzerland.",
+      "quality": "single-source",
+      "date": "1970-03-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-03-12"
+        },
+        {
+          "label": "Byline",
+          "value": "March 12, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "Citroën SM"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_SM",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-aaa2d8dd27",
+      "category": "news",
+      "title": "China's First Satellite Launched into Orbit Using a Long March-1 Rocket",
+      "summary": "China's first satellite (Dong Fang Hong 1) is launched into orbit using a Long March-1 Rocket (CZ-1).",
+      "quality": "single-source",
+      "date": "1970-04-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-04-24"
+        },
+        {
+          "label": "Byline",
+          "value": "April 24, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "Dong Fang Hong 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dong_Fang_Hong_1",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-af4127b79d",
+      "category": "news",
+      "title": "Ulrike Meinhof Helps Andreas Baader Escape and Create the Red Army Faction",
+      "summary": "Ulrike Meinhof helps Andreas Baader escape and create the Red Army Faction in West Germany which exists until 1998.",
+      "quality": "single-source",
+      "date": "1970-05-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-05-14"
+        },
+        {
+          "label": "Byline",
+          "value": "May 14, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "Red Army Faction"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Red_Army_Faction",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-7941d041b8",
+      "category": "news",
+      "title": "Three Rivers Stadium Opens in Pittsburgh Pennsylvania",
+      "summary": "Three Rivers Stadium opens in Pittsburgh Pennsylvania, home to NFL Steelers and MLB Pirates.",
+      "quality": "single-source",
+      "date": "1970-07-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-07-16"
+        },
+        {
+          "label": "Byline",
+          "value": "July 16, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "Three Rivers Stadium"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Three_Rivers_Stadium",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-7fc4e5455f",
+      "category": "news",
+      "title": "Annular Solar Eclipse Is Visible in Oceania",
+      "summary": "Solar eclipse of August 31, 1970: An annular solar eclipse is visible in Oceania, and is the 14th solar eclipse of Solar Saros 144.",
+      "quality": "verified",
+      "date": "1970-08-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-08-31"
+        },
+        {
+          "label": "Byline",
+          "value": "August 31, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of August 31, 1970"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_31%2C_1970",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        },
+        {
+          "title": "Wikidata Q7556253",
+          "url": "https://www.wikidata.org/wiki/Q7556253",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-0419384dfb",
+      "category": "news",
+      "title": "Luna 16 Lands on the Moon and Lifts off the Next Day",
+      "summary": "Luna 16 lands on the Moon and lifts off the next day with samples, landing back on Earth September 24.",
+      "quality": "single-source",
+      "date": "1970-09-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-09-20"
+        },
+        {
+          "label": "Byline",
+          "value": "September 20, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "Luna 16"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luna_16",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-6ece7a35ad",
+      "category": "news",
+      "title": "The Canadian Government Declares a State of Emergency and Outlaws the Quebec Liberation Front",
+      "summary": "October Crisis: The Canadian government declares a state of emergency and outlaws the Quebec Liberation Front.",
+      "quality": "verified",
+      "date": "1970-10-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-10-16"
+        },
+        {
+          "label": "Byline",
+          "value": "October 16, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "October Crisis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/October_Crisis",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        },
+        {
+          "title": "Wikidata Q27702",
+          "url": "https://www.wikidata.org/wiki/Q27702",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-2e51f3a31c",
+      "category": "news",
+      "title": "The Soviet Union Launches Luna 17 for the Moon",
+      "summary": "The Soviet Union launches Luna 17 for the moon.",
+      "quality": "single-source",
+      "date": "1970-11-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-11-09"
+        },
+        {
+          "label": "Byline",
+          "value": "November 9, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "Luna 17"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luna_17",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1970-d0db15e555",
+      "category": "news",
+      "title": "Pakistan's General Elections Held",
+      "summary": "Pakistan's general elections are held.",
+      "quality": "verified",
+      "date": "1970-12-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-12-07"
+        },
+        {
+          "label": "Byline",
+          "value": "December 7, 1970 · Wikipedia, events of 1970"
+        },
+        {
+          "label": "About",
+          "value": "1970 Pakistani general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1970_Pakistani_general_election",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        },
+        {
+          "title": "Wikidata Q7125892",
+          "url": "https://www.wikidata.org/wiki/Q7125892",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

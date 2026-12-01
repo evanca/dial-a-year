@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "year": 2019,
+  "topic": "music",
+  "contentVersion": "6fc9901442a9",
+  "generatedAt": "2026-11-06T19:19:08.105Z",
+  "artifacts": [
+    {
+      "id": "mb-30e9785b-7b50-4d29-b3d1-96fb55e3397f",
+      "category": "music",
+      "title": "Lover — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2019-08-23.",
+      "quality": "verified",
+      "date": "2019-08-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2019-08-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/30e9785b-7b50-4d29-b3d1-96fb55e3397f",
+      "sources": [
+        {
+          "title": "Lover – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/30e9785b-7b50-4d29-b3d1-96fb55e3397f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q64596218",
+          "url": "https://www.wikidata.org/wiki/Q64596218",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1dGr1c8CrMLDpV6mPbImSI",
+      "spotifyAlbumId": "1NAmidJlEaVgA3MpcPFYGq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e787cffec20aa2a396a61647"
+    },
+    {
+      "id": "mb-72375978-a9a1-4254-b957-85565c716b7e",
+      "category": "music",
+      "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? — Billie Eilish",
+      "summary": "Album by Billie Eilish, first released 2019-03-29.",
+      "quality": "verified",
+      "date": "2019-03-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Billie Eilish"
+        },
+        {
+          "label": "Released",
+          "value": "2019-03-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/72375978-a9a1-4254-b957-85565c716b7e",
+      "sources": [
+        {
+          "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/72375978-a9a1-4254-b957-85565c716b7e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q61157315",
+          "url": "https://www.wikidata.org/wiki/Q61157315",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0S0KGZnfBGSIssfF54WSJh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0250a3147b4edd7701a876c6ce"
+    },
+    {
+      "id": "mb-485d3241-ef02-49a4-88df-a03eaa86d9cd",
+      "category": "music",
+      "title": "thank u, next — Ariana Grande",
+      "summary": "Album by Ariana Grande, first released 2019-02-07.",
+      "quality": "partial",
+      "date": "2019-02-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ariana Grande"
+        },
+        {
+          "label": "Released",
+          "value": "2019-02-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/485d3241-ef02-49a4-88df-a03eaa86d9cd",
+      "sources": [
+        {
+          "title": "thank u, next – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/485d3241-ef02-49a4-88df-a03eaa86d9cd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q58192616",
+          "url": "https://www.wikidata.org/wiki/Q58192616",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3e9HZxeyfWwjeyPAMmWSSQ",
+      "spotifyAlbumId": "2fYhqwDWXjbpjaIJPEfKFw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0256ac7b86e090f307e218e9c8"
+    },
+    {
+      "id": "mb-9b905cac-df8d-4942-bc4e-4fe0f2ed635f",
+      "category": "music",
+      "title": "Blinding Lights — The Weeknd",
+      "summary": "Single by The Weeknd, first released 2019-11-29.",
+      "quality": "verified",
+      "date": "2019-11-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Weeknd"
+        },
+        {
+          "label": "Released",
+          "value": "2019-11-29"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9b905cac-df8d-4942-bc4e-4fe0f2ed635f",
+      "sources": [
+        {
+          "title": "Blinding Lights – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9b905cac-df8d-4942-bc4e-4fe0f2ed635f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q76566134",
+          "url": "https://www.wikidata.org/wiki/Q76566134",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "00uqj8HXl0hWr3tnxC0NZ5",
+      "spotifyAlbumId": "2ZfHkwHuoAZrlz7RMj0PDz",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c464fabb4e51b72d657f779a"
+    },
+    {
+      "id": "mb-b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+      "category": "music",
+      "title": "Fine Line — Harry Styles",
+      "summary": "Album by Harry Styles, first released 2019-12-13.",
+      "quality": "verified",
+      "date": "2019-12-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Harry Styles"
+        },
+        {
+          "label": "Released",
+          "value": "2019-12-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+      "sources": [
+        {
+          "title": "Fine Line – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q73523694",
+          "url": "https://www.wikidata.org/wiki/Q73523694",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6VzcQuzTNTMFnJ6rBSaLH9",
+      "spotifyAlbumId": "7xV2TzoaVc0ycW7fwBwAml",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0225180571abce9472f61bd722"
+    },
+    {
+      "id": "mb-e4d39d2e-9420-4007-881a-9b5bc23944e0",
+      "category": "music",
+      "title": "[Rammstein] — Rammstein",
+      "summary": "Album by Rammstein, first released 2019-05-17.",
+      "quality": "verified",
+      "date": "2019-05-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "2019-05-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e4d39d2e-9420-4007-881a-9b5bc23944e0",
+      "sources": [
+        {
+          "title": "[Rammstein] – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e4d39d2e-9420-4007-881a-9b5bc23944e0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q62565080",
+          "url": "https://www.wikidata.org/wiki/Q62565080",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1LoyJQVHPLHE3fCCS8Juek",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0202add2c77fb6999e311a3248"
+    },
+    {
+      "id": "mb-5b395c75-d10a-4387-9d49-93a88be0f0fc",
+      "category": "music",
+      "title": "Madame X — Madonna",
+      "summary": "Album by Madonna, first released 2019-06-14.",
+      "quality": "verified",
+      "date": "2019-06-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "2019-06-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5b395c75-d10a-4387-9d49-93a88be0f0fc",
+      "sources": [
+        {
+          "title": "Madame X – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5b395c75-d10a-4387-9d49-93a88be0f0fc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q63147187",
+          "url": "https://www.wikidata.org/wiki/Q63147187",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1G2YEQPXaOj1JZwa3ZiGe8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fa3f9b299ec4a1b18164726d"
+    },
+    {
+      "id": "mb-e45c32be-8e8b-48b5-8bbb-60f1a3115532",
+      "category": "music",
+      "title": "Everyday Life — Coldplay",
+      "summary": "Album by Coldplay, first released 2019-10-25.",
+      "quality": "partial",
+      "date": "2019-10-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2019-10-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e45c32be-8e8b-48b5-8bbb-60f1a3115532",
+      "sources": [
+        {
+          "title": "Everyday Life – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e45c32be-8e8b-48b5-8bbb-60f1a3115532",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q72087708",
+          "url": "https://www.wikidata.org/wiki/Q72087708",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6WMf0Om41Z6HlMzXFuZ4F0",
+      "spotifyAlbumId": "2FeyIYDDAQqcOJKOKhvHdr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02722d16eb3b31fae9cb1d2ada"
+    },
+    {
+      "id": "mb-c60286d0-c8cf-4118-8b12-f228aca53034",
+      "category": "music",
+      "title": "Soldi — Mahmood",
+      "summary": "Single by Mahmood, first released 2019-02-06.",
+      "quality": "verified",
+      "date": "2019-02-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mahmood"
+        },
+        {
+          "label": "Released",
+          "value": "2019-02-06"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c60286d0-c8cf-4118-8b12-f228aca53034",
+      "sources": [
+        {
+          "title": "Soldi – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c60286d0-c8cf-4118-8b12-f228aca53034",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q61641509",
+          "url": "https://www.wikidata.org/wiki/Q61641509",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4szQkW1CDHqbRZGltXJdd3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c60b6ec17dcd820b3b6cd380"
+    },
+    {
+      "id": "mb-0f1b9e07-b38b-4bba-9794-55e0924d7177",
+      "category": "music",
+      "title": "IGOR — Tyler, The Creator",
+      "summary": "Album by Tyler, The Creator, first released 2019-05-17.",
+      "quality": "verified",
+      "date": "2019-05-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tyler, The Creator"
+        },
+        {
+          "label": "Released",
+          "value": "2019-05-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0f1b9e07-b38b-4bba-9794-55e0924d7177",
+      "sources": [
+        {
+          "title": "IGOR – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0f1b9e07-b38b-4bba-9794-55e0924d7177",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q63567532",
+          "url": "https://www.wikidata.org/wiki/Q63567532",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5zi7WsKlIiUXv09tbGLKsE",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0230a635de2bb0caa4e26f6abb"
+    },
+    {
+      "id": "mb-852e109b-d04d-4bc2-a4b0-f0d1817480ec",
+      "category": "music",
+      "title": "No.6 Collaborations Project — Ed Sheeran",
+      "summary": "Album by Ed Sheeran, first released 2019-07-12.",
+      "quality": "verified",
+      "date": "2019-07-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ed Sheeran"
+        },
+        {
+          "label": "Released",
+          "value": "2019-07-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/852e109b-d04d-4bc2-a4b0-f0d1817480ec",
+      "sources": [
+        {
+          "title": "No.6 Collaborations Project – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/852e109b-d04d-4bc2-a4b0-f0d1817480ec",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q64000750",
+          "url": "https://www.wikidata.org/wiki/Q64000750",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3oIFxDIo2fwuk4lwCmFZCx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f528fc2d5d8b26e4e3413715"
+    },
+    {
+      "id": "mb-5ba758cb-345a-4335-bba5-71adc18e14d9",
+      "category": "music",
+      "title": "Don’t Start Now — Dua Lipa",
+      "summary": "Single by Dua Lipa, first released 2019-10-30.",
+      "quality": "partial",
+      "date": "2019-10-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dua Lipa"
+        },
+        {
+          "label": "Released",
+          "value": "2019-10-30"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5ba758cb-345a-4335-bba5-71adc18e14d9",
+      "sources": [
+        {
+          "title": "Don’t Start Now – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5ba758cb-345a-4335-bba5-71adc18e14d9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:19.940Z"
+        },
+        {
+          "title": "Wikidata Q72008699",
+          "url": "https://www.wikidata.org/wiki/Q72008699",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3oRWl1wBZo9KjZRAwvOFJv",
+      "spotifyAlbumId": "0ix3XtPV1LwmZADsprKxcp",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02252ba339f802d9cf88122757"
+    }
+  ]
+}

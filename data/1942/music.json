@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "year": 1942,
+  "topic": "music",
+  "contentVersion": "049335d32a0f",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-24850d52-0240-3b82-b88e-86d90538f2eb",
+      "category": "music",
+      "title": "Song Hits From the Paramount Picture Holiday Inn — Bing Crosby / Fred Astaire",
+      "summary": "Album by Bing Crosby / Fred Astaire, first released 1942-06-01.",
+      "quality": "verified",
+      "date": "1942-06-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bing Crosby / Fred Astaire"
+        },
+        {
+          "label": "Released",
+          "value": "1942-06-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/24850d52-0240-3b82-b88e-86d90538f2eb",
+      "sources": [
+        {
+          "title": "Song Hits From the Paramount Picture Holiday Inn – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/24850d52-0240-3b82-b88e-86d90538f2eb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:00.782Z"
+        },
+        {
+          "title": "Wikidata Q19896023",
+          "url": "https://www.wikidata.org/wiki/Q19896023",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-adbed3f5-2a3f-4820-bbd7-0db982733082",
+      "category": "music",
+      "title": "Native Brazilian Music — Leopold Stokowski",
+      "summary": "Album by Leopold Stokowski, first released 1942.",
+      "quality": "verified",
+      "date": "1942",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Leopold Stokowski"
+        },
+        {
+          "label": "Released",
+          "value": "1942"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/adbed3f5-2a3f-4820-bbd7-0db982733082",
+      "sources": [
+        {
+          "title": "Native Brazilian Music – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/adbed3f5-2a3f-4820-bbd7-0db982733082",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:00.782Z"
+        },
+        {
+          "title": "Wikidata Q97166010",
+          "url": "https://www.wikidata.org/wiki/Q97166010",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-e7ec62b1-0780-4a0c-831a-7cf3db5d18c2",
+      "category": "music",
+      "title": "Six Flats Unfurnished / Why Don't You Do Right — Benny Goodman and His Orchestra",
+      "summary": "Single by Benny Goodman and His Orchestra, first released 1942-10-16.",
+      "quality": "verified",
+      "date": "1942-10-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Benny Goodman and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1942-10-16"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e7ec62b1-0780-4a0c-831a-7cf3db5d18c2",
+      "sources": [
+        {
+          "title": "Six Flats Unfurnished / Why Don't You Do Right – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e7ec62b1-0780-4a0c-831a-7cf3db5d18c2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:00.782Z"
+        },
+        {
+          "title": "Wikidata Q110473522",
+          "url": "https://www.wikidata.org/wiki/Q110473522",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2akjV1DLYhlylKx8SUYkxE",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b12be207573dbeebf05bdca9"
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "year": 1968,
+  "topic": "music",
+  "contentVersion": "6bf930c02686",
+  "generatedAt": "2026-11-06T18:44:23.411Z",
+  "artifacts": [
+    {
+      "id": "mb-055be730-dcad-31bf-b550-45ba9c202aa3",
+      "category": "music",
+      "title": "The Beatles — The Beatles",
+      "summary": "Album by The Beatles, first released 1968-11-22.",
+      "quality": "verified",
+      "date": "1968-11-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beatles"
+        },
+        {
+          "label": "Released",
+          "value": "1968-11-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3",
+      "sources": [
+        {
+          "title": "The Beatles – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q3295515",
+          "url": "https://www.wikidata.org/wiki/Q3295515",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1klALx0u4AavZNEvC4LrTL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024ce8b4e42588bf18182a1ad2"
+    },
+    {
+      "id": "mb-fcd64234-7729-3697-b5db-e172b739ef40",
+      "category": "music",
+      "title": "Waiting for the Sun — The Doors",
+      "summary": "Album by The Doors, first released 1968-07-11.",
+      "quality": "verified",
+      "date": "1968-07-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Doors"
+        },
+        {
+          "label": "Released",
+          "value": "1968-07-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fcd64234-7729-3697-b5db-e172b739ef40",
+      "sources": [
+        {
+          "title": "Waiting for the Sun – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fcd64234-7729-3697-b5db-e172b739ef40",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q214134",
+          "url": "https://www.wikidata.org/wiki/Q214134",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0qZTwrunzX3LG45PvRghmh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e3213d2798644a5935b6dce3"
+    },
+    {
+      "id": "mb-8a9caa40-b7c6-33eb-a13c-6c15f09b1c44",
+      "category": "music",
+      "title": "A Saucerful of Secrets — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1968-06-29.",
+      "quality": "partial",
+      "date": "1968-06-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1968-06-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8a9caa40-b7c6-33eb-a13c-6c15f09b1c44",
+      "sources": [
+        {
+          "title": "A Saucerful of Secrets – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8a9caa40-b7c6-33eb-a13c-6c15f09b1c44",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q207661",
+          "url": "https://www.wikidata.org/wiki/Q207661",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2vnJKtGjZXRUg0mYPZ3HGH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026fd72ac446114fa935dd86eb"
+    },
+    {
+      "id": "mb-bdb083d6-be5e-32b3-97df-3d899a8ff858",
+      "category": "music",
+      "title": "Shades of Deep Purple — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1968-07-17.",
+      "quality": "verified",
+      "date": "1968-07-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1968-07-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bdb083d6-be5e-32b3-97df-3d899a8ff858",
+      "sources": [
+        {
+          "title": "Shades of Deep Purple – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bdb083d6-be5e-32b3-97df-3d899a8ff858",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q212479",
+          "url": "https://www.wikidata.org/wiki/Q212479",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5qxy4Qf0ug4rV9YVYGQRn2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024f2d7c3e4b393f0dfd83f4e3"
+    },
+    {
+      "id": "mb-47ba2d59-5544-34a4-b108-dc08c0956298",
+      "category": "music",
+      "title": "Electric Ladyland — The Jimi Hendrix Experience",
+      "summary": "Album by The Jimi Hendrix Experience, first released 1968-10-25.",
+      "quality": "partial",
+      "date": "1968-10-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Jimi Hendrix Experience"
+        },
+        {
+          "label": "Released",
+          "value": "1968-10-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/47ba2d59-5544-34a4-b108-dc08c0956298",
+      "sources": [
+        {
+          "title": "Electric Ladyland – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/47ba2d59-5544-34a4-b108-dc08c0956298",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q524415",
+          "url": "https://www.wikidata.org/wiki/Q524415",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5z090LQztiqh13wYspQvKQ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292"
+    },
+    {
+      "id": "mb-fc0885e0-0284-3f9d-81ee-17c5e7196346",
+      "category": "music",
+      "title": "White Light/White Heat — The Velvet Underground",
+      "summary": "Album by The Velvet Underground, first released 1968-01-30.",
+      "quality": "verified",
+      "date": "1968-01-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Velvet Underground"
+        },
+        {
+          "label": "Released",
+          "value": "1968-01-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fc0885e0-0284-3f9d-81ee-17c5e7196346",
+      "sources": [
+        {
+          "title": "White Light/White Heat – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fc0885e0-0284-3f9d-81ee-17c5e7196346",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q523347",
+          "url": "https://www.wikidata.org/wiki/Q523347",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0Evhu0dKCkIuEn88Pmb9mj",
+      "spotifyAlbumId": "5iU6kQaQNyWPGBYav8dWhj",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0258da2ebb18c7a582f7124acb"
+    },
+    {
+      "id": "mb-6e672bbd-7c7f-32f8-8335-c603be99d13b",
+      "category": "music",
+      "title": "Beggars Banquet — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1968-12-06.",
+      "quality": "verified",
+      "date": "1968-12-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1968-12-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6e672bbd-7c7f-32f8-8335-c603be99d13b",
+      "sources": [
+        {
+          "title": "Beggars Banquet – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6e672bbd-7c7f-32f8-8335-c603be99d13b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q339065",
+          "url": "https://www.wikidata.org/wiki/Q339065",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5WZFtmADuJUZPtt0NER0Qi",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c37907cebd91ee8a2ed1c1d1"
+    },
+    {
+      "id": "mb-f4a26672-dcd8-342d-ad09-2b612d91c9fb",
+      "category": "music",
+      "title": "Bookends — Simon & Garfunkel",
+      "summary": "Album by Simon & Garfunkel, first released 1968-04-03.",
+      "quality": "verified",
+      "date": "1968-04-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Simon & Garfunkel"
+        },
+        {
+          "label": "Released",
+          "value": "1968-04-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f4a26672-dcd8-342d-ad09-2b612d91c9fb",
+      "sources": [
+        {
+          "title": "Bookends – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f4a26672-dcd8-342d-ad09-2b612d91c9fb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q796762",
+          "url": "https://www.wikidata.org/wiki/Q796762",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3bzgbgiytguTDnwzflAZr2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e67cbc6061edcdaa6f0cf570"
+    },
+    {
+      "id": "mb-d4cd45f8-9a77-3449-a23c-0167e181fb5e",
+      "category": "music",
+      "title": "Wheels of Fire — Cream",
+      "summary": "Album by Cream, first released 1968-06-14.",
+      "quality": "verified",
+      "date": "1968-06-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Cream"
+        },
+        {
+          "label": "Released",
+          "value": "1968-06-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d4cd45f8-9a77-3449-a23c-0167e181fb5e",
+      "sources": [
+        {
+          "title": "Wheels of Fire – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d4cd45f8-9a77-3449-a23c-0167e181fb5e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q902413",
+          "url": "https://www.wikidata.org/wiki/Q902413",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0zrtTZC7yY2TOEhnbJzSb9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025c7731f5acdcb2d02d78b7ee"
+    },
+    {
+      "id": "mb-6bf4d078-7bc6-32a1-8edf-0ef1bcb7a5df",
+      "category": "music",
+      "title": "We’re Only in It for the Money — The Mothers of Invention",
+      "summary": "Album by The Mothers of Invention, first released 1968-01.",
+      "quality": "partial",
+      "date": "1968-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Mothers of Invention"
+        },
+        {
+          "label": "Released",
+          "value": "1968-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6bf4d078-7bc6-32a1-8edf-0ef1bcb7a5df",
+      "sources": [
+        {
+          "title": "We’re Only in It for the Money – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6bf4d078-7bc6-32a1-8edf-0ef1bcb7a5df",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q901620",
+          "url": "https://www.wikidata.org/wiki/Q901620",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0L8n5dW0KfoNnLuYfyOFPg",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0220bcc242af7ae1473f329400"
+    },
+    {
+      "id": "mb-8c795fa5-6b4c-30b5-ac1d-cfdf5de37842",
+      "category": "music",
+      "title": "Cruising With Ruben & the Jets — Ruben & The Jets",
+      "summary": "Album by Ruben & The Jets, first released 1968-11.",
+      "quality": "partial",
+      "date": "1968-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ruben & The Jets"
+        },
+        {
+          "label": "Released",
+          "value": "1968-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8c795fa5-6b4c-30b5-ac1d-cfdf5de37842",
+      "sources": [
+        {
+          "title": "Cruising With Ruben & the Jets – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8c795fa5-6b4c-30b5-ac1d-cfdf5de37842",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q1141994",
+          "url": "https://www.wikidata.org/wiki/Q1141994",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-b7cb0753-b05f-35c7-bcc2-85e1c783bd0f",
+      "category": "music",
+      "title": "Unfinished Music No. 1: Two Virgins — John Lennon & Yoko Ono",
+      "summary": "Album by John Lennon & Yoko Ono, first released 1968-11-11.",
+      "quality": "verified",
+      "date": "1968-11-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Lennon & Yoko Ono"
+        },
+        {
+          "label": "Released",
+          "value": "1968-11-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b7cb0753-b05f-35c7-bcc2-85e1c783bd0f",
+      "sources": [
+        {
+          "title": "Unfinished Music No. 1: Two Virgins – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b7cb0753-b05f-35c7-bcc2-85e1c783bd0f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:44:27.917Z"
+        },
+        {
+          "title": "Wikidata Q777742",
+          "url": "https://www.wikidata.org/wiki/Q777742",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0nigC9vqDcOtgrYDAwOxs8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0220818c98f7bb6bb47dae9f36"
+    }
+  ]
+}

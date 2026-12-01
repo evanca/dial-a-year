@@ -1,0 +1,143 @@
+/* S09 exit: C09-EXIT as a telephone message slip
+   on the share dialogs' shell (share/dialogs.css: veil, lamp, focus ring,
+   reduced motion), the Exit utility button, the spoken-line caption, and the
+   black after Leave the Room with its stand-in title card. Tokens from
+   artifact-panel.css and share/dialogs.css. */
+:root {
+  --color-slip: #f5edda;
+  --color-slip-rule: rgba(122, 20, 16, 0.55);
+  --color-slip-line: rgba(85, 124, 186, 0.2);
+}
+
+/* ---- The slip ---- */
+.sd-obj--exit { width: min(440px, 100%); }
+
+.ex-slip {
+  position: relative; padding: 28px 28px 24px;
+  color: var(--color-paper-ink);
+  background:
+    radial-gradient(ellipse 90% 80% at 50% 40%, transparent 62%, rgba(84, 46, 18, 0.18) 100%),
+    repeating-linear-gradient(transparent 0 33px, var(--color-slip-line) 33px 34px) 0 74px / 100% 100% no-repeat,
+    var(--color-slip);
+  border-radius: 2px; box-shadow: var(--shadow-deep); transform: rotate(-1.2deg);
+}
+/* Torn off the pad: a perforated top edge. */
+.ex-slip::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -4px; height: 8px;
+  background: radial-gradient(circle at 5px 4px, rgba(12, 8, 22, 0.9) 2.2px, transparent 2.6px) 0 0 / 10px 8px repeat-x;
+}
+.ex-tape {
+  position: absolute; left: 50%; top: -14px; width: 104px; height: 28px; margin-left: -52px;
+  background: rgba(236, 226, 203, 0.62); box-shadow: 0 1px 3px rgba(8, 3, 2, 0.3);
+  transform: rotate(3deg);
+}
+.ex-head {
+  margin: 0 0 18px; padding-bottom: 8px; border-bottom: 2px solid var(--color-slip-rule);
+  font: 700 15px/1 var(--font-ui); letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-wax);
+}
+.ex-slip h2 {
+  margin: 0 0 12px; font: 400 clamp(24px, 2.4vw, 28px)/1.2 var(--font-super); letter-spacing: 0.02em;
+}
+.ex-body { margin: 0 0 24px; font: 17px/1.5 var(--font-read); }
+
+/* Buttons: stacked, full width, in the same order at every size. */
+.ex-actions { display: grid; gap: 8px; }
+.ex-btn {
+  min-height: 48px; padding: 12px 16px; border-radius: 3px; cursor: pointer;
+  font: 16px/1.2 var(--font-ui); text-align: center; color: var(--color-paper-ink);
+  background: rgba(255, 252, 244, 0.5); border: 1.5px solid var(--color-paper-muted);
+  transition: transform 120ms var(--ease-out), border-color 120ms, background-color 120ms;
+}
+.ex-btn:hover { border-color: var(--color-paper-ink); background: rgba(255, 252, 244, 0.85); }
+.ex-btn:active { transform: translateY(1px); }
+/* Stay / Keep Dialing: the inked tab, the safe default. Leave gets no
+   warning colour: leaving is a normal choice. */
+.ex-btn--primary {
+  border: 0; font-weight: 700; letter-spacing: 0.04em; color: var(--color-chrome-ink);
+  background: linear-gradient(#3a2a1f, var(--color-paper-ink));
+  box-shadow: 0 3px 0 #120a06, 0 6px 12px rgba(10, 4, 2, 0.35);
+}
+.ex-btn--primary:hover { background: linear-gradient(#4a3426, #33251b); }
+.ex-btn--primary:active { transform: translateY(2px); box-shadow: 0 1px 0 #120a06, 0 3px 6px rgba(10, 4, 2, 0.35); }
+/* The year keeps the button's face: the page loads no date face with lining
+   figures, and IM Fell's old-style figures would drop below the line. */
+.ex-year { font-variant-numeric: lining-nums; }
+/* After the first choice nothing answers again. */
+.ex-btn[aria-disabled="true"] { pointer-events: none; }
+
+/* Arrival: an 8 px rise as it fades in (reduced: the shell's plain fade). */
+.ex-slip.sd-moves { animation: ex-rise 220ms var(--ease-out) both; }
+@keyframes ex-rise {
+  from { opacity: 0; transform: translateY(8px) rotate(-1.2deg); }
+  to { opacity: 1; transform: rotate(-1.2deg); }
+}
+
+@media (max-width: 600px) {
+  .ex-slip { padding: 24px 20px 20px; }
+  .ex-body { font-size: 16px; }
+}
+/* Landscape phones: tighter, so the whole slip fits 390 px of height. */
+@media (max-height: 500px) {
+  .share-dialog--exit { padding-block: 12px; }
+  .ex-slip { padding: 16px 20px; }
+  .ex-head { margin-bottom: 10px; padding-bottom: 6px; }
+  .ex-slip h2 { margin-bottom: 8px; }
+  .ex-body { margin-bottom: 16px; }
+}
+
+/* ---- Exit utility button: a text chip, a door icon in portrait ---- */
+.utility-cluster { z-index: 3; }
+.utility-button--exit { display: inline-flex; align-items: center; justify-content: center; gap: 8px; position: relative; }
+.utility-button--exit[hidden] { display: none; }
+.ex-door { display: none; }
+@media (orientation: portrait) {
+  .utility-button--exit { width: 44px; height: 44px; padding: 0; }
+  .ex-door { display: block; }
+  .ex-label {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+  /* With Exit the cluster (Unmute, Settings, door) is about 214 px wide, so
+     the view button wraps to two lines rather than run under it at 360 px. */
+  .view-toggle { max-width: calc(100vw - 32px - 6px - 214px); min-height: 44px; padding: 4px 10px; line-height: 1.15; }
+  /* The tooltip that hover shows (title) also shows on keyboard focus. */
+  .utility-button--exit:focus-visible::after {
+    content: attr(title); position: absolute; top: calc(100% + 8px); right: 0; padding: 4px 8px;
+    font: 15px/1.2 "Special Elite", "Courier New", monospace; color: #b9c4c1;
+    background: rgba(6, 9, 10, 0.9); border: 1px solid rgba(185, 196, 193, 0.35); border-radius: 2px;
+  }
+}
+
+/* ---- The spoken line: it takes the Operator line's place while it shows,
+   so the words appear once and never twice. ---- */
+.ex-caption {
+  position: fixed; left: 0; right: 0; bottom: 6vh; z-index: 3;
+  width: fit-content; max-width: min(90vw, 720px); margin: 0 auto; padding: 6px 14px;
+  font: 17px/1.5 var(--font-read); letter-spacing: 0.02em; text-align: center;
+  color: var(--color-chrome-ink); background: rgba(5, 7, 10, 0.72); border-radius: 2px;
+  pointer-events: none;
+}
+.ex-caption[hidden] { display: none; }
+body:has(.ex-caption:not([hidden])) .whisper { visibility: hidden; }
+@media (orientation: portrait) {
+  body.at-dial .ex-caption { top: 76px; bottom: auto; }
+}
+
+/* ---- After Leave the Room: black under the utility cluster, then the
+   S01's title card (entrance.css); review links without S01 get the small
+   card below. ---- */
+.ex-black {
+  position: fixed; inset: 0; z-index: 2; background: #000; outline: none;
+  display: grid; place-items: center;
+}
+.ex-title-card { display: grid; justify-items: center; gap: 28px; padding: 24px; text-align: center; }
+.ex-title-card h1 {
+  margin: 0; font: 400 clamp(40px, 6vw, 72px)/1 var(--font-super); letter-spacing: 0.08em; color: var(--color-chrome-ink);
+}
+.ex-enter {
+  min-height: 48px; padding: 12px 24px; border: 0; border-radius: 3px; cursor: pointer;
+  font: 700 16px/1 var(--font-ui); letter-spacing: 0.06em; color: var(--color-paper-ink);
+  background: var(--color-paper); box-shadow: 0 3px 0 #8c7a63;
+}
+.ex-enter:hover { background: #f6eedb; }
+.ex-enter:active { transform: translateY(2px); box-shadow: 0 1px 0 #8c7a63; }
+.ex-enter:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }

@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "year": 1997,
+  "topic": "news",
+  "contentVersion": "eff45e911623",
+  "generatedAt": "2026-11-07T19:24:33.241Z",
+  "artifacts": [
+    {
+      "id": "hl-1997-0466a1f163",
+      "category": "news",
+      "title": "Tune-Up and Repair Work on the Hubble Space Telescope Started by Astronauts",
+      "summary": "STS-82: Tune-up and repair work on the Hubble Space Telescope is started by astronauts from the Space Shuttle Discovery.",
+      "quality": "single-source",
+      "date": "1997-02-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-02-13"
+        },
+        {
+          "label": "Byline",
+          "value": "February 13, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "STS-82"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-82",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-641ddd84e7",
+      "category": "news",
+      "title": "U.S. President Bill Clinton Bans Federal Funding for Any Research",
+      "summary": "U.S. President Bill Clinton bans federal funding for any research on human cloning.",
+      "quality": "single-source",
+      "date": "1997-03-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-03-04"
+        },
+        {
+          "label": "Byline",
+          "value": "March 4, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "Bill Clinton"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bill_Clinton",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-654ff0c057",
+      "category": "news",
+      "title": "Tony Blair Becomes Prime Minister of the United Kingdom",
+      "summary": "Tony Blair becomes Prime Minister of the United Kingdom, as the Labour Party wins the 1997 United Kingdom general election and returns to government for the first time in 18 years.",
+      "quality": "verified",
+      "date": "1997-05-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-05-01"
+        },
+        {
+          "label": "Byline",
+          "value": "May 1, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "1997 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1997_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        },
+        {
+          "title": "Wikidata Q918503",
+          "url": "https://www.wikidata.org/wiki/Q918503",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-7bc67db8af",
+      "category": "news",
+      "title": "Socialist Party-Led Centre-Left Coalition Won the Second-Round in 1997 French Legislative Elections",
+      "summary": "Socialist Party-led Centre-left coalition won the second-round in 1997 French legislative elections, began with the third Cohabitation (1997–2002).",
+      "quality": "verified",
+      "date": "1997-06-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-06-01"
+        },
+        {
+          "label": "Byline",
+          "value": "June 1, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "1997 French legislative election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1997_French_legislative_election",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        },
+        {
+          "title": "Wikidata Q691731",
+          "url": "https://www.wikidata.org/wiki/Q691731",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-fdd1939069",
+      "category": "news",
+      "title": "The 1997 Central European Flood Occurs Across Poland, Germany",
+      "summary": "The 1997 Central European flood occurs across Poland, Germany, and the Czech Republic.",
+      "quality": "verified",
+      "date": "1997-07-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-07-05"
+        },
+        {
+          "label": "Byline",
+          "value": "July 5, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "1997 Central European flood"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1997_Central_European_flood",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        },
+        {
+          "title": "Wikidata Q315494",
+          "url": "https://www.wikidata.org/wiki/Q315494",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-24afd2a4e8",
+      "category": "news",
+      "title": "The Independent International Commission on Decommissioning Set up in Northern Ireland",
+      "summary": "The Independent International Commission on Decommissioning is set up in Northern Ireland, as part of a peace process.",
+      "quality": "single-source",
+      "date": "1997-08-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-08-26"
+        },
+        {
+          "label": "Byline",
+          "value": "August 26, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "Independent International Commission on Decommissioning"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Independent_International_Commission_on_Decommissioning",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-40d1c0a8e4",
+      "category": "news",
+      "title": "Scotland Votes in Favour of a Devolved Parliament",
+      "summary": "Scotland votes in favour of a devolved Parliament, forming the Scottish Parliament less than two years later.",
+      "quality": "verified",
+      "date": "1997-09-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-09-11"
+        },
+        {
+          "label": "Byline",
+          "value": "September 11, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "1997 Scottish devolution referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1997_Scottish_devolution_referendum",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        },
+        {
+          "title": "Wikidata Q2690249",
+          "url": "https://www.wikidata.org/wiki/Q2690249",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-0dc1280cb0",
+      "category": "news",
+      "title": "First Color Photograph Appears on the Front Page of The New York Times",
+      "summary": "The first color photograph appears on the front page of The New York Times.",
+      "quality": "single-source",
+      "date": "1997-10-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-10-16"
+        },
+        {
+          "label": "Byline",
+          "value": "October 16, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "The New York Times"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_New_York_Times",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-46477a5bf4",
+      "category": "news",
+      "title": "NASA's Tropical Rainfall Measuring Mission Launched",
+      "summary": "NASA's Tropical Rainfall Measuring Mission is launched, the start of the satellite component of the Clouds and the Earth's Radiant Energy System.",
+      "quality": "single-source",
+      "date": "1997-11-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-11-27"
+        },
+        {
+          "label": "Byline",
+          "value": "November 27, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "Tropical Rainfall Measuring Mission"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tropical_Rainfall_Measuring_Mission",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1997-667c533ca7",
+      "category": "news",
+      "title": "Microsoft Releases Windows 98 Beta 3",
+      "summary": "Microsoft releases Windows 98 Beta 3.",
+      "quality": "single-source",
+      "date": "1997-12-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1997-12-15"
+        },
+        {
+          "label": "Byline",
+          "value": "December 15, 1997 · Wikipedia, events of 1997"
+        },
+        {
+          "label": "About",
+          "value": "Windows 98"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_98",
+      "sources": [
+        {
+          "title": "1997 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1997",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:34.139Z"
+        }
+      ]
+    }
+  ]
+}

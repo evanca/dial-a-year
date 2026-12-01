@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 1998,
+  "topic": "news",
+  "contentVersion": "5b72bcb54a8a",
+  "generatedAt": "2026-11-07T19:24:45.763Z",
+  "artifacts": [
+    {
+      "id": "hl-1998-420a2a9d0c",
+      "category": "news",
+      "title": "Iraqi President Saddam Hussein Negotiates a Deal",
+      "summary": "Iraq disarmament crisis: Iraqi President Saddam Hussein negotiates a deal with U.N. Secretary General Kofi Annan, allowing weapons inspectors to return to Baghdad, preventing military action by the United States and United Kingdom.",
+      "quality": "single-source",
+      "date": "1998-02-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-02-20"
+        },
+        {
+          "label": "Byline",
+          "value": "February 20, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "Kofi Annan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kofi_Annan",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-cea9601803",
+      "category": "news",
+      "title": "Prime Minister Poul Nyrup Rasmussen Is Re-Elected",
+      "summary": "1998 Danish general election: Prime Minister Poul Nyrup Rasmussen is re-elected.",
+      "quality": "verified",
+      "date": "1998-03-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-03-11"
+        },
+        {
+          "label": "Byline",
+          "value": "March 11, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "1998 Danish general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1998_Danish_general_election",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q1966237",
+          "url": "https://www.wikidata.org/wiki/Q1966237",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-ae8eed880b",
+      "category": "news",
+      "title": "Patrick Stevedores Fires All 1,400 Employees",
+      "summary": "1998 Australian waterfront dispute: Patrick Stevedores fires all 1,400 employees.",
+      "quality": "verified",
+      "date": "1998-04-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-04-17"
+        },
+        {
+          "label": "Byline",
+          "value": "April 17, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "1998 Australian waterfront dispute"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1998_Australian_waterfront_dispute",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q4593378",
+          "url": "https://www.wikidata.org/wiki/Q4593378",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-bbf41aa549",
+      "category": "news",
+      "title": "Australia Holds Its First National Sorry Day",
+      "summary": "Australia holds its first National Sorry Day.",
+      "quality": "single-source",
+      "date": "1998-05-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-05-26"
+        },
+        {
+          "label": "Byline",
+          "value": "May 26, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "National Sorry Day"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/National_Sorry_Day",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-ff9e3cc962",
+      "category": "news",
+      "title": "Japan Launches the Probe Nozomi to Mars",
+      "summary": "Japan launches the probe Nozomi to Mars, joining the United States and Russia as an outer space-exploring nation.",
+      "quality": "single-source",
+      "date": "1998-07-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-07-05"
+        },
+        {
+          "label": "Byline",
+          "value": "July 5, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "Nozomi (spacecraft)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nozomi_(spacecraft)",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-8009a02a6d",
+      "category": "news",
+      "title": "Russia's Government Devalues the Ruble, Defaults on Domestic Debt",
+      "summary": "Russia's government devalues the ruble, defaults on domestic debt, and declares a moratorium on repayment of foreign debt. This marks the beginning of 1998 Russian financial crisis.",
+      "quality": "verified",
+      "date": "1998-08-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-08-17"
+        },
+        {
+          "label": "Byline",
+          "value": "August 17, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "1998 Russian financial crisis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1998_Russian_financial_crisis",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q1142572",
+          "url": "https://www.wikidata.org/wiki/Q1142572",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-0bca49bd23",
+      "category": "news",
+      "title": "The Government of North Korea Adopts a Military Dictatorship",
+      "summary": "The Government of North Korea adopts a military dictatorship on its 50th anniversary. The constitution is amended, and the late Kim Il Sung is enshrined as the eternal President.",
+      "quality": "single-source",
+      "date": "1998-09-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-09-05"
+        },
+        {
+          "label": "Byline",
+          "value": "September 5, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "Kim Il Sung"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-9ff87373fe",
+      "category": "news",
+      "title": "John Howard's Liberal/National Coalition Government Is Re-Elected with a Substantially Reduced Majority",
+      "summary": "1998 Australian federal election: John Howard's Liberal/National Coalition government is re-elected with a substantially reduced majority, defeating the Labor Party led by Kim Beazley.",
+      "quality": "verified",
+      "date": "1998-10-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-10-03"
+        },
+        {
+          "label": "Byline",
+          "value": "October 3, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "1998 Australian federal election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1998_Australian_federal_election",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q1357740",
+          "url": "https://www.wikidata.org/wiki/Q1357740",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-a697f428c5",
+      "category": "news",
+      "title": "Voyager 1 Overtakes Pioneer 10 as the Most Distant Man-Made Object",
+      "summary": "Voyager 1 overtakes Pioneer 10 as the most distant man-made object from the Solar System, at a distance of 69.419 AU.",
+      "quality": "single-source",
+      "date": "1998-11-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-11-17"
+        },
+        {
+          "label": "Byline",
+          "value": "November 17, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "Solar System"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_System",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1998-7eb40a6b3f",
+      "category": "news",
+      "title": "The U.S. House of Representatives Forwards Articles of Impeachment Against President Clinton",
+      "summary": "The U.S. House of Representatives forwards articles of impeachment against President Clinton to the Senate, making him the second president to be impeached in U.S. history.",
+      "quality": "verified",
+      "date": "1998-12-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-12-19"
+        },
+        {
+          "label": "Byline",
+          "value": "December 19, 1998 · Wikipedia, events of 1998"
+        },
+        {
+          "label": "About",
+          "value": "Impeachment of Bill Clinton"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Impeachment_of_Bill_Clinton",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q4200400",
+          "url": "https://www.wikidata.org/wiki/Q4200400",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2011,
+  "topic": "movies",
+  "contentVersion": "410655e3becb",
+  "generatedAt": "2026-11-07T19:28:28.304Z",
+  "artifacts": [
+    {
+      "id": "tmdb-49018",
+      "category": "movies",
+      "horror": true,
+      "title": "Insidious",
+      "summary": "A family discovers that dark spirits have invaded their home after their son inexplicably falls into an endless sleep.",
+      "quality": "single-source",
+      "date": "2011-03-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-03-31"
+        },
+        {
+          "label": "Director",
+          "value": "James Wan"
+        },
+        {
+          "label": "Starring",
+          "value": "Patrick Wilson, Rose Byrne, Lin Shaye"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tmlDFIUpGRKiuWm9Ixc6CYDk4y0.jpg",
+          "alt": "Poster for Insidious",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Insidious – TMDB",
+            "url": "https://www.themoviedb.org/movie/49018",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/49018",
+      "sources": [
+        {
+          "title": "Insidious – TMDB",
+          "url": "https://www.themoviedb.org/movie/49018",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1771",
+      "category": "movies",
+      "title": "Captain America: The First Avenger",
+      "summary": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort.",
+      "quality": "single-source",
+      "date": "2011-07-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-07-22"
+        },
+        {
+          "label": "Director",
+          "value": "Joe Johnston"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Evans, Hayley Atwell, Sebastian Stan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+          "alt": "Poster for Captain America: The First Avenger",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Captain America: The First Avenger – TMDB",
+            "url": "https://www.themoviedb.org/movie/1771",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1771",
+      "sources": [
+        {
+          "title": "Captain America: The First Avenger – TMDB",
+          "url": "https://www.themoviedb.org/movie/1771",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10195",
+      "category": "movies",
+      "title": "Thor",
+      "summary": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war.",
+      "quality": "single-source",
+      "date": "2011-04-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-04-27"
+        },
+        {
+          "label": "Director",
+          "value": "Kenneth Branagh"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Hemsworth, Natalie Portman, Tom Hiddleston"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+          "alt": "Poster for Thor",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Thor – TMDB",
+            "url": "https://www.themoviedb.org/movie/10195",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10195",
+      "sources": [
+        {
+          "title": "Thor – TMDB",
+          "url": "https://www.themoviedb.org/movie/10195",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12445",
+      "category": "movies",
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "summary": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all.",
+      "quality": "single-source",
+      "date": "2011-07-12",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-07-12"
+        },
+        {
+          "label": "Director",
+          "value": "David Yates"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Radcliffe, Emma Watson, Rupert Grint"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/c54HpQmuwXjHq2C9wmoACjxoom3.jpg",
+          "alt": "Poster for Harry Potter and the Deathly Hallows: Part 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harry Potter and the Deathly Hallows: Part 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/12445",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12445",
+      "sources": [
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/12445",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-77338",
+      "category": "movies",
+      "title": "The Intouchables",
+      "summary": "A true story of two men who should never have met – a quadriplegic aristocrat who was injured in a paragliding accident and a young man from the projects.",
+      "quality": "single-source",
+      "date": "2011-11-02",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-11-02"
+        },
+        {
+          "label": "Director",
+          "value": "Olivier Nakache"
+        },
+        {
+          "label": "Starring",
+          "value": "François Cluzet, Omar Sy, Anne Le Ny"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+          "alt": "Poster for The Intouchables",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Intouchables – TMDB",
+            "url": "https://www.themoviedb.org/movie/77338",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/77338",
+      "sources": [
+        {
+          "title": "The Intouchables – TMDB",
+          "url": "https://www.themoviedb.org/movie/77338",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1865",
+      "category": "movies",
+      "title": "Pirates of the Caribbean: On Stranger Tides",
+      "summary": "When Jack crosses paths with a woman from his past, he's not sure if it's love...or if she's a ruthless con artist using him to find the fabled Fountain of Youth.",
+      "quality": "single-source",
+      "date": "2011-05-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-05-15"
+        },
+        {
+          "label": "Director",
+          "value": "Rob Marshall"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Penélope Cruz, Geoffrey Rush"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/keGfSvCmYj7CvdRx36OdVrAEibE.jpg",
+          "alt": "Poster for Pirates of the Caribbean: On Stranger Tides",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pirates of the Caribbean: On Stranger Tides – TMDB",
+            "url": "https://www.themoviedb.org/movie/1865",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1865",
+      "sources": [
+        {
+          "title": "Pirates of the Caribbean: On Stranger Tides – TMDB",
+          "url": "https://www.themoviedb.org/movie/1865",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-64690",
+      "category": "movies",
+      "title": "Drive",
+      "summary": "Driver is a skilled Hollywood stuntman who moonlights as a getaway driver for criminals.",
+      "quality": "single-source",
+      "date": "2011-09-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-09-15"
+        },
+        {
+          "label": "Director",
+          "value": "Nicolas Winding Refn"
+        },
+        {
+          "label": "Starring",
+          "value": "Ryan Gosling, Carey Mulligan, Bryan Cranston"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/602vevIURmpDfzbnv5Ubi6wIkQm.jpg",
+          "alt": "Poster for Drive",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Drive – TMDB",
+            "url": "https://www.themoviedb.org/movie/64690",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/64690",
+      "sources": [
+        {
+          "title": "Drive – TMDB",
+          "url": "https://www.themoviedb.org/movie/64690",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-61791",
+      "category": "movies",
+      "title": "Rise of the Planet of the Apes",
+      "summary": "A highly intelligent chimpanzee named Caesar has been living a peaceful suburban life ever since he was born.",
+      "quality": "single-source",
+      "date": "2011-08-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-08-03"
+        },
+        {
+          "label": "Director",
+          "value": "Rupert Wyatt"
+        },
+        {
+          "label": "Starring",
+          "value": "Andy Serkis, James Franco, Freida Pinto"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oqA45qMyyo1TtrnVEBKxqmTPhbN.jpg",
+          "alt": "Poster for Rise of the Planet of the Apes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rise of the Planet of the Apes – TMDB",
+            "url": "https://www.themoviedb.org/movie/61791",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/61791",
+      "sources": [
+        {
+          "title": "Rise of the Planet of the Apes – TMDB",
+          "url": "https://www.themoviedb.org/movie/61791",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-49530",
+      "category": "movies",
+      "title": "In Time",
+      "summary": "In the not-too-distant future, the aging gene has been switched off.",
+      "quality": "single-source",
+      "date": "2011-10-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-10-27"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Niccol"
+        },
+        {
+          "label": "Starring",
+          "value": "Amanda Seyfried, Justin Timberlake, Cillian Murphy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3Mwj2sIONQckOZP3YwsUXF7U5I4.jpg",
+          "alt": "Poster for In Time",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "In Time – TMDB",
+            "url": "https://www.themoviedb.org/movie/49530",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/49530",
+      "sources": [
+        {
+          "title": "In Time – TMDB",
+          "url": "https://www.themoviedb.org/movie/49530",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-51876",
+      "category": "movies",
+      "title": "Limitless",
+      "summary": "The life of an unsuccessful writer is transformed by a top-secret 'smart drug' that allows him to use 100% of his brain and become a perfect version of himself.",
+      "quality": "single-source",
+      "date": "2011-03-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2011-03-17"
+        },
+        {
+          "label": "Director",
+          "value": "Neil Burger"
+        },
+        {
+          "label": "Starring",
+          "value": "Bradley Cooper, Robert De Niro, Abbie Cornish"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/r8anWUCVK7MZEolcfPrM9eFkRO4.jpg",
+          "alt": "Poster for Limitless",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Limitless – TMDB",
+            "url": "https://www.themoviedb.org/movie/51876",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:28.629Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/51876",
+      "sources": [
+        {
+          "title": "Limitless – TMDB",
+          "url": "https://www.themoviedb.org/movie/51876",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:28.629Z"
+        }
+      ]
+    }
+  ]
+}

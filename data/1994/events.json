@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "year": 1994,
+  "topic": "events",
+  "contentVersion": "25bf6111aa42",
+  "generatedAt": "2026-11-07T19:23:57.177Z",
+  "artifacts": [
+    {
+      "id": "wp-1994-32390778c5",
+      "category": "events",
+      "title": "The 1994 Winter Olympics begin in Lillehammer.",
+      "summary": "The 1994 Winter Olympics begin in Lillehammer.",
+      "quality": "verified",
+      "date": "1994-02-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-02-12"
+        },
+        {
+          "label": "About",
+          "value": "1994 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1994_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        },
+        {
+          "title": "Wikidata Q9663",
+          "url": "https://www.wikidata.org/wiki/Q9663",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-15c0d8ab7c",
+      "category": "events",
+      "title": "TV tycoon Silvio Berlusconi's right-wing coalition wins the Italian general election.",
+      "summary": "TV tycoon Silvio Berlusconi's right-wing coalition wins the Italian general election.",
+      "quality": "verified",
+      "date": "1994-03-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-03-27"
+        },
+        {
+          "label": "About",
+          "value": "1994 Italian general election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Silvio_Berlusconi_1994_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "1994 Italian general election",
+          "rights": "Public domain · Camera dei deputati",
+          "source": {
+            "title": "File:Silvio_Berlusconi_1994_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASilvio_Berlusconi_1994_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1994_Italian_general_election",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        },
+        {
+          "title": "Wikidata Q520749",
+          "url": "https://www.wikidata.org/wiki/Q520749",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-3c53caf7fd",
+      "category": "events",
+      "title": "South Africa adopts a new national flag, replacing the \"Oranje, Blanje, Blou\" flag adopted in 1928 that was used during apartheid.",
+      "summary": "South Africa adopts a new national flag, replacing the \"Oranje, Blanje, Blou\" flag adopted in 1928 that was used during apartheid.",
+      "quality": "single-source",
+      "date": "1994-04-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-04-20"
+        },
+        {
+          "label": "About",
+          "value": "Flag of South Africa"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/960px-Flag_of_South_Africa.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Flag of South Africa",
+          "rights": "Public domain · Flag design by Frederick Brownell , image by Wikimedia Commons users",
+          "source": {
+            "title": "File:Flag_of_South_Africa.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_South_Africa.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Flag_of_South_Africa",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-2c930ad81e",
+      "category": "events",
+      "title": "South Africa holds its first fully multiracial elections, marking the final end of the last vestiges of apartheid.",
+      "summary": "South Africa holds its first fully multiracial elections, marking the final end of the last vestiges of apartheid. Nelson Mandela wins the elections and is sworn in as the first democratically elected president the following month.",
+      "quality": "verified",
+      "date": "1994-04-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-04-27"
+        },
+        {
+          "label": "About",
+          "value": "1994 South African general election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/960px-Nelson_Mandela_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1994 South African general election",
+          "rights": "CC BY-SA 2.0 · Kingkongphoto www.celebrity-photos.com from Laurel",
+          "source": {
+            "title": "File:Nelson_Mandela_1994.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANelson_Mandela_1994.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        },
+        {
+          "title": "Wikidata Q957012",
+          "url": "https://www.wikidata.org/wiki/Q957012",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-76a79a7371",
+      "category": "events",
+      "title": "The 1994 FIFA World Cup starts in the United States.",
+      "summary": "The 1994 FIFA World Cup starts in the United States.",
+      "quality": "verified",
+      "date": "1994-06-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-06-17"
+        },
+        {
+          "label": "About",
+          "value": "1994 FIFA World Cup"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/1994_FIFA_World_Cup.svg/960px-1994_FIFA_World_Cup.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1994 FIFA World Cup",
+          "rights": "Public domain · FIFA",
+          "source": {
+            "title": "File:1994_FIFA_World_Cup.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1994_FIFA_World_Cup.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        },
+        {
+          "title": "Wikidata Q101751",
+          "url": "https://www.wikidata.org/wiki/Q101751",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-10d136b9f8",
+      "category": "events",
+      "title": "Jeff Bezos founds Amazon.",
+      "summary": "Jeff Bezos founds Amazon.",
+      "quality": "single-source",
+      "date": "1994-07-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-07-05"
+        },
+        {
+          "label": "About",
+          "value": "Amazon (company)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Amazon_(company)",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-a95806705a",
+      "category": "events",
+      "title": "1994 civil war in Yemen: Aden is occupied by troops from North Yemen.",
+      "summary": "1994 civil war in Yemen: Aden is occupied by troops from North Yemen.",
+      "quality": "verified",
+      "date": "1994-07-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-07-07"
+        },
+        {
+          "label": "About",
+          "value": "Yemeni civil war (1994)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Collage_of_the_Yemeni_civil_war_%281994%29_created_from_photos_uploaded_on_Wikimedia_Commons.jpg/960px-Collage_of_the_Yemeni_civil_war_%281994%29_created_from_photos_uploaded_on_Wikimedia_Commons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Yemeni civil war (1994)",
+          "rights": "CC BY-SA 4.0 · Algirr",
+          "source": {
+            "title": "File:Collage_of_the_Yemeni_civil_war_(1994)_created_from_photos_uploaded_on_Wikimedia_Commons.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACollage_of_the_Yemeni_civil_war_(1994)_created_from_photos_uploaded_on_Wikimedia_Commons.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(1994)",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        },
+        {
+          "title": "Wikidata Q2461485",
+          "url": "https://www.wikidata.org/wiki/Q2461485",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-49f2689aca",
+      "category": "events",
+      "title": "c. August – Pizza Hut becomes the first restaurant to offer online food ordering, in California.",
+      "summary": "c. August – Pizza Hut becomes the first restaurant to offer online food ordering, in California.",
+      "quality": "partial",
+      "date": "1994-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-08"
+        },
+        {
+          "label": "About",
+          "value": "Pizza Hut"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pizza_Hut",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-afacbe0476",
+      "category": "events",
+      "title": "Palau gains independence from the United Nations Trusteeship Council.",
+      "summary": "Palau gains independence from the United Nations Trusteeship Council.",
+      "quality": "single-source",
+      "date": "1994-10-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-10-01"
+        },
+        {
+          "label": "About",
+          "value": "Palau"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Palau",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-97d7d33a45",
+      "category": "events",
+      "title": "WXYC, the student radio station of the University of North Carolina at Chapel Hill, provides the world's first internet radio broadcast.",
+      "summary": "WXYC, the student radio station of the University of North Carolina at Chapel Hill, provides the world's first internet radio broadcast.",
+      "quality": "single-source",
+      "date": "1994-11-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-11-07"
+        },
+        {
+          "label": "About",
+          "value": "Webcast"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Webcast",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-bd32834304",
+      "category": "events",
+      "title": "Sony releases the PlayStation video game system in Japan…",
+      "summary": "Sony releases the PlayStation video game system in Japan; it will sell over 100 million units worldwide by the time it is discontinued in 2006.",
+      "quality": "single-source",
+      "date": "1994-12-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-12-03"
+        },
+        {
+          "label": "About",
+          "value": "PlayStation (console)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1994-bd272c9549",
+      "category": "events",
+      "title": "Construction commences on the Three Gorges Dam, at Sandouping, China.",
+      "summary": "Construction commences on the Three Gorges Dam, at Sandouping, China.",
+      "quality": "single-source",
+      "date": "1994-12-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-12-14"
+        },
+        {
+          "label": "About",
+          "value": "Three Gorges Dam"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    }
+  ]
+}

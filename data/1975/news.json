@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 1975,
+  "topic": "news",
+  "contentVersion": "83b5ffedfca7",
+  "generatedAt": "2026-11-07T19:17:08.450Z",
+  "artifacts": [
+    {
+      "id": "hl-1975-1d0cd08eb1",
+      "category": "news",
+      "title": "The Argentinian President Isabel Perón Decrees Operativo Independencia",
+      "summary": "The Argentinian president Isabel Perón decrees Operativo Independencia, aiming to neutralize or annihilate the \"subversive elements\" in the province of Tucuman. She assumes extraordinary powers.",
+      "quality": "verified",
+      "date": "1975-02-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-02-05"
+        },
+        {
+          "label": "Byline",
+          "value": "February 5, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "Operation Independence"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Operation_Independence",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        },
+        {
+          "title": "Wikidata Q596543",
+          "url": "https://www.wikidata.org/wiki/Q596543",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-68e8235a5a",
+      "category": "news",
+      "title": "Aston Villa Win the English Football League Cup at Wembley",
+      "summary": "Aston Villa win the English Football League Cup at Wembley, beating Norwich City 1–0 in the final.",
+      "quality": "single-source",
+      "date": "1975-03-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-03-01"
+        },
+        {
+          "label": "Byline",
+          "value": "March 1, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "Aston Villa F.C."
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-6eb50da9e0",
+      "category": "news",
+      "title": "North Vietnam Concludes Its East Sea Campaign",
+      "summary": "Vietnam War: North Vietnam concludes its East Sea Campaign by capturing all of the Spratly Islands that were being held by South Vietnam.",
+      "quality": "partial",
+      "date": "1975-04-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-04-29"
+        },
+        {
+          "label": "Byline",
+          "value": "April 29, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "Vietnam War"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vietnam_War",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        },
+        {
+          "title": "Wikidata Q8740",
+          "url": "https://www.wikidata.org/wiki/Q8740",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-153570af9a",
+      "category": "news",
+      "title": "Prime Minister Indira Gandhi Declares a State of Emergency in India",
+      "summary": "Prime Minister Indira Gandhi declares a state of emergency in India, suspending civil liberties and elections.",
+      "quality": "verified",
+      "date": "1975-06-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-06-25"
+        },
+        {
+          "label": "Byline",
+          "value": "June 25, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "The Emergency (India)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Emergency_(India)",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        },
+        {
+          "title": "Wikidata Q2726232",
+          "url": "https://www.wikidata.org/wiki/Q2726232",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-4bdd2e298b",
+      "category": "news",
+      "title": "São Tomé and Príncipe Declare Independence from Portugal",
+      "summary": "São Tomé and Príncipe declare independence from Portugal.",
+      "quality": "single-source",
+      "date": "1975-07-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-07-12"
+        },
+        {
+          "label": "Byline",
+          "value": "July 12, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "São Tomé and Príncipe"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-a98a79d15f",
+      "category": "news",
+      "title": "NASA Launches the Viking 1 Planetary Probe Toward Mars",
+      "summary": "Viking program: NASA launches the Viking 1 planetary probe toward Mars.",
+      "quality": "single-source",
+      "date": "1975-08-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-08-20"
+        },
+        {
+          "label": "Byline",
+          "value": "August 20, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "Viking 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Viking_1",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-71f61aed34",
+      "category": "news",
+      "title": "Rembrandt's Painting The Night Watch Slashed a Dozen Times at the Rijksmuseum",
+      "summary": "Rembrandt's painting The Night Watch is slashed a dozen times at the Rijksmuseum in Amsterdam.",
+      "quality": "single-source",
+      "date": "1975-09-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-09-14"
+        },
+        {
+          "label": "Byline",
+          "value": "September 14, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "Rembrandt"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rembrandt",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-42b230c0a9",
+      "category": "news",
+      "title": "The Racial Discrimination Act 1975 Takes Effect in Australia",
+      "summary": "The Racial Discrimination Act 1975 takes effect in Australia.",
+      "quality": "verified",
+      "date": "1975-10-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-10-31"
+        },
+        {
+          "label": "Byline",
+          "value": "October 31, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "Racial Discrimination Act 1975"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Racial_Discrimination_Act_1975",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        },
+        {
+          "title": "Wikidata Q1525477",
+          "url": "https://www.wikidata.org/wiki/Q1525477",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-e6a6616b7d",
+      "category": "news",
+      "title": "Suriname Gains Independence from the Kingdom of the Netherlands",
+      "summary": "Suriname gains independence from the Kingdom of the Netherlands.",
+      "quality": "single-source",
+      "date": "1975-11-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-11-25"
+        },
+        {
+          "label": "Byline",
+          "value": "November 25, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "Suriname"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Suriname",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1975-b5e6e563e6",
+      "category": "news",
+      "title": "The Algerian President Houari Boumediene Orders the Expulsion of All Moroccans",
+      "summary": "The Algerian president Houari Boumediene orders the expulsion of all Moroccans from Algeria.",
+      "quality": "verified",
+      "date": "1975-12-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-12-18"
+        },
+        {
+          "label": "Byline",
+          "value": "December 18, 1975 · Wikipedia, events of 1975"
+        },
+        {
+          "label": "About",
+          "value": "Expulsion of Moroccans from Algeria"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Expulsion_of_Moroccans_from_Algeria",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        },
+        {
+          "title": "Wikidata Q3062308",
+          "url": "https://www.wikidata.org/wiki/Q3062308",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

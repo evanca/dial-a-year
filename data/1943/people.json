@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "year": 1943,
+  "topic": "people",
+  "contentVersion": "228f6a08c15f",
+  "generatedAt": "2026-11-07T19:09:01.226Z",
+  "artifacts": [
+    {
+      "id": "wd-q9036",
+      "category": "people",
+      "title": "Nikola Tesla",
+      "summary": "Nikola Tesla (10 July 1856 – 7 January 1943) was a Serbian-American engineer, futurist, and inventor. He is known for his contributions to the design of the modern alternating current (AC) electricity supply system. Born and raised in the Austro-Hungarian Empire, Tesla first studied engineering and physics in the 1870s without receiving a degree.",
+      "quality": "verified",
+      "date": "1943-01-07",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-01-07"
+        },
+        {
+          "label": "Born",
+          "value": "1856"
+        },
+        {
+          "label": "Known as",
+          "value": "Serbian-American engineer and inventor (1856-1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tesla_circa_1890.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Nikola Tesla",
+          "rights": "Public domain · Napoleon Sarony",
+          "source": {
+            "title": "File:Tesla_circa_1890.jpeg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATesla_circa_1890.jpeg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "sources": [
+        {
+          "title": "Wikidata Q9036",
+          "url": "https://www.wikidata.org/wiki/Q9036",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Nikola Tesla – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q41585",
+      "category": "people",
+      "title": "David Hilbert",
+      "summary": "David Hilbert (23 January 1862 – 14 February 1943) was a German mathematician and philosopher of mathematics and one of the most influential mathematicians of all time. Hilbert discovered and developed a broad range of fundamental ideas including invariant theory, the calculus of variations, commutative algebra, algebraic number theory, the foundations of geometry, spectral theory of operators and its application to integral equations, mathematical physics, and the foundations of mathematics (particularly proof theory). He adopted and defended Georg Cantor's set theory and transfinite numbers.",
+      "quality": "verified",
+      "date": "1943-02-14",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-02-14"
+        },
+        {
+          "label": "Born",
+          "value": "1862"
+        },
+        {
+          "label": "Known as",
+          "value": "German mathematician (1862–1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Hilbert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "David Hilbert",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Hilbert.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHilbert.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/David_Hilbert",
+      "sources": [
+        {
+          "title": "Wikidata Q41585",
+          "url": "https://www.wikidata.org/wiki/Q41585",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "David Hilbert – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/David_Hilbert",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q79000",
+      "category": "people",
+      "title": "Pieter Zeeman",
+      "summary": "Pieter Zeeman (25 May 1865 – 9 October 1943) was a Dutch experimental physicist who shared the 1902 Nobel Prize in Physics with Hendrik Lorentz for their discovery and theoretical explanation of the Zeeman effect.",
+      "quality": "verified",
+      "date": "1943-10-09",
+      "country": "NL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-10-09"
+        },
+        {
+          "label": "Born",
+          "value": "1865"
+        },
+        {
+          "label": "Known as",
+          "value": "Dutch physicist (1865–1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Pieter_Zeeman.jpg/960px-Pieter_Zeeman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Pieter Zeeman",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Pieter_Zeeman.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APieter_Zeeman.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pieter_Zeeman",
+      "sources": [
+        {
+          "title": "Wikidata Q79000",
+          "url": "https://www.wikidata.org/wiki/Q79000",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Pieter Zeeman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pieter_Zeeman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q157309",
+      "category": "people",
+      "title": "Simone Weil",
+      "summary": "Simone Adolphine Weil (3 February 1909 – 24 August 1943) was a French philosopher, mystic, political activist and labourer. Despite her short life, her ideas concerning religion, spirituality and politics have remained widely influential in contemporary philosophy. She was born in Paris to an Alsatian Jewish family.",
+      "quality": "verified",
+      "date": "1943-08-24",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-08-24"
+        },
+        {
+          "label": "Born",
+          "value": "1909"
+        },
+        {
+          "label": "Known as",
+          "value": "French philosopher, writer, and social activist (1909–1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Simone_Weil_1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Simone Weil",
+          "rights": "Public domain · Unknown",
+          "source": {
+            "title": "File:Simone_Weil_1943.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASimone_Weil_1943.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Simone_Weil",
+      "sources": [
+        {
+          "title": "Wikidata Q157309",
+          "url": "https://www.wikidata.org/wiki/Q157309",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Simone Weil – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simone_Weil",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q131861",
+      "category": "people",
+      "title": "Sergei Rachmaninoff",
+      "summary": "Sergei Vasilyevich Rachmaninoff (1 April [O.S. 20 March] 1873 – 28 March 1943) was a Russian composer, virtuoso pianist, and conductor. Rachmaninoff is widely considered one of the finest pianists of his day and, as a composer, one of the last great representatives of Romanticism in Russian classical music. Early influences of Tchaikovsky, Rimsky-Korsakov, and other Russian composers gave way to a thoroughly personal idiom notable for its song-like melodicism, expressiveness, dense contrapuntal textures, and rich orchestral colours.",
+      "quality": "verified",
+      "date": "1943-03-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-03-28"
+        },
+        {
+          "label": "Born",
+          "value": "1873"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian composer, pianist and conductor (1873–1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sergei_Rachmaninoff_cph.3a40575.jpg/960px-Sergei_Rachmaninoff_cph.3a40575.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Sergei Rachmaninoff",
+          "rights": "Public domain · Kubey-Rembrandt Studios (Philadephia, Pennsylvania)",
+          "source": {
+            "title": "File:Sergei_Rachmaninoff_cph.3a40575.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASergei_Rachmaninoff_cph.3a40575.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
+      "sources": [
+        {
+          "title": "Wikidata Q131861",
+          "url": "https://www.wikidata.org/wiki/Q131861",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Sergei Rachmaninoff – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q225554",
+      "category": "people",
+      "title": "Henrik Pontoppidan",
+      "summary": "Henrik Pontoppidan (24 July 1857 – 21 August 1943) was a Danish realist writer who shared with Karl Gjellerup the Nobel Prize for Literature in 1917 for \"his authentic descriptions of present-day life in Denmark.\" Pontoppidan's novels and short stories — informed with a desire for social progress but despairing, later in his life, of its realization — present an unusually comprehensive picture of his country and his epoch. As a writer he was an interesting figure, distancing himself both from the conservative environment in which he was brought up and from his socialist contemporaries and friends. He was the youngest and in many ways the most original and influential member of the Modern Break-Through.",
+      "quality": "verified",
+      "date": "1943-08-21",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-08-21"
+        },
+        {
+          "label": "Born",
+          "value": "1857"
+        },
+        {
+          "label": "Known as",
+          "value": "Danish writer, Nobel Laureate"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Henrik_Pontoppidan_1913.jpg/960px-Henrik_Pontoppidan_1913.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Henrik Pontoppidan",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Henrik_Pontoppidan_1913.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHenrik_Pontoppidan_1913.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Henrik_Pontoppidan",
+      "sources": [
+        {
+          "title": "Wikidata Q225554",
+          "url": "https://www.wikidata.org/wiki/Q225554",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Henrik Pontoppidan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Henrik_Pontoppidan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q214565",
+      "category": "people",
+      "title": "Beatrix Potter",
+      "summary": "Helen Beatrix Heelis (née Potter; 28 July 1866 – 22 December 1943), usually known as Beatrix Potter ( BEE-ə-triks), was an English writer, illustrator, natural scientist, and conservationist. She is best known for her children's books featuring animals, such as The Tale of Peter Rabbit, which was her first commercially published work in 1902. Her books, including The Tale of Jemima Puddle Duck and The Tale of Tom Kitten, have sold more than 250 million copies.",
+      "quality": "verified",
+      "date": "1943-12-22",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-12-22"
+        },
+        {
+          "label": "Born",
+          "value": "1866"
+        },
+        {
+          "label": "Known as",
+          "value": "British children's writer and illustrator (1866–1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Beatrix_Potter_by_King_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Beatrix Potter",
+          "rights": "Public domain · Charles G.Y. King (1854-1937)",
+          "source": {
+            "title": "File:Beatrix_Potter_by_King_cropped.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABeatrix_Potter_by_King_cropped.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Beatrix_Potter",
+      "sources": [
+        {
+          "title": "Wikidata Q214565",
+          "url": "https://www.wikidata.org/wiki/Q214565",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Beatrix Potter – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Beatrix_Potter",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q84405",
+      "category": "people",
+      "title": "Karl Landsteiner",
+      "summary": "Karl Landsteiner (14 June 1868 – 26 June 1943) was an Austrian-American biologist, physician, and immunologist. He emigrated with his family to New York in 1923 at the age of 55 for professional opportunities, working for the Rockefeller Institute. He had distinguished the main blood groups in 1901, having developed the modern system of classification of blood groups from his identification of the presence of agglutinins in the blood.",
+      "quality": "verified",
+      "date": "1943-06-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-06-26"
+        },
+        {
+          "label": "Born",
+          "value": "1868"
+        },
+        {
+          "label": "Known as",
+          "value": "Jewish-Austrian biologist, physician and Nobel Prize laureate"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Karl_Landsteiner_nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Karl Landsteiner",
+          "rights": "Public domain · Bachrach Studios",
+          "source": {
+            "title": "File:Karl_Landsteiner_nobel.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKarl_Landsteiner_nobel.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Karl_Landsteiner",
+      "sources": [
+        {
+          "title": "Wikidata Q84405",
+          "url": "https://www.wikidata.org/wiki/Q84405",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Karl Landsteiner – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Landsteiner",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q152325",
+      "category": "people",
+      "title": "Isoroku Yamamoto",
+      "summary": "Isoroku Yamamoto (山本 五十六, Yamamoto Isoroku; April 4, 1884 – April 18, 1943) was an admiral of the Imperial Japanese Navy (IJN) and the commander of the Combined Fleet during World War II. He commanded the fleet from 1939 until his death in 1943, overseeing the start of the Pacific War in 1941 and Japan's initial successes and defeats before his plane was shot down by U.S. fighter aircraft over New Guinea. Yamamoto graduated from the Imperial Naval Academy in 1904 and served in the Russo-Japanese War, where he lost two fingers at the Battle of Tsushima. He later studied at Harvard University in the United States and was appointed naval attaché to the Japanese embassy in Washington.",
+      "quality": "verified",
+      "date": "1943-04-18",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-04-18"
+        },
+        {
+          "label": "Born",
+          "value": "1884"
+        },
+        {
+          "label": "Known as",
+          "value": "Japanese Marshal Admiral (1884–1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Portrait_of_Yamamoto_Isoroku_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Isoroku Yamamoto",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Portrait_of_Yamamoto_Isoroku_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Yamamoto_Isoroku_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Isoroku_Yamamoto",
+      "sources": [
+        {
+          "title": "Wikidata Q152325",
+          "url": "https://www.wikidata.org/wiki/Q152325",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Isoroku Yamamoto – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isoroku_Yamamoto",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76972",
+      "category": "people",
+      "title": "Sophie Scholl",
+      "summary": "Sophia Magdalena Scholl (9 May 1921 – 22 February 1943) was a German student and anti-Nazi political activist, active in the White Rose non-violent resistance group in Nazi Germany. Raised in a politically engaged family, Scholl initially joined the Bund Deutscher Mädel, the female branch of the Hitler Youth, but later became critical of the Nazi regime. Influenced by philosophy, theology, and the writings of Theodor Haecker, she became involved in passive resistance efforts alongside her brother, Hans, and fellow students.",
+      "quality": "verified",
+      "date": "1943-02-22",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-02-22"
+        },
+        {
+          "label": "Born",
+          "value": "1921"
+        },
+        {
+          "label": "Known as",
+          "value": "German resistance fighter during the Nazi regime, member of the White Rose (1921-1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Gestapo_photo_of_Sophie_Scholl_taken_after_her_capture_on_February_18%2C_1943-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Sophie Scholl",
+          "rights": "Public domain · Unknown german police officer",
+          "source": {
+            "title": "File:Gestapo_photo_of_Sophie_Scholl_taken_after_her_capture_on_February_18,_1943-2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGestapo_photo_of_Sophie_Scholl_taken_after_her_capture_on_February_18%2C_1943-2.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sophie_Scholl",
+      "sources": [
+        {
+          "title": "Wikidata Q76972",
+          "url": "https://www.wikidata.org/wiki/Q76972",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Sophie Scholl – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sophie_Scholl",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q296898",
+      "category": "people",
+      "title": "George Washington Carver",
+      "summary": "George Washington Carver (c. 1864 – January 5, 1943) was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion. He was one of the most prominent Black scientists of the early 20th century.",
+      "quality": "verified",
+      "date": "1943-01-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-01-05"
+        },
+        {
+          "label": "Born",
+          "value": "1864"
+        },
+        {
+          "label": "Known as",
+          "value": "African American botanist and inventor (1864-1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg/960px-George_Washington_Carver_c1910_-_Restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "George Washington Carver",
+          "rights": "Public domain · Adam Cuerden",
+          "source": {
+            "title": "File:George_Washington_Carver_c1910_-_Restoration.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeorge_Washington_Carver_c1910_-_Restoration.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+      "sources": [
+        {
+          "title": "Wikidata Q296898",
+          "url": "https://www.wikidata.org/wiki/Q296898",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "George Washington Carver – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q274540",
+      "category": "people",
+      "title": "Alexandre Millerand",
+      "summary": "Alexandre Millerand (French: [alɛksɑ̃dʁ milʁɑ̃]; (1859-02-10)10 February 1859 – (1943-04-06)6 April 1943) was a French politician who served as President of France from 1920 to 1924, having previously served as Prime Minister of France earlier in 1920. His participation in Waldeck-Rousseau's cabinet at the start of the 20th century, alongside the Marquis de Galliffet, who had directed the repression of the 1871 Paris Commune, sparked a debate in the French Section of the Workers' International (SFIO) and in the Second International about the participation of socialists in bourgeois governments. In 1912 Millerand was appointed as war minister in Poincaré's cabinet.",
+      "quality": "verified",
+      "date": "1943-04-06",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1943-04-06"
+        },
+        {
+          "label": "Born",
+          "value": "1859"
+        },
+        {
+          "label": "Known as",
+          "value": "French lawyer and statesman (1859–1943)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Alexandre_Millerand_%28cropped%29.jpg/960px-Alexandre_Millerand_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Alexandre Millerand",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Alexandre_Millerand_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlexandre_Millerand_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alexandre_Millerand",
+      "sources": [
+        {
+          "title": "Wikidata Q274540",
+          "url": "https://www.wikidata.org/wiki/Q274540",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:09:25.771Z"
+        },
+        {
+          "title": "Alexandre Millerand – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandre_Millerand",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

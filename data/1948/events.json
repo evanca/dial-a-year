@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "year": 1948,
+  "topic": "events",
+  "contentVersion": "87d0e490e44e",
+  "generatedAt": "2026-11-07T19:10:56.064Z",
+  "artifacts": [
+    {
+      "id": "wp-1948-2fd1a81bc1",
+      "category": "events",
+      "title": "The 1948 Winter Olympics open in St Moritz, Switzerland.",
+      "summary": "The 1948 Winter Olympics open in St Moritz, Switzerland.",
+      "quality": "verified",
+      "date": "1948-01-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-01-30"
+        },
+        {
+          "label": "About",
+          "value": "1948 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1948_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        },
+        {
+          "title": "Wikidata Q9615",
+          "url": "https://www.wikidata.org/wiki/Q9615",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-c547131099",
+      "category": "events",
+      "title": "The Soviet Union begins to jam Voice of America broadcasts.",
+      "summary": "The Soviet Union begins to jam Voice of America broadcasts.",
+      "quality": "single-source",
+      "date": "1948-02-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-02-01"
+        },
+        {
+          "label": "About",
+          "value": "Voice of America"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Voice_of_America",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-2a57096945",
+      "category": "events",
+      "title": "Renowned Italian conductor Arturo Toscanini makes his television debut…",
+      "summary": "Renowned Italian conductor Arturo Toscanini makes his television debut, conducting the NBC Symphony Orchestra in an all-Wagner program in the United States.",
+      "quality": "single-source",
+      "date": "1948-03-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-03-20"
+        },
+        {
+          "label": "About",
+          "value": "Richard Wagner"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Richard_Wagner",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-a8fc7e4965",
+      "category": "events",
+      "title": "Beethoven's Symphony No. 9 is played on television in its entirety for the first time…",
+      "summary": "Beethoven's Symphony No. 9 is played on television in its entirety for the first time, in a series of concerts featuring Arturo Toscanini conducting the NBC Symphony Orchestra in the United States. The chorus is conducted by Robert Shaw.",
+      "quality": "single-source",
+      "date": "1948-04-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-04-03"
+        },
+        {
+          "label": "About",
+          "value": "Arturo Toscanini"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Arturo_Toscanini",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-6dfb821bbc",
+      "category": "events",
+      "title": "Burma joins the United Nations.",
+      "summary": "Burma joins the United Nations.",
+      "quality": "single-source",
+      "date": "1948-04-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-04-19"
+        },
+        {
+          "label": "About",
+          "value": "Myanmar"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Myanmar",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-078e1095c4",
+      "category": "events",
+      "title": "Daniel François Malan defeats Jan Smuts and becomes Prime Minister of South Africa…",
+      "summary": "Daniel François Malan defeats Jan Smuts and becomes Prime Minister of South Africa, which starts the era of apartheid (which is finally dismantled by F. W. de Klerk in 1994).",
+      "quality": "single-source",
+      "date": "1948-05-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-05-28"
+        },
+        {
+          "label": "About",
+          "value": "Apartheid"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apartheid",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-219df8040f",
+      "category": "events",
+      "title": "The first World Health Assembly of the World Health Organization is held in Geneva.",
+      "summary": "The first World Health Assembly of the World Health Organization is held in Geneva.",
+      "quality": "single-source",
+      "date": "1948-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-06-24"
+        },
+        {
+          "label": "About",
+          "value": "World Health Organization"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/World_Health_Organization",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-ba36d2b44e",
+      "category": "events",
+      "title": "Lotte Group, a global conglomerate in Northeast Asia (South Korea and Japan), is founded.",
+      "summary": "Lotte Group, a global conglomerate in Northeast Asia (South Korea and Japan), is founded.",
+      "quality": "single-source",
+      "date": "1948-06-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-06-28"
+        },
+        {
+          "label": "About",
+          "value": "South Korea"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/South_Korea",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-ddebb2a624",
+      "category": "events",
+      "title": "The 1948 Summer Olympics begin in London, the first since the 1936 Summer Olympics in Berlin.",
+      "summary": "The 1948 Summer Olympics begin in London, the first since the 1936 Summer Olympics in Berlin.",
+      "quality": "verified",
+      "date": "1948-07-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-07-29"
+        },
+        {
+          "label": "About",
+          "value": "1948 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1948_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        },
+        {
+          "title": "Wikidata Q8403",
+          "url": "https://www.wikidata.org/wiki/Q8403",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-3b6f8e245a",
+      "category": "events",
+      "title": "The northern half of Korea is formally declared the Democratic People's Republic of Korea (North Korea), with Kim Il Sung as prime minister.",
+      "summary": "The northern half of Korea is formally declared the Democratic People's Republic of Korea (North Korea), with Kim Il Sung as prime minister.",
+      "quality": "single-source",
+      "date": "1948-09-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-09-09"
+        },
+        {
+          "label": "About",
+          "value": "North Korea"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/North_Korea",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-6959a9c3da",
+      "category": "events",
+      "title": "Laurence Olivier's film of Hamlet opens in the U.S.",
+      "summary": "Laurence Olivier's film of Hamlet opens in the U.S.",
+      "quality": "single-source",
+      "date": "1948-09-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-09-29"
+        },
+        {
+          "label": "About",
+          "value": "Hamlet (1948 film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hamlet_(1948_film)",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1948-45962f6f94",
+      "category": "events",
+      "title": "The United Nations General Assembly adopts the Universal Declaration of Human Rights.",
+      "summary": "The United Nations General Assembly adopts the Universal Declaration of Human Rights.",
+      "quality": "single-source",
+      "date": "1948-12-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1948-12-10"
+        },
+        {
+          "label": "About",
+          "value": "Universal Declaration of Human Rights"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+      "sources": [
+        {
+          "title": "1948 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1948",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:57.131Z"
+        }
+      ]
+    }
+  ]
+}

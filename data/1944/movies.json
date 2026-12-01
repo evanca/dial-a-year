@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1944,
+  "topic": "movies",
+  "contentVersion": "6e37b1004b91",
+  "generatedAt": "2026-11-07T19:09:32.077Z",
+  "artifacts": [
+    {
+      "id": "tmdb-3103",
+      "category": "movies",
+      "horror": true,
+      "title": "House of Frankenstein",
+      "summary": "Deranged scientist, Gustav Niemann, escapes from prison and overtakes the director of a traveling chamber of horrors, soon reviving the infamous Count Dracula, the frozen Frankenstein Monster, and the Wolf Man.",
+      "quality": "single-source",
+      "date": "1944-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-12-15"
+        },
+        {
+          "label": "Director",
+          "value": "Erle C. Kenton"
+        },
+        {
+          "label": "Starring",
+          "value": "Boris Karloff, Lon Chaney Jr., J. Carrol Naish"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9HPcPasdgxjlSMlnyzIWrnGodOz.jpg",
+          "alt": "Poster for House of Frankenstein",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "House of Frankenstein – TMDB",
+            "url": "https://www.themoviedb.org/movie/3103",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3103",
+      "sources": [
+        {
+          "title": "House of Frankenstein – TMDB",
+          "url": "https://www.themoviedb.org/movie/3103",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-996",
+      "category": "movies",
+      "title": "Double Indemnity",
+      "summary": "An insurance representative is seduced by a dissatisfied housewife into a scheme of insurance fraud and murder that arouses the suspicion of his colleague, a claims investigator.",
+      "quality": "single-source",
+      "date": "1944-07-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-07-06"
+        },
+        {
+          "label": "Director",
+          "value": "Billy Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "Fred MacMurray, Barbara Stanwyck, Edward G. Robinson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rVNYZZgfhwqVMMWlBmxOfWqnwCj.jpg",
+          "alt": "Poster for Double Indemnity",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Double Indemnity – TMDB",
+            "url": "https://www.themoviedb.org/movie/996",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/996",
+      "sources": [
+        {
+          "title": "Double Indemnity – TMDB",
+          "url": "https://www.themoviedb.org/movie/996",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-212",
+      "category": "movies",
+      "title": "Arsenic and Old Lace",
+      "summary": "Mortimer Brewster, a newspaper drama critic, playwright, and author known for his diatribes against marriage, suddenly falls in love and gets married; but when he makes a quick trip home to tell his two maiden aunts, he finds out his aunts' hobby…",
+      "quality": "single-source",
+      "date": "1944-09-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-09-01"
+        },
+        {
+          "label": "Director",
+          "value": "Frank Capra"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Grant, Priscilla Lane, Josephine Hull"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xG1GEEQGgExKl0WT5sRo1Arst5D.jpg",
+          "alt": "Poster for Arsenic and Old Lace",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Arsenic and Old Lace – TMDB",
+            "url": "https://www.themoviedb.org/movie/212",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/212",
+      "sources": [
+        {
+          "title": "Arsenic and Old Lace – TMDB",
+          "url": "https://www.themoviedb.org/movie/212",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1939",
+      "category": "movies",
+      "title": "Laura",
+      "summary": "A police detective falls in love with the woman whose murder he's investigating.",
+      "quality": "single-source",
+      "date": "1944-10-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-10-11"
+        },
+        {
+          "label": "Director",
+          "value": "Otto Preminger"
+        },
+        {
+          "label": "Starring",
+          "value": "Dana Andrews, Gene Tierney, Clifton Webb"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/utpUn9TdBIx6x2QX91YhYzFZxg1.jpg",
+          "alt": "Poster for Laura",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Laura – TMDB",
+            "url": "https://www.themoviedb.org/movie/1939",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1939",
+      "sources": [
+        {
+          "title": "Laura – TMDB",
+          "url": "https://www.themoviedb.org/movie/1939",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-15947",
+      "category": "movies",
+      "title": "The Three Caballeros",
+      "summary": "For Donald's birthday he receives a box with three gifts inside.",
+      "quality": "single-source",
+      "date": "1944-12-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-12-21"
+        },
+        {
+          "label": "Director",
+          "value": "Norman Ferguson"
+        },
+        {
+          "label": "Starring",
+          "value": "Clarence Nash, Sterling Holloway, Joaquin Garay"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nMfScRxw9wVLoO7LiEjziFAKLSK.jpg",
+          "alt": "Poster for The Three Caballeros",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Three Caballeros – TMDB",
+            "url": "https://www.themoviedb.org/movie/15947",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/15947",
+      "sources": [
+        {
+          "title": "The Three Caballeros – TMDB",
+          "url": "https://www.themoviedb.org/movie/15947",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13528",
+      "category": "movies",
+      "title": "Gaslight",
+      "summary": "A newlywed fears she's going mad when strange things start happening at the family mansion.",
+      "quality": "single-source",
+      "date": "1944-05-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-05-04"
+        },
+        {
+          "label": "Director",
+          "value": "George Cukor"
+        },
+        {
+          "label": "Starring",
+          "value": "Charles Boyer, Ingrid Bergman, Joseph Cotten"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gXKszCl5Q1KrgWRWpPcqn94CP58.jpg",
+          "alt": "Poster for Gaslight",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gaslight – TMDB",
+            "url": "https://www.themoviedb.org/movie/13528",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13528",
+      "sources": [
+        {
+          "title": "Gaslight – TMDB",
+          "url": "https://www.themoviedb.org/movie/13528",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13321",
+      "category": "movies",
+      "title": "Lifeboat",
+      "summary": "During World War II, a small group of survivors is stranded in a lifeboat together after the ship they were traveling on is destroyed by a German U-boat.",
+      "quality": "single-source",
+      "date": "1944-01-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-01-28"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Tallulah Bankhead, William Bendix, Walter Slezak"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2QXpzBMJJtmH7JvVf0ZzENvgc1o.jpg",
+          "alt": "Poster for Lifeboat",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lifeboat – TMDB",
+            "url": "https://www.themoviedb.org/movie/13321",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13321",
+      "sources": [
+        {
+          "title": "Lifeboat – TMDB",
+          "url": "https://www.themoviedb.org/movie/13321",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-909",
+      "category": "movies",
+      "title": "Meet Me in St. Louis",
+      "summary": "A year in the life of a turn-of-the-century middle class family, leading up to the opening of the 1904 St. Louis World's Fair.",
+      "quality": "single-source",
+      "date": "1944-11-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-11-28"
+        },
+        {
+          "label": "Director",
+          "value": "Vincente Minnelli"
+        },
+        {
+          "label": "Starring",
+          "value": "Judy Garland, Margaret O'Brien, Mary Astor"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ekVeUvG81pidsv2LMtWf5yYcNbq.jpg",
+          "alt": "Poster for Meet Me in St. Louis",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Meet Me in St. Louis – TMDB",
+            "url": "https://www.themoviedb.org/movie/909",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/909",
+      "sources": [
+        {
+          "title": "Meet Me in St. Louis – TMDB",
+          "url": "https://www.themoviedb.org/movie/909",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-17136",
+      "category": "movies",
+      "title": "The Woman in the Window",
+      "summary": "A seductive woman gets an innocent professor mixed up in murder.",
+      "quality": "single-source",
+      "date": "1944-10-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-10-25"
+        },
+        {
+          "label": "Director",
+          "value": "Fritz Lang"
+        },
+        {
+          "label": "Starring",
+          "value": "Edward G. Robinson, Joan Bennett, Raymond Massey"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/i8jDpAWByVYaQZJXbsg8XqDOF5y.jpg",
+          "alt": "Poster for The Woman in the Window",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Woman in the Window – TMDB",
+            "url": "https://www.themoviedb.org/movie/17136",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/17136",
+      "sources": [
+        {
+          "title": "The Woman in the Window – TMDB",
+          "url": "https://www.themoviedb.org/movie/17136",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1834",
+      "category": "movies",
+      "title": "Murder, My Sweet",
+      "summary": "After being hired to find an ex-con's former girlfriend, Philip Marlowe is drawn into a deeply complex web of mystery and deceit.",
+      "quality": "single-source",
+      "date": "1944-12-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1944-12-14"
+        },
+        {
+          "label": "Director",
+          "value": "Edward Dmytryk"
+        },
+        {
+          "label": "Starring",
+          "value": "Dick Powell, Claire Trevor, Anne Shirley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tbyzfN1AUKTvzh058L9ZcOpS9Vn.jpg",
+          "alt": "Poster for Murder, My Sweet",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Murder, My Sweet – TMDB",
+            "url": "https://www.themoviedb.org/movie/1834",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:32.433Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1834",
+      "sources": [
+        {
+          "title": "Murder, My Sweet – TMDB",
+          "url": "https://www.themoviedb.org/movie/1834",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:32.433Z"
+        }
+      ]
+    }
+  ]
+}

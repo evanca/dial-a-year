@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "year": 2021,
+  "topic": "events",
+  "contentVersion": "a1ee75f8a220",
+  "generatedAt": "2026-11-07T19:33:04.745Z",
+  "artifacts": [
+    {
+      "id": "wp-2021-eae962d84b",
+      "category": "events",
+      "title": "A coup d'état in Myanmar removes Aung San Suu Kyi from power…",
+      "summary": "A coup d'état in Myanmar removes Aung San Suu Kyi from power and restores military rule leading to widespread demonstrations across the country.",
+      "quality": "verified",
+      "date": "2021-02-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-02-01"
+        },
+        {
+          "label": "About",
+          "value": "2021 Myanmar coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q105180889",
+          "url": "https://www.wikidata.org/wiki/Q105180889",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-5a4aac5ab0",
+      "category": "events",
+      "title": "NASA's Mars 2020 mission (containing the Perseverance rover and Ingenuity helicopter drone) lands on Mars at Jezero Crater…",
+      "summary": "NASA's Mars 2020 mission (containing the Perseverance rover and Ingenuity helicopter drone) lands on Mars at Jezero Crater, after seven months of travel.",
+      "quality": "single-source",
+      "date": "2021-02-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-02-18"
+        },
+        {
+          "label": "About",
+          "value": "Ingenuity (helicopter)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mars_helicopter_on_sol_46.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ingenuity (helicopter)",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Mars_helicopter_on_sol_46.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMars_helicopter_on_sol_46.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-0ed50f3e24",
+      "category": "events",
+      "title": "UEFA announces that due to a lack of guarantees regarding spectators caused by the COVID-19 pandemic, Aviva Stadium in Dublin…",
+      "summary": "UEFA announces that due to a lack of guarantees regarding spectators caused by the COVID-19 pandemic, Aviva Stadium in Dublin, Ireland would be removed as a tournament host for the UEFA Euro 2020.",
+      "quality": "verified",
+      "date": "2021-04-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-04-23"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 2020"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2020",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q373501",
+          "url": "https://www.wikidata.org/wiki/Q373501",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-90aafadaa5",
+      "category": "events",
+      "title": "The China National Space Administration launches the first module of its Tiangong space station, named Tianhe…",
+      "summary": "The China National Space Administration launches the first module of its Tiangong space station, named Tianhe, beginning a two-year effort to build the station in orbit.",
+      "quality": "single-source",
+      "date": "2021-04-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-04-29"
+        },
+        {
+          "label": "About",
+          "value": "Tiangong space station"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tianhe_Core_Module_Rendering_01.png/960px-Tianhe_Core_Module_Rendering_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Tianhe core module",
+          "rights": "CC BY-SA 4.0 · Shujianyang",
+          "source": {
+            "title": "File:Tianhe_Core_Module_Rendering_01.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATianhe_Core_Module_Rendering_01.png",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-ceee5370e1",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2021 is held in Rotterdam, Netherlands, after the cancellation of the 2020 contest due to the COVID-19 pandemic.",
+      "summary": "The Eurovision Song Contest 2021 is held in Rotterdam, Netherlands, after the cancellation of the 2020 contest due to the COVID-19 pandemic. The contest is won by Italian entrants Måneskin with the song \"Zitti e buoni\".",
+      "quality": "verified",
+      "date": "2021-05-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-05-18"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2021"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/ESC_2021_Map_2.svg/960px-ESC_2021_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2021",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2021_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2021_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2021",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q50729731",
+          "url": "https://www.wikidata.org/wiki/Q50729731",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-5d0ce0dd81",
+      "category": "events",
+      "title": "2021 UEFA Champions League Final; Chelsea become champions…",
+      "summary": "2021 UEFA Champions League Final; Chelsea become champions, defeating fellow English club Manchester City 1–0 to win the UEFA Champions League for the second time.",
+      "quality": "verified",
+      "date": "2021-05-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-05-29"
+        },
+        {
+          "label": "About",
+          "value": "2021 UEFA Champions League final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q59667065",
+          "url": "https://www.wikidata.org/wiki/Q59667065",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-de06d20ffd",
+      "category": "events",
+      "title": "The 2020 Summer Olympics were held in Tokyo, Japan.",
+      "summary": "The 2020 Summer Olympics were held in Tokyo, Japan. They were originally scheduled for 24 July–9 August 2020, but were postponed due to the COVID-19 pandemic.",
+      "quality": "verified",
+      "date": "2021-07-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-07-23"
+        },
+        {
+          "label": "About",
+          "value": "2020 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2020_Summer_Olympics",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q181278",
+          "url": "https://www.wikidata.org/wiki/Q181278",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-4fae4b6798",
+      "category": "events",
+      "title": "The 2020 Summer Paralympics were held in Tokyo, Japan.",
+      "summary": "The 2020 Summer Paralympics were held in Tokyo, Japan. They were originally scheduled for 25 August–6 September 2020, but were postponed due to the COVID-19 pandemic.",
+      "quality": "verified",
+      "date": "2021-08-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-08-24"
+        },
+        {
+          "label": "About",
+          "value": "2020 Summer Paralympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2020_Summer_Paralympics",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q14856650",
+          "url": "https://www.wikidata.org/wiki/Q14856650",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-7f7b7cdd1c",
+      "category": "events",
+      "title": "The 2021 German federal election is held, with Olaf Scholz…",
+      "summary": "The 2021 German federal election is held, with Olaf Scholz and the Social Democratic Party beating out Armin Laschet's CDU/CSU coalition and Annalena Baerbock's Green Party.",
+      "quality": "verified",
+      "date": "2021-09-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-09-26"
+        },
+        {
+          "label": "About",
+          "value": "2021 German federal election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Olaf_Scholz_2021_cropped.jpg/960px-Olaf_Scholz_2021_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2021 German federal election",
+          "rights": "CC BY-SA 4.0 · Steffen Prößdorf",
+          "source": {
+            "title": "File:Olaf_Scholz_2021_cropped.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOlaf_Scholz_2021_cropped.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_German_federal_election",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q27123005",
+          "url": "https://www.wikidata.org/wiki/Q27123005",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-74f106de08",
+      "category": "events",
+      "title": "Roscosmos launches the Soyuz MS-19 mission, which carries an Expedition 66 crewmember…",
+      "summary": "Roscosmos launches the Soyuz MS-19 mission, which carries an Expedition 66 crewmember and two Channel One Russia personnel to the International Space Station. The two Channel One crew will perform principal photography on the film Vyzov aboard the station.",
+      "quality": "single-source",
+      "date": "2021-10-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-10-05"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz MS-19"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Soyuz_MS-19_arriving_at_the_ISS.jpg/960px-Soyuz_MS-19_arriving_at_the_ISS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Soyuz MS-19",
+          "rights": "Public domain · NASA/Shane Kimbrough",
+          "source": {
+            "title": "File:Soyuz_MS-19_arriving_at_the_ISS.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASoyuz_MS-19_arriving_at_the_ISS.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_MS-19",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-ecb4db268b",
+      "category": "events",
+      "title": "The 2021 ICC Men's T20 World Cup is held in the United Arab Emirates and Oman, and is won by Australia.",
+      "summary": "The 2021 ICC Men's T20 World Cup is held in the United Arab Emirates and Oman, and is won by Australia.",
+      "quality": "verified",
+      "date": "2021-10-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-10-17"
+        },
+        {
+          "label": "About",
+          "value": "2021 Men's T20 World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_Men's_T20_World_Cup",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q18124958",
+          "url": "https://www.wikidata.org/wiki/Q18124958",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2021-cb9257d1dc",
+      "category": "events",
+      "title": "The United States announces a diplomatic boycott of the 2022 Winter Olympics in Beijing in response to China's human rights record.",
+      "summary": "The United States announces a diplomatic boycott of the 2022 Winter Olympics in Beijing in response to China's human rights record. Canada, the United Kingdom, and Australia join shortly after.",
+      "quality": "single-source",
+      "date": "2021-12-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-12-06"
+        },
+        {
+          "label": "About",
+          "value": "United States"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg/960px-Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Beijing",
+          "rights": "CC BY 4.0 · N509FZ",
+          "source": {
+            "title": "File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASkyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    }
+  ]
+}

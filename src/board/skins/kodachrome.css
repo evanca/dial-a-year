@@ -1,0 +1,32 @@
+/* Skin "kodachrome" (1960s–70s): a warmer, redder cork,
+   flat enamel thumbtacks, masking-tape titles in felt-tip and a rounded
+   calendar card under a three-band stripe. Only rules under
+   [data-skin="kodachrome"]; its objects are in objects-kodachrome.css. */
+.yb [data-skin="kodachrome"] {
+  /* Dark: the warm cork goes ember-red at its edges. */
+  --cork-lamp: 0.2;
+  --cork-vignette: rgba(30, 4, 0, 0.64);
+  --lamp-light: 0.3;
+  & .cork::before {
+    content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background: #c2621c; mix-blend-mode: soft-light; opacity: 0.4;
+  }
+
+  & .slot > .tack {
+    background: radial-gradient(circle at 38% 34%, rgba(255, 255, 255, 0.6) 0 13%, transparent 15%), var(--pin, #ec5109);
+    box-shadow: 1px 3px 3px rgba(0, 0, 0, 0.55), inset 0 0 0 2px rgba(0, 0, 0, 0.16), inset 0 -2px 0 rgba(0, 0, 0, 0.22);
+  }
+
+  & .tag {
+    padding: 6px 14px 5px; border-radius: 1px; rotate: -2deg; background-color: #e8d6a0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0) 40%, rgba(120, 80, 20, 0.08));
+    font: 700 16px/1.2 var(--font-read); letter-spacing: 0.01em; color: #2b1f17;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  }
+
+  & .year { padding-top: 36px; border-radius: 10px; overflow: hidden; background: #f4ead2; }
+  & .year::before {
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 20px;
+    background: linear-gradient(#7a1410 0 33%, #ec5109 33% 66%, #ffb066 66%);
+  }
+}

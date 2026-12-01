@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "year": 2017,
+  "topic": "news",
+  "contentVersion": "b2aa9d75467d",
+  "generatedAt": "2026-11-07T19:30:51.312Z",
+  "artifacts": [
+    {
+      "id": "hl-2017-f0f1f10526",
+      "category": "news",
+      "title": "U.S. President Donald Trump Issues Executive Order Banning Travel and Immigration",
+      "summary": "U.S. President Donald Trump issues executive order banning travel and immigration from seven Muslim-majority nations. Protests against the immigration order erupt nationwide for about two weeks.",
+      "quality": "verified",
+      "date": "2017-01-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-01-27"
+        },
+        {
+          "label": "Byline",
+          "value": "January 27, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "Executive Order 13769"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Executive_Order_13769",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q28543928",
+          "url": "https://www.wikidata.org/wiki/Q28543928",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2017-315c1cc8bb",
+      "category": "news",
+      "title": "Annular Solar Eclipse Is Visible from Pacific, Chile, Argentina, Atlantic, Africa",
+      "summary": "An annular solar eclipse is visible from Pacific, Chile, Argentina, Atlantic, Africa. It is the 29th eclipse of the 140th saros cycle (descending node), which started with a partial solar eclipse visible in the Southern Hemisphere on April 16, 1512, and will conclude with another partial solar eclipse visible in the Northern Hemisphere on June 1, 2774.",
+      "quality": "verified",
+      "date": "2017-02-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-02-26"
+        },
+        {
+          "label": "Byline",
+          "value": "February 26, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of February 26, 2017"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_February_26%2C_2017",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q954324",
+          "url": "https://www.wikidata.org/wiki/Q954324",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2017-7bf6671a75",
+      "category": "news",
+      "title": "SpaceX Conducts the World's First Reflight of an Orbital-Class Rocket",
+      "summary": "SpaceX conducts the world's first reflight of an orbital-class rocket.",
+      "quality": "single-source",
+      "date": "2017-03-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-03-30"
+        },
+        {
+          "label": "Byline",
+          "value": "March 30, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "SpaceX"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/SpaceX",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2017-087414c236",
+      "category": "news",
+      "title": "The Parliamentary Assembly of the Council of Europe Unanimously Adopted a Call",
+      "summary": "The Parliamentary Assembly of the Council of Europe (PACE) unanimously adopted a call to place Turkey back under monitoring due to setbacks in democracy, human rights, the rule of law, freedom of expression, and judicial independence. Turkey last officially exited the monitoring process in 2004 when it began accession negotiations with the European Union.",
+      "quality": "single-source",
+      "date": "2017-04-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-04-25"
+        },
+        {
+          "label": "Byline",
+          "value": "April 25, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "Parliamentary Assembly of the Council of Europe"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Parliamentary_Assembly_of_the_Council_of_Europe",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2017-9cfb0c57e0",
+      "category": "news",
+      "title": "The 2017 World Expo Opened in Astana, Kazakhstan",
+      "summary": "The 2017 World Expo is opened in Astana, Kazakhstan.",
+      "quality": "verified",
+      "date": "2017-06-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-06-10"
+        },
+        {
+          "label": "Byline",
+          "value": "June 10, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "Expo 2017"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Expo_2017",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q1074528",
+          "url": "https://www.wikidata.org/wiki/Q1074528",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2017-c9bcd0a47f",
+      "category": "news",
+      "title": "Mauritania Holds a Constitutional Referendum for Approval of Proposed Amendments",
+      "summary": "Mauritania holds a constitutional referendum for approval of proposed amendments to the constitution.",
+      "quality": "verified",
+      "date": "2017-08-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-08-05"
+        },
+        {
+          "label": "Byline",
+          "value": "August 5, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "2017 Mauritanian constitutional referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2017_Mauritanian_constitutional_referendum",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q30015738",
+          "url": "https://www.wikidata.org/wiki/Q30015738",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2017-45c2d38efb",
+      "category": "news",
+      "title": "Cassini–Huygens Ends Its 13-year Mission by Plunging into Saturn",
+      "summary": "Cassini–Huygens ends its 13-year mission by plunging into Saturn, becoming the first spacecraft to enter the planet's atmosphere.",
+      "quality": "single-source",
+      "date": "2017-09-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-09-15"
+        },
+        {
+          "label": "Byline",
+          "value": "September 15, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "Saturn"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saturn",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2017-b177251620",
+      "category": "news",
+      "title": "Xi Jinping Assumes His Second Term as General Secretary",
+      "summary": "At the 19th National Congress of the Chinese Communist Party, Xi Jinping assumes his second term as General Secretary (China's paramount leader), and the political theory Xi Jinping Thought is written into the party's constitution.",
+      "quality": "partial",
+      "date": "2017-10-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-10-25"
+        },
+        {
+          "label": "Byline",
+          "value": "October 25, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "19th National Congress of the Chinese Communist Party"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/19th_National_Congress_of_the_Chinese_Communist_Party",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q23791320",
+          "url": "https://www.wikidata.org/wiki/Q23791320",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2017-dfe1c74d3b",
+      "category": "news",
+      "title": "Zimbabwean President Robert Mugabe Placed Under House Arrest",
+      "summary": "Zimbabwean President Robert Mugabe is placed under house arrest, as the military take control of the country. He resigns six days later, after 37 years of rule.",
+      "quality": "partial",
+      "date": "2017-11-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-11-15"
+        },
+        {
+          "label": "Byline",
+          "value": "November 15, 2017 · Wikipedia, events of 2017"
+        },
+        {
+          "label": "About",
+          "value": "2017 Zimbabwean coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2017_Zimbabwean_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q43172549",
+          "url": "https://www.wikidata.org/wiki/Q43172549",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

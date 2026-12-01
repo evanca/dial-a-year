@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "year": 2012,
+  "topic": "events",
+  "contentVersion": "65577ac1e966",
+  "generatedAt": "2026-11-07T19:28:48.548Z",
+  "artifacts": [
+    {
+      "id": "wp-2012-de8abe72b8",
+      "category": "events",
+      "title": "Vladimir Putin is elected President of Russia.",
+      "summary": "Vladimir Putin is elected President of Russia.",
+      "quality": "verified",
+      "date": "2012-03-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-03-04"
+        },
+        {
+          "label": "About",
+          "value": "2012 Russian presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Vladimir_Putin_-_2012.jpg/960px-Vladimir_Putin_-_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2012 Russian presidential election",
+          "rights": "CC BY 4.0 · Russian Presidential Press and Information Office",
+          "source": {
+            "title": "File:Vladimir_Putin_-_2012.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AVladimir_Putin_-_2012.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2012_Russian_presidential_election",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q488814",
+          "url": "https://www.wikidata.org/wiki/Q488814",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-961ee18765",
+      "category": "events",
+      "title": "The National Movement for the Liberation of Azawad unilaterally declares the independence of Azawad from Mali.",
+      "summary": "The National Movement for the Liberation of Azawad unilaterally declares the independence of Azawad from Mali.",
+      "quality": "single-source",
+      "date": "2012-04-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-04-06"
+        },
+        {
+          "label": "About",
+          "value": "Azawad"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/MNLA_flag.svg/960px-MNLA_flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Azawad",
+          "rights": "Public domain · Orionist",
+          "source": {
+            "title": "File:MNLA_flag.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMNLA_flag.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Azawad",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-bf3d1f8b6a",
+      "category": "events",
+      "title": "Chelsea wins the 2011-12 UEFA Champions League held in Munich, Germany by beating the home side Bayern Munich in the final.",
+      "summary": "Chelsea wins the 2011-12 UEFA Champions League held in Munich, Germany by beating the home side Bayern Munich in the final.",
+      "quality": "single-source",
+      "date": "2012-05-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-05-19"
+        },
+        {
+          "label": "About",
+          "value": "FC Bayern Munich"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-86813fdd39",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2012 takes place in Baku, Azerbaijan, and is won by Swedish entrant Loreen with the song \"Euphoria\".",
+      "summary": "The Eurovision Song Contest 2012 takes place in Baku, Azerbaijan, and is won by Swedish entrant Loreen with the song \"Euphoria\".",
+      "quality": "verified",
+      "date": "2012-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-05-22"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2012"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/ESC_2012_Map_2.svg/960px-ESC_2012_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2012",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2012_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2012_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2012",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q10161",
+          "url": "https://www.wikidata.org/wiki/Q10161",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-1a66c12c5a",
+      "category": "events",
+      "title": "The final match of the UEFA Euro 2012 takes place in Kyiv between Spain and Italy.",
+      "summary": "The final match of the UEFA Euro 2012 takes place in Kyiv between Spain and Italy. Spain wins 4–0, achieving victorious from the third international tournament in a row, after winning UEFA Euro 2008 and the 2010 FIFA World Cup.",
+      "quality": "verified",
+      "date": "2012-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-07-01"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 2012"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5f/Olimpiysky_Stadium%2C_Kiev_-_panoramio.jpg/960px-Olimpiysky_Stadium%2C_Kiev_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Olympic Stadium (Kyiv)",
+          "rights": "CC-BY-3.0 · goto42",
+          "source": {
+            "title": "File:Olimpiysky_Stadium,_Kiev_-_panoramio.jpg",
+            "url": "https://en.wikipedia.org/wiki/File%3AOlimpiysky_Stadium%2C_Kiev_-_panoramio.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC-BY-3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2012",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q22669",
+          "url": "https://www.wikidata.org/wiki/Q22669",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-3951fb170c",
+      "category": "events",
+      "title": "The 2012 Summer Olympics are held in London, England, United Kingdom.",
+      "summary": "The 2012 Summer Olympics are held in London, England, United Kingdom.",
+      "quality": "verified",
+      "date": "2012-07-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-07-27"
+        },
+        {
+          "label": "About",
+          "value": "2012 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2012_Summer_Olympics",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q8577",
+          "url": "https://www.wikidata.org/wiki/Q8577",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-8ec95dc806",
+      "category": "events",
+      "title": "The United Kingdom informs the World Health Organization about a novel coronavirus case originating from Saudi Arabia.",
+      "summary": "The United Kingdom informs the World Health Organization about a novel coronavirus case originating from Saudi Arabia.",
+      "quality": "single-source",
+      "date": "2012-09-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-09-22"
+        },
+        {
+          "label": "About",
+          "value": "MERS-related coronavirus"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/MERS-related_coronavirus",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-e1074f2f46",
+      "category": "events",
+      "title": "Microsoft releases Windows 8 to the general public.",
+      "summary": "Microsoft releases Windows 8 to the general public.",
+      "quality": "single-source",
+      "date": "2012-10-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-10-26"
+        },
+        {
+          "label": "About",
+          "value": "Windows 8"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_8",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-290eb3eb42",
+      "category": "events",
+      "title": "2012 United States presidential election: Barack Obama is reelected President of the United States…",
+      "summary": "2012 United States presidential election: Barack Obama is reelected President of the United States, defeating his Republican challenger Mitt Romney.",
+      "quality": "verified",
+      "date": "2012-11-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-11-06"
+        },
+        {
+          "label": "About",
+          "value": "2012 United States presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/ElectoralCollege2012.svg/960px-ElectoralCollege2012.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2012 United States presidential election",
+          "rights": "Public domain · Gage",
+          "source": {
+            "title": "File:ElectoralCollege2012.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AElectoralCollege2012.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2012_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q4226",
+          "url": "https://www.wikidata.org/wiki/Q4226",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-2a363b4fe0",
+      "category": "events",
+      "title": "Activision releases Call of Duty: Black Ops II.",
+      "summary": "Activision releases Call of Duty: Black Ops II.",
+      "quality": "single-source",
+      "date": "2012-11-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-11-13"
+        },
+        {
+          "label": "About",
+          "value": "Call of Duty: Black Ops II"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Black_Ops_II",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-0fb4a79cc3",
+      "category": "events",
+      "title": "The music video for Psy's \"Gangnam Style\" becomes the first YouTube video to reach a billion views.",
+      "summary": "The music video for Psy's \"Gangnam Style\" becomes the first YouTube video to reach a billion views.",
+      "quality": "single-source",
+      "date": "2012-12-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-12-21"
+        },
+        {
+          "label": "About",
+          "value": "Gangnam Style"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gangnam_Style",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2012-acbc113db8",
+      "category": "events",
+      "title": "2012 phenomenon: End of 13th b'ak'tun in the Mayan calendar, supposed end of the world according to new age beliefs.",
+      "summary": "2012 phenomenon: End of 13th b'ak'tun in the Mayan calendar, supposed end of the world according to new age beliefs. Festivities took place to commemorate the event in the countries that were part of the Maya civilization (Mexico, Guatemala, Honduras, and El Salvador), with main events at Chichén Itzá in Mexico and Tikal in Guatemala.",
+      "quality": "verified",
+      "date": "2012-12-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-12-21"
+        },
+        {
+          "label": "About",
+          "value": "2012 phenomenon"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2012_phenomenon",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q139274",
+          "url": "https://www.wikidata.org/wiki/Q139274",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

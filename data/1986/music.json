@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 1986,
+  "topic": "music",
+  "contentVersion": "78c27ea7de2c",
+  "generatedAt": "2026-11-06T19:02:39.139Z",
+  "artifacts": [
+    {
+      "id": "mb-3d00fb45-f8ab-3436-a8e1-b4bfc4d66913",
+      "category": "music",
+      "title": "Master of Puppets — Metallica",
+      "summary": "Album by Metallica, first released 1986-03-03.",
+      "quality": "verified",
+      "date": "1986-03-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "1986-03-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3d00fb45-f8ab-3436-a8e1-b4bfc4d66913",
+      "sources": [
+        {
+          "title": "Master of Puppets – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3d00fb45-f8ab-3436-a8e1-b4bfc4d66913",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q187507",
+          "url": "https://www.wikidata.org/wiki/Q187507",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2MuWTIM3b0YEAskbeeFE1i",
+      "spotifyAlbumId": "41bTjcSaiEe4G40RVVHbux",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026976009675621c80cafa1ff5"
+    },
+    {
+      "id": "mb-84f508a9-beae-3e97-b59e-3a8886c6e901",
+      "category": "music",
+      "title": "A Kind of Magic — Queen",
+      "summary": "Album by Queen, first released 1986-06-02.",
+      "quality": "verified",
+      "date": "1986-06-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1986-06-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/84f508a9-beae-3e97-b59e-3a8886c6e901",
+      "sources": [
+        {
+          "title": "A Kind of Magic – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/84f508a9-beae-3e97-b59e-3a8886c6e901",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q300447",
+          "url": "https://www.wikidata.org/wiki/Q300447",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1a1focjj2lFnMq5AiSAba7",
+      "spotifyAlbumId": "0pEfDPZko6TnNOgrZMe5nn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e98d08fbea1a2f03229abc20"
+    },
+    {
+      "id": "mb-eb9c3e50-cfa9-3502-af63-41d39c4c3fa6",
+      "category": "music",
+      "title": "True Blue — Madonna",
+      "summary": "Album by Madonna, first released 1986-06-30.",
+      "quality": "verified",
+      "date": "1986-06-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1986-06-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/eb9c3e50-cfa9-3502-af63-41d39c4c3fa6",
+      "sources": [
+        {
+          "title": "True Blue – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/eb9c3e50-cfa9-3502-af63-41d39c4c3fa6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q154467",
+          "url": "https://www.wikidata.org/wiki/Q154467",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6fmnT17jc2Sc69q3nza1eD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02de3094d98b62340d3268c7bc"
+    },
+    {
+      "id": "mb-dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24",
+      "category": "music",
+      "title": "Reign in Blood — Slayer",
+      "summary": "Album by Slayer, first released 1986-10-07.",
+      "quality": "verified",
+      "date": "1986-10-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Slayer"
+        },
+        {
+          "label": "Released",
+          "value": "1986-10-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24",
+      "sources": [
+        {
+          "title": "Reign in Blood – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q474960",
+          "url": "https://www.wikidata.org/wiki/Q474960",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4lHDNW1MxuRftW7zfQoIIK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0278294b342cf173e8a50251d9"
+    },
+    {
+      "id": "mb-f07346e6-c889-33b8-83c8-ad987d7b14f6",
+      "category": "music",
+      "title": "Slippery When Wet — Bon Jovi",
+      "summary": "Album by Bon Jovi, first released 1986-08-10.",
+      "quality": "partial",
+      "date": "1986-08-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bon Jovi"
+        },
+        {
+          "label": "Released",
+          "value": "1986-08-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f07346e6-c889-33b8-83c8-ad987d7b14f6",
+      "sources": [
+        {
+          "title": "Slippery When Wet – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f07346e6-c889-33b8-83c8-ad987d7b14f6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q726729",
+          "url": "https://www.wikidata.org/wiki/Q726729",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1dcXSOoUfgy2nX7jzO1uL6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c4fa04caa4884b0bc2ea613b"
+    },
+    {
+      "id": "mb-a5fe4d2d-3aab-3e86-91ad-22a3fe16c4f2",
+      "category": "music",
+      "title": "Somewhere in Time — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1986-06-29.",
+      "quality": "partial",
+      "date": "1986-06-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1986-06-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a5fe4d2d-3aab-3e86-91ad-22a3fe16c4f2",
+      "sources": [
+        {
+          "title": "Somewhere in Time – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a5fe4d2d-3aab-3e86-91ad-22a3fe16c4f2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q721950",
+          "url": "https://www.wikidata.org/wiki/Q721950",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6Iqmuo6t66LmiO3al7U8ZD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024a800fb5499fda0849af7f89"
+    },
+    {
+      "id": "mb-b9c6879f-3a34-3aa0-a68f-73ced2608f7a",
+      "category": "music",
+      "title": "Black Celebration — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 1986-03-17.",
+      "quality": "verified",
+      "date": "1986-03-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "1986-03-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b9c6879f-3a34-3aa0-a68f-73ced2608f7a",
+      "sources": [
+        {
+          "title": "Black Celebration – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b9c6879f-3a34-3aa0-a68f-73ced2608f7a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q734566",
+          "url": "https://www.wikidata.org/wiki/Q734566",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6iFBMqZPEG0aCBrC0VHqgf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02edc099a004734c36f4d71057"
+    },
+    {
+      "id": "mb-4eea6bcc-3226-3c0d-a71d-af682a0a1dd8",
+      "category": "music",
+      "title": "Peace Sells… but Who’s Buying? — Megadeth",
+      "summary": "Album by Megadeth, first released 1986-07-20.",
+      "quality": "partial",
+      "date": "1986-07-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Megadeth"
+        },
+        {
+          "label": "Released",
+          "value": "1986-07-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4eea6bcc-3226-3c0d-a71d-af682a0a1dd8",
+      "sources": [
+        {
+          "title": "Peace Sells… but Who’s Buying? – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4eea6bcc-3226-3c0d-a71d-af682a0a1dd8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q741493",
+          "url": "https://www.wikidata.org/wiki/Q741493",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4U8ZF5zDIRy4lBnnXBN2uO",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028fc06398d8852596d4981252"
+    },
+    {
+      "id": "mb-d8dde278-482c-3cc8-a530-fea70476f3a5",
+      "category": "music",
+      "title": "The Queen Is Dead — The Smiths",
+      "summary": "Album by The Smiths, first released 1986-06-16.",
+      "quality": "verified",
+      "date": "1986-06-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Smiths"
+        },
+        {
+          "label": "Released",
+          "value": "1986-06-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d8dde278-482c-3cc8-a530-fea70476f3a5",
+      "sources": [
+        {
+          "title": "The Queen Is Dead – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d8dde278-482c-3cc8-a530-fea70476f3a5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q853308",
+          "url": "https://www.wikidata.org/wiki/Q853308",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "03ZwNF6FTvazNuOXNQf8k8",
+      "spotifyAlbumId": "5Y0p2XCgRRIjna91aQE8q7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026236778a208a15eb71079601"
+    },
+    {
+      "id": "mb-92c2d0e1-f0b0-3f66-a1c7-66b66e1a3307",
+      "category": "music",
+      "title": "Brother Louie — Modern Talking",
+      "summary": "Single by Modern Talking, first released 1986-02.",
+      "quality": "partial",
+      "date": "1986-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Modern Talking"
+        },
+        {
+          "label": "Released",
+          "value": "1986-02"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/92c2d0e1-f0b0-3f66-a1c7-66b66e1a3307",
+      "sources": [
+        {
+          "title": "Brother Louie – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/92c2d0e1-f0b0-3f66-a1c7-66b66e1a3307",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q1580342",
+          "url": "https://www.wikidata.org/wiki/Q1580342",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2U3rcQTEC3Ob8I0D73hZtB",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fd56cd33b0f8803132ec9fc2"
+    },
+    {
+      "id": "mb-b23d3137-df51-3047-a6a5-b5efbde50f22",
+      "category": "music",
+      "title": "Control — Janet Jackson",
+      "summary": "Album by Janet Jackson, first released 1986-01-25.",
+      "quality": "partial",
+      "date": "1986-01-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Janet Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1986-01-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b23d3137-df51-3047-a6a5-b5efbde50f22",
+      "sources": [
+        {
+          "title": "Control – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b23d3137-df51-3047-a6a5-b5efbde50f22",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q530266",
+          "url": "https://www.wikidata.org/wiki/Q530266",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7GWkceE5McMVfffd1RGL6Y",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d43ed38753792fe6606568f2"
+    },
+    {
+      "id": "mb-ca8ab259-1720-37ad-8bf3-31c067f0e4de",
+      "category": "music",
+      "title": "Turbo — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1986-04-14.",
+      "quality": "partial",
+      "date": "1986-04-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1986-04-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ca8ab259-1720-37ad-8bf3-31c067f0e4de",
+      "sources": [
+        {
+          "title": "Turbo – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ca8ab259-1720-37ad-8bf3-31c067f0e4de",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:02:42.912Z"
+        },
+        {
+          "title": "Wikidata Q831567",
+          "url": "https://www.wikidata.org/wiki/Q831567",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1X3Cs1RNEUyxHN8tO0SFX0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02efe277142ad47c2afda24e67"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 1979,
+  "topic": "news",
+  "contentVersion": "cb22ea7a1511",
+  "generatedAt": "2026-11-07T19:18:29.634Z",
+  "artifacts": [
+    {
+      "id": "hl-1979-f40a1aa99c",
+      "category": "news",
+      "title": "Total Solar Eclipse Arcs over Northwestern Conterminous US and Central Canada Ending in Greenland",
+      "summary": "A total solar eclipse, the last visible from the continental United States until 2017, arcs over northwestern conterminous US and central Canada ending in Greenland. A partial solar eclipse is visible over almost all of North America and Central America including the eastern half of Alaska and the western half of the UK.",
+      "quality": "verified",
+      "date": "1979-02-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-02-26"
+        },
+        {
+          "label": "Byline",
+          "value": "February 26, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of February 26, 1979"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_February_26%2C_1979",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        },
+        {
+          "title": "Wikidata Q7556318",
+          "url": "https://www.wikidata.org/wiki/Q7556318",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-5263211436",
+      "category": "news",
+      "title": "End of Major Hostilities in the Sino-Vietnamese War",
+      "summary": "End of major hostilities in the Sino-Vietnamese War.",
+      "quality": "partial",
+      "date": "1979-03-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-03-16"
+        },
+        {
+          "label": "Byline",
+          "value": "March 16, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "Sino-Vietnamese War"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sino-Vietnamese_War",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        },
+        {
+          "title": "Wikidata Q623171",
+          "url": "https://www.wikidata.org/wiki/Q623171",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-95250b3390",
+      "category": "news",
+      "title": "Yoshiyuki Tomino Directs Mobile Suit Gundam",
+      "summary": "In Japan, Yoshiyuki Tomino directs Mobile Suit Gundam, the first series of the metaseries of the same name.",
+      "quality": "verified",
+      "date": "1979-04-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-04-07"
+        },
+        {
+          "label": "Byline",
+          "value": "April 7, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "Mobile Suit Gundam"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        },
+        {
+          "title": "Wikidata Q1134906",
+          "url": "https://www.wikidata.org/wiki/Q1134906",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-3e93e945d3",
+      "category": "news",
+      "title": "Greenland Granted Limited Autonomy from Denmark",
+      "summary": "Greenland is granted limited autonomy from Denmark, with its own Parliament sitting in Nuuk.",
+      "quality": "single-source",
+      "date": "1979-05-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-05-01"
+        },
+        {
+          "label": "Byline",
+          "value": "May 1, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "Inatsisartut"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Inatsisartut",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-7eed4910bf",
+      "category": "news",
+      "title": "First Direct Elections to the European Parliament Begin",
+      "summary": "1979 European Parliament election: The first direct elections to the European Parliament begin, allowing citizens from across all nine (at this time) member states of the European Communities to elect 410 MEPs. It is also the first international election in history.",
+      "quality": "verified",
+      "date": "1979-06-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-06-07"
+        },
+        {
+          "label": "Byline",
+          "value": "June 7, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "Member of the European Parliament"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Member_of_the_European_Parliament",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        },
+        {
+          "title": "Wikidata Q27169",
+          "url": "https://www.wikidata.org/wiki/Q27169",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-5a5163392e",
+      "category": "news",
+      "title": "The Sony Walkman Goes on Sale for the First Time in Japan",
+      "summary": "The Sony Walkman goes on sale for the first time in Japan.",
+      "quality": "single-source",
+      "date": "1979-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-07-01"
+        },
+        {
+          "label": "Byline",
+          "value": "July 1, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "Walkman"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Walkman",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-509fa4b9bd",
+      "category": "news",
+      "title": "Female Workers of YH Trading in South Korea Held a Sit-In Protest",
+      "summary": "Female workers of YH Trading in South Korea held a sit-in protest in response to the company's unilateral shutdown.",
+      "quality": "verified",
+      "date": "1979-08-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-08-09"
+        },
+        {
+          "label": "Byline",
+          "value": "August 9, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "YH incident"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/YH_incident",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        },
+        {
+          "title": "Wikidata Q10854932",
+          "url": "https://www.wikidata.org/wiki/Q10854932",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-8269e7ded8",
+      "category": "news",
+      "title": "The MTR in Hong Kong Begins Service",
+      "summary": "The MTR in Hong Kong begins service with the opening of its Modified Initial System, the Kwun Tong Line.",
+      "quality": "single-source",
+      "date": "1979-09-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-09-30"
+        },
+        {
+          "label": "Byline",
+          "value": "September 30, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "MTR"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/MTR",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-5283d3517c",
+      "category": "news",
+      "title": "The Hitchhiker's Guide to the Galaxy Published in the United Kingdom",
+      "summary": "The Hitchhiker's Guide to the Galaxy, the first novel by Douglas Adams, is published in the United Kingdom",
+      "quality": "single-source",
+      "date": "1979-10-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-10-12"
+        },
+        {
+          "label": "Byline",
+          "value": "October 12, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "The Hitchhiker's Guide to the Galaxy"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1979-c29ab96ca6",
+      "category": "news",
+      "title": "Directorial Debut of Hayao Miyazaki, The Castle of Cagliostro, Released in Japan",
+      "summary": "The directorial debut of Hayao Miyazaki, The Castle of Cagliostro, is released in Japan.",
+      "quality": "single-source",
+      "date": "1979-12-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1979-12-15"
+        },
+        {
+          "label": "Byline",
+          "value": "December 15, 1979 · Wikipedia, events of 1979"
+        },
+        {
+          "label": "About",
+          "value": "The Castle of Cagliostro"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Castle_of_Cagliostro",
+      "sources": [
+        {
+          "title": "1979 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1979",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:30.777Z"
+        }
+      ]
+    }
+  ]
+}

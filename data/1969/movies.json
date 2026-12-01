@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1969,
+  "topic": "movies",
+  "contentVersion": "f68bccab06db",
+  "generatedAt": "2026-11-07T19:05:38.806Z",
+  "artifacts": [
+    {
+      "id": "tmdb-55152",
+      "category": "movies",
+      "horror": true,
+      "title": "The Oblong Box",
+      "summary": "Evil lurks in the gloomy house at Markham Manor where a deranged Sir Edward is the chained prisoner of his brother Julian.",
+      "quality": "single-source",
+      "date": "1969-06-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-06-11"
+        },
+        {
+          "label": "Director",
+          "value": "Gordon Hessler"
+        },
+        {
+          "label": "Starring",
+          "value": "Vincent Price, Christopher Lee, Rupert Davies"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6MHJRsWmY7rl3ub2ucoZcpGd7hF.jpg",
+          "alt": "Poster for The Oblong Box",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Oblong Box – TMDB",
+            "url": "https://www.themoviedb.org/movie/55152",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/55152",
+      "sources": [
+        {
+          "title": "The Oblong Box – TMDB",
+          "url": "https://www.themoviedb.org/movie/55152",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-642",
+      "category": "movies",
+      "title": "Butch Cassidy and the Sundance Kid",
+      "summary": "As the west rapidly becomes civilized, a pair of outlaws in 1890s Wyoming find themselves pursued by a posse and decide to flee to South America in hopes of evading the law.",
+      "quality": "single-source",
+      "date": "1969-09-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-09-23"
+        },
+        {
+          "label": "Director",
+          "value": "George Roy Hill"
+        },
+        {
+          "label": "Starring",
+          "value": "Paul Newman, Robert Redford, Katharine Ross"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gFmmykF1Ym3OGzENo50nZQaD1dx.jpg",
+          "alt": "Poster for Butch Cassidy and the Sundance Kid",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Butch Cassidy and the Sundance Kid – TMDB",
+            "url": "https://www.themoviedb.org/movie/642",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/642",
+      "sources": [
+        {
+          "title": "Butch Cassidy and the Sundance Kid – TMDB",
+          "url": "https://www.themoviedb.org/movie/642",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-668",
+      "category": "movies",
+      "title": "On Her Majesty's Secret Service",
+      "summary": "With the help of Marc-Ange Draco, head of the Unione Corse crime syndicate, and Draco's troubled daughter Tracy, James Bond tracks his archnemesis, Ernst Stravro Blofeld, to a mountaintop retreat in the Swiss Alps, where he is training an army of beautiful, lethal women.",
+      "quality": "single-source",
+      "date": "1969-12-18",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Peter R. Hunt"
+        },
+        {
+          "label": "Starring",
+          "value": "George Lazenby, Diana Rigg, Telly Savalas"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yVzJLLhBwuWJBR9BYEMurShu2WT.jpg",
+          "alt": "Poster for On Her Majesty's Secret Service",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "On Her Majesty's Secret Service – TMDB",
+            "url": "https://www.themoviedb.org/movie/668",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/668",
+      "sources": [
+        {
+          "title": "On Her Majesty's Secret Service – TMDB",
+          "url": "https://www.themoviedb.org/movie/668",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3116",
+      "category": "movies",
+      "title": "Midnight Cowboy",
+      "summary": "Joe Buck is a wide-eyed hustler from Texas hoping to score big with wealthy New York City women; he finds a companion in Enrico \"Ratso\" Rizzo, an ailing swindler with a bum leg and a quixotic fantasy of escaping to Florida.",
+      "quality": "single-source",
+      "date": "1969-05-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "John Schlesinger"
+        },
+        {
+          "label": "Starring",
+          "value": "Dustin Hoffman, Jon Voight, Sylvia Miles"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ckklq45UxUkwgHve9xItXqXr06r.jpg",
+          "alt": "Poster for Midnight Cowboy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Midnight Cowboy – TMDB",
+            "url": "https://www.themoviedb.org/movie/3116",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3116",
+      "sources": [
+        {
+          "title": "Midnight Cowboy – TMDB",
+          "url": "https://www.themoviedb.org/movie/3116",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-576",
+      "category": "movies",
+      "title": "The Wild Bunch",
+      "summary": "An aging group of outlaws look for one last big score as the \"traditional\" American West is disappearing around them.",
+      "quality": "single-source",
+      "date": "1969-06-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-06-19"
+        },
+        {
+          "label": "Director",
+          "value": "Sam Peckinpah"
+        },
+        {
+          "label": "Starring",
+          "value": "William Holden, Ernest Borgnine, Robert Ryan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8j9yEC3xjy1PJDSizIbaxcHaSph.jpg",
+          "alt": "Poster for The Wild Bunch",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Wild Bunch – TMDB",
+            "url": "https://www.themoviedb.org/movie/576",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/576",
+      "sources": [
+        {
+          "title": "The Wild Bunch – TMDB",
+          "url": "https://www.themoviedb.org/movie/576",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10536",
+      "category": "movies",
+      "title": "The Italian Job",
+      "summary": "Charlie's got a 'job' to do. Having just left prison he finds one of his friends has attempted a high-risk job in Torino, Italy, right under the nose of the mafia.",
+      "quality": "single-source",
+      "date": "1969-06-02",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-06-02"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Collinson"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael Caine, Noël Coward, Benny Hill"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8NOw3HPHkcBndJW2K6ofbcSb7WD.jpg",
+          "alt": "Poster for The Italian Job",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Italian Job – TMDB",
+            "url": "https://www.themoviedb.org/movie/10536",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10536",
+      "sources": [
+        {
+          "title": "The Italian Job – TMDB",
+          "url": "https://www.themoviedb.org/movie/10536",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-17529",
+      "category": "movies",
+      "title": "True Grit",
+      "summary": "The murder of her father sends a teenage tomboy on a mission of 'justice', which involves avenging her father's death.",
+      "quality": "single-source",
+      "date": "1969-06-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-06-11"
+        },
+        {
+          "label": "Director",
+          "value": "Henry Hathaway"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Kim Darby, Glen Campbell"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lmexRC57l39elaIcnxhaHpcaIW2.jpg",
+          "alt": "Poster for True Grit",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "True Grit – TMDB",
+            "url": "https://www.themoviedb.org/movie/17529",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/17529",
+      "sources": [
+        {
+          "title": "True Grit – TMDB",
+          "url": "https://www.themoviedb.org/movie/17529",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11485",
+      "category": "movies",
+      "title": "Take the Money and Run",
+      "summary": "Virgil Starkwell is intent on becoming a notorious bank robber.",
+      "quality": "single-source",
+      "date": "1969-08-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-08-18"
+        },
+        {
+          "label": "Director",
+          "value": "Woody Allen"
+        },
+        {
+          "label": "Starring",
+          "value": "Woody Allen, Janet Margolin, Marcel Hillaire"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ks3aoQBDphwelCWkk6KG8n9KIXH.jpg",
+          "alt": "Poster for Take the Money and Run",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Take the Money and Run – TMDB",
+            "url": "https://www.themoviedb.org/movie/11485",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11485",
+      "sources": [
+        {
+          "title": "Take the Money and Run – TMDB",
+          "url": "https://www.themoviedb.org/movie/11485",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-15383",
+      "category": "movies",
+      "title": "Army of Shadows",
+      "summary": "Betrayed by an informant, Philippe Gerbier finds himself trapped in a torturous Nazi prison camp.",
+      "quality": "single-source",
+      "date": "1969-09-10",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-09-10"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Pierre Melville"
+        },
+        {
+          "label": "Starring",
+          "value": "Lino Ventura, Paul Meurisse, Jean-Pierre Cassel"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aqNZWM9bspt8zaDvVRIRiWxRVJ7.jpg",
+          "alt": "Poster for Army of Shadows",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Army of Shadows – TMDB",
+            "url": "https://www.themoviedb.org/movie/15383",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/15383",
+      "sources": [
+        {
+          "title": "Army of Shadows – TMDB",
+          "url": "https://www.themoviedb.org/movie/15383",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2721",
+      "category": "movies",
+      "title": "Z",
+      "summary": "A prominent politician is murdered during a demonstration. The government and army are trying to suppress the truth, but a tenacious magistrate is determined not to let them get away with it.",
+      "quality": "single-source",
+      "date": "1969-02-26",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1969-02-26"
+        },
+        {
+          "label": "Director",
+          "value": "Costa-Gavras"
+        },
+        {
+          "label": "Starring",
+          "value": "Yves Montand, Irene Papas, Jean-Louis Trintignant"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dFAJyFNgvOv24f2RQyI9KDxjGr3.jpg",
+          "alt": "Poster for Z",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Z – TMDB",
+            "url": "https://www.themoviedb.org/movie/2721",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:39.612Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2721",
+      "sources": [
+        {
+          "title": "Z – TMDB",
+          "url": "https://www.themoviedb.org/movie/2721",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:39.612Z"
+        }
+      ]
+    }
+  ]
+}

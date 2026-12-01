@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "year": 2006,
+  "topic": "music",
+  "contentVersion": "b61f046da628",
+  "generatedAt": "2026-11-06T19:12:05.762Z",
+  "artifacts": [
+    {
+      "id": "mb-fa5d429b-6a17-35c3-ba27-2185e8a60bb2",
+      "category": "music",
+      "title": "The Arockalypse — Lordi",
+      "summary": "Album by Lordi, first released 2006-03-01.",
+      "quality": "partial",
+      "date": "2006-03-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lordi"
+        },
+        {
+          "label": "Released",
+          "value": "2006-03-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fa5d429b-6a17-35c3-ba27-2185e8a60bb2",
+      "sources": [
+        {
+          "title": "The Arockalypse – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fa5d429b-6a17-35c3-ba27-2185e8a60bb2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q486387",
+          "url": "https://www.wikidata.org/wiki/Q486387",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7sPUbgHgZdrypAEOd53oEU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0281823d9a13025f8852fb8e56"
+    },
+    {
+      "id": "mb-9fdbccb2-9b51-36b7-b643-c7ae586b797d",
+      "category": "music",
+      "title": "B’Day — Beyoncé",
+      "summary": "Album by Beyoncé, first released 2006-09-04.",
+      "quality": "verified",
+      "date": "2006-09-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2006-09-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9fdbccb2-9b51-36b7-b643-c7ae586b797d",
+      "sources": [
+        {
+          "title": "B’Day – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9fdbccb2-9b51-36b7-b643-c7ae586b797d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q193950",
+          "url": "https://www.wikidata.org/wiki/Q193950",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1L6sJLS18bJTadBupSYFAp",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027c4927f7bd6750438f01ba77"
+    },
+    {
+      "id": "mb-4b50fad1-0e27-3502-8874-7d3e42477eaf",
+      "category": "music",
+      "title": "LOL <(^^,)> — Basshunter",
+      "summary": "Album by Basshunter, first released 2006-08-30.",
+      "quality": "partial",
+      "date": "2006-08-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Basshunter"
+        },
+        {
+          "label": "Released",
+          "value": "2006-08-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4b50fad1-0e27-3502-8874-7d3e42477eaf",
+      "sources": [
+        {
+          "title": "LOL <(^^,)> – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4b50fad1-0e27-3502-8874-7d3e42477eaf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q664873",
+          "url": "https://www.wikidata.org/wiki/Q664873",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2CgP17LruVyUuuASnqBbWx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0207264c94e85da2c638080b1d"
+    },
+    {
+      "id": "mb-ba1d0c2a-bb07-38bc-835c-a880f76f1309",
+      "category": "music",
+      "title": "Taylor Swift — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2006-10-24.",
+      "quality": "verified",
+      "date": "2006-10-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2006-10-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ba1d0c2a-bb07-38bc-835c-a880f76f1309",
+      "sources": [
+        {
+          "title": "Taylor Swift – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ba1d0c2a-bb07-38bc-835c-a880f76f1309",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q845783",
+          "url": "https://www.wikidata.org/wiki/Q845783",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7mzrIsaAjnXihW3InKjlC3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022f8c0fd72a80a93f8c53b96c"
+    },
+    {
+      "id": "mb-19181d75-deda-366e-ace5-622293be9ef0",
+      "category": "music",
+      "title": "Stadium Arcadium — Red Hot Chili Peppers",
+      "summary": "Album by Red Hot Chili Peppers, first released 2006-05-05.",
+      "quality": "partial",
+      "date": "2006-05-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "2006-05-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/19181d75-deda-366e-ace5-622293be9ef0",
+      "sources": [
+        {
+          "title": "Stadium Arcadium – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/19181d75-deda-366e-ace5-622293be9ef0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q152605",
+          "url": "https://www.wikidata.org/wiki/Q152605",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4y84ILALZSa4LyP6H7NVjR",
+      "spotifyAlbumId": "7xl50xr9NDkd3i2kBbzsNZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0209fd83d32aee93dceba78517"
+    },
+    {
+      "id": "mb-af2e8e23-e9c3-4e67-8ad8-66387c5898fd",
+      "category": "music",
+      "title": "Black Holes and Revelations — Muse",
+      "summary": "Album by Muse, first released 2006-06-28.",
+      "quality": "partial",
+      "date": "2006-06-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muse"
+        },
+        {
+          "label": "Released",
+          "value": "2006-06-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/af2e8e23-e9c3-4e67-8ad8-66387c5898fd",
+      "sources": [
+        {
+          "title": "Black Holes and Revelations – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/af2e8e23-e9c3-4e67-8ad8-66387c5898fd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q204240",
+          "url": "https://www.wikidata.org/wiki/Q204240",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0lw68yx3MhKflWFqCsGkIs",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0228933b808bfb4cbbd0385400"
+    },
+    {
+      "id": "mb-51797d3d-7071-30ee-9fb3-d60aad857ef0",
+      "category": "music",
+      "title": "A Girl Like Me — Rihanna",
+      "summary": "Album by Rihanna, first released 2006-04-10.",
+      "quality": "partial",
+      "date": "2006-04-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rihanna"
+        },
+        {
+          "label": "Released",
+          "value": "2006-04-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/51797d3d-7071-30ee-9fb3-d60aad857ef0",
+      "sources": [
+        {
+          "title": "A Girl Like Me – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/51797d3d-7071-30ee-9fb3-d60aad857ef0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q300424",
+          "url": "https://www.wikidata.org/wiki/Q300424",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1F0HfWg9fdLDdeIfh9CnjU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b8dcb0db8772609cb2f55428"
+    },
+    {
+      "id": "mb-6eac2e57-ee50-36f8-b0c4-c4c847a2c098",
+      "category": "music",
+      "title": "Back to Black — Amy Winehouse",
+      "summary": "Album by Amy Winehouse, first released 2006-10-30.",
+      "quality": "partial",
+      "date": "2006-10-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Amy Winehouse"
+        },
+        {
+          "label": "Released",
+          "value": "2006-10-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6eac2e57-ee50-36f8-b0c4-c4c847a2c098",
+      "sources": [
+        {
+          "title": "Back to Black – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6eac2e57-ee50-36f8-b0c4-c4c847a2c098",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q156670",
+          "url": "https://www.wikidata.org/wiki/Q156670",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3FAclTFfvUuQYnEsptbK8w",
+      "spotifyAlbumId": "0E4xv5gPjykrwBgBZzI8XG",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0276ffb5b5ab045d22c81235c1"
+    },
+    {
+      "id": "mb-f27a9426-7f13-3c21-8861-204e42a82bd8",
+      "category": "music",
+      "title": "A Matter of Life and Death — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 2006-08-28.",
+      "quality": "partial",
+      "date": "2006-08-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "2006-08-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f27a9426-7f13-3c21-8861-204e42a82bd8",
+      "sources": [
+        {
+          "title": "A Matter of Life and Death – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f27a9426-7f13-3c21-8861-204e42a82bd8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q300482",
+          "url": "https://www.wikidata.org/wiki/Q300482",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5qLvOn0QzAWOqonBc05Ord",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025cf8b4cb2a787a75870994c4"
+    },
+    {
+      "id": "mb-723dcf4d-800e-3479-87fb-ba5b9594e375",
+      "category": "music",
+      "title": "Loose — Nelly Furtado",
+      "summary": "Album by Nelly Furtado, first released 2006-06-07.",
+      "quality": "partial",
+      "date": "2006-06-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nelly Furtado"
+        },
+        {
+          "label": "Released",
+          "value": "2006-06-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/723dcf4d-800e-3479-87fb-ba5b9594e375",
+      "sources": [
+        {
+          "title": "Loose – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/723dcf4d-800e-3479-87fb-ba5b9594e375",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q488934",
+          "url": "https://www.wikidata.org/wiki/Q488934",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "16m28e0o5WD5CSHe4iL4dv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028a41b8277698cc92c40733ab"
+    },
+    {
+      "id": "mb-00de8e96-b902-3d80-b980-1298937b0b2a",
+      "category": "music",
+      "title": "FutureSex/LoveSounds — Justin Timberlake",
+      "summary": "Album by Justin Timberlake, first released 2006-08.",
+      "quality": "partial",
+      "date": "2006-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Justin Timberlake"
+        },
+        {
+          "label": "Released",
+          "value": "2006-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/00de8e96-b902-3d80-b980-1298937b0b2a",
+      "sources": [
+        {
+          "title": "FutureSex/LoveSounds – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/00de8e96-b902-3d80-b980-1298937b0b2a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q471924",
+          "url": "https://www.wikidata.org/wiki/Q471924",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2scB1uhcCI1TSf6b9TCZK3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c6ba98fd3f3b396a6c6f7091"
+    },
+    {
+      "id": "mb-e7e5eaa6-baf3-3539-b163-759431597f3a",
+      "category": "music",
+      "title": "The Open Door — Evanescence",
+      "summary": "Album by Evanescence, first released 2006-09-25.",
+      "quality": "partial",
+      "date": "2006-09-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Evanescence"
+        },
+        {
+          "label": "Released",
+          "value": "2006-09-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e7e5eaa6-baf3-3539-b163-759431597f3a",
+      "sources": [
+        {
+          "title": "The Open Door – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e7e5eaa6-baf3-3539-b163-759431597f3a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:18.395Z"
+        },
+        {
+          "title": "Wikidata Q629989",
+          "url": "https://www.wikidata.org/wiki/Q629989",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5YsmbXdv6U9FHxFoXaaof9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b99a0443bb0317dcc80b7746"
+    }
+  ]
+}

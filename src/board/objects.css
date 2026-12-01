@@ -1,0 +1,68 @@
+/* The 1980s objects, from the mock's instant.css: a
+   cassette, a VHS box, instant photos and a thermal receipt. Objects are
+   not skin-scoped: a skin only chooses which ones its faces build
+   (faces.js). The mystery pin's objects are in objects-mystery.css. */
+.yb {
+  & .cassette {
+    aspect-ratio: 1.58; padding: 6% 6% 0; border-radius: 10px;
+    background: linear-gradient(160deg, #3b3238, #1d171b 60%, #2a2226);
+    box-shadow: var(--shadow-obj), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+  & .cassette::after {
+    content: ""; position: absolute; left: 22%; right: 22%; bottom: 0; height: 15%;
+    background: #151114; clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%); border-top: 1px solid #3d3439;
+  }
+  & .cassette__label { position: relative; height: 72%; padding: 9px 12px 0; border-radius: 3px; background: #f3ead6; isolation: isolate; }
+  & .cassette__label::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; z-index: -1; border-radius: 0 0 3px 3px;
+    background: linear-gradient(#ec5109 0 20%, #ffb066 20% 40%, #eb38d3 40% 60%, #6b3fb0 60%);
+  }
+  & .cassette__title { font: 700 16px/1.2 var(--font-read); color: var(--color-paper-ink); }
+  & .cassette__artist { font: 15px/1.25 var(--font-read); color: var(--color-paper-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  & .cassette__window {
+    position: absolute; left: 26%; right: 26%; bottom: 9%; height: 30%; border-radius: 30px;
+    background: radial-gradient(circle at 22% 50%, #f3ead6 0 3px, #2a2226 3.5px 12px, transparent 12.5px),
+                radial-gradient(circle at 78% 50%, #f3ead6 0 3px, #2a2226 3.5px 16px, transparent 16.5px), #4a3f45;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.6), 0 0 0 3px #f3ead6;
+  }
+  & .pill {
+    position: absolute; z-index: 3; padding: 3px 9px; border-radius: 999px; rotate: -6deg;
+    background: #ffb066; color: var(--color-paper-ink); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+    font: 600 16px/1.2 var(--font-date); font-variant-numeric: lining-nums;
+  }
+  & .cassette .pill { right: 8%; top: 46%; }
+
+  & .vhs { aspect-ratio: 0.58; display: flex; flex-direction: column; overflow: hidden; background: #120a14; border: 1px solid #2a1c2c; }
+  & .vhs__art { position: relative; flex: 1 1 56%; background: radial-gradient(ellipse at 50% 120%, hsl(var(--hue, 300) 70% 32%), hsl(var(--hue, 300) 55% 12%) 70%); }
+  & .vhs__art::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18%; background: linear-gradient(#ec5109 0 25%, #ffb066 25% 50%, #eb38d3 50% 75%, #6b3fb0 75%); }
+  & .vhs__poster { overflow: hidden; }
+  & .vhs__poster img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  & .vhs__moon { position: absolute; top: 18%; left: 50%; width: 36%; aspect-ratio: 1; translate: -50% 0; border-radius: 50%; background: radial-gradient(circle at 40% 38%, #fff3d6, #f2c98a 70%); }
+  & .vhs__title { padding: 10px 11px 44px; font: 19px/1.1 var(--font-super); letter-spacing: 0.03em; color: #f2e6cc; }
+  & .vhs .pill { right: 8px; bottom: 9px; rotate: 4deg; }
+
+  & .instant { padding: 7% 7% 13%; background: linear-gradient(#f7f2e6, #ece4d2); }
+  & .instant__photo { position: relative; aspect-ratio: 1; overflow: hidden; background: #1d1519; container-type: inline-size; }
+  & .instant__photo.no-photo { --np-hi: #f8e6cc; --np-bg: #e7b98c; --np-ink: #6e2414; }
+  & .instant__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; filter: saturate(0.55) sepia(0.28) contrast(1.08) brightness(0.92); }
+  & .instant__photo:not(.no-photo)::after { content: ""; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(107, 63, 176, 0.32), transparent 50%, rgba(236, 81, 9, 0.24)); box-shadow: inset 0 0 26px rgba(10, 4, 8, 0.6); mix-blend-mode: overlay; }
+  & .instant__name { margin-top: 10px; font: 18px/1.5 var(--font-hand); color: var(--color-paper-ink); }
+  & .instant__caption { margin-top: 8px; font: 15px/1.35 var(--font-read); color: var(--color-paper-ink); }
+  & .instant .date { margin-top: 4px; }
+
+  & .receipt {
+    container-type: inline-size;
+    padding: 14px 14px 30px; background: #f6f1e6; font: 15px/1.45 var(--font-ui); color: #3b3340;
+    mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 14px 100%;
+    filter: drop-shadow(0 12px 14px rgba(8, 3, 2, 0.55)); box-shadow: none;
+  }
+  & .receipt__shop { font-weight: 700; letter-spacing: 0.2em; text-align: center; padding-bottom: 6px; border-bottom: 2px dashed #8a7f8c; }
+  & .receipt__big { margin: 10px 0 8px; font: 700 18px/1.25 var(--font-ui); color: #2b1f17; }
+  & .receipt__row { display: flex; align-items: baseline; gap: 6px; }
+  & .receipt__dots { flex: 1; min-width: 10px; border-bottom: 2px dotted #8a7f8c; }
+  & .receipt__price { font-variant-numeric: tabular-nums; font-weight: 700; }
+  @container (max-width: 160px) {
+    & .receipt__row { flex-wrap: wrap; column-gap: 0; }
+    & .receipt__row > :first-child { flex-basis: 100%; }
+  }
+}

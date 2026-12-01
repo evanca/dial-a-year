@@ -1,0 +1,18 @@
+.DS_Store
+# Local review captures from tools/screenshot.mjs; attach the ones a PR needs.
+screenshots/
+__pycache__/
+# API keys for the data build; never committed.
+.env.local
+# Built site from tools/build-site.mjs; never committed.
+dist/
+
+# Raw API responses from the data build (backend/fetch/cache.js); never committed.
+.cache/
+
+# 48 kHz audio masters stay outside git (#48); keep them here or elsewhere on disk.
+audio-masters/
+
+# npm install output and logs; never committed.
+node_modules/
+*.log

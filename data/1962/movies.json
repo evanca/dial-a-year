@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1962,
+  "topic": "movies",
+  "contentVersion": "26a92edafd64",
+  "generatedAt": "2026-11-07T19:13:57.701Z",
+  "artifacts": [
+    {
+      "id": "tmdb-10242",
+      "category": "movies",
+      "horror": true,
+      "title": "What Ever Happened to Baby Jane?",
+      "summary": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
+      "quality": "single-source",
+      "date": "1962-10-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-10-31"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Aldrich"
+        },
+        {
+          "label": "Starring",
+          "value": "Bette Davis, Joan Crawford, Victor Buono"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg",
+          "alt": "Poster for What Ever Happened to Baby Jane?",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "What Ever Happened to Baby Jane? – TMDB",
+            "url": "https://www.themoviedb.org/movie/10242",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10242",
+      "sources": [
+        {
+          "title": "What Ever Happened to Baby Jane? – TMDB",
+          "url": "https://www.themoviedb.org/movie/10242",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-646",
+      "category": "movies",
+      "title": "Dr. No",
+      "summary": "Agent 007 battles mysterious Dr. No, a scientific genius bent on destroying the U.S. space program.",
+      "quality": "single-source",
+      "date": "1962-10-07",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-10-07"
+        },
+        {
+          "label": "Director",
+          "value": "Terence Young"
+        },
+        {
+          "label": "Starring",
+          "value": "Sean Connery, Ursula Andress, Joseph Wiseman"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9zCOLJmLNst0sCPZlkW1IRoH65E.jpg",
+          "alt": "Poster for Dr. No",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dr. No – TMDB",
+            "url": "https://www.themoviedb.org/movie/646",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/646",
+      "sources": [
+        {
+          "title": "Dr. No – TMDB",
+          "url": "https://www.themoviedb.org/movie/646",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-947",
+      "category": "movies",
+      "title": "Lawrence of Arabia",
+      "summary": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
+      "quality": "single-source",
+      "date": "1962-12-11",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-12-11"
+        },
+        {
+          "label": "Director",
+          "value": "David Lean"
+        },
+        {
+          "label": "Starring",
+          "value": "Peter O'Toole, Alec Guinness, Anthony Quinn"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg",
+          "alt": "Poster for Lawrence of Arabia",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lawrence of Arabia – TMDB",
+            "url": "https://www.themoviedb.org/movie/947",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/947",
+      "sources": [
+        {
+          "title": "Lawrence of Arabia – TMDB",
+          "url": "https://www.themoviedb.org/movie/947",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-595",
+      "category": "movies",
+      "title": "To Kill a Mockingbird",
+      "summary": "Scout Finch, 6, and her older brother Jem live in sleepy Maycomb, Alabama, spending much of their time with their friend Dill and spying on their reclusive and mysterious neighbor, Boo Radley.",
+      "quality": "single-source",
+      "date": "1962-12-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-12-20"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Mulligan"
+        },
+        {
+          "label": "Starring",
+          "value": "Gregory Peck, Mary Badham, Phillip Alford"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gZycFUMLx2110dzK3nBNai7gfpM.jpg",
+          "alt": "Poster for To Kill a Mockingbird",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "To Kill a Mockingbird – TMDB",
+            "url": "https://www.themoviedb.org/movie/595",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/595",
+      "sources": [
+        {
+          "title": "To Kill a Mockingbird – TMDB",
+          "url": "https://www.themoviedb.org/movie/595",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-802",
+      "category": "movies",
+      "title": "Lolita",
+      "summary": "Humbert Humbert is a middle-aged British novelist who is both appalled by and attracted to the vulgarity of American culture.",
+      "quality": "single-source",
+      "date": "1962-06-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-06-13"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "James Mason, Shelley Winters, Sue Lyon"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8Puqbeh0D95DpXFWep1rmH78btu.jpg",
+          "alt": "Poster for Lolita",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lolita – TMDB",
+            "url": "https://www.themoviedb.org/movie/802",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/802",
+      "sources": [
+        {
+          "title": "Lolita – TMDB",
+          "url": "https://www.themoviedb.org/movie/802",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11697",
+      "category": "movies",
+      "title": "The Man Who Shot Liberty Valance",
+      "summary": "Questions arise when Senator Stoddard attends the funeral of a local man named Tom Doniphon in a small Western town.",
+      "quality": "single-source",
+      "date": "1962-04-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-04-13"
+        },
+        {
+          "label": "Director",
+          "value": "John Ford"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, James Stewart, Vera Miles"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4C1R0LEivLjbv3swAzJfzh0tzXl.jpg",
+          "alt": "Poster for The Man Who Shot Liberty Valance",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Man Who Shot Liberty Valance – TMDB",
+            "url": "https://www.themoviedb.org/movie/11697",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11697",
+      "sources": [
+        {
+          "title": "The Man Who Shot Liberty Valance – TMDB",
+          "url": "https://www.themoviedb.org/movie/11697",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-14537",
+      "category": "movies",
+      "title": "Harakiri",
+      "summary": "Down-on-his-luck veteran Tsugumo Hanshirō enters the courtyard of the prosperous House of Iyi.",
+      "quality": "single-source",
+      "date": "1962-09-15",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-09-15"
+        },
+        {
+          "label": "Director",
+          "value": "Masaki Kobayashi"
+        },
+        {
+          "label": "Starring",
+          "value": "Tatsuya Nakadai, Akira Ishihama, Shima Iwashita"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5konZnIbcAxZjP616Cz5o9bKEfW.jpg",
+          "alt": "Poster for Harakiri",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harakiri – TMDB",
+            "url": "https://www.themoviedb.org/movie/14537",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/14537",
+      "sources": [
+        {
+          "title": "Harakiri – TMDB",
+          "url": "https://www.themoviedb.org/movie/14537",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1628",
+      "category": "movies",
+      "title": "Jules and Jim",
+      "summary": "In the carefree days before World War I, introverted Austrian author Jules strikes up a friendship with the exuberant Frenchman Jim and both men fall for the impulsive and beautiful Catherine.",
+      "quality": "single-source",
+      "date": "1962-01-23",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-01-23"
+        },
+        {
+          "label": "Director",
+          "value": "François Truffaut"
+        },
+        {
+          "label": "Starring",
+          "value": "Jeanne Moreau, Oskar Werner, Henri Serre"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kuFjZlcZhQFDtIjuI3GQJjsQG03.jpg",
+          "alt": "Poster for Jules and Jim",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Jules and Jim – TMDB",
+            "url": "https://www.themoviedb.org/movie/1628",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1628",
+      "sources": [
+        {
+          "title": "Jules and Jim – TMDB",
+          "url": "https://www.themoviedb.org/movie/1628",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9289",
+      "category": "movies",
+      "title": "The Longest Day",
+      "summary": "The retelling of June 6, 1944, from the perspectives of the Germans, US, British, Canadians, and the Free French.",
+      "quality": "single-source",
+      "date": "1962-09-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-09-25"
+        },
+        {
+          "label": "Director",
+          "value": "Ken Annakin"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Robert Mitchum, Henry Fonda"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5zmvEofdIlgXrQl9A7e5IOzlnFU.jpg",
+          "alt": "Poster for The Longest Day",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Longest Day – TMDB",
+            "url": "https://www.themoviedb.org/movie/9289",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9289",
+      "sources": [
+        {
+          "title": "The Longest Day – TMDB",
+          "url": "https://www.themoviedb.org/movie/9289",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-662",
+      "category": "movies",
+      "title": "La Jetée",
+      "summary": "A man confronts his past during an experiment that attempts to find a solution to the problems of a post-apocalyptic world caused by a world war.",
+      "quality": "single-source",
+      "date": "1962-02-16",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1962-02-16"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Marker"
+        },
+        {
+          "label": "Starring",
+          "value": "Jean Négroni, Hélène Chatelain, Davos Hanich"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/elGidsRHXkk8UyrtLbcMhaptDyp.jpg",
+          "alt": "Poster for La Jetée",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "La Jetée – TMDB",
+            "url": "https://www.themoviedb.org/movie/662",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:58.042Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/662",
+      "sources": [
+        {
+          "title": "La Jetée – TMDB",
+          "url": "https://www.themoviedb.org/movie/662",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:58.042Z"
+        }
+      ]
+    }
+  ]
+}

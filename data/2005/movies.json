@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2005,
+  "topic": "movies",
+  "contentVersion": "aa750bed05f6",
+  "generatedAt": "2026-11-07T19:26:37.858Z",
+  "artifacts": [
+    {
+      "id": "tmdb-215",
+      "category": "movies",
+      "horror": true,
+      "title": "Saw II",
+      "summary": "The chilling and relentless Jigsaw killer returns to terrorize the city once again.",
+      "quality": "single-source",
+      "date": "2005-10-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-10-28"
+        },
+        {
+          "label": "Director",
+          "value": "Darren Lynn Bousman"
+        },
+        {
+          "label": "Starring",
+          "value": "Tobin Bell, Donnie Wahlberg, Shawnee Smith"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gTnaTysN8HsvVQqTRUh8m35mmUA.jpg",
+          "alt": "Poster for Saw II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Saw II – TMDB",
+            "url": "https://www.themoviedb.org/movie/215",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/215",
+      "sources": [
+        {
+          "title": "Saw II – TMDB",
+          "url": "https://www.themoviedb.org/movie/215",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-272",
+      "category": "movies",
+      "title": "Batman Begins",
+      "summary": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.",
+      "quality": "single-source",
+      "date": "2005-06-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-06-10"
+        },
+        {
+          "label": "Director",
+          "value": "Christopher Nolan"
+        },
+        {
+          "label": "Starring",
+          "value": "Christian Bale, Michael Caine, Liam Neeson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+          "alt": "Poster for Batman Begins",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Batman Begins – TMDB",
+            "url": "https://www.themoviedb.org/movie/272",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/272",
+      "sources": [
+        {
+          "title": "Batman Begins – TMDB",
+          "url": "https://www.themoviedb.org/movie/272",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-674",
+      "category": "movies",
+      "title": "Harry Potter and the Goblet of Fire",
+      "summary": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament.",
+      "quality": "single-source",
+      "date": "2005-11-16",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-11-16"
+        },
+        {
+          "label": "Director",
+          "value": "Mike Newell"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Radcliffe, Rupert Grint, Emma Watson"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
+          "alt": "Poster for Harry Potter and the Goblet of Fire",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harry Potter and the Goblet of Fire – TMDB",
+            "url": "https://www.themoviedb.org/movie/674",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/674",
+      "sources": [
+        {
+          "title": "Harry Potter and the Goblet of Fire – TMDB",
+          "url": "https://www.themoviedb.org/movie/674",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-118",
+      "category": "movies",
+      "title": "Charlie and the Chocolate Factory",
+      "summary": "A young boy wins a tour through the most magnificent chocolate factory in the world, led by the world's most unusual candy maker.",
+      "quality": "single-source",
+      "date": "2005-07-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-07-13"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Freddie Highmore, David Kelly"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iKP6wg3c6COUe8gYutoGG7qcPnO.jpg",
+          "alt": "Poster for Charlie and the Chocolate Factory",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Charlie and the Chocolate Factory – TMDB",
+            "url": "https://www.themoviedb.org/movie/118",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/118",
+      "sources": [
+        {
+          "title": "Charlie and the Chocolate Factory – TMDB",
+          "url": "https://www.themoviedb.org/movie/118",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1895",
+      "category": "movies",
+      "title": "Star Wars: Episode III - Revenge of the Sith",
+      "summary": "When the sinister Sith unveil a thousand-year-old plot to rule the galaxy, the Republic crumbles and from its ashes rises the evil Galactic Empire.",
+      "quality": "single-source",
+      "date": "2005-05-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-05-17"
+        },
+        {
+          "label": "Director",
+          "value": "George Lucas"
+        },
+        {
+          "label": "Starring",
+          "value": "Hayden Christensen, Ewan McGregor, Natalie Portman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg",
+          "alt": "Poster for Star Wars: Episode III - Revenge of the Sith",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Star Wars: Episode III - Revenge of the Sith – TMDB",
+            "url": "https://www.themoviedb.org/movie/1895",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1895",
+      "sources": [
+        {
+          "title": "Star Wars: Episode III - Revenge of the Sith – TMDB",
+          "url": "https://www.themoviedb.org/movie/1895",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-953",
+      "category": "movies",
+      "title": "Madagascar",
+      "summary": "Four animal friends get a taste of the wild life when they break out of captivity at the Central Park Zoo and wash ashore on the island of Madagascar.",
+      "quality": "single-source",
+      "date": "2005-05-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "Eric Darnell"
+        },
+        {
+          "label": "Starring",
+          "value": "Ben Stiller, Chris Rock, David Schwimmer"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zMpJY5CJKUufG9OTw0In4eAFqPX.jpg",
+          "alt": "Poster for Madagascar",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Madagascar – TMDB",
+            "url": "https://www.themoviedb.org/movie/953",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/953",
+      "sources": [
+        {
+          "title": "Madagascar – TMDB",
+          "url": "https://www.themoviedb.org/movie/953",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-411",
+      "category": "movies",
+      "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "summary": "Four kids travel through a wardrobe to the land of Narnia and learn of their destiny to free it with the guidance of a mystical lion.",
+      "quality": "single-source",
+      "date": "2005-12-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-12-07"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Adamson"
+        },
+        {
+          "label": "Starring",
+          "value": "Georgie Henley, Skandar Keynes, William Moseley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg",
+          "alt": "Poster for The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe – TMDB",
+            "url": "https://www.themoviedb.org/movie/411",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/411",
+      "sources": [
+        {
+          "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe – TMDB",
+          "url": "https://www.themoviedb.org/movie/411",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-787",
+      "category": "movies",
+      "title": "Mr. & Mrs. Smith",
+      "summary": "A husband and wife struggle to keep their marriage alive until they realize they are both secretly working as assassins.",
+      "quality": "single-source",
+      "date": "2005-06-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-06-07"
+        },
+        {
+          "label": "Director",
+          "value": "Doug Liman"
+        },
+        {
+          "label": "Starring",
+          "value": "Angelina Jolie, Brad Pitt, Vince Vaughn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg",
+          "alt": "Poster for Mr. & Mrs. Smith",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mr. & Mrs. Smith – TMDB",
+            "url": "https://www.themoviedb.org/movie/787",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/787",
+      "sources": [
+        {
+          "title": "Mr. & Mrs. Smith – TMDB",
+          "url": "https://www.themoviedb.org/movie/787",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3933",
+      "category": "movies",
+      "title": "Corpse Bride",
+      "summary": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
+      "quality": "single-source",
+      "date": "2005-09-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-09-12"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Helena Bonham Carter, Emily Watson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3RAoVTxUk1OzZClscAsynuu670p.jpg",
+          "alt": "Poster for Corpse Bride",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Corpse Bride – TMDB",
+            "url": "https://www.themoviedb.org/movie/3933",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3933",
+      "sources": [
+        {
+          "title": "Corpse Bride – TMDB",
+          "url": "https://www.themoviedb.org/movie/3933",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9738",
+      "category": "movies",
+      "title": "Fantastic Four",
+      "summary": "During a space voyage, four scientists are altered by cosmic rays: Reed Richards gains the ability to stretch his body; Sue Storm can become invisible; Johnny Storm controls fire; and Ben Grimm is turned into a super-strong … thing.",
+      "quality": "single-source",
+      "date": "2005-06-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2005-06-29"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Story"
+        },
+        {
+          "label": "Starring",
+          "value": "Ioan Gruffudd, Jessica Alba, Chris Evans"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg",
+          "alt": "Poster for Fantastic Four",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fantastic Four – TMDB",
+            "url": "https://www.themoviedb.org/movie/9738",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:38.233Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9738",
+      "sources": [
+        {
+          "title": "Fantastic Four – TMDB",
+          "url": "https://www.themoviedb.org/movie/9738",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:38.233Z"
+        }
+      ]
+    }
+  ]
+}

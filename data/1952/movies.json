@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1952,
+  "topic": "movies",
+  "contentVersion": "4aa821738405",
+  "generatedAt": "2026-11-07T19:12:05.216Z",
+  "artifacts": [
+    {
+      "id": "tmdb-1223291",
+      "category": "movies",
+      "horror": true,
+      "title": "Frankenstein",
+      "summary": "Dr. Victor Frankenstein, working in a castle on a remote Swiss island, attempts to create a perfect man but his resultant creation turns out to be a murderous beast who must be destroyed.",
+      "quality": "single-source",
+      "date": "1952-01-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-01-18"
+        },
+        {
+          "label": "Director",
+          "value": "Don Medford"
+        },
+        {
+          "label": "Starring",
+          "value": "Lon Chaney Jr."
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/e284iS7CKAPt9HcVyWhMpVFnIyB.jpg",
+          "alt": "Poster for Frankenstein",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Frankenstein – TMDB",
+            "url": "https://www.themoviedb.org/movie/1223291",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1223291",
+      "sources": [
+        {
+          "title": "Frankenstein – TMDB",
+          "url": "https://www.themoviedb.org/movie/1223291",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-872",
+      "category": "movies",
+      "title": "Singin' in the Rain",
+      "summary": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures.",
+      "quality": "single-source",
+      "date": "1952-04-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-04-10"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Donen"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Kelly, Donald O'Connor, Debbie Reynolds"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zjrpWniKbzu0zFR5sUI1Ptdfl9y.jpg",
+          "alt": "Poster for Singin' in the Rain",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Singin' in the Rain – TMDB",
+            "url": "https://www.themoviedb.org/movie/872",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/872",
+      "sources": [
+        {
+          "title": "Singin' in the Rain – TMDB",
+          "url": "https://www.themoviedb.org/movie/872",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-288",
+      "category": "movies",
+      "title": "High Noon",
+      "summary": "Will Kane, the sheriff of a small town in New Mexico, learns a notorious outlaw he put in jail has been freed, and will be arriving on the noon train.",
+      "quality": "single-source",
+      "date": "1952-06-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-06-09"
+        },
+        {
+          "label": "Director",
+          "value": "Fred Zinnemann"
+        },
+        {
+          "label": "Starring",
+          "value": "Gary Cooper, Thomas Mitchell, Lloyd Bridges"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qETSMQ4IXBSAS409Z9OL0ppXWTW.jpg",
+          "alt": "Poster for High Noon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "High Noon – TMDB",
+            "url": "https://www.themoviedb.org/movie/288",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/288",
+      "sources": [
+        {
+          "title": "High Noon – TMDB",
+          "url": "https://www.themoviedb.org/movie/288",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3782",
+      "category": "movies",
+      "title": "Ikiru",
+      "summary": "Kanji Watanabe is a middle-aged man who has worked in the same monotonous bureaucratic position for decades.",
+      "quality": "single-source",
+      "date": "1952-10-09",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-10-09"
+        },
+        {
+          "label": "Director",
+          "value": "Akira Kurosawa"
+        },
+        {
+          "label": "Starring",
+          "value": "Takashi Shimura, Haruo Tanaka, Nobuo Kaneko"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
+          "alt": "Poster for Ikiru",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ikiru – TMDB",
+            "url": "https://www.themoviedb.org/movie/3782",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3782",
+      "sources": [
+        {
+          "title": "Ikiru – TMDB",
+          "url": "https://www.themoviedb.org/movie/3782",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-488",
+      "category": "movies",
+      "title": "The African Queen",
+      "summary": "At the start of the First World War, in the middle of Africa’s nowhere, a gin soaked riverboat captain is persuaded by a strong-willed missionary to go down river and face-off a German warship.",
+      "quality": "single-source",
+      "date": "1952-01-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-01-07"
+        },
+        {
+          "label": "Director",
+          "value": "John Huston"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Katharine Hepburn, Robert Morley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2Ypg0KhQfFYWILelvHGtSHHR0dk.jpg",
+          "alt": "Poster for The African Queen",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The African Queen – TMDB",
+            "url": "https://www.themoviedb.org/movie/488",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/488",
+      "sources": [
+        {
+          "title": "The African Queen – TMDB",
+          "url": "https://www.themoviedb.org/movie/488",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-833",
+      "category": "movies",
+      "title": "Umberto D.",
+      "summary": "When elderly pensioner Umberto Domenico Ferrari returns to his boarding house from a protest calling for a hike in old-age pensions, his landlady demands her 15,000-lire rent by the end of the month or he and his small dog will be turned out onto the street.",
+      "quality": "single-source",
+      "date": "1952-01-20",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-01-20"
+        },
+        {
+          "label": "Director",
+          "value": "Vittorio De Sica"
+        },
+        {
+          "label": "Starring",
+          "value": "Carlo Battisti, Napoleone the Dog, Maria Pia Casilio"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5I7SYsNQmZRZpQ2MAarIQYU9vaX.jpg",
+          "alt": "Poster for Umberto D.",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Umberto D. – TMDB",
+            "url": "https://www.themoviedb.org/movie/833",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/833",
+      "sources": [
+        {
+          "title": "Umberto D. – TMDB",
+          "url": "https://www.themoviedb.org/movie/833",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3109",
+      "category": "movies",
+      "title": "The Quiet Man",
+      "summary": "An American man returns to the village of his birth in Ireland, where he finds love and conflict.",
+      "quality": "single-source",
+      "date": "1952-07-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-07-21"
+        },
+        {
+          "label": "Director",
+          "value": "John Ford"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Maureen O'Hara, Victor McLaglen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/u3B1hVKHE56yBRoxF3Nk9uxHdYN.jpg",
+          "alt": "Poster for The Quiet Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Quiet Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/3109",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3109",
+      "sources": [
+        {
+          "title": "The Quiet Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/3109",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-28971",
+      "category": "movies",
+      "title": "Limelight",
+      "summary": "A fading music hall comedian tries to help a despondent ballet dancer learn to walk and to again feel confident about life.",
+      "quality": "single-source",
+      "date": "1952-10-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-10-16"
+        },
+        {
+          "label": "Director",
+          "value": "Charlie Chaplin"
+        },
+        {
+          "label": "Starring",
+          "value": "Charlie Chaplin, Claire Bloom, Nigel Bruce"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wNWQS4cPTVtyOPzMZ9HSjmOLZ97.jpg",
+          "alt": "Poster for Limelight",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Limelight – TMDB",
+            "url": "https://www.themoviedb.org/movie/28971",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/28971",
+      "sources": [
+        {
+          "title": "Limelight – TMDB",
+          "url": "https://www.themoviedb.org/movie/28971",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5000",
+      "category": "movies",
+      "title": "Forbidden Games",
+      "summary": "Orphaned after a Nazi air raid, Paulette, a young Parisian girl, runs into Michel, an older peasant boy, and the two quickly become close.",
+      "quality": "single-source",
+      "date": "1952-05-09",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-05-09"
+        },
+        {
+          "label": "Director",
+          "value": "René Clément"
+        },
+        {
+          "label": "Starring",
+          "value": "Brigitte Fossey, Georges Poujouly, Philippe de Chérisey"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nby91GNVXQAv1NmKvqlpEEdhcMQ.jpg",
+          "alt": "Poster for Forbidden Games",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Forbidden Games – TMDB",
+            "url": "https://www.themoviedb.org/movie/5000",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5000",
+      "sources": [
+        {
+          "title": "Forbidden Games – TMDB",
+          "url": "https://www.themoviedb.org/movie/5000",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11972",
+      "category": "movies",
+      "title": "The Little World of Don Camillo",
+      "summary": "In a village of the Po valley where the earth is hard and life miserly, the priest and the communist mayor are always fighting to be the head of the community.",
+      "quality": "single-source",
+      "date": "1952-03-28",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1952-03-28"
+        },
+        {
+          "label": "Director",
+          "value": "Julien Duvivier"
+        },
+        {
+          "label": "Starring",
+          "value": "Fernandel, Gino Cervi, Vera Talchi"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bDbzuBgsgZ5VVljMHNni3gJK9Qx.jpg",
+          "alt": "Poster for The Little World of Don Camillo",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Little World of Don Camillo – TMDB",
+            "url": "https://www.themoviedb.org/movie/11972",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:05.534Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11972",
+      "sources": [
+        {
+          "title": "The Little World of Don Camillo – TMDB",
+          "url": "https://www.themoviedb.org/movie/11972",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:05.534Z"
+        }
+      ]
+    }
+  ]
+}

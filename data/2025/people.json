@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "year": 2025,
+  "topic": "people",
+  "contentVersion": "ce3965f17d18",
+  "generatedAt": "2026-11-07T19:35:04.372Z",
+  "artifacts": [
+    {
+      "id": "wd-q450675",
+      "category": "people",
+      "title": "Pope Francis",
+      "summary": "Pope Francis (born Jorge Mario Bergoglio; 17 December 1936 – 21 April 2025) was the head of the Catholic Church and sovereign of Vatican City from his election in 2013 until his death in 2025. He was the first Jesuit pope, the first Latin American, and the first pope born or raised outside Europe since the 8th-century Syrian pope Gregory III. Born and raised in Buenos Aires, Argentina, to a family of Italian origin, Bergoglio was inspired to join the Jesuits in 1958 after recovering from a severe illness. He was ordained a Catholic priest in 1969, and from 1973 to 1979 he was the Jesuit provincial superior in Argentina.",
+      "quality": "verified",
+      "date": "2025-04-21",
+      "country": "AR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-04-21"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "266th pope of the Catholic Church from 2013 to 2025 (1936–2025)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pope_Francis",
+      "sources": [
+        {
+          "title": "Wikidata Q450675",
+          "url": "https://www.wikidata.org/wiki/Q450675",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Pope Francis – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pope_Francis",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q36268",
+      "category": "people",
+      "title": "Brigitte Bardot",
+      "summary": "Brigitte Anne-Marie Bardot (28 September 1934 – 28 December 2025), often referred to by her initials B.B., was a French actress, singer, model, and animal rights activist. She became one of the best-known symbols of the sexual revolution and gained international fame for portraying characters associated with hedonistic lifestyles. Although she withdrew from the entertainment industry in 1973, she remained a major pop culture icon.",
+      "quality": "verified",
+      "date": "2025-12-28",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-12-28"
+        },
+        {
+          "label": "Born",
+          "value": "1934"
+        },
+        {
+          "label": "Known as",
+          "value": "French actress, singer, animal rights activist (1934–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Reproduktion-_Filmschauspielerin_%28Bardot%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._036134b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Brigitte Bardot",
+          "rights": "CC BY 4.0 · Willy Pragher",
+          "source": {
+            "title": "File:Reproduktion-_Filmschauspielerin_(Bardot)_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._036134b.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AReproduktion-_Filmschauspielerin_(Bardot)_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._036134b.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Brigitte_Bardot",
+      "sources": [
+        {
+          "title": "Wikidata Q36268",
+          "url": "https://www.wikidata.org/wiki/Q36268",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Brigitte Bardot – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brigitte_Bardot",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q39803",
+      "category": "people",
+      "title": "Mario Vargas Llosa",
+      "summary": "Jorge Mario Pedro Vargas Llosa, 1st Marquess of Vargas Llosa (28 March 1936 – 13 April 2025) was a Peruvian novelist, journalist, essayist, and politician. Vargas Llosa was one of the most significant Latin American novelists and essayists and one of the leading writers of his generation. Some critics consider him to have had a more substantial international impact and worldwide audience than any other writer of the Latin American Boom.",
+      "quality": "verified",
+      "date": "2025-04-13",
+      "country": "ES",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-04-13"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "Peruvian, Spanish and Dominican novelist and writer (1936–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mario_Vargas_Llosa_LCCN2020733847_%28cropped%29.png/960px-Mario_Vargas_Llosa_LCCN2020733847_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mario Vargas Llosa",
+          "rights": "Public domain · Bernard Gotfryd",
+          "source": {
+            "title": "File:Mario_Vargas_Llosa_LCCN2020733847_(cropped).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMario_Vargas_Llosa_LCCN2020733847_(cropped).png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mario_Vargas_Llosa",
+      "sources": [
+        {
+          "title": "Wikidata Q39803",
+          "url": "https://www.wikidata.org/wiki/Q39803",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Mario Vargas Llosa – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mario_Vargas_Llosa",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q184746",
+      "category": "people",
+      "title": "Jane Goodall",
+      "summary": "Dame Valerie Jane Morris-Goodall ( GUUD-awl; 3 April 1934 – 1 October 2025) was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee expert\", she was best known for more than six decades of field research on the social and family life of wild chimpanzees in the Kasakela chimpanzee community at Gombe Stream National Park in Tanzania. Beginning in 1960, under the mentorship of the palaeontologist Louis Leakey, Goodall's research demonstrated that chimpanzees share many key traits with humans, such as using tools, having complex emotions, forming lasting social bonds, engaging in organised warfare, and passing on knowledge across generations, which redefined the traditional view that humans are uniquely different from other animals.",
+      "quality": "verified",
+      "date": "2025-10-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-10-01"
+        },
+        {
+          "label": "Born",
+          "value": "1934"
+        },
+        {
+          "label": "Known as",
+          "value": "English primatologist and anthropologist (1934–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_%2822365513310%29_%282%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jane Goodall",
+          "rights": "Public domain · U.S. Department of State from United States",
+          "source": {
+            "title": "File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department's_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADeputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department's_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jane_Goodall",
+      "sources": [
+        {
+          "title": "Wikidata Q184746",
+          "url": "https://www.wikidata.org/wiki/Q184746",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Jane Goodall – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jane_Goodall",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83333",
+      "category": "people",
+      "title": "James Watson",
+      "summary": "James Dewey Watson (April 6, 1928 – November 6, 2025) was an American molecular biologist, geneticist, and zoologist. In 1953, James Watson and Francis Crick co-authored an academic paper on DNA entitled, \"Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid\". Published in the scientific journal Nature, the paper proposed the existence of the double helix structure of the DNA molecule, having built on research by Rosalind Franklin and Raymond Gosling.",
+      "quality": "verified",
+      "date": "2025-11-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-11-06"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "American molecular biologist, geneticist, zoologist and Nobel Laureate (1928–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/James_D_Watson.jpg/960px-James_D_Watson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "James Watson",
+          "rights": "Copyrighted free use · James_D_Watson_Genome_Image.jpg : Cold Spring Harbor Laboratory derivative work: Jan Arkesteijn ( talk )",
+          "source": {
+            "title": "File:James_D_Watson.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJames_D_Watson.jpg",
+            "publisher": "Wikimedia",
+            "license": "Copyrighted free use"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/James_Watson",
+      "sources": [
+        {
+          "title": "Wikidata Q83333",
+          "url": "https://www.wikidata.org/wiki/Q83333",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "James Watson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Watson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q9094",
+      "category": "people",
+      "title": "José Mujica",
+      "summary": "José Alberto \"Pepe\" Mujica Cordano (20 May 1935 – 13 May 2025) was a Uruguayan politician, revolutionary and farmer who served as the 40th president of Uruguay from 2010 to 2015. A former guerrilla with the Tupamaros, he was tortured and imprisoned for 14 years during the military dictatorship in the 1970s and 1980s. A member of the Broad Front coalition of left-wing parties, Mujica was the minister of Livestock, Agriculture, and Fisheries from 2005 to 2008 and a senator afterwards.",
+      "quality": "verified",
+      "date": "2025-05-13",
+      "country": "UY",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-05-13"
+        },
+        {
+          "label": "Born",
+          "value": "1935"
+        },
+        {
+          "label": "Known as",
+          "value": "Uruguayan guerrilla fighter and politician"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Mujica.jpg/960px-Mujica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "José Mujica",
+          "rights": "CC BY 2.0 · Senado Federal",
+          "source": {
+            "title": "File:Mujica.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMujica.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mujica",
+      "sources": [
+        {
+          "title": "Wikidata Q9094",
+          "url": "https://www.wikidata.org/wiki/Q9094",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "José Mujica – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mujica",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q133151",
+      "category": "people",
+      "title": "Ozzy Osbourne",
+      "summary": "John Michael \"Ozzy\" Osbourne (3 December 1948 – 22 July 2025) was an English singer, songwriter, and media personality. Dubbed the \"Prince of Darkness\", he co-founded the heavy metal band Black Sabbath in 1968 and rose to prominence in the 1970s as their lead vocalist. Black Sabbath is widely credited as a pioneer of heavy metal music.",
+      "quality": "verified",
+      "date": "2025-07-22",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-07-22"
+        },
+        {
+          "label": "Born",
+          "value": "1948"
+        },
+        {
+          "label": "Known as",
+          "value": "English musician and television personality (1948–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ozzy_Osbourne_in_1970_%28medium-sized_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ozzy Osbourne",
+          "rights": "Public domain · Warner Bros. Records",
+          "source": {
+            "title": "File:Ozzy_Osbourne_in_1970_(medium-sized_crop).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOzzy_Osbourne_in_1970_(medium-sized_crop).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ozzy_Osbourne",
+      "sources": [
+        {
+          "title": "Wikidata Q133151",
+          "url": "https://www.wikidata.org/wiki/Q133151",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Ozzy Osbourne – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ozzy_Osbourne",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q2071",
+      "category": "people",
+      "title": "David Lynch",
+      "summary": "David Keith Lynch (January 20, 1946 – January 16, 2025) was an American filmmaker and artist. He is widely regarded as one of the greatest and most influential filmmakers in the history of cinema, with his films often characterized by a distinctive surrealist sensibility that gave rise to the adjective \"Lynchian\". In a career spanning more than five decades, he received numerous accolades, including an Academy Honorary Award, a Palme d'Or and Best Director Award at the Cannes Film Festival, the Golden Lion for Lifetime Achievement at the Venice Film Festival, an Independent Spirit Award, a Saturn Award, two César Awards, and a (posthumous) Laurel Award for Screenwriting Achievement, in addition to nominations for four Academy Awards, two British Academy Film Awards, four Golden Globe Awards, and nine Primetime Emmy Awards.",
+      "quality": "verified",
+      "date": "2025-01-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-01-16"
+        },
+        {
+          "label": "Born",
+          "value": "1946"
+        },
+        {
+          "label": "Known as",
+          "value": "American filmmaker (1946–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/David_Lynch_%281990%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "David Lynch",
+          "rights": "CC BY 2.0 · Alan Light",
+          "source": {
+            "title": "File:David_Lynch_(1990).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADavid_Lynch_(1990).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/David_Lynch",
+      "sources": [
+        {
+          "title": "Wikidata Q2071",
+          "url": "https://www.wikidata.org/wiki/Q2071",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "David Lynch – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/David_Lynch",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q102642",
+      "category": "people",
+      "title": "Diane Keaton",
+      "summary": "Diane Keaton (née Hall; January 5, 1946 – October 11, 2025) was an American actress. Her career spanned more than five decades, during which she rose to prominence in the New Hollywood movement. She collaborated frequently with Woody Allen, appearing in eight of his films.",
+      "quality": "verified",
+      "date": "2025-10-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-10-11"
+        },
+        {
+          "label": "Born",
+          "value": "1946"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress and film director (1946–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Diane_Keaton_2012-1_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Diane Keaton",
+          "rights": "CC BY-SA 3.0 · es:Ruven Afanador",
+          "source": {
+            "title": "File:Diane_Keaton_2012-1_(cropped)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADiane_Keaton_2012-1_(cropped)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Diane_Keaton",
+      "sources": [
+        {
+          "title": "Wikidata Q102642",
+          "url": "https://www.wikidata.org/wiki/Q102642",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Diane Keaton – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Diane_Keaton",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q59215",
+      "category": "people",
+      "title": "Robert Redford",
+      "summary": "Charles Robert Redford Jr. (August 18, 1936 – September 16, 2025) was an American actor, director, and producer, celebrated for his magnetic presence as a leading man during the American New Wave. Across a career spanning more than six decades, Redford earned widespread recognition and numerous awards, including an Academy Award, a BAFTA Award and five Golden Globe Awards, including a Cecil B. DeMille Award in 1994.",
+      "quality": "verified",
+      "date": "2025-09-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-09-16"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor and director (1936–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Tell_Them_Willie_Boy_Is_Here_%E2%80%93_Robert_Redford_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Robert Redford",
+          "rights": "Public domain · NBC Television",
+          "source": {
+            "title": "File:Tell_Them_Willie_Boy_Is_Here_–_Robert_Redford_photo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATell_Them_Willie_Boy_Is_Here_%E2%80%93_Robert_Redford_photo.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Robert_Redford",
+      "sources": [
+        {
+          "title": "Wikidata Q59215",
+          "url": "https://www.wikidata.org/wiki/Q59215",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Robert Redford – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Redford",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q361567",
+      "category": "people",
+      "title": "Muhammadu Buhari",
+      "summary": "Muhammadu Buhari ( 17 December 1942 – 13 July 2025) was a Nigerian general and politician who ruled as military dictator of Nigeria from 1983 to 1985, and later served as the democratically elected civilian president of Nigeria from 2015 to 2023. Buhari joined the Nigerian Army fighting in the Nigerian Civil War, before advancing in subsequent military governments. Buhari earned a taciturn reputation during the presidency of Shehu Shagari due to his leading troops in the Chadian–Nigerian War.",
+      "quality": "verified",
+      "date": "2025-07-13",
+      "country": "NG",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-07-13"
+        },
+        {
+          "label": "Born",
+          "value": "1942"
+        },
+        {
+          "label": "Known as",
+          "value": "former President of Nigeria from 1983 to 1985 and 2015 to 2025 (1942–2025)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Muhammadu_Buhari%2C_President_of_the_Federal_Republic_of_Nigeria_%283x4_cropped%29.jpg/960px-Muhammadu_Buhari%2C_President_of_the_Federal_Republic_of_Nigeria_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Muhammadu Buhari",
+          "rights": "CC BY-SA 4.0 · Bayo Omoboriowo",
+          "source": {
+            "title": "File:Muhammadu_Buhari,_President_of_the_Federal_Republic_of_Nigeria_(3x4_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMuhammadu_Buhari%2C_President_of_the_Federal_Republic_of_Nigeria_(3x4_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Muhammadu_Buhari",
+      "sources": [
+        {
+          "title": "Wikidata Q361567",
+          "url": "https://www.wikidata.org/wiki/Q361567",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Muhammadu Buhari – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Muhammadu_Buhari",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q2542",
+      "category": "people",
+      "title": "Horst Köhler",
+      "summary": "Horst Köhler (22 February 1943 – 1 February 2025) was a German politician who served as President of Germany from 2004 to 2010. As the candidate of the two Christian Democratic sister parties (the CDU, of which he was a member, and the CSU) and also candidate of the liberal FDP, Köhler was elected to his first five-year term by the Federal Convention on 23 May 2004 and was subsequently inaugurated on 1 July 2004. He was reelected to a second term on 23 May 2009.",
+      "quality": "verified",
+      "date": "2025-02-01",
+      "country": "PL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2025-02-01"
+        },
+        {
+          "label": "Born",
+          "value": "1943"
+        },
+        {
+          "label": "Known as",
+          "value": "German politician (CDU); president of Germany, 2004–2010"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Horst_K%C3%B6hler.jpg/960px-Horst_K%C3%B6hler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Horst Köhler",
+          "rights": "Public domain · the International Monetary Fund",
+          "source": {
+            "title": "File:Horst_Köhler.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHorst_K%C3%B6hler.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Horst_K%C3%B6hler",
+      "sources": [
+        {
+          "title": "Wikidata Q2542",
+          "url": "https://www.wikidata.org/wiki/Q2542",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:20.694Z"
+        },
+        {
+          "title": "Horst Köhler – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Horst_K%C3%B6hler",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

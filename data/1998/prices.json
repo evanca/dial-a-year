@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "year": 1998,
+  "topic": "prices",
+  "contentVersion": "12b632ac31d0",
+  "generatedAt": "2026-11-02T14:44:50.428Z",
+  "reference": {
+    "year": 2026,
+    "through": "2026-09",
+    "months": 9,
+    "source": {
+      "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, Jan–Sep 2026 average",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "license": "Public domain (U.S. government work)"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "bls-cpi-1998",
+      "category": "prices",
+      "title": "$1 in 1998 = $2.04 in 2026",
+      "summary": "By the US consumer price index (CPI-U, US city average, all items), what cost $1 in 1998 cost $2.04 in 2026. This is inflation equivalence in US dollars, not the price of any one thing.",
+      "quality": "single-source",
+      "date": "1998",
+      "country": "US",
+      "facts": [
+        {
+          "label": "CPI-U 1998 average",
+          "value": "163.0"
+        },
+        {
+          "label": "CPI-U 2026 average",
+          "value": "332.2"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "CUUR0000SA0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, not seasonally adjusted",
+          "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:50.394Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-eggs-1998",
+      "category": "prices",
+      "title": "A dozen eggs: $1.04",
+      "summary": "The average US price of a dozen grade A large eggs in 1998, from BLS monthly price surveys; in 2026 it was $2.30.",
+      "quality": "single-source",
+      "date": "1998",
+      "country": "US",
+      "facts": [
+        {
+          "label": "1998 average",
+          "value": "$1.04"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$2.11"
+        },
+        {
+          "label": "2026 average",
+          "value": "$2.30"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000708111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000708111: average price, a dozen grade A large eggs, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000708111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:50.394Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bread-1998",
+      "category": "prices",
+      "title": "A pound of white bread: $0.86",
+      "summary": "The average US price of a pound of white bread in 1998, from BLS monthly price surveys; in 2026 it was $1.83.",
+      "quality": "single-source",
+      "date": "1998",
+      "country": "US",
+      "facts": [
+        {
+          "label": "1998 average",
+          "value": "$0.86"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$1.75"
+        },
+        {
+          "label": "2026 average",
+          "value": "$1.83"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000702111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000702111: average price, a pound of white bread, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000702111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:50.394Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-milk-1998",
+      "category": "prices",
+      "title": "A gallon of milk: $2.70",
+      "summary": "The average US price of a gallon of whole milk in 1998, from BLS monthly price surveys; in 2026 it was $4.17.",
+      "quality": "single-source",
+      "date": "1998",
+      "country": "US",
+      "facts": [
+        {
+          "label": "1998 average",
+          "value": "$2.70"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$5.51"
+        },
+        {
+          "label": "2026 average",
+          "value": "$4.17"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000709112"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000709112: average price, a gallon of whole milk, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000709112",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:50.394Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-gas-1998",
+      "category": "prices",
+      "title": "A gallon of gas: $1.06",
+      "summary": "The average US price of a gallon of unleaded regular gasoline in 1998, from BLS monthly price surveys; in 2026 it was $3.97.",
+      "quality": "single-source",
+      "date": "1998",
+      "country": "US",
+      "facts": [
+        {
+          "label": "1998 average",
+          "value": "$1.06"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$2.16"
+        },
+        {
+          "label": "2026 average",
+          "value": "$3.97"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU000074714"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU000074714: average price, a gallon of unleaded regular gasoline, US city average",
+          "url": "https://data.bls.gov/timeseries/APU000074714",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:50.394Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-coffee-1998",
+      "category": "prices",
+      "title": "A pound of coffee: $3.77",
+      "summary": "The average US price of a pound of ground coffee in 1998, from BLS monthly price surveys; in 2026 it was $9.45.",
+      "quality": "single-source",
+      "date": "1998",
+      "country": "US",
+      "facts": [
+        {
+          "label": "1998 average",
+          "value": "$3.77"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$7.67"
+        },
+        {
+          "label": "2026 average",
+          "value": "$9.45"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000717311"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000717311: average price, a pound of ground coffee, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000717311",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:50.394Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bananas-1998",
+      "category": "prices",
+      "title": "A pound of bananas: $0.49",
+      "summary": "The average US price of a pound of bananas in 1998, from BLS monthly price surveys; in 2026 it was $0.65.",
+      "quality": "single-source",
+      "date": "1998",
+      "country": "US",
+      "facts": [
+        {
+          "label": "1998 average",
+          "value": "$0.49"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$1.01"
+        },
+        {
+          "label": "2026 average",
+          "value": "$0.65"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000711211"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000711211: average price, a pound of bananas, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000711211",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:50.394Z"
+        }
+      ]
+    }
+  ]
+}

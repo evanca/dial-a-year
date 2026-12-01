@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "year": 1988,
+  "topic": "music",
+  "contentVersion": "66f46735c962",
+  "generatedAt": "2026-11-06T19:25:25.175Z",
+  "artifacts": [
+    {
+      "id": "mb-67553e23-8dad-3792-b6f2-8fedd5650ff3",
+      "category": "music",
+      "title": "…And Justice for All — Metallica",
+      "summary": "Album by Metallica, first released 1988-08-25.",
+      "quality": "verified",
+      "date": "1988-08-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "1988-08-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/67553e23-8dad-3792-b6f2-8fedd5650ff3",
+      "sources": [
+        {
+          "title": "…And Justice for All – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/67553e23-8dad-3792-b6f2-8fedd5650ff3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q214973",
+          "url": "https://www.wikidata.org/wiki/Q214973",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0eXz8pS25MoeUguNPR9VvD",
+      "spotifyAlbumId": "6Eycw3dwcDMEFSqkUvLQ7g",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027c05e69390ab7c628a83cee7"
+    },
+    {
+      "id": "mb-f957c32f-2803-3c1a-99c8-66cdc5308a44",
+      "category": "music",
+      "title": "Kylie — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 1988-07-04.",
+      "quality": "verified",
+      "date": "1988-07-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "1988-07-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f957c32f-2803-3c1a-99c8-66cdc5308a44",
+      "sources": [
+        {
+          "title": "Kylie – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f957c32f-2803-3c1a-99c8-66cdc5308a44",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q58761",
+          "url": "https://www.wikidata.org/wiki/Q58761",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7lZXsT33rkuXF3WBZc5rQv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0243eb9bfd8bfb987af6e852e1"
+    },
+    {
+      "id": "mb-1b0d4fdb-d4ee-308f-9755-ccb7dc31a001",
+      "category": "music",
+      "title": "Seventh Son of a Seventh Son — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1988-04-11.",
+      "quality": "verified",
+      "date": "1988-04-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1988-04-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1b0d4fdb-d4ee-308f-9755-ccb7dc31a001",
+      "sources": [
+        {
+          "title": "Seventh Son of a Seventh Son – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1b0d4fdb-d4ee-308f-9755-ccb7dc31a001",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q641620",
+          "url": "https://www.wikidata.org/wiki/Q641620",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4STDzTw4Z13mee7Ig4vi1n",
+      "spotifyAlbumId": "7cdDal1Z1YFYfqH2nFGOJa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d3027d264591eaea9526ac48"
+    },
+    {
+      "id": "mb-b1b42d92-bbd0-349d-b2f8-ee4e6ef1bd9c",
+      "category": "music",
+      "title": "G N’ R Lies — Guns N’ Roses",
+      "summary": "Album by Guns N’ Roses, first released 1988-11-30.",
+      "quality": "partial",
+      "date": "1988-11-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Guns N’ Roses"
+        },
+        {
+          "label": "Released",
+          "value": "1988-11-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b1b42d92-bbd0-349d-b2f8-ee4e6ef1bd9c",
+      "sources": [
+        {
+          "title": "G N’ R Lies – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b1b42d92-bbd0-349d-b2f8-ee4e6ef1bd9c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q834994",
+          "url": "https://www.wikidata.org/wiki/Q834994",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1HyVmM9l2HyYPX9Z00dWBp",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020414651d30fdd2daeffab361"
+    },
+    {
+      "id": "mb-bf965ead-7c91-3a9b-93c8-cf941242ee65",
+      "category": "music",
+      "title": "Rattle and Hum — U2",
+      "summary": "Album by U2, first released 1988-10-10.",
+      "quality": "verified",
+      "date": "1988-10-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "1988-10-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bf965ead-7c91-3a9b-93c8-cf941242ee65",
+      "sources": [
+        {
+          "title": "Rattle and Hum – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bf965ead-7c91-3a9b-93c8-cf941242ee65",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q478327",
+          "url": "https://www.wikidata.org/wiki/Q478327",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5DV76VYtjhsEh0v6KwgvY7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ce105c367bf077c3059fbcfe"
+    },
+    {
+      "id": "mb-ceaa4266-d21d-3b69-bfae-7b60656f3a97",
+      "category": "music",
+      "title": "Delicate Sound of Thunder — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1988-11-22.",
+      "quality": "verified",
+      "date": "1988-11-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1988-11-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ceaa4266-d21d-3b69-bfae-7b60656f3a97",
+      "sources": [
+        {
+          "title": "Delicate Sound of Thunder – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ceaa4266-d21d-3b69-bfae-7b60656f3a97",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q695649",
+          "url": "https://www.wikidata.org/wiki/Q695649",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "45uNWPJUtdxscj6QxOizZN",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027946212e06e309d833b7999e"
+    },
+    {
+      "id": "mb-0e4f3e50-73c5-3a57-871a-5264bc210989",
+      "category": "music",
+      "title": "So Far, So Good… So What! — Megadeth",
+      "summary": "Album by Megadeth, first released 1988-01-13.",
+      "quality": "partial",
+      "date": "1988-01-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Megadeth"
+        },
+        {
+          "label": "Released",
+          "value": "1988-01-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0e4f3e50-73c5-3a57-871a-5264bc210989",
+      "sources": [
+        {
+          "title": "So Far, So Good… So What! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0e4f3e50-73c5-3a57-871a-5264bc210989",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q725767",
+          "url": "https://www.wikidata.org/wiki/Q725767",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5f4vbRLrRmoDH0zpdQnyrE",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e949e0e6c9eac438a68f5b37"
+    },
+    {
+      "id": "mb-8f9f2743-6299-3d1a-9191-b42ac1f279e2",
+      "category": "music",
+      "title": "Ram It Down — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1988-05-17.",
+      "quality": "verified",
+      "date": "1988-05-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1988-05-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8f9f2743-6299-3d1a-9191-b42ac1f279e2",
+      "sources": [
+        {
+          "title": "Ram It Down – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8f9f2743-6299-3d1a-9191-b42ac1f279e2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q508562",
+          "url": "https://www.wikidata.org/wiki/Q508562",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2MgefjgzhPfBjLdQ0lJchF",
+      "spotifyAlbumId": "1t2M4YmH8x9Tplcxq08H5l",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021870e57bcd78041d8c3cd202"
+    },
+    {
+      "id": "mb-a2cb6793-9f04-35d9-8cb8-03c6fa7ae240",
+      "category": "music",
+      "title": "Watermark — Enya",
+      "summary": "Album by Enya, first released 1988-09-19.",
+      "quality": "verified",
+      "date": "1988-09-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Enya"
+        },
+        {
+          "label": "Released",
+          "value": "1988-09-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a2cb6793-9f04-35d9-8cb8-03c6fa7ae240",
+      "sources": [
+        {
+          "title": "Watermark – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a2cb6793-9f04-35d9-8cb8-03c6fa7ae240",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q610109",
+          "url": "https://www.wikidata.org/wiki/Q610109",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2FZ2y8Z5sTRSnnSa8DIPHz",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02120a4749a5ea995604bf60ff"
+    },
+    {
+      "id": "mb-374dc3eb-0f97-3657-8fb2-b99489deb01d",
+      "category": "music",
+      "title": "Barcelona — Freddie Mercury & Montserrat Caballé",
+      "summary": "Album by Freddie Mercury & Montserrat Caballé, first released 1988-11-16.",
+      "quality": "verified",
+      "date": "1988-11-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Freddie Mercury & Montserrat Caballé"
+        },
+        {
+          "label": "Released",
+          "value": "1988-11-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/374dc3eb-0f97-3657-8fb2-b99489deb01d",
+      "sources": [
+        {
+          "title": "Barcelona – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/374dc3eb-0f97-3657-8fb2-b99489deb01d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q279991",
+          "url": "https://www.wikidata.org/wiki/Q279991",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0q0Pqs3XpvVGjNH8pasVVj",
+      "spotifyAlbumId": "2xUPj2zUv48JKySS5QV1Lh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029e5d6f0d1381ba52337faece"
+    },
+    {
+      "id": "mb-74292121-e345-3f10-85ae-013f4e5a8cae",
+      "category": "music",
+      "title": "South of Heaven — Slayer",
+      "summary": "Album by Slayer, first released 1988-07-05.",
+      "quality": "verified",
+      "date": "1988-07-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Slayer"
+        },
+        {
+          "label": "Released",
+          "value": "1988-07-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/74292121-e345-3f10-85ae-013f4e5a8cae",
+      "sources": [
+        {
+          "title": "South of Heaven – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/74292121-e345-3f10-85ae-013f4e5a8cae",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q835764",
+          "url": "https://www.wikidata.org/wiki/Q835764",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3U9gogDStAfWxSm91PJuxb",
+      "spotifyAlbumId": "2UqJjz5eMYRzbbKToD3Peh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026b5a07577377bb68b33e908c"
+    },
+    {
+      "id": "mb-aa1ba758-0a80-3734-9bf8-4f554822b153",
+      "category": "music",
+      "title": "New Jersey — Bon Jovi",
+      "summary": "Album by Bon Jovi, first released 1988-09-19.",
+      "quality": "partial",
+      "date": "1988-09-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bon Jovi"
+        },
+        {
+          "label": "Released",
+          "value": "1988-09-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/aa1ba758-0a80-3734-9bf8-4f554822b153",
+      "sources": [
+        {
+          "title": "New Jersey – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/aa1ba758-0a80-3734-9bf8-4f554822b153",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:39.663Z"
+        },
+        {
+          "title": "Wikidata Q779923",
+          "url": "https://www.wikidata.org/wiki/Q779923",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7CNtnpBoG1lsUBWwpnJjwv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029eab675488b81ed7c5767aaf"
+    }
+  ]
+}

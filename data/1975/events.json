@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "year": 1975,
+  "topic": "events",
+  "contentVersion": "661ccb835ba6",
+  "generatedAt": "2026-11-07T19:17:08.450Z",
+  "artifacts": [
+    {
+      "id": "wp-1975-6399796838",
+      "category": "events",
+      "title": "Australian television switches to full-time colour.",
+      "summary": "Australian television switches to full-time colour.",
+      "quality": "single-source",
+      "date": "1975-03-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-03-01"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1975",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-19a1f125e2",
+      "category": "events",
+      "title": "\"Ding-a-dong\" by Teach-In (music by Dick Bakker, lyrics by Will Luikinga and Eddy Ouwens) wins the 20th Eurovision Song Contest 1975…",
+      "summary": "\"Ding-a-dong\" by Teach-In (music by Dick Bakker, lyrics by Will Luikinga and Eddy Ouwens) wins the 20th Eurovision Song Contest 1975 (staged in Stockholm) for the Netherlands.",
+      "quality": "verified",
+      "date": "1975-03-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-03-22"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1975"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Popgroep_Teach_in_van_Schiphol_naar_Stockholm_voor_Eurovisie_Songfestival%2C_Bestanddeelnr_927-8106.jpg/960px-Popgroep_Teach_in_van_Schiphol_naar_Stockholm_voor_Eurovisie_Songfestival%2C_Bestanddeelnr_927-8106.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Teach-In (band)",
+          "rights": "CC0 · Rob Mieremet / Anefo",
+          "source": {
+            "title": "File:Popgroep_Teach_in_van_Schiphol_naar_Stockholm_voor_Eurovisie_Songfestival,_Bestanddeelnr_927-8106.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APopgroep_Teach_in_van_Schiphol_naar_Stockholm_voor_Eurovisie_Songfestival%2C_Bestanddeelnr_927-8106.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1975",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        },
+        {
+          "title": "Wikidata Q209745",
+          "url": "https://www.wikidata.org/wiki/Q209745",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-c31cc6e679",
+      "category": "events",
+      "title": "Bill Gates and Paul Allen found Microsoft (at this time known as Micro-Soft) in Albuquerque…",
+      "summary": "Bill Gates and Paul Allen found Microsoft (at this time known as Micro-Soft) in Albuquerque, New Mexico and release their Altair BASIC interpreter. (Microsoft becomes a registered trademark on November 26, 1976.)]]",
+      "quality": "single-source",
+      "date": "1975-04-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-04-04"
+        },
+        {
+          "label": "About",
+          "value": "Microsoft"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Microsoft",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-a1d2e1398b",
+      "category": "events",
+      "title": "West Ham United win the FA Cup at Wembley, beating Fulham 2–0 in the final.",
+      "summary": "West Ham United win the FA Cup at Wembley, beating Fulham 2–0 in the final.",
+      "quality": "verified",
+      "date": "1975-05-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-05-03"
+        },
+        {
+          "label": "About",
+          "value": "1975 FA Cup final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1975_FA_Cup_final",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        },
+        {
+          "title": "Wikidata Q10858420",
+          "url": "https://www.wikidata.org/wiki/Q10858420",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-f2c1a0f633",
+      "category": "events",
+      "title": "Sikkim accedes to India after a referendum and abolishes the Chogyal, its monarchy.",
+      "summary": "Sikkim accedes to India after a referendum and abolishes the Chogyal, its monarchy.",
+      "quality": "single-source",
+      "date": "1975-05-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-05-16"
+        },
+        {
+          "label": "About",
+          "value": "Sikkim"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sikkim",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-5e79f8ed77",
+      "category": "events",
+      "title": "Mozambique gains independence from Portugal.",
+      "summary": "Mozambique gains independence from Portugal.",
+      "quality": "single-source",
+      "date": "1975-06-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-06-25"
+        },
+        {
+          "label": "About",
+          "value": "Mozambique"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mozambique",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-9d784debb5",
+      "category": "events",
+      "title": "Cape Verde gains independence after 500 years of Portuguese rule.",
+      "summary": "Cape Verde gains independence after 500 years of Portuguese rule.",
+      "quality": "single-source",
+      "date": "1975-07-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-07-05"
+        },
+        {
+          "label": "About",
+          "value": "Cape Verde"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Cape_Verde_%283-2%29.svg/960px-Flag_of_Cape_Verde_%283-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Cape Verde",
+          "rights": "Public domain · Original: Pedro Gregório Vector: SKopp",
+          "source": {
+            "title": "File:Flag_of_Cape_Verde_(3-2).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Cape_Verde_(3-2).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cape_Verde",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-ef72f28f2d",
+      "category": "events",
+      "title": "The Comoros declares and is granted its independence from France.",
+      "summary": "The Comoros declares and is granted its independence from France.",
+      "quality": "single-source",
+      "date": "1975-07-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-07-06"
+        },
+        {
+          "label": "About",
+          "value": "Comoros"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Comoros",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-1e9a0441f1",
+      "category": "events",
+      "title": "Papua New Guinea gains its independence from Australia.",
+      "summary": "Papua New Guinea gains its independence from Australia.",
+      "quality": "single-source",
+      "date": "1975-09-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-09-16"
+        },
+        {
+          "label": "About",
+          "value": "Papua New Guinea"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/960px-Flag_of_Papua_New_Guinea.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Papua New Guinea",
+          "rights": "Public domain · User:Nightstallion",
+          "source": {
+            "title": "File:Flag_of_Papua_New_Guinea.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Papua_New_Guinea.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-aa2f33ff13",
+      "category": "events",
+      "title": "(US time) Home Box Office becomes the first pay television network to deliver a continuous signal via satellite by broadcasting…",
+      "summary": "(US time) Home Box Office becomes the first pay television network to deliver a continuous signal via satellite by broadcasting the \"Thrilla in Manila\" boxing match live.",
+      "quality": "partial",
+      "date": "1975-09-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-09-30"
+        },
+        {
+          "label": "About",
+          "value": "Thrilla in Manila"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Thrilla_in_Manila",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        },
+        {
+          "title": "Wikidata Q1271324",
+          "url": "https://www.wikidata.org/wiki/Q1271324",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-53f2562510",
+      "category": "events",
+      "title": "Lev Leshchenko revives \"Den Pobedy\", one of the most popular World War II songs in the Soviet Union.",
+      "summary": "Lev Leshchenko revives \"Den Pobedy\", one of the most popular World War II songs in the Soviet Union.",
+      "quality": "single-source",
+      "date": "1975-11-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-11-10"
+        },
+        {
+          "label": "About",
+          "value": "Victory Day (song)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Victory_Day_(song)",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1975-b897395899",
+      "category": "events",
+      "title": "Portuguese Timor declares its independence from Portugal as East Timor.",
+      "summary": "Portuguese Timor declares its independence from Portugal as East Timor.",
+      "quality": "single-source",
+      "date": "1975-11-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1975-11-28"
+        },
+        {
+          "label": "About",
+          "value": "Timor-Leste"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Timor-Leste",
+      "sources": [
+        {
+          "title": "1975 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1975",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:09.537Z"
+        }
+      ]
+    }
+  ]
+}

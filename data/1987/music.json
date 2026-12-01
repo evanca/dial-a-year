@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 1987,
+  "topic": "music",
+  "contentVersion": "54f24cea10dc",
+  "generatedAt": "2026-11-06T19:25:25.033Z",
+  "artifacts": [
+    {
+      "id": "mb-a5711a77-42d1-3f4c-830c-e27a96f0800f",
+      "category": "music",
+      "title": "Bad — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 1987-08-25.",
+      "quality": "partial",
+      "date": "1987-08-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1987-08-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a5711a77-42d1-3f4c-830c-e27a96f0800f",
+      "sources": [
+        {
+          "title": "Bad – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a5711a77-42d1-3f4c-830c-e27a96f0800f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q44142",
+          "url": "https://www.wikidata.org/wiki/Q44142",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2gSNBigeWMVtY3QBIvPAEc",
+      "spotifyAlbumId": "4GE64Gcm59UQC6mtgjn4IK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d2d5605c89fe2c614e5ae6d0"
+    },
+    {
+      "id": "mb-a0b94d0a-210b-4b15-bd1d-93be2196c14a",
+      "category": "music",
+      "title": "Appetite for Destruction — Guns N' Roses",
+      "summary": "Album by Guns N' Roses, first released 1987-07-21.",
+      "quality": "verified",
+      "date": "1987-07-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Guns N' Roses"
+        },
+        {
+          "label": "Released",
+          "value": "1987-07-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a",
+      "sources": [
+        {
+          "title": "Appetite for Destruction – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q270690",
+          "url": "https://www.wikidata.org/wiki/Q270690",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1oR3KrPIp4CbagPa3PhtPp",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025ed714183a6fa90e4121c889"
+    },
+    {
+      "id": "mb-4940b8aa-898b-3e60-9992-94e073bab6f6",
+      "category": "music",
+      "title": "A Momentary Lapse of Reason — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1987-09-07.",
+      "quality": "partial",
+      "date": "1987-09-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1987-09-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4940b8aa-898b-3e60-9992-94e073bab6f6",
+      "sources": [
+        {
+          "title": "A Momentary Lapse of Reason – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4940b8aa-898b-3e60-9992-94e073bab6f6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q109214",
+          "url": "https://www.wikidata.org/wiki/Q109214",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1tWgv9v78StWukBRBVNyxA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e56b1ba06c4e0871e5ec5f83"
+    },
+    {
+      "id": "mb-6f3e9fa6-be7a-3de8-a2b2-2072ece8a54d",
+      "category": "music",
+      "title": "The Joshua Tree — U2",
+      "summary": "Album by U2, first released 1987-03-09.",
+      "quality": "verified",
+      "date": "1987-03-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "1987-03-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6f3e9fa6-be7a-3de8-a2b2-2072ece8a54d",
+      "sources": [
+        {
+          "title": "The Joshua Tree – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6f3e9fa6-be7a-3de8-a2b2-2072ece8a54d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q152873",
+          "url": "https://www.wikidata.org/wiki/Q152873",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4mULDK6YXrFXTfSwvwm4M3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e2e8f804c2cdd5b3815adbf9"
+    },
+    {
+      "id": "mb-e59021bd-1710-3c13-9449-b78560039592",
+      "category": "music",
+      "title": "Music for the Masses — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 1987-09-28.",
+      "quality": "verified",
+      "date": "1987-09-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "1987-09-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e59021bd-1710-3c13-9449-b78560039592",
+      "sources": [
+        {
+          "title": "Music for the Masses – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e59021bd-1710-3c13-9449-b78560039592",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q584720",
+          "url": "https://www.wikidata.org/wiki/Q584720",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "06we4RiGhODMsbAPWmogy2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0213ccc3e363f27a4a3d06d1b1"
+    },
+    {
+      "id": "mb-5d5601d8-9dda-381b-88ed-81bc299a9b2f",
+      "category": "music",
+      "title": "The Uplift Mofo Party Plan — The Red Hot Chili Peppers",
+      "summary": "Album by The Red Hot Chili Peppers, first released 1987-09-29.",
+      "quality": "verified",
+      "date": "1987-09-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "1987-09-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5d5601d8-9dda-381b-88ed-81bc299a9b2f",
+      "sources": [
+        {
+          "title": "The Uplift Mofo Party Plan – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5d5601d8-9dda-381b-88ed-81bc299a9b2f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q183034",
+          "url": "https://www.wikidata.org/wiki/Q183034",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0hqb6YQ8AOMbHfmE1ywBz5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0282c71a63b4e1455af730c266"
+    },
+    {
+      "id": "mb-12fa3845-7c62-36e5-a8da-8be137155a72",
+      "category": "music",
+      "title": "Hysteria — Def Leppard",
+      "summary": "Album by Def Leppard, first released 1987-08-03.",
+      "quality": "verified",
+      "date": "1987-08-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Def Leppard"
+        },
+        {
+          "label": "Released",
+          "value": "1987-08-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/12fa3845-7c62-36e5-a8da-8be137155a72",
+      "sources": [
+        {
+          "title": "Hysteria – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/12fa3845-7c62-36e5-a8da-8be137155a72",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q127152",
+          "url": "https://www.wikidata.org/wiki/Q127152",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2PFIZFcGry0po3ZfRZkzKc",
+      "spotifyAlbumId": "028GpIPQmx26LrI3nJHTnK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0277b17f046a51325e14ec858d"
+    },
+    {
+      "id": "mb-a70bd0f3-2af4-3fb0-b4af-d94b0c3a882f",
+      "category": "music",
+      "title": "You Can Dance — Madonna",
+      "summary": "Album by Madonna, first released 1987-11-13.",
+      "quality": "verified",
+      "date": "1987-11-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1987-11-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a70bd0f3-2af4-3fb0-b4af-d94b0c3a882f",
+      "sources": [
+        {
+          "title": "You Can Dance – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a70bd0f3-2af4-3fb0-b4af-d94b0c3a882f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q238959",
+          "url": "https://www.wikidata.org/wiki/Q238959",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5HE2PeHsMMsg6ZoVNBCbQZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ed8127db5ab9cdc12ec0ea63"
+    },
+    {
+      "id": "mb-3627b95b-c892-3c42-bbf6-d203ef6ffe6b",
+      "category": "music",
+      "title": "The House of Blue Light — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1987-01-25.",
+      "quality": "partial",
+      "date": "1987-01-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1987-01-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3627b95b-c892-3c42-bbf6-d203ef6ffe6b",
+      "sources": [
+        {
+          "title": "The House of Blue Light – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3627b95b-c892-3c42-bbf6-d203ef6ffe6b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q741212",
+          "url": "https://www.wikidata.org/wiki/Q741212",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2KnrQ39cYbAszJcUqIazbF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a260fe463b508e327606d8e1"
+    },
+    {
+      "id": "mb-4b2378ca-9617-3b4a-bac3-dcc23a0467bf",
+      "category": "music",
+      "title": "Scream Bloody Gore — Death",
+      "summary": "Album by Death, first released 1987-05-25.",
+      "quality": "verified",
+      "date": "1987-05-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Death"
+        },
+        {
+          "label": "Released",
+          "value": "1987-05-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4b2378ca-9617-3b4a-bac3-dcc23a0467bf",
+      "sources": [
+        {
+          "title": "Scream Bloody Gore – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4b2378ca-9617-3b4a-bac3-dcc23a0467bf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q513895",
+          "url": "https://www.wikidata.org/wiki/Q513895",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1AOhYQVuJxwRk0l54O1Ig6",
+      "spotifyAlbumId": "0PvGbpxBh7faAVbeZM4sIm",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021a777d64261a574192311760"
+    },
+    {
+      "id": "mb-713759db-2580-3e8d-8344-5cbe6b943ef6",
+      "category": "music",
+      "title": "I Should Be So Lucky — Kylie Minogue",
+      "summary": "Single by Kylie Minogue, first released 1987-12-29.",
+      "quality": "verified",
+      "date": "1987-12-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "1987-12-29"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/713759db-2580-3e8d-8344-5cbe6b943ef6",
+      "sources": [
+        {
+          "title": "I Should Be So Lucky – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/713759db-2580-3e8d-8344-5cbe6b943ef6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q367376",
+          "url": "https://www.wikidata.org/wiki/Q367376",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "07NVMFOhrbBFDa46xYk0zG",
+      "spotifyAlbumId": "4ZUuPjkEdQfWb1TeEPTlfl",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f9e10b4464130ab6162e229b"
+    },
+    {
+      "id": "mb-413bc69f-9391-3fe3-802b-5bf4922f6066",
+      "category": "music",
+      "title": "Among the Living — Anthrax",
+      "summary": "Album by Anthrax, first released 1987-03-22.",
+      "quality": "verified",
+      "date": "1987-03-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Anthrax"
+        },
+        {
+          "label": "Released",
+          "value": "1987-03-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/413bc69f-9391-3fe3-802b-5bf4922f6066",
+      "sources": [
+        {
+          "title": "Among the Living – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/413bc69f-9391-3fe3-802b-5bf4922f6066",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:03:15.589Z"
+        },
+        {
+          "title": "Wikidata Q269594",
+          "url": "https://www.wikidata.org/wiki/Q269594",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0UEuf5G8IVev5K5v6a1sbO",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028f31cb755f156a4460613e19"
+    }
+  ]
+}

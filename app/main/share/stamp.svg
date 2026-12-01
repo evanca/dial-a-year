@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96">
+  <!-- Postage stamp: a cream rotary phone under a pumpkin moon. -->
+  <rect width="80" height="96" fill="#efe6d0"/>
+  <rect x="6" y="6" width="68" height="84" fill="#2b2356"/>
+  <circle cx="56" cy="26" r="11" fill="#ec5109"/>
+  <path d="M51 23 l2.5 -2.5 l2.5 2.5z M57 23 l2.5 -2.5 l2.5 2.5z M51 29 q5 3 10 0 q-5 1.5 -10 0z" fill="#ffd59a"/>
+  <g fill="#efe3c6">
+    <path d="M18 52 q22 -10 44 0 l-3 6 q-19 -6 -38 0 z"/>
+    <path d="M24 58 h32 l5 18 h-42 z"/>
+  </g>
+  <circle cx="40" cy="67" r="7.5" fill="#2b2356"/>
+  <circle cx="40" cy="67" r="3.2" fill="#efe3c6"/>
+  <text x="12" y="85" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#ffb066">25¢</text>
+</svg>

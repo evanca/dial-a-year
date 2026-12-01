@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2007,
+  "topic": "movies",
+  "contentVersion": "42c216b07c0b",
+  "generatedAt": "2026-11-07T19:27:11.727Z",
+  "artifacts": [
+    {
+      "id": "tmdb-5876",
+      "category": "movies",
+      "horror": true,
+      "title": "The Mist",
+      "summary": "After a violent storm, a dense cloud of mist envelops a small Maine town, trapping David Drayton and his five-year-old son in a local grocery store with other local residents.",
+      "quality": "single-source",
+      "date": "2007-11-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-11-21"
+        },
+        {
+          "label": "Director",
+          "value": "Frank Darabont"
+        },
+        {
+          "label": "Starring",
+          "value": "Thomas Jane, Laurie Holden, Toby Jones"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/c4UgUKZjM0Qzy5t4hAXSOFHYsnb.jpg",
+          "alt": "Poster for The Mist",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Mist – TMDB",
+            "url": "https://www.themoviedb.org/movie/5876",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5876",
+      "sources": [
+        {
+          "title": "The Mist – TMDB",
+          "url": "https://www.themoviedb.org/movie/5876",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-675",
+      "category": "movies",
+      "title": "Harry Potter and the Order of the Phoenix",
+      "summary": "Returning for his fifth year at Hogwarts, Harry is stunned to find that his warnings about the return of Lord Voldemort have been ignored.",
+      "quality": "single-source",
+      "date": "2007-07-08",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-07-08"
+        },
+        {
+          "label": "Director",
+          "value": "David Yates"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Radcliffe, Rupert Grint, Emma Watson"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg",
+          "alt": "Poster for Harry Potter and the Order of the Phoenix",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harry Potter and the Order of the Phoenix – TMDB",
+            "url": "https://www.themoviedb.org/movie/675",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/675",
+      "sources": [
+        {
+          "title": "Harry Potter and the Order of the Phoenix – TMDB",
+          "url": "https://www.themoviedb.org/movie/675",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2062",
+      "category": "movies",
+      "title": "Ratatouille",
+      "summary": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef.",
+      "quality": "single-source",
+      "date": "2007-06-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-06-28"
+        },
+        {
+          "label": "Director",
+          "value": "Brad Bird"
+        },
+        {
+          "label": "Starring",
+          "value": "Patton Oswalt, Lou Romano, Ian Holm"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+          "alt": "Poster for Ratatouille",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ratatouille – TMDB",
+            "url": "https://www.themoviedb.org/movie/2062",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2062",
+      "sources": [
+        {
+          "title": "Ratatouille – TMDB",
+          "url": "https://www.themoviedb.org/movie/2062",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-6479",
+      "category": "movies",
+      "title": "I Am Legend",
+      "summary": "Robert Neville is a scientist who was unable to stop the spread of the terrible virus that was incurable and man-made.",
+      "quality": "single-source",
+      "date": "2007-12-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-12-12"
+        },
+        {
+          "label": "Director",
+          "value": "Francis Lawrence"
+        },
+        {
+          "label": "Starring",
+          "value": "Will Smith, Alice Braga, Charlie Tahan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fhbiz5BsGUVEZmzPP72SoPlbMz0.jpg",
+          "alt": "Poster for I Am Legend",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "I Am Legend – TMDB",
+            "url": "https://www.themoviedb.org/movie/6479",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/6479",
+      "sources": [
+        {
+          "title": "I Am Legend – TMDB",
+          "url": "https://www.themoviedb.org/movie/6479",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-285",
+      "category": "movies",
+      "title": "Pirates of the Caribbean: At World's End",
+      "summary": "After losing Captain Jack Sparrow to the locker of Davy Jones, Will Turner, Elizabeth Swann, and Captain Barbossa journey to the ends of the earth to rescue him.",
+      "quality": "single-source",
+      "date": "2007-05-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-05-19"
+        },
+        {
+          "label": "Director",
+          "value": "Gore Verbinski"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Geoffrey Rush, Orlando Bloom"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jGWpG4YhpQwVmjyHEGkxEkeRf0S.jpg",
+          "alt": "Poster for Pirates of the Caribbean: At World's End",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pirates of the Caribbean: At World's End – TMDB",
+            "url": "https://www.themoviedb.org/movie/285",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/285",
+      "sources": [
+        {
+          "title": "Pirates of the Caribbean: At World's End – TMDB",
+          "url": "https://www.themoviedb.org/movie/285",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-559",
+      "category": "movies",
+      "title": "Spider-Man 3",
+      "summary": "The seemingly invincible Spider-Man goes up against an all-new crop of villains—including the shape-shifting Sandman.",
+      "quality": "single-source",
+      "date": "2007-05-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-05-01"
+        },
+        {
+          "label": "Director",
+          "value": "Sam Raimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Tobey Maguire, Kirsten Dunst, James Franco"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
+          "alt": "Poster for Spider-Man 3",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spider-Man 3 – TMDB",
+            "url": "https://www.themoviedb.org/movie/559",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/559",
+      "sources": [
+        {
+          "title": "Spider-Man 3 – TMDB",
+          "url": "https://www.themoviedb.org/movie/559",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1271",
+      "category": "movies",
+      "title": "300",
+      "summary": "A story very loosely based the 480 B.C. Battle of Thermopylae, where the King of Sparta led his army against the advancing Persians.",
+      "quality": "single-source",
+      "date": "2007-03-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-03-07"
+        },
+        {
+          "label": "Director",
+          "value": "Zack Snyder"
+        },
+        {
+          "label": "Starring",
+          "value": "Gerard Butler, Lena Headey, Dominic West"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg",
+          "alt": "Poster for 300",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "300 – TMDB",
+            "url": "https://www.themoviedb.org/movie/1271",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1271",
+      "sources": [
+        {
+          "title": "300 – TMDB",
+          "url": "https://www.themoviedb.org/movie/1271",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-6977",
+      "category": "movies",
+      "title": "No Country for Old Men",
+      "summary": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail.",
+      "quality": "single-source",
+      "date": "2007-11-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-11-09"
+        },
+        {
+          "label": "Director",
+          "value": "Joel Coen"
+        },
+        {
+          "label": "Starring",
+          "value": "Javier Bardem, Tommy Lee Jones, Josh Brolin"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+          "alt": "Poster for No Country for Old Men",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "No Country for Old Men – TMDB",
+            "url": "https://www.themoviedb.org/movie/6977",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/6977",
+      "sources": [
+        {
+          "title": "No Country for Old Men – TMDB",
+          "url": "https://www.themoviedb.org/movie/6977",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1858",
+      "category": "movies",
+      "title": "Transformers",
+      "summary": "Young teenager Sam Witwicky becomes involved in the ancient struggle between two extraterrestrial factions of transforming robots – the heroic Autobots and the evil Decepticons.",
+      "quality": "single-source",
+      "date": "2007-06-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-06-27"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Bay"
+        },
+        {
+          "label": "Starring",
+          "value": "Shia LaBeouf, Megan Fox, Mark Ryan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lkZ9gqCEjzX85lKR6Jjd1uGAXNp.jpg",
+          "alt": "Poster for Transformers",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Transformers – TMDB",
+            "url": "https://www.themoviedb.org/movie/1858",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1858",
+      "sources": [
+        {
+          "title": "Transformers – TMDB",
+          "url": "https://www.themoviedb.org/movie/1858",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1949",
+      "category": "movies",
+      "title": "Zodiac",
+      "summary": "Police conduct a manhunt for the Zodiac Killer, a serial killer who terrorized the San Francisco Bay Area during the late 1960s and early 1970s, taunting police with letters, bloodstained clothing, and ciphers mailed to newspapers.",
+      "quality": "single-source",
+      "date": "2007-03-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2007-03-02"
+        },
+        {
+          "label": "Director",
+          "value": "David Fincher"
+        },
+        {
+          "label": "Starring",
+          "value": "Jake Gyllenhaal, Mark Ruffalo, Anthony Edwards"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
+          "alt": "Poster for Zodiac",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Zodiac – TMDB",
+            "url": "https://www.themoviedb.org/movie/1949",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:12.034Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1949",
+      "sources": [
+        {
+          "title": "Zodiac – TMDB",
+          "url": "https://www.themoviedb.org/movie/1949",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:12.034Z"
+        }
+      ]
+    }
+  ]
+}

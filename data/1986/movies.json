@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1986,
+  "topic": "movies",
+  "contentVersion": "6a8801092100",
+  "generatedAt": "2026-11-07T19:20:21.511Z",
+  "artifacts": [
+    {
+      "id": "tmdb-9426",
+      "category": "movies",
+      "horror": true,
+      "title": "The Fly",
+      "summary": "When brilliant, eccentric scientist Seth Brundle makes a huge technological breakthrough in teleportation, he decides to test it on himself.",
+      "quality": "single-source",
+      "date": "1986-08-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-08-15"
+        },
+        {
+          "label": "Director",
+          "value": "David Cronenberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Jeff Goldblum, Geena Davis, John Getz"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8gZWMhJHRvaXdXsNhERtqNHYpH3.jpg",
+          "alt": "Poster for The Fly",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Fly – TMDB",
+            "url": "https://www.themoviedb.org/movie/9426",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9426",
+      "sources": [
+        {
+          "title": "The Fly – TMDB",
+          "url": "https://www.themoviedb.org/movie/9426",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-679",
+      "category": "movies",
+      "title": "Aliens",
+      "summary": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years.",
+      "quality": "single-source",
+      "date": "1986-07-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-07-18"
+        },
+        {
+          "label": "Director",
+          "value": "James Cameron"
+        },
+        {
+          "label": "Starring",
+          "value": "Sigourney Weaver, Carrie Henn, Michael Biehn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+          "alt": "Poster for Aliens",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Aliens – TMDB",
+            "url": "https://www.themoviedb.org/movie/679",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/679",
+      "sources": [
+        {
+          "title": "Aliens – TMDB",
+          "url": "https://www.themoviedb.org/movie/679",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-744",
+      "category": "movies",
+      "title": "Top Gun",
+      "summary": "For Lieutenant Pete 'Maverick' Mitchell and his friend and co-pilot Nick 'Goose' Bradshaw, being accepted into an elite training school for fighter pilots is a dream come true.",
+      "quality": "single-source",
+      "date": "1986-05-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-05-16"
+        },
+        {
+          "label": "Director",
+          "value": "Tony Scott"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Cruise, Kelly McGillis, Val Kilmer"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xUuHj3CgmZQ9P2cMaqQs4J0d4Zc.jpg",
+          "alt": "Poster for Top Gun",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Top Gun – TMDB",
+            "url": "https://www.themoviedb.org/movie/744",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/744",
+      "sources": [
+        {
+          "title": "Top Gun – TMDB",
+          "url": "https://www.themoviedb.org/movie/744",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-235",
+      "category": "movies",
+      "title": "Stand by Me",
+      "summary": "After learning that a boy their age has been accidentally killed near their rural homes, four boys decide to go see the body.",
+      "quality": "single-source",
+      "date": "1986-08-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-08-08"
+        },
+        {
+          "label": "Director",
+          "value": "Rob Reiner"
+        },
+        {
+          "label": "Starring",
+          "value": "Wil Wheaton, River Phoenix, Corey Feldman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vz0w9BSehcqjDcJOjRaCk7fgJe7.jpg",
+          "alt": "Poster for Stand by Me",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Stand by Me – TMDB",
+            "url": "https://www.themoviedb.org/movie/235",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/235",
+      "sources": [
+        {
+          "title": "Stand by Me – TMDB",
+          "url": "https://www.themoviedb.org/movie/235",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9377",
+      "category": "movies",
+      "title": "Ferris Bueller's Day Off",
+      "summary": "After high school slacker Ferris Bueller successfully fakes an illness in order to skip school for the day, he goes on a series of adventures throughout Chicago with his girlfriend Sloane and best friend Cameron, all the while trying to outwit his wily school principal and fed-up sister.",
+      "quality": "single-source",
+      "date": "1986-06-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-06-11"
+        },
+        {
+          "label": "Director",
+          "value": "John Hughes"
+        },
+        {
+          "label": "Starring",
+          "value": "Matthew Broderick, Alan Ruck, Mia Sara"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9LTQNCvoLsKXP0LtaKAaYVtRaQL.jpg",
+          "alt": "Poster for Ferris Bueller's Day Off",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ferris Bueller's Day Off – TMDB",
+            "url": "https://www.themoviedb.org/movie/9377",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9377",
+      "sources": [
+        {
+          "title": "Ferris Bueller's Day Off – TMDB",
+          "url": "https://www.themoviedb.org/movie/9377",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-792",
+      "category": "movies",
+      "title": "Platoon",
+      "summary": "As a young and naive recruit in Vietnam, Chris Taylor faces a moral crisis when confronted with the horrors of war and the duality of man.",
+      "quality": "single-source",
+      "date": "1986-12-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-12-19"
+        },
+        {
+          "label": "Director",
+          "value": "Oliver Stone"
+        },
+        {
+          "label": "Starring",
+          "value": "Charlie Sheen, Willem Dafoe, Tom Berenger"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg",
+          "alt": "Poster for Platoon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Platoon – TMDB",
+            "url": "https://www.themoviedb.org/movie/792",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/792",
+      "sources": [
+        {
+          "title": "Platoon – TMDB",
+          "url": "https://www.themoviedb.org/movie/792",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10515",
+      "category": "movies",
+      "title": "Castle in the Sky",
+      "summary": "A young boy and a girl with a magic crystal must race against pirates and foreign agents in a search for a legendary floating castle.",
+      "quality": "single-source",
+      "date": "1986-08-02",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-08-02"
+        },
+        {
+          "label": "Director",
+          "value": "Hayao Miyazaki"
+        },
+        {
+          "label": "Starring",
+          "value": "Keiko Yokozawa, Mayumi Tanaka, Minori Terada"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/41XxSsJc5OrulP0m7TrrUeO2hoz.jpg",
+          "alt": "Poster for Castle in the Sky",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Castle in the Sky – TMDB",
+            "url": "https://www.themoviedb.org/movie/10515",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10515",
+      "sources": [
+        {
+          "title": "Castle in the Sky – TMDB",
+          "url": "https://www.themoviedb.org/movie/10515",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-793",
+      "category": "movies",
+      "title": "Blue Velvet",
+      "summary": "The discovery of a severed human ear found in a field leads a young man on an investigation related to a beautiful, mysterious nightclub singer and a group of psychopathic criminals who have kidnapped her child.",
+      "quality": "single-source",
+      "date": "1986-09-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-09-19"
+        },
+        {
+          "label": "Director",
+          "value": "David Lynch"
+        },
+        {
+          "label": "Starring",
+          "value": "Isabella Rossellini, Kyle MacLachlan, Dennis Hopper"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6v1zYh2FKOYVddY5pCQhd4PO9uX.jpg",
+          "alt": "Poster for Blue Velvet",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Blue Velvet – TMDB",
+            "url": "https://www.themoviedb.org/movie/793",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/793",
+      "sources": [
+        {
+          "title": "Blue Velvet – TMDB",
+          "url": "https://www.themoviedb.org/movie/793",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-6978",
+      "category": "movies",
+      "title": "Big Trouble in Little China",
+      "summary": "Truck driver Jack Burton gets embroiled in a supernatural battle when his best friend Wang Chi's green-eyed fiancée is kidnapped by henchmen of the sorcerer Lo Pan, who must marry a girl with green eyes in order to return to the human realm.",
+      "quality": "single-source",
+      "date": "1986-05-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-05-30"
+        },
+        {
+          "label": "Director",
+          "value": "John Carpenter"
+        },
+        {
+          "label": "Starring",
+          "value": "Kurt Russell, Kim Cattrall, Dennis Dun"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gI2Qs1yTTj3NcESJyttCkbmJ4k9.jpg",
+          "alt": "Poster for Big Trouble in Little China",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Big Trouble in Little China – TMDB",
+            "url": "https://www.themoviedb.org/movie/6978",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/6978",
+      "sources": [
+        {
+          "title": "Big Trouble in Little China – TMDB",
+          "url": "https://www.themoviedb.org/movie/6978",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-192",
+      "category": "movies",
+      "title": "The Name of the Rose",
+      "summary": "14th-century Franciscan monk William of Baskerville and his young novice arrive at a conference to find that several monks have been murdered under mysterious circumstances.",
+      "quality": "single-source",
+      "date": "1986-09-24",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1986-09-24"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Jacques Annaud"
+        },
+        {
+          "label": "Starring",
+          "value": "Sean Connery, Christian Slater, F. Murray Abraham"
+        },
+        {
+          "label": "Country",
+          "value": "DE"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fY8MAv403bTIfFPP4ePdHGHUKrp.jpg",
+          "alt": "Poster for The Name of the Rose",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Name of the Rose – TMDB",
+            "url": "https://www.themoviedb.org/movie/192",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:21.817Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/192",
+      "sources": [
+        {
+          "title": "The Name of the Rose – TMDB",
+          "url": "https://www.themoviedb.org/movie/192",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:21.817Z"
+        }
+      ]
+    }
+  ]
+}

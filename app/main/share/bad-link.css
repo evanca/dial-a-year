@@ -1,0 +1,101 @@
+/* Bad link: the phone company's intercept card, pinned up, the three rising
+   tones on a scope, NOT IN SERVICE stamped across it, and the cord cut. */
+.sd-obj--bad { width: min(410px, 100%); }
+
+.sd-index-card {
+  position: relative; padding: 20px 30px 28px;
+  background:
+    linear-gradient(transparent 58px, rgba(200, 48, 30, 0.5) 58px 60px, transparent 60px),
+    repeating-linear-gradient(transparent 0 31px, rgba(85, 124, 186, 0.28) 31px 32px) 0 60px / 100% 100% no-repeat,
+    radial-gradient(ellipse 85% 80% at 50% 45%, transparent 60%, rgba(84, 46, 18, 0.2) 100%),
+    #f6f1e4;
+  border-radius: 2px; box-shadow: var(--shadow-deep); transform: rotate(1.6deg);
+}
+.sd-pin {
+  position: absolute; left: 50%; top: -9px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ff8a4a, #ec5109 45%, #7a2905);
+  box-shadow: 0 4px 6px rgba(10, 4, 2, 0.6);
+}
+.sd-notice {
+  margin: 0 0 24px; height: 30px; display: flex; align-items: flex-end; justify-content: space-between;
+  font: 700 15px/1 var(--font-ui); letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-paper-muted);
+}
+
+/* The scope: three rising tones, then nothing. */
+.sd-scope {
+  position: relative; margin: 0 -4px; padding: 10px 12px; border-radius: 10px;
+  background: radial-gradient(ellipse at 50% 50%, #1d1740, #0b0612 80%);
+  box-shadow: inset 0 0 0 3px #2b1f17, inset 0 0 18px rgba(85, 124, 186, 0.35), 0 2px 0 rgba(255, 255, 255, 0.5);
+}
+.sd-scope::after {
+  content: ""; position: absolute; inset: 3px; border-radius: 8px; pointer-events: none;
+  background: repeating-linear-gradient(transparent 0 2px, rgba(0, 0, 0, 0.28) 2px 3px);
+}
+.sd-scope img { display: block; width: 100%; height: auto; }
+
+.sd-index-card h2 { margin: 22px 0 6px; font: 400 31px/1.08 var(--font-super); letter-spacing: 0.02em; }
+.sd-help { margin: 0 0 22px; font: 18px/1.5 var(--font-read); }
+.sd-help .sd-keep { white-space: nowrap; }
+.sd-help .sd-yr { font: 600 23px/1 var(--font-date); font-variant-numeric: lining-nums; }
+
+/* Enter the Room: an inked tab, cream on ink 11.1:1 or more. */
+.sd-ink-btn {
+  min-height: 48px; padding: 12px 22px; border: 0; border-radius: 3px; cursor: pointer;
+  font: 700 16px/1 var(--font-ui); letter-spacing: 0.06em; color: var(--color-chrome-ink);
+  background: linear-gradient(#3a2a1f, var(--color-paper-ink));
+  box-shadow: 0 4px 0 #120a06, 0 8px 14px rgba(10, 4, 2, 0.4);
+  transition: transform 120ms var(--ease-out), box-shadow 120ms;
+}
+.sd-ink-btn:hover { background: linear-gradient(#4a3426, #33251b); }
+.sd-ink-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #120a06, 0 3px 6px rgba(10, 4, 2, 0.4); }
+.sd-bad-actions { display: flex; justify-content: flex-end; }
+
+.sd-nis {
+  position: absolute; right: 16px; top: 14px; padding: 7px 12px 5px; pointer-events: none;
+  font: 700 20px/1 var(--font-ui); letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--color-wax); border: 3px solid currentColor; border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #f6f1e4, inset 0 0 0 4px currentColor;
+  transform: rotate(5deg); mix-blend-mode: multiply; opacity: 0.88;
+  -webkit-mask: url("ink.svg") 0 0 / 120px 120px; mask: url("ink.svg") 0 0 / 120px 120px;
+}
+
+.sd-cord {
+  position: absolute; left: -262px; bottom: -118px; width: 460px; height: auto; pointer-events: none;
+  transform: rotate(-10deg); filter: drop-shadow(0 6px 6px rgba(8, 3, 2, 0.5));
+}
+
+/* Motion: pin drop, the stamp thumps down, the cord falls,
+   and the scope sweeps the three tones every 4 s. */
+.sd-index-card.sd-moves { animation: sd-pin-drop 620ms var(--ease-out) both; }
+.sd-nis.sd-moves { animation: sd-thump 260ms var(--ease-out) 620ms both; }
+.sd-cord.sd-moves { animation: sd-cord-fall 700ms var(--ease-out) 260ms both; }
+.sd-scope img.sd-loops { animation: sd-sweep 4s linear 700ms infinite; }
+@keyframes sd-pin-drop {
+  0% { opacity: 0; transform: translateY(-46px) rotate(4.8deg) scale(1.06); }
+  55% { opacity: 1; transform: translateY(5px) rotate(1.4deg); }
+  78% { transform: translateY(-2px) rotate(1.7deg); }
+  100% { transform: rotate(1.6deg); }
+}
+@keyframes sd-thump {
+  0% { opacity: 0; transform: rotate(14deg) scale(1.6); }
+  100% { opacity: 0.88; transform: rotate(5deg) scale(1); }
+}
+@keyframes sd-cord-fall {
+  0% { opacity: 0; transform: translate(-60px, -120px) rotate(-40deg); }
+  100% { opacity: 1; transform: rotate(-10deg); }
+}
+@keyframes sd-sweep {
+  0% { clip-path: inset(0 100% 0 0); }
+  45%, 85% { clip-path: inset(0 0 0 0); }
+  100% { clip-path: inset(0 0 0 100%); }
+}
+
+@media (max-width: 600px) {
+  .sd-obj--bad { width: min(340px, calc(100vw - 40px)); }
+  .sd-index-card { padding: 18px 20px 24px; }
+  .sd-notice { font-size: 15px; letter-spacing: 0.12em; }
+  .sd-index-card h2 { font-size: 27px; }
+  /* Tighter, so the stamp clears the pin on a narrow card. */
+  .sd-nis { right: 10px; top: 12px; font-size: 17px; letter-spacing: 0.08em; }
+  .sd-cord { left: -214px; bottom: -96px; width: 360px; }
+}

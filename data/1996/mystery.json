@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 1996,
+  "topic": "mystery",
+  "contentVersion": "eed13bc5883e",
+  "generatedAt": "2026-11-06T07:17:08.965Z",
+  "artifacts": [
+    {
+      "id": "ufo-varginha-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Varginha UFO incident",
+      "summary": "In 1996, various individuals reported possibly unrelated incidents with what they described as UFOs, creatures, and the Brazilian military. The events are the inspiration for saucer-shaped Varginha water tower, the Nave Espacial de Varginha; the 1998 Brazilian video game Incidente em Varginha; and 1996, a film by director Rodrigo Brandão.",
+      "quality": "single-source",
+      "date": "1996-01-20",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1996-01-20"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Brazil; Varginha, Minas Gerais"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Varginha_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Varginha UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Varginha_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

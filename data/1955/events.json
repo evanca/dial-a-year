@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "year": 1955,
+  "topic": "events",
+  "contentVersion": "a28622f0cb89",
+  "generatedAt": "2026-11-07T19:05:04.797Z",
+  "artifacts": [
+    {
+      "id": "wp-1955-6c02972cdf",
+      "category": "events",
+      "title": "Marian Anderson is the first African-American singer to perform at the Metropolitan Opera in New York City.",
+      "summary": "Marian Anderson is the first African-American singer to perform at the Metropolitan Opera in New York City.",
+      "quality": "single-source",
+      "date": "1955-01-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-01-07"
+        },
+        {
+          "label": "About",
+          "value": "African Americans"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/African_Americans",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-df043b5d53",
+      "category": "events",
+      "title": "The movie adaptation of Evan Hunter's novel Blackboard Jungle premieres in the United States…",
+      "summary": "The movie adaptation of Evan Hunter's novel Blackboard Jungle premieres in the United States, featuring the famous single \"Rock Around the Clock\" by Bill Haley & His Comets. Teenagers jump from their seats to dance to the song.",
+      "quality": "single-source",
+      "date": "1955-03-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-03-20"
+        },
+        {
+          "label": "About",
+          "value": "Blackboard Jungle"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Blackboard_Jungle_%281955_poster%29.jpg/960px-Blackboard_Jungle_%281955_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Blackboard Jungle",
+          "rights": "Public domain · \"Copyright 1955 Loew's Incorporated \"",
+          "source": {
+            "title": "File:Blackboard_Jungle_(1955_poster).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABlackboard_Jungle_(1955_poster).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Blackboard_Jungle",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-9df6b92abd",
+      "category": "events",
+      "title": "The Salk polio vaccine, having passed large-scale trials earlier in the United States…",
+      "summary": "The Salk polio vaccine, having passed large-scale trials earlier in the United States, receives full approval by the Food and Drug Administration.",
+      "quality": "single-source",
+      "date": "1955-04-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-04-12"
+        },
+        {
+          "label": "About",
+          "value": "Polio vaccine"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Poliodrops.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Polio vaccine",
+          "rights": "Public domain · USAID",
+          "source": {
+            "title": "File:Poliodrops.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APoliodrops.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Polio_vaccine",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-6138736133",
+      "category": "events",
+      "title": "The first franchised McDonald's restaurant is opened by Ray Kroc, in Des Plaines, Illinois.",
+      "summary": "The first franchised McDonald's restaurant is opened by Ray Kroc, in Des Plaines, Illinois.",
+      "quality": "single-source",
+      "date": "1955-04-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-04-15"
+        },
+        {
+          "label": "About",
+          "value": "McDonald's"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/McDonald's",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-6c37114cb0",
+      "category": "events",
+      "title": "Free movement of residents between North and South Vietnam ends.",
+      "summary": "Free movement of residents between North and South Vietnam ends.",
+      "quality": "single-source",
+      "date": "1955-05-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-05-18"
+        },
+        {
+          "label": "About",
+          "value": "South Vietnam"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_North_Vietnam_%281955%E2%80%931976%29.svg/960px-Flag_of_North_Vietnam_%281955%E2%80%931976%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "North Vietnam",
+          "rights": "Public domain · See File History below for details.",
+          "source": {
+            "title": "File:Flag_of_North_Vietnam_(1955–1976).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_North_Vietnam_(1955%E2%80%931976).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/South_Vietnam",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-7da6fbb241",
+      "category": "events",
+      "title": "The Disneyland theme park opens in Anaheim, California, an event broadcast on the American Broadcasting Company television network.",
+      "summary": "The Disneyland theme park opens in Anaheim, California, an event broadcast on the American Broadcasting Company television network.",
+      "quality": "single-source",
+      "date": "1955-07-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-07-17"
+        },
+        {
+          "label": "About",
+          "value": "Disneyland"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Disneyland",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-43ec42a341",
+      "category": "events",
+      "title": "The prototype Lockheed U-2 reconnaissance aircraft first flies, in Nevada.",
+      "summary": "The prototype Lockheed U-2 reconnaissance aircraft first flies, in Nevada.",
+      "quality": "single-source",
+      "date": "1955-08-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-08-01"
+        },
+        {
+          "label": "About",
+          "value": "Lockheed U-2"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Usaf.u2.750pix.jpg/960px-Usaf.u2.750pix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Lockheed U-2",
+          "rights": "Public domain · United States Department of the Air Force",
+          "source": {
+            "title": "File:Usaf.u2.750pix.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUsaf.u2.750pix.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lockheed_U-2",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-015b00159e",
+      "category": "events",
+      "title": "Satyajit Ray's film Pather Panchali is released in India.",
+      "summary": "Satyajit Ray's film Pather Panchali is released in India.",
+      "quality": "single-source",
+      "date": "1955-08-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-08-26"
+        },
+        {
+          "label": "About",
+          "value": "Satyajit Ray"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-2364a9f3f1",
+      "category": "events",
+      "title": "The long-running Western television series Gunsmoke debuts, on the CBS network in the United States.",
+      "summary": "The long-running Western television series Gunsmoke debuts, on the CBS network in the United States.",
+      "quality": "verified",
+      "date": "1955-09-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-09-10"
+        },
+        {
+          "label": "About",
+          "value": "Gunsmoke"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gunsmoke",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        },
+        {
+          "title": "Wikidata Q29641",
+          "url": "https://www.wikidata.org/wiki/Q29641",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-af9316699c",
+      "category": "events",
+      "title": "Commercial television starts in the United Kingdom…",
+      "summary": "Commercial television starts in the United Kingdom with the Independent Television Authority's first ITV franchises beginning broadcasting in London, ending the BBC monopoly.",
+      "quality": "single-source",
+      "date": "1955-09-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-09-22"
+        },
+        {
+          "label": "About",
+          "value": "ITV (TV network)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/ITV_(TV_network)",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-20c0dc8998",
+      "category": "events",
+      "title": "Official start date of the Vietnam War between the Democratic Republic of Vietnam and Republic of Vietnam…",
+      "summary": "Official start date of the Vietnam War between the Democratic Republic of Vietnam and Republic of Vietnam; the north is allied with the Viet Cong.",
+      "quality": "verified",
+      "date": "1955-11-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-11-01"
+        },
+        {
+          "label": "About",
+          "value": "Vietnam War"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_North_Vietnam_%281955%E2%80%931976%29.svg/960px-Flag_of_North_Vietnam_%281955%E2%80%931976%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "North Vietnam",
+          "rights": "Public domain · See File History below for details.",
+          "source": {
+            "title": "File:Flag_of_North_Vietnam_(1955–1976).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_North_Vietnam_(1955%E2%80%931976).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vietnam_War",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        },
+        {
+          "title": "Wikidata Q8740",
+          "url": "https://www.wikidata.org/wiki/Q8740",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1955-35b482c39a",
+      "category": "events",
+      "title": "In Montgomery, Alabama, Rosa Parks refuses to obey bus driver James F. Blake's order…",
+      "summary": "In Montgomery, Alabama, Rosa Parks refuses to obey bus driver James F. Blake's order that she give up her seat to make room for a white passenger, and is arrested, leading to the Montgomery bus boycott.",
+      "quality": "partial",
+      "date": "1955-12-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1955-12-01"
+        },
+        {
+          "label": "About",
+          "value": "Montgomery bus boycott"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
+      "sources": [
+        {
+          "title": "1955 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1955",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:12.929Z"
+        },
+        {
+          "title": "Wikidata Q249367",
+          "url": "https://www.wikidata.org/wiki/Q249367",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

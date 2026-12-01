@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "year": 2010,
+  "topic": "events",
+  "contentVersion": "e1eb29007bd7",
+  "generatedAt": "2026-11-07T19:06:28.808Z",
+  "artifacts": [
+    {
+      "id": "wp-2010-081efbfd92",
+      "category": "events",
+      "title": "The tallest man-made structure to date, the Burj Khalifa in Dubai, United Arab Emirates, is officially opened.",
+      "summary": "The tallest man-made structure to date, the Burj Khalifa in Dubai, United Arab Emirates, is officially opened.",
+      "quality": "single-source",
+      "date": "2010-01-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-01-04"
+        },
+        {
+          "label": "About",
+          "value": "Burj Khalifa"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-9ed2781d19",
+      "category": "events",
+      "title": "A 7.0-magnitude earthquake occurs in Haiti, devastating the nation's capital, Port-au-Prince.",
+      "summary": "A 7.0-magnitude earthquake occurs in Haiti, devastating the nation's capital, Port-au-Prince.",
+      "quality": "verified",
+      "date": "2010-01-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-01-12"
+        },
+        {
+          "label": "About",
+          "value": "2010 Haiti earthquake"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Navy_100221-N-5787K-002_An_aerial_view_of_the_logistical_area_near_the_port_in_Port-au-Prince_%28cropped2%29.jpg/960px-US_Navy_100221-N-5787K-002_An_aerial_view_of_the_logistical_area_near_the_port_in_Port-au-Prince_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Port-au-Prince",
+          "rights": "Public domain · U.S. Navy photo by Mass Communication Specialist 2nd Class Meranda Keller",
+          "source": {
+            "title": "File:US_Navy_100221-N-5787K-002_An_aerial_view_of_the_logistical_area_near_the_port_in_Port-au-Prince_(cropped2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_100221-N-5787K-002_An_aerial_view_of_the_logistical_area_near_the_port_in_Port-au-Prince_(cropped2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q43777",
+          "url": "https://www.wikidata.org/wiki/Q43777",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-b8641f7e1f",
+      "category": "events",
+      "title": "The 2010 Winter Olympics are held in Vancouver and Whistler, Canada.",
+      "summary": "The 2010 Winter Olympics are held in Vancouver and Whistler, Canada.",
+      "quality": "verified",
+      "date": "2010-02-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-02-12"
+        },
+        {
+          "label": "About",
+          "value": "2010 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_Winter_Olympics",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q9674",
+          "url": "https://www.wikidata.org/wiki/Q9674",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-5ce4a839b9",
+      "category": "events",
+      "title": "Kyrgyz President Kurmanbek Bakiyev flees the country amid fierce anti-government riots in the capital, Bishkek.",
+      "summary": "Kyrgyz President Kurmanbek Bakiyev flees the country amid fierce anti-government riots in the capital, Bishkek.",
+      "quality": "verified",
+      "date": "2010-04-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-04-07"
+        },
+        {
+          "label": "About",
+          "value": "2010 Kyrgyz Revolution"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Burning_truck_bishkek_protests.jpg/960px-Burning_truck_bishkek_protests.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2010 Kyrgyz Revolution",
+          "rights": "CC BY-SA 3.0 · Brokev03",
+          "source": {
+            "title": "File:Burning_truck_bishkek_protests.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABurning_truck_bishkek_protests.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_Kyrgyz_Revolution",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q236023",
+          "url": "https://www.wikidata.org/wiki/Q236023",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-f34a993b7a",
+      "category": "events",
+      "title": "Volcanic ash from one of several eruptions beneath Mount Eyjafjallajökull, an ice cap in Iceland, begins to disrupt air traffic…",
+      "summary": "Volcanic ash from one of several eruptions beneath Mount Eyjafjallajökull, an ice cap in Iceland, begins to disrupt air traffic across northern and western Europe.",
+      "quality": "verified",
+      "date": "2010-04-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-04-14"
+        },
+        {
+          "label": "About",
+          "value": "2010 eruptions of Eyjafjallajökull"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Eyjafjallajokull-April-17.JPG/960px-Eyjafjallajokull-April-17.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2010 eruptions of Eyjafjallajökull",
+          "rights": "CC BY-SA 3.0 · Árni Friðriksson",
+          "source": {
+            "title": "File:Eyjafjallajokull-April-17.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEyjafjallajokull-April-17.JPG",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_eruptions_of_Eyjafjallaj%C3%B6kull",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q269442",
+          "url": "https://www.wikidata.org/wiki/Q269442",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-4f19119872",
+      "category": "events",
+      "title": "Inter Milan beats Bayern München 2–0 in the 2010 Champions League Final at the Santiago Bernabéu.",
+      "summary": "Inter Milan beats Bayern München 2–0 in the 2010 Champions League Final at the Santiago Bernabéu.",
+      "quality": "single-source",
+      "date": "2010-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-05-22"
+        },
+        {
+          "label": "About",
+          "value": "FC Bayern Munich"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-c3b00137a2",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2010 takes place in Oslo, Norway, and is won by German entrant Lena with the song \"Satellite\".",
+      "summary": "The Eurovision Song Contest 2010 takes place in Oslo, Norway, and is won by German entrant Lena with the song \"Satellite\".",
+      "quality": "partial",
+      "date": "2010-05-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-05-25"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2010"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/ESC_2010_Map_2.svg/960px-ESC_2010_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2010",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2010_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2010_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2010",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q10158",
+          "url": "https://www.wikidata.org/wiki/Q10158",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-1bb1de3a69",
+      "category": "events",
+      "title": "The 2010 FIFA World Cup was held in South Africa and was won by Spain.",
+      "summary": "The 2010 FIFA World Cup was held in South Africa and was won by Spain.",
+      "quality": "verified",
+      "date": "2010-06-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-06-11"
+        },
+        {
+          "label": "About",
+          "value": "2010 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q176883",
+          "url": "https://www.wikidata.org/wiki/Q176883",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-984bd83cef",
+      "category": "events",
+      "title": "A tennis match between Nicolas Mahut and John Isner at the Wimbledon Championships, becomes the longest tennis match in history.",
+      "summary": "A tennis match between Nicolas Mahut and John Isner at the Wimbledon Championships, becomes the longest tennis match in history.",
+      "quality": "verified",
+      "date": "2010-06-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-06-22"
+        },
+        {
+          "label": "About",
+          "value": "2010 Wimbledon Championships"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2010_Wimbledon_Championships",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q476638",
+          "url": "https://www.wikidata.org/wiki/Q476638",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-0878d69553",
+      "category": "events",
+      "title": "Instagram was launched.",
+      "summary": "Instagram was launched.",
+      "quality": "single-source",
+      "date": "2010-10-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-10-06"
+        },
+        {
+          "label": "About",
+          "value": "Instagram"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Instagram",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-9696edc8e1",
+      "category": "events",
+      "title": "Expo 2010 concludes in Shanghai, China.",
+      "summary": "Expo 2010 concludes in Shanghai, China.",
+      "quality": "verified",
+      "date": "2010-10-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-10-31"
+        },
+        {
+          "label": "About",
+          "value": "Expo 2010"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Expo_2010",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q192452",
+          "url": "https://www.wikidata.org/wiki/Q192452",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2010-5541420cab",
+      "category": "events",
+      "title": "The protest of Mohamed Bouazizi, a street vendor in Tunisia, triggers the Tunisian Revolution…",
+      "summary": "The protest of Mohamed Bouazizi, a street vendor in Tunisia, triggers the Tunisian Revolution and the wider Arab Spring throughout the Arab world.",
+      "quality": "verified",
+      "date": "2010-12-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2010-12-17"
+        },
+        {
+          "label": "About",
+          "value": "Arab Spring"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Arab_Spring",
+      "sources": [
+        {
+          "title": "2010 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:54.893Z"
+        },
+        {
+          "title": "Wikidata Q33761",
+          "url": "https://www.wikidata.org/wiki/Q33761",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

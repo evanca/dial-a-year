@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "topic": "music",
+  "contentVersion": "0607491cd834",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-0dcc84fb-c592-46e9-ba92-a52bb44dd553",
+      "category": "music",
+      "title": "Midnights — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2022-10-21.",
+      "quality": "verified",
+      "date": "2022-10-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2022-10-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0dcc84fb-c592-46e9-ba92-a52bb44dd553",
+      "sources": [
+        {
+          "title": "Midnights – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0dcc84fb-c592-46e9-ba92-a52bb44dd553",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q113640799",
+          "url": "https://www.wikidata.org/wiki/Q113640799",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "151w1FgRZfnKZA9FEcg9Z3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bb54dde68cd23e2a268ae0f5"
+    },
+    {
+      "id": "mb-2c385052-5083-43a2-b1e5-36566d2ae3c0",
+      "category": "music",
+      "title": "RENAISSANCE — Beyoncé",
+      "summary": "Album by Beyoncé, first released 2022-07-29.",
+      "quality": "verified",
+      "date": "2022-07-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2022-07-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2c385052-5083-43a2-b1e5-36566d2ae3c0",
+      "sources": [
+        {
+          "title": "RENAISSANCE – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2c385052-5083-43a2-b1e5-36566d2ae3c0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q112595827",
+          "url": "https://www.wikidata.org/wiki/Q112595827",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3ctW8o8ABBCNWWkdIvEGgV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021a93f2b852d8da8c55dde85d"
+    },
+    {
+      "id": "mb-3344452a-3da9-4b4f-8954-ae23a86c2ecf",
+      "category": "music",
+      "title": "Dawn FM — The Weeknd",
+      "summary": "Album by The Weeknd, first released 2022-01-07.",
+      "quality": "partial",
+      "date": "2022-01-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Weeknd"
+        },
+        {
+          "label": "Released",
+          "value": "2022-01-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3344452a-3da9-4b4f-8954-ae23a86c2ecf",
+      "sources": [
+        {
+          "title": "Dawn FM – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3344452a-3da9-4b4f-8954-ae23a86c2ecf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q110400486",
+          "url": "https://www.wikidata.org/wiki/Q110400486",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2nLOHgzXzwFEpl62zAgCEC",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024ab2520c2c77a1d66b9ee21d"
+    },
+    {
+      "id": "mb-d712ba0e-25fa-4c03-aecd-ec0c100deba5",
+      "category": "music",
+      "title": "Harry’s House — Harry Styles",
+      "summary": "Album by Harry Styles, first released 2022-04-20.",
+      "quality": "partial",
+      "date": "2022-04-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Harry Styles"
+        },
+        {
+          "label": "Released",
+          "value": "2022-04-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d712ba0e-25fa-4c03-aecd-ec0c100deba5",
+      "sources": [
+        {
+          "title": "Harry’s House – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d712ba0e-25fa-4c03-aecd-ec0c100deba5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q111343757",
+          "url": "https://www.wikidata.org/wiki/Q111343757",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5r36AJ6VOJtp00oxSkBZ5h",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0282ce362511fb3d9dda6578ee"
+    },
+    {
+      "id": "mb-350340d1-0121-4881-a6fb-97801e64d261",
+      "category": "music",
+      "title": "BORN PINK — BLACKPINK",
+      "summary": "Album by BLACKPINK, first released 2022-09-16.",
+      "quality": "verified",
+      "date": "2022-09-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "BLACKPINK"
+        },
+        {
+          "label": "Released",
+          "value": "2022-09-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/350340d1-0121-4881-a6fb-97801e64d261",
+      "sources": [
+        {
+          "title": "BORN PINK – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/350340d1-0121-4881-a6fb-97801e64d261",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q113368489",
+          "url": "https://www.wikidata.org/wiki/Q113368489",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0S4pP8MBY9p7ngFWIZQAJv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02580ac3ad7dfc81e509171120"
+    },
+    {
+      "id": "mb-071fd9df-1946-4c05-a875-893cdf89f3d0",
+      "category": "music",
+      "title": "Zeit — Rammstein",
+      "summary": "Album by Rammstein, first released 2022-03-10.",
+      "quality": "partial",
+      "date": "2022-03-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "2022-03-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/071fd9df-1946-4c05-a875-893cdf89f3d0",
+      "sources": [
+        {
+          "title": "Zeit – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/071fd9df-1946-4c05-a875-893cdf89f3d0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q111187218",
+          "url": "https://www.wikidata.org/wiki/Q111187218",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "75OE7M0wduJyffbffehHuR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021108fef87966d83948b6a037"
+    },
+    {
+      "id": "mb-0580e402-e6e8-4b5b-894a-399a10c63adb",
+      "category": "music",
+      "title": "Unlimited Love — Red Hot Chili Peppers",
+      "summary": "Album by Red Hot Chili Peppers, first released 2022-04-01.",
+      "quality": "verified",
+      "date": "2022-04-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "2022-04-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0580e402-e6e8-4b5b-894a-399a10c63adb",
+      "sources": [
+        {
+          "title": "Unlimited Love – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0580e402-e6e8-4b5b-894a-399a10c63adb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q110817229",
+          "url": "https://www.wikidata.org/wiki/Q110817229",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2ITVvrNiINKRiW7wA3w6w6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02000db23d185de8c78efabd92"
+    },
+    {
+      "id": "mb-6bd70eee-bd46-4738-851a-f50c19d8d6db",
+      "category": "music",
+      "title": "Mr. Morale & the Big Steppers — Kendrick Lamar",
+      "summary": "Album by Kendrick Lamar, first released 2022-05-13.",
+      "quality": "verified",
+      "date": "2022-05-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kendrick Lamar"
+        },
+        {
+          "label": "Released",
+          "value": "2022-05-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6bd70eee-bd46-4738-851a-f50c19d8d6db",
+      "sources": [
+        {
+          "title": "Mr. Morale & the Big Steppers – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6bd70eee-bd46-4738-851a-f50c19d8d6db",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q111653455",
+          "url": "https://www.wikidata.org/wiki/Q111653455",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1atjqOZTCdrjxjMyCPZc2g",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f30764d5fa1e439ad6a7742f"
+    },
+    {
+      "id": "mb-e0bbe103-2ddc-423d-826b-1a2c5250d81a",
+      "category": "music",
+      "title": "Brividi — Mahmood & BLANCO",
+      "summary": "Single by Mahmood & BLANCO, first released 2022-02-02.",
+      "quality": "verified",
+      "date": "2022-02-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mahmood & BLANCO"
+        },
+        {
+          "label": "Released",
+          "value": "2022-02-02"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e0bbe103-2ddc-423d-826b-1a2c5250d81a",
+      "sources": [
+        {
+          "title": "Brividi – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e0bbe103-2ddc-423d-826b-1a2c5250d81a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q110659215",
+          "url": "https://www.wikidata.org/wiki/Q110659215",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "73R0XeyT6Lvlcte2mGonAu",
+      "spotifyAlbumId": "06ZMpecsvvoHGWJHlc2St7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0240c172c54696d8e6028c019f"
+    },
+    {
+      "id": "mb-d4bc7c47-82a2-4617-b8d8-0d052865e4bf",
+      "category": "music",
+      "title": "Hold My Hand — Lady Gaga",
+      "summary": "Single by Lady Gaga, first released 2022-05-03.",
+      "quality": "verified",
+      "date": "2022-05-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2022-05-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d4bc7c47-82a2-4617-b8d8-0d052865e4bf",
+      "sources": [
+        {
+          "title": "Hold My Hand – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d4bc7c47-82a2-4617-b8d8-0d052865e4bf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q111784795",
+          "url": "https://www.wikidata.org/wiki/Q111784795",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "77fDi2KBQTvRAJNodsbQX8",
+      "spotifyAlbumId": "4o7oZoaZrwElXdNXfBXsqe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b7e7edfee5626b7b1f15192a"
+    },
+    {
+      "id": "mb-f96e4120-54b5-4e4f-9166-fa9e851e0e89",
+      "category": "music",
+      "title": "DON’T YOU WORRY — Black Eyed Peas, Shakira + David Guetta",
+      "summary": "Single by Black Eyed Peas, Shakira + David Guetta, first released 2022-06-17.",
+      "quality": "verified",
+      "date": "2022-06-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Eyed Peas, Shakira + David Guetta"
+        },
+        {
+          "label": "Released",
+          "value": "2022-06-17"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f96e4120-54b5-4e4f-9166-fa9e851e0e89",
+      "sources": [
+        {
+          "title": "DON’T YOU WORRY – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f96e4120-54b5-4e4f-9166-fa9e851e0e89",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q112610131",
+          "url": "https://www.wikidata.org/wiki/Q112610131",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3plMoBhvQ07H4itII2Qdeb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02824f3f9e075a0dc4fce43080",
+      "spotifyTrackId": "4UyVCLbNG8yhrqbzeSmdho"
+    },
+    {
+      "id": "mb-f0ebdcd4-e99e-4172-a5ad-24ce7f58adcf",
+      "category": "music",
+      "title": "Love Sux — Avril Lavigne",
+      "summary": "Album by Avril Lavigne, first released 2022-02-25.",
+      "quality": "verified",
+      "date": "2022-02-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Avril Lavigne"
+        },
+        {
+          "label": "Released",
+          "value": "2022-02-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f0ebdcd4-e99e-4172-a5ad-24ce7f58adcf",
+      "sources": [
+        {
+          "title": "Love Sux – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f0ebdcd4-e99e-4172-a5ad-24ce7f58adcf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:21:18.319Z"
+        },
+        {
+          "title": "Wikidata Q110552153",
+          "url": "https://www.wikidata.org/wiki/Q110552153",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5pkQpJAHxy9BzwA7E1UWxF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0295132c6d6870e847bd7e0565"
+    }
+  ]
+}

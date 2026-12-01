@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "year": 1965,
+  "topic": "music",
+  "contentVersion": "d99741f184f9",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-0d44e1cb-c6e0-3453-8b68-4d2082f05421",
+      "category": "music",
+      "title": "Help! — The Beatles",
+      "summary": "Album by The Beatles, first released 1965-08-06.",
+      "quality": "verified",
+      "date": "1965-08-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beatles"
+        },
+        {
+          "label": "Released",
+          "value": "1965-08-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0d44e1cb-c6e0-3453-8b68-4d2082f05421",
+      "sources": [
+        {
+          "title": "Help! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0d44e1cb-c6e0-3453-8b68-4d2082f05421",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q201816",
+          "url": "https://www.wikidata.org/wiki/Q201816",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0PT5m6hwPRrpBwIHVnvbFX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e3e3b64cea45265469d4cafa"
+    },
+    {
+      "id": "mb-fb48b1dc-412f-36aa-8820-1023c08c46c6",
+      "category": "music",
+      "title": "Highway 61 Revisited — Bob Dylan",
+      "summary": "Album by Bob Dylan, first released 1965-08-30.",
+      "quality": "verified",
+      "date": "1965-08-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bob Dylan"
+        },
+        {
+          "label": "Released",
+          "value": "1965-08-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fb48b1dc-412f-36aa-8820-1023c08c46c6",
+      "sources": [
+        {
+          "title": "Highway 61 Revisited – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fb48b1dc-412f-36aa-8820-1023c08c46c6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q217211",
+          "url": "https://www.wikidata.org/wiki/Q217211",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6YabPKtZAjxwyWbuO9p4ZD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020cb0884829c5503b2e242541"
+    },
+    {
+      "id": "mb-00c3da9f-309b-3f78-ba23-6a753fd6313d",
+      "category": "music",
+      "title": "My Generation — The Who",
+      "summary": "Album by The Who, first released 1965-12-03.",
+      "quality": "verified",
+      "date": "1965-12-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Who"
+        },
+        {
+          "label": "Released",
+          "value": "1965-12-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/00c3da9f-309b-3f78-ba23-6a753fd6313d",
+      "sources": [
+        {
+          "title": "My Generation – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/00c3da9f-309b-3f78-ba23-6a753fd6313d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q375249",
+          "url": "https://www.wikidata.org/wiki/Q375249",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1VAbbaXSMp1p2qdpDUMFKf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0298f989f514c300be4acf9a09"
+    },
+    {
+      "id": "mb-3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f",
+      "category": "music",
+      "title": "Out of Our Heads — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1965-07-30.",
+      "quality": "partial",
+      "date": "1965-07-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1965-07-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f",
+      "sources": [
+        {
+          "title": "Out of Our Heads – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q580504",
+          "url": "https://www.wikidata.org/wiki/Q580504",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2Q5MwpTmtjscaS34mJFXQQ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0205c5be85b64eaff732f7cb0b"
+    },
+    {
+      "id": "mb-77cf47ba-58cd-3f3d-a5f9-79bf89860421",
+      "category": "music",
+      "title": "A Love Supreme — John Coltrane",
+      "summary": "Album by John Coltrane, first released 1965-01.",
+      "quality": "partial",
+      "date": "1965-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Coltrane"
+        },
+        {
+          "label": "Released",
+          "value": "1965-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/77cf47ba-58cd-3f3d-a5f9-79bf89860421",
+      "sources": [
+        {
+          "title": "A Love Supreme – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/77cf47ba-58cd-3f3d-a5f9-79bf89860421",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q5106",
+          "url": "https://www.wikidata.org/wiki/Q5106",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5DXmUb5WnwvBeNJDgXx3sL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0235892b193fd6a0fca1b83a30"
+    },
+    {
+      "id": "mb-433dbc2c-16ec-3b99-9c49-d89bf01491b7",
+      "category": "music",
+      "title": "The Bee Gees Sing and Play 14 Barry Gibb Songs — Bee Gees",
+      "summary": "Album by Bee Gees, first released 1965-11.",
+      "quality": "verified",
+      "date": "1965-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bee Gees"
+        },
+        {
+          "label": "Released",
+          "value": "1965-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/433dbc2c-16ec-3b99-9c49-d89bf01491b7",
+      "sources": [
+        {
+          "title": "The Bee Gees Sing and Play 14 Barry Gibb Songs – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/433dbc2c-16ec-3b99-9c49-d89bf01491b7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q1051796",
+          "url": "https://www.wikidata.org/wiki/Q1051796",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-f0aeab3c-4084-33c6-a448-e30c6caf0fe0",
+      "category": "music",
+      "title": "Kinda Kinks — The Kinks",
+      "summary": "Album by The Kinks, first released 1965-03-05.",
+      "quality": "verified",
+      "date": "1965-03-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Kinks"
+        },
+        {
+          "label": "Released",
+          "value": "1965-03-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f0aeab3c-4084-33c6-a448-e30c6caf0fe0",
+      "sources": [
+        {
+          "title": "Kinda Kinks – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f0aeab3c-4084-33c6-a448-e30c6caf0fe0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q959188",
+          "url": "https://www.wikidata.org/wiki/Q959188",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2O1xfEzkFbYkVZsr9QVQGq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027484cacffa74dca42a6aad15"
+    },
+    {
+      "id": "mb-2b581513-39cc-3a81-9c50-79a8dbf5c031",
+      "category": "music",
+      "title": "The Beach Boys Today! — The Beach Boys",
+      "summary": "Album by The Beach Boys, first released 1965-03-08.",
+      "quality": "verified",
+      "date": "1965-03-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beach Boys"
+        },
+        {
+          "label": "Released",
+          "value": "1965-03-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2b581513-39cc-3a81-9c50-79a8dbf5c031",
+      "sources": [
+        {
+          "title": "The Beach Boys Today! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2b581513-39cc-3a81-9c50-79a8dbf5c031",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q224367",
+          "url": "https://www.wikidata.org/wiki/Q224367",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "03Uyb8VZwamvPv9z3WHwp0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02850e59c887aec05f031c022d"
+    },
+    {
+      "id": "mb-4e341962-d194-4e5e-9ab6-9e0d930d5237",
+      "category": "music",
+      "title": "I Got You (I Feel Good) — James Brown and the Famous Flames",
+      "summary": "Single by James Brown and the Famous Flames, first released 1965-10.",
+      "quality": "verified",
+      "date": "1965-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "James Brown and the Famous Flames"
+        },
+        {
+          "label": "Released",
+          "value": "1965-10"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4e341962-d194-4e5e-9ab6-9e0d930d5237",
+      "sources": [
+        {
+          "title": "I Got You (I Feel Good) – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4e341962-d194-4e5e-9ab6-9e0d930d5237",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q428251",
+          "url": "https://www.wikidata.org/wiki/Q428251",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3weSdbSSqLSDELNaYPA8r9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02818c45ca29446e7352ba187f"
+    },
+    {
+      "id": "mb-c5e5e8ad-dc89-319e-8b2d-b3ff5e59fcea",
+      "category": "music",
+      "title": "Maiden Voyage — Herbie Hancock",
+      "summary": "Album by Herbie Hancock, first released 1965-05-17.",
+      "quality": "verified",
+      "date": "1965-05-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Herbie Hancock"
+        },
+        {
+          "label": "Released",
+          "value": "1965-05-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c5e5e8ad-dc89-319e-8b2d-b3ff5e59fcea",
+      "sources": [
+        {
+          "title": "Maiden Voyage – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c5e5e8ad-dc89-319e-8b2d-b3ff5e59fcea",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q908746",
+          "url": "https://www.wikidata.org/wiki/Q908746",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4RWugQDZAShxVwaEceKXHi",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028591d298903829504160f493"
+    },
+    {
+      "id": "mb-2b83d3e4-d461-31d6-9e2a-c99b69421e28",
+      "category": "music",
+      "title": "Mr. Tambourine Man — The Byrds",
+      "summary": "Album by The Byrds, first released 1965-06-21.",
+      "quality": "verified",
+      "date": "1965-06-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Byrds"
+        },
+        {
+          "label": "Released",
+          "value": "1965-06-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2b83d3e4-d461-31d6-9e2a-c99b69421e28",
+      "sources": [
+        {
+          "title": "Mr. Tambourine Man – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2b83d3e4-d461-31d6-9e2a-c99b69421e28",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q959637",
+          "url": "https://www.wikidata.org/wiki/Q959637",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0pkrqPjeq9K5KD0hFqAKNa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02576fccf9a91d9f7c808b8abd"
+    },
+    {
+      "id": "mb-20db584a-7e6f-3ab6-8336-aaaffeefb6de",
+      "category": "music",
+      "title": "All I Really Want to Do — Cher",
+      "summary": "Album by Cher, first released 1965-08-16.",
+      "quality": "partial",
+      "date": "1965-08-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Cher"
+        },
+        {
+          "label": "Released",
+          "value": "1965-08-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/20db584a-7e6f-3ab6-8336-aaaffeefb6de",
+      "sources": [
+        {
+          "title": "All I Really Want to Do – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/20db584a-7e6f-3ab6-8336-aaaffeefb6de",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:09.994Z"
+        },
+        {
+          "title": "Wikidata Q2280644",
+          "url": "https://www.wikidata.org/wiki/Q2280644",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4xt6SVC4HbZW3URl5EEif5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fe0175e603851f7a3fae6c9f"
+    }
+  ]
+}

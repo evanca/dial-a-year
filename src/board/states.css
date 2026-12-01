@@ -1,0 +1,21 @@
+/* The loading face, from the mock's states.css. Shared
+   by every skin; the skin only recolours the paper. A topic with no data
+   has no pin, so there is no missing or failed face. */
+.yb {
+  /* Loading: the object's shell, fields blank, the teaser, a developing sweep. */
+  & .is-loading .fill {
+    background: linear-gradient(100deg, #2a2025 30%, #4a3a3c 50%, #2a2025 70%) 0 0 / 300% 100%;
+    animation: board-develop 2.4s ease-in-out infinite;
+  }
+  & .is-loading .teaser { font: 15px/1.35 var(--font-read); color: var(--color-paper-muted); }
+  & .is-loading .blank { height: 0.9em; margin-top: 6px; background: rgba(92, 72, 56, 0.18); border-radius: 2px; }
+  & .is-loading .blank + .blank { width: 62%; }
+  & .is-loading .vhs .teaser { padding: 10px 11px 14px; color: #d9c9a8; }
+  & .is-loading .vhs__art { flex: 1 1 56%; }
+  & .is-loading .instant .teaser, & .is-loading .print .teaser { margin-top: 10px; }
+  & .is-loading .casefile .teaser { color: var(--color-paper-ink); }
+  & .is-loading .shiptag .teaser { color: #3a2618; }
+  & .is-loading .cassette__label .teaser { position: relative; z-index: 1; }
+}
+
+@keyframes board-develop { from { background-position: 100% 0; } to { background-position: 0 0; } }

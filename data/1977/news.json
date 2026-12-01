@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "year": 1977,
+  "topic": "news",
+  "contentVersion": "bbfa09f81cdd",
+  "generatedAt": "2026-11-07T19:18:07.208Z",
+  "artifacts": [
+    {
+      "id": "hl-1977-39fbaa1966",
+      "category": "news",
+      "title": "The Soviet Union Launches Soyuz 24 to Dock with the Salyut 5 Space Station",
+      "summary": "The Soviet Union launches Soyuz 24 (Viktor Gorbatko, Yury Glazkov) to dock with the Salyut 5 space station.",
+      "quality": "single-source",
+      "date": "1977-02-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-02-07"
+        },
+        {
+          "label": "Byline",
+          "value": "February 7, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz 24"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_24",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-4a4abb045e",
+      "category": "news",
+      "title": "Results of Elections to the Indian Parliament Declared",
+      "summary": "Results of elections to the Indian Parliament are declared. Indira Gandhi's Congress Party is routed by the opposition Janata alliance.",
+      "quality": "partial",
+      "date": "1977-03-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-03-19"
+        },
+        {
+          "label": "Byline",
+          "value": "March 19, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "1977 Indian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1977_Indian_general_election",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q3531393",
+          "url": "https://www.wikidata.org/wiki/Q3531393",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-127d8bd35c",
+      "category": "news",
+      "title": "The Cold War Between Cambodia and Vietnam Evolves into the Cambodian–Vietnamese War",
+      "summary": "The Cold War between Cambodia and Vietnam evolves into the Cambodian–Vietnamese War.",
+      "quality": "verified",
+      "date": "1977-04-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-04-30"
+        },
+        {
+          "label": "Byline",
+          "value": "April 30, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "Cambodian–Vietnamese War"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cambodian%E2%80%93Vietnamese_War",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q635533",
+          "url": "https://www.wikidata.org/wiki/Q635533",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-de122c3111",
+      "category": "news",
+      "title": "The Likud Party Wins the National Elections in Israel",
+      "summary": "The Likud Party, led by Menachem Begin, wins the national elections in Israel.",
+      "quality": "verified",
+      "date": "1977-05-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-05-17"
+        },
+        {
+          "label": "Byline",
+          "value": "May 17, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "1977 Israeli legislative election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1977_Israeli_legislative_election",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q2917062",
+          "url": "https://www.wikidata.org/wiki/Q2917062",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-bafd38845b",
+      "category": "news",
+      "title": "Spain Has Its First Democratic Elections, After 41 Years of Francoist Spain",
+      "summary": "Spain has its first democratic elections, after 41 years of Francoist Spain.",
+      "quality": "verified",
+      "date": "1977-06-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-06-15"
+        },
+        {
+          "label": "Byline",
+          "value": "June 15, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "1977 Spanish general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1977_Spanish_general_election",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q2310933",
+          "url": "https://www.wikidata.org/wiki/Q2310933",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-e9ac62680a",
+      "category": "news",
+      "title": "Somalia Declares War on Ethiopia, Starting the Ethio-Somali War",
+      "summary": "Somalia declares war on Ethiopia, starting the Ethio-Somali War.",
+      "quality": "partial",
+      "date": "1977-07-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-07-13"
+        },
+        {
+          "label": "Byline",
+          "value": "July 13, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "Ogaden War"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ogaden_War",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q318250",
+          "url": "https://www.wikidata.org/wiki/Q318250",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-9372f38efa",
+      "category": "news",
+      "title": "The Petrozavodsk Phenomenon Observed",
+      "summary": "The Petrozavodsk phenomenon is observed in the Soviet Union and some northern European countries.",
+      "quality": "verified",
+      "date": "1977-09-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-09-20"
+        },
+        {
+          "label": "Byline",
+          "value": "September 20, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "Petrozavodsk phenomenon"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Petrozavodsk_phenomenon",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q4361469",
+          "url": "https://www.wikidata.org/wiki/Q4361469",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-604eadd937",
+      "category": "news",
+      "title": "Pelé Plays His Final Professional Football Game",
+      "summary": "Pelé plays his final professional football game, as a member of the New York Cosmos.",
+      "quality": "single-source",
+      "date": "1977-10-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-10-07"
+        },
+        {
+          "label": "Byline",
+          "value": "October 7, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "Pelé"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-ad8ec1ffce",
+      "category": "news",
+      "title": "2060 Chiron, First of the Outer Solar System Asteroids Known as Centaurs",
+      "summary": "2060 Chiron, first of the outer Solar System asteroids known as Centaurs, is discovered by Charlie Kowal.",
+      "quality": "single-source",
+      "date": "1977-11-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-11-01"
+        },
+        {
+          "label": "Byline",
+          "value": "November 1, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "Solar System"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_System",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1977-521cb6fd9e",
+      "category": "news",
+      "title": "Malcolm Fraser's Liberal/National Country Coalition Government Is Re-Elected",
+      "summary": "1977 Australian federal election: Malcolm Fraser's Liberal/National Country Coalition government is re-elected with a slightly reduced majority, defeating the Labor Party led by former Prime Minister Gough Whitlam. Consequently, Whitlam resigns as ALP leader after holding the job for nearly 11 years; he is replaced by former treasurer Bill Hayden.",
+      "quality": "verified",
+      "date": "1977-12-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-12-10"
+        },
+        {
+          "label": "Byline",
+          "value": "December 10, 1977 · Wikipedia, events of 1977"
+        },
+        {
+          "label": "About",
+          "value": "1977 Australian federal election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1977_Australian_federal_election",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q3586900",
+          "url": "https://www.wikidata.org/wiki/Q3586900",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

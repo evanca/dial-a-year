@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1961,
+  "topic": "movies",
+  "contentVersion": "7734647b8ce9",
+  "generatedAt": "2026-11-07T19:13:44.838Z",
+  "artifacts": [
+    {
+      "id": "tmdb-28501",
+      "category": "movies",
+      "horror": true,
+      "title": "The Pit and the Pendulum",
+      "summary": "In the sixteenth century, Francis Barnard travels to Spain to clarify the strange circumstances of his sister's death after she had married the son of a cruel Spanish Inquisitor.",
+      "quality": "single-source",
+      "date": "1961-08-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-08-12"
+        },
+        {
+          "label": "Director",
+          "value": "Roger Corman"
+        },
+        {
+          "label": "Starring",
+          "value": "Vincent Price, John Kerr, Barbara Steele"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6hOTmFaePluI5eicY4XTv6hg0T0.jpg",
+          "alt": "Poster for The Pit and the Pendulum",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Pit and the Pendulum – TMDB",
+            "url": "https://www.themoviedb.org/movie/28501",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/28501",
+      "sources": [
+        {
+          "title": "The Pit and the Pendulum – TMDB",
+          "url": "https://www.themoviedb.org/movie/28501",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12230",
+      "category": "movies",
+      "title": "One Hundred and One Dalmatians",
+      "summary": "When a litter of dalmatian puppies are abducted by the minions of Cruella De Vil, the parents must find them before she uses them for a diabolical fashion statement.",
+      "quality": "single-source",
+      "date": "1961-01-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-01-25"
+        },
+        {
+          "label": "Director",
+          "value": "Wolfgang Reitherman"
+        },
+        {
+          "label": "Starring",
+          "value": "Rod Taylor, J. Pat O'Malley, Betty Lou Gerson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kSlYq6FrBUviGSEh8v4L9nrSnBT.jpg",
+          "alt": "Poster for One Hundred and One Dalmatians",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "One Hundred and One Dalmatians – TMDB",
+            "url": "https://www.themoviedb.org/movie/12230",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12230",
+      "sources": [
+        {
+          "title": "One Hundred and One Dalmatians – TMDB",
+          "url": "https://www.themoviedb.org/movie/12230",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-164",
+      "category": "movies",
+      "title": "Breakfast at Tiffany's",
+      "summary": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire.",
+      "quality": "single-source",
+      "date": "1961-10-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-10-06"
+        },
+        {
+          "label": "Director",
+          "value": "Blake Edwards"
+        },
+        {
+          "label": "Starring",
+          "value": "Audrey Hepburn, George Peppard, Patricia Neal"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg",
+          "alt": "Poster for Breakfast at Tiffany's",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Breakfast at Tiffany's – TMDB",
+            "url": "https://www.themoviedb.org/movie/164",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/164",
+      "sources": [
+        {
+          "title": "Breakfast at Tiffany's – TMDB",
+          "url": "https://www.themoviedb.org/movie/164",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1725",
+      "category": "movies",
+      "title": "West Side Story",
+      "summary": "In Manhattan’s Upper West Side, rival gangs of Polish-Americans and newly arrived Puerto Ricans clash for control of the neighborhood, even as two young members from opposite sides fall dangerously in love.",
+      "quality": "single-source",
+      "date": "1961-12-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-12-13"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Wise"
+        },
+        {
+          "label": "Starring",
+          "value": "Natalie Wood, Richard Beymer, Russ Tamblyn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nzCMu6D5q60i2bVrIQ0DxlRSgCZ.jpg",
+          "alt": "Poster for West Side Story",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "West Side Story – TMDB",
+            "url": "https://www.themoviedb.org/movie/1725",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1725",
+      "sources": [
+        {
+          "title": "West Side Story – TMDB",
+          "url": "https://www.themoviedb.org/movie/1725",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11878",
+      "category": "movies",
+      "title": "Yojimbo",
+      "summary": "A nameless ronin, or samurai with no master, enters a small village in feudal Japan where two rival businessmen are struggling for control of the local gambling trade.",
+      "quality": "single-source",
+      "date": "1961-04-25",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-04-25"
+        },
+        {
+          "label": "Director",
+          "value": "Akira Kurosawa"
+        },
+        {
+          "label": "Starring",
+          "value": "Toshirō Mifune, Tatsuya Nakadai, Yōko Tsukasa"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tN7kYPjRhDolpui9sc9Eq9n5b2O.jpg",
+          "alt": "Poster for Yojimbo",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Yojimbo – TMDB",
+            "url": "https://www.themoviedb.org/movie/11878",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11878",
+      "sources": [
+        {
+          "title": "Yojimbo – TMDB",
+          "url": "https://www.themoviedb.org/movie/11878",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-990",
+      "category": "movies",
+      "title": "The Hustler",
+      "summary": "Fast Eddie Felson is a small-time pool hustler with a lot of talent but a self-destructive attitude.",
+      "quality": "single-source",
+      "date": "1961-09-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-09-25"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Rossen"
+        },
+        {
+          "label": "Starring",
+          "value": "Paul Newman, Jackie Gleason, Piper Laurie"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/snItsSViawjaadW9mlWUmGwR41R.jpg",
+          "alt": "Poster for The Hustler",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Hustler – TMDB",
+            "url": "https://www.themoviedb.org/movie/990",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/990",
+      "sources": [
+        {
+          "title": "The Hustler – TMDB",
+          "url": "https://www.themoviedb.org/movie/990",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-821",
+      "category": "movies",
+      "title": "Judgment at Nuremberg",
+      "summary": "In 1947, four German judges who served on the bench during the Nazi regime face a military tribunal to answer charges of crimes against humanity.",
+      "quality": "single-source",
+      "date": "1961-12-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kramer"
+        },
+        {
+          "label": "Starring",
+          "value": "Spencer Tracy, Richard Widmark, Maximilian Schell"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/b6vYatvui1EXeFYfpDX4rcbueuP.jpg",
+          "alt": "Poster for Judgment at Nuremberg",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Judgment at Nuremberg – TMDB",
+            "url": "https://www.themoviedb.org/movie/821",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/821",
+      "sources": [
+        {
+          "title": "Judgment at Nuremberg – TMDB",
+          "url": "https://www.themoviedb.org/movie/821",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10911",
+      "category": "movies",
+      "title": "The Guns of Navarone",
+      "summary": "A team of allied saboteurs are assigned an impossible mission: infiltrate an impregnable Nazi-held island and destroy the two enormous long-range field guns that prevent the rescue of 2,000 trapped British soldiers.",
+      "quality": "single-source",
+      "date": "1961-04-27",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-04-27"
+        },
+        {
+          "label": "Director",
+          "value": "J. Lee Thompson"
+        },
+        {
+          "label": "Starring",
+          "value": "Gregory Peck, David Niven, Anthony Quinn"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/j6VSFnm20GlkUi8yb7hM5Qfc1fA.jpg",
+          "alt": "Poster for The Guns of Navarone",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Guns of Navarone – TMDB",
+            "url": "https://www.themoviedb.org/movie/10911",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10911",
+      "sources": [
+        {
+          "title": "The Guns of Navarone – TMDB",
+          "url": "https://www.themoviedb.org/movie/10911",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-41050",
+      "category": "movies",
+      "title": "La Notte",
+      "summary": "A day in the life of an unfaithful married couple and their steadily deteriorating relationship in Milan.",
+      "quality": "single-source",
+      "date": "1961-01-24",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-01-24"
+        },
+        {
+          "label": "Director",
+          "value": "Michelangelo Antonioni"
+        },
+        {
+          "label": "Starring",
+          "value": "Marcello Mastroianni, Jeanne Moreau, Monica Vitti"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xkd7wPJSIC76scBRHCFZ85uOH5d.jpg",
+          "alt": "Poster for La Notte",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "La Notte – TMDB",
+            "url": "https://www.themoviedb.org/movie/41050",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/41050",
+      "sources": [
+        {
+          "title": "La Notte – TMDB",
+          "url": "https://www.themoviedb.org/movie/41050",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16372",
+      "category": "movies",
+      "title": "The Innocents",
+      "summary": "In a mid-19th century Essex country house, a young governess for two children becomes convinced that the house and grounds are haunted by ghosts and that the children are being possessed.",
+      "quality": "single-source",
+      "date": "1961-11-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1961-11-24"
+        },
+        {
+          "label": "Director",
+          "value": "Jack Clayton"
+        },
+        {
+          "label": "Starring",
+          "value": "Deborah Kerr, Peter Wyngarde, Megs Jenkins"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/idqvLBmlEHUITMnQ0EJ6Yb5TpVw.jpg",
+          "alt": "Poster for The Innocents",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Innocents – TMDB",
+            "url": "https://www.themoviedb.org/movie/16372",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:45.181Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16372",
+      "sources": [
+        {
+          "title": "The Innocents – TMDB",
+          "url": "https://www.themoviedb.org/movie/16372",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:45.181Z"
+        }
+      ]
+    }
+  ]
+}

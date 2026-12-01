@@ -1,0 +1,56 @@
+/* Spotify cover art on the music pin, in every decade's object.
+   Spotify's Design Guidelines (assets/licenses.md, "Spotify cover art"):
+   the cover is whole and square, never cropped, filtered, blurred or
+   covered by anything (text, stickers, glare, the case's shine); corners
+   rounded 4px; the cover links to Spotify. The Spotify logo is not shown here: it
+   belongs to the embedded player only (owner decision, 2026-11-19).
+   A pin with no cover keeps its drawn art (the rules below need
+   .spotify-art to apply). Faces: faces-*.js, coverParts(). */
+.yb {
+  & .spotify-art {
+    display: block; aspect-ratio: 1; border-radius: 4px; overflow: hidden; background: #140c12;
+    box-shadow: 0 2px 6px rgba(8, 3, 2, 0.45);
+  }
+  & .spotify-art img { display: block; width: 100%; height: 100%; object-fit: contain; filter: none; }
+  & .spotify-art:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+  /* Dial Another Year: the cover fades out whole before the
+     papers crumble, so no dust filter touches them (dust.js). */
+  & .spotify-art.is-leaving { opacity: 0; transition: opacity 150ms linear; }
+  /* The pin hangs straight while it shows a cover: no tilt, also on hover. */
+  & .card:has(.spotify-art) { --r: 0deg !important; }
+
+  /* 1940s–50s: the cover pasted where the 78 sleeve's hole was. */
+  & .sleeve78 .spotify-art { position: absolute; left: 7%; top: 7%; width: 50%; }
+
+  /* 1960s–70s: on the LP sleeve's lower left, clear of the label; the
+     white logo on the sleeve's navy beside it; the date sticker stands
+     above the logo, clear of the label even when text spacing widens
+     both (WCAG 1.4.12). */
+  & .lp .spotify-art { position: absolute; z-index: 2; left: 7%; bottom: 7%; width: 48%; }
+  & .lp:has(.spotify-art) .k-sticker { right: 5%; bottom: calc(7% + 36px); }
+  & .lp:has(.spotify-art) .lp__art { background: radial-gradient(circle at 100% 0, #7a1410 0 16%, #ec5109 16% 25%, #ffb066 25% 34%, #2b2356 34%); }
+
+  /* 1980s: the cover is the cassette label's picture, on its left; the
+     white logo on the shell under the label, left of the tape opening. */
+  & .cassette:has(.spotify-art) .cassette__label { padding-left: calc(48% + 6px); }
+  & .cassette .spotify-art { position: absolute; z-index: 1; left: 8px; top: 8px; width: 44%; }
+  & .cassette:has(.spotify-art) .cassette__window { left: 52%; right: 6%; }
+  & .cassette:has(.spotify-art) .pill { top: auto; bottom: 4%; right: 6%; }
+  & .cassette:has(.spotify-art)::after { left: 36%; right: 32%; }
+
+  /* 1990s: the cover is the insert's front, lifted over the case's glare;
+     the date sticker and the white logo on the insert's dark ground in
+     the column beside it, never on the cover. */
+  & .jewel__front {
+    flex: 1; min-height: 0; display: grid; grid-template-columns: 56% 1fr; align-items: center; gap: 12px;
+    padding: 8px 0; background: #15141a;
+  }
+  & .jewel .spotify-art { position: relative; z-index: 3; width: 100%; }
+  & .jewel:has(.spotify-art) .m-sticker { top: 10%; right: 4%; }
+
+  /* 2000s on: printed on the window sleeve's upper left; the disc slides
+     down under it and is written on below the cover's edge. */
+  & .cdr:has(.spotify-art) { display: block; position: relative; }
+  & .cdr .spotify-art { position: absolute; z-index: 2; left: 9%; top: 9%; width: 44%; }
+  & .cdr:has(.spotify-art) .cdr__disc { width: 76%; margin: 18% 0 0 24%; padding: 36% 8% 0; }
+}

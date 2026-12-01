@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1942,
+  "topic": "movies",
+  "contentVersion": "2df16eb12b36",
+  "generatedAt": "2026-11-07T19:08:43.990Z",
+  "artifacts": [
+    {
+      "id": "tmdb-3074",
+      "category": "movies",
+      "horror": true,
+      "title": "The Ghost of Frankenstein",
+      "summary": "Frankenstein's unscrupulous colleague, Dr. Bohmer, plans to transplant Ygor's brain so he can rule the world using the monster's body, but the plan goes sour when he turns malevolent and goes on a rampage.",
+      "quality": "single-source",
+      "date": "1942-03-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-03-13"
+        },
+        {
+          "label": "Director",
+          "value": "Erle C. Kenton"
+        },
+        {
+          "label": "Starring",
+          "value": "Cedric Hardwicke, Ralph Bellamy, Lionel Atwill"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aGKJ2kjNXHCLyWKMx3b8D5kKCag.jpg",
+          "alt": "Poster for The Ghost of Frankenstein",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Ghost of Frankenstein – TMDB",
+            "url": "https://www.themoviedb.org/movie/3074",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3074",
+      "sources": [
+        {
+          "title": "The Ghost of Frankenstein – TMDB",
+          "url": "https://www.themoviedb.org/movie/3074",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3170",
+      "category": "movies",
+      "title": "Bambi",
+      "summary": "Bambi's tale unfolds from season to season as the young prince of the forest learns about life, love, and friends.",
+      "quality": "single-source",
+      "date": "1942-08-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-08-14"
+        },
+        {
+          "label": "Director",
+          "value": "David Hand"
+        },
+        {
+          "label": "Starring",
+          "value": "Donnie Dunagan, Peter Behn, Stan Alexander"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wV9e2y4myJ4KMFsyFfWYcUOawyK.jpg",
+          "alt": "Poster for Bambi",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bambi – TMDB",
+            "url": "https://www.themoviedb.org/movie/3170",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3170",
+      "sources": [
+        {
+          "title": "Bambi – TMDB",
+          "url": "https://www.themoviedb.org/movie/3170",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-198",
+      "category": "movies",
+      "title": "To Be or Not to Be",
+      "summary": "During the Nazi occupation of Poland, an acting troupe becomes embroiled in a Polish soldier's efforts to track down a German spy.",
+      "quality": "single-source",
+      "date": "1942-03-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-03-06"
+        },
+        {
+          "label": "Director",
+          "value": "Ernst Lubitsch"
+        },
+        {
+          "label": "Starring",
+          "value": "Carole Lombard, Jack Benny, Robert Stack"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dDQRpEoyjHT4fzw9cNklIvZuXYg.jpg",
+          "alt": "Poster for To Be or Not to Be",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "To Be or Not to Be – TMDB",
+            "url": "https://www.themoviedb.org/movie/198",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/198",
+      "sources": [
+        {
+          "title": "To Be or Not to Be – TMDB",
+          "url": "https://www.themoviedb.org/movie/198",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-25508",
+      "category": "movies",
+      "title": "Cat People",
+      "summary": "A Serbian émigré in Manhattan believes that, because of an ancient curse, any physical intimacy with the man she loves will turn her into a feline predator.",
+      "quality": "single-source",
+      "date": "1942-12-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-12-05"
+        },
+        {
+          "label": "Director",
+          "value": "Jacques Tourneur"
+        },
+        {
+          "label": "Starring",
+          "value": "Simone Simon, Kent Smith, Tom Conway"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xbe5w7MXOdqsu0ZZRiHHAh6oQlc.jpg",
+          "alt": "Poster for Cat People",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cat People – TMDB",
+            "url": "https://www.themoviedb.org/movie/25508",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/25508",
+      "sources": [
+        {
+          "title": "Cat People – TMDB",
+          "url": "https://www.themoviedb.org/movie/25508",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-31997",
+      "category": "movies",
+      "title": "Saboteur",
+      "summary": "Aircraft factory worker Barry Kane flees across the United States after he is wrongly accused of starting the fire that killed his best friend.",
+      "quality": "single-source",
+      "date": "1942-04-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-04-22"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Cummings, Priscilla Lane, Otto Kruger"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iDKOOTymUZg0WAWPcbdP6nPZEFF.jpg",
+          "alt": "Poster for Saboteur",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Saboteur – TMDB",
+            "url": "https://www.themoviedb.org/movie/31997",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/31997",
+      "sources": [
+        {
+          "title": "Saboteur – TMDB",
+          "url": "https://www.themoviedb.org/movie/31997",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-14906",
+      "category": "movies",
+      "title": "Saludos Amigos",
+      "summary": "A whimsical blend of live action and animation, \"Saludos Amigos\" is a colorful kaleidoscope of art, adventure and music set to a toe-tapping samba beat.",
+      "quality": "single-source",
+      "date": "1942-08-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-08-24"
+        },
+        {
+          "label": "Director",
+          "value": "Wilfred Jackson"
+        },
+        {
+          "label": "Starring",
+          "value": "Fred Shields, Zé Carioca, Pinto Colvig"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jiNSrKpgKdLXEUasOvNaCBgEner.jpg",
+          "alt": "Poster for Saludos Amigos",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Saludos Amigos – TMDB",
+            "url": "https://www.themoviedb.org/movie/14906",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/14906",
+      "sources": [
+        {
+          "title": "Saludos Amigos – TMDB",
+          "url": "https://www.themoviedb.org/movie/14906",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-965",
+      "category": "movies",
+      "title": "The Magnificent Ambersons",
+      "summary": "The spoiled young heir to the decaying Amberson fortune comes between his widowed mother and the man she has always loved.",
+      "quality": "single-source",
+      "date": "1942-07-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-07-10"
+        },
+        {
+          "label": "Director",
+          "value": "Orson Welles"
+        },
+        {
+          "label": "Starring",
+          "value": "Joseph Cotten, Dolores Costello, Anne Baxter"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/g5EosvM0delNPkgBDGYYZvJl46n.jpg",
+          "alt": "Poster for The Magnificent Ambersons",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Magnificent Ambersons – TMDB",
+            "url": "https://www.themoviedb.org/movie/965",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/965",
+      "sources": [
+        {
+          "title": "The Magnificent Ambersons – TMDB",
+          "url": "https://www.themoviedb.org/movie/965",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-27367",
+      "category": "movies",
+      "title": "Mrs. Miniver",
+      "summary": "Middle-class housewife Kay Miniver deals with petty problems.",
+      "quality": "single-source",
+      "date": "1942-07-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-07-03"
+        },
+        {
+          "label": "Director",
+          "value": "William Wyler"
+        },
+        {
+          "label": "Starring",
+          "value": "Greer Garson, Walter Pidgeon, Teresa Wright"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fjPjx6FTaoTussbqoLj6OYTtUyi.jpg",
+          "alt": "Poster for Mrs. Miniver",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mrs. Miniver – TMDB",
+            "url": "https://www.themoviedb.org/movie/27367",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/27367",
+      "sources": [
+        {
+          "title": "Mrs. Miniver – TMDB",
+          "url": "https://www.themoviedb.org/movie/27367",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-32847",
+      "category": "movies",
+      "title": "Now, Voyager",
+      "summary": "A woman suffers a nervous breakdown and from an oppressive mother before being freed by the love of a man she meets on a cruise.",
+      "quality": "single-source",
+      "date": "1942-10-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-10-22"
+        },
+        {
+          "label": "Director",
+          "value": "Irving Rapper"
+        },
+        {
+          "label": "Starring",
+          "value": "Bette Davis, Paul Henreid, Claude Rains"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kWtJ1C98fQB1fUDSfqb1NGBPPK8.jpg",
+          "alt": "Poster for Now, Voyager",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Now, Voyager – TMDB",
+            "url": "https://www.themoviedb.org/movie/32847",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/32847",
+      "sources": [
+        {
+          "title": "Now, Voyager – TMDB",
+          "url": "https://www.themoviedb.org/movie/32847",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3087",
+      "category": "movies",
+      "title": "Yankee Doodle Dandy",
+      "summary": "A film of the life of the renowned musical composer, playwright, actor, dancer and singer George M. Cohan.",
+      "quality": "single-source",
+      "date": "1942-05-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1942-05-29"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Curtiz"
+        },
+        {
+          "label": "Starring",
+          "value": "James Cagney, Joan Leslie, Walter Huston"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/cqLLIyJFjLr6jGOxWVEHG11WGzB.jpg",
+          "alt": "Poster for Yankee Doodle Dandy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Yankee Doodle Dandy – TMDB",
+            "url": "https://www.themoviedb.org/movie/3087",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:44.334Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3087",
+      "sources": [
+        {
+          "title": "Yankee Doodle Dandy – TMDB",
+          "url": "https://www.themoviedb.org/movie/3087",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:44.334Z"
+        }
+      ]
+    }
+  ]
+}

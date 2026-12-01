@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1976,
+  "topic": "movies",
+  "contentVersion": "35763bfd83bd",
+  "generatedAt": "2026-11-07T19:17:50.833Z",
+  "artifacts": [
+    {
+      "id": "tmdb-7340",
+      "category": "movies",
+      "horror": true,
+      "title": "Carrie",
+      "summary": "Withdrawn and sensitive teenager Carrie White faces bullying from her classmates and abuse from her fanatically pious mother.",
+      "quality": "single-source",
+      "date": "1976-11-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-11-03"
+        },
+        {
+          "label": "Director",
+          "value": "Brian De Palma"
+        },
+        {
+          "label": "Starring",
+          "value": "Sissy Spacek, Piper Laurie, Amy Irving"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8tT1rqlsTguyfUBMrbHR9cv1rxM.jpg",
+          "alt": "Poster for Carrie",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Carrie – TMDB",
+            "url": "https://www.themoviedb.org/movie/7340",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/7340",
+      "sources": [
+        {
+          "title": "Carrie – TMDB",
+          "url": "https://www.themoviedb.org/movie/7340",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-103",
+      "category": "movies",
+      "title": "Taxi Driver",
+      "summary": "Suffering from insomnia, disturbed loner Travis Bickle takes a job as a New York City cabbie, haunting the streets nightly, growing increasingly detached from reality as he dreams of cleaning up the filthy city.",
+      "quality": "single-source",
+      "date": "1976-02-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-02-09"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Scorsese"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert De Niro, Jodie Foster, Cybill Shepherd"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+          "alt": "Poster for Taxi Driver",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Taxi Driver – TMDB",
+            "url": "https://www.themoviedb.org/movie/103",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/103",
+      "sources": [
+        {
+          "title": "Taxi Driver – TMDB",
+          "url": "https://www.themoviedb.org/movie/103",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1366",
+      "category": "movies",
+      "title": "Rocky",
+      "summary": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere.",
+      "quality": "single-source",
+      "date": "1976-12-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-12-03"
+        },
+        {
+          "label": "Director",
+          "value": "John G. Avildsen"
+        },
+        {
+          "label": "Starring",
+          "value": "Sylvester Stallone, Talia Shire, Burt Young"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1mcJmdbRLusxhoSGjFI3pbEboXt.jpg",
+          "alt": "Poster for Rocky",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rocky – TMDB",
+            "url": "https://www.themoviedb.org/movie/1366",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1366",
+      "sources": [
+        {
+          "title": "Rocky – TMDB",
+          "url": "https://www.themoviedb.org/movie/1366",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-794",
+      "category": "movies",
+      "title": "The Omen",
+      "summary": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife.",
+      "quality": "single-source",
+      "date": "1976-06-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-06-25"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Donner"
+        },
+        {
+          "label": "Starring",
+          "value": "Gregory Peck, Lee Remick, David Warner"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kMBBlvqdfxnXkfEGugmMwvlBHnU.jpg",
+          "alt": "Poster for The Omen",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Omen – TMDB",
+            "url": "https://www.themoviedb.org/movie/794",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/794",
+      "sources": [
+        {
+          "title": "The Omen – TMDB",
+          "url": "https://www.themoviedb.org/movie/794",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-891",
+      "category": "movies",
+      "title": "All the President's Men",
+      "summary": "During the 1972 elections, two reporters' investigation sheds light on the controversial Watergate scandal that compels President Nixon to resign from his post.",
+      "quality": "single-source",
+      "date": "1976-04-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-04-09"
+        },
+        {
+          "label": "Director",
+          "value": "Alan J. Pakula"
+        },
+        {
+          "label": "Starring",
+          "value": "Dustin Hoffman, Robert Redford, Jack Warden"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pCe6lfLxt1B58zPD4lgQrlnDS2j.jpg",
+          "alt": "Poster for All the President's Men",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "All the President's Men – TMDB",
+            "url": "https://www.themoviedb.org/movie/891",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/891",
+      "sources": [
+        {
+          "title": "All the President's Men – TMDB",
+          "url": "https://www.themoviedb.org/movie/891",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10774",
+      "category": "movies",
+      "title": "Network",
+      "summary": "When veteran anchorman Howard Beale is forced to retire his 25-year post because of his age, he announces to viewers that he will kill himself during his farewell broadcast.",
+      "quality": "single-source",
+      "date": "1976-11-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-11-27"
+        },
+        {
+          "label": "Director",
+          "value": "Sidney Lumet"
+        },
+        {
+          "label": "Starring",
+          "value": "Faye Dunaway, William Holden, Peter Finch"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qZomlHsaALUtkFeMDwdYmwS2Pbo.jpg",
+          "alt": "Poster for Network",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Network – TMDB",
+            "url": "https://www.themoviedb.org/movie/10774",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10774",
+      "sources": [
+        {
+          "title": "Network – TMDB",
+          "url": "https://www.themoviedb.org/movie/10774",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9385",
+      "category": "movies",
+      "title": "The Twelve Tasks of Asterix",
+      "summary": "Asterix and Obelix depart on an adventure to complete twelve impossible tasks to prove to Caesar that they are as strong as the Gods.",
+      "quality": "single-source",
+      "date": "1976-06-26",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-06-26"
+        },
+        {
+          "label": "Director",
+          "value": "René Goscinny"
+        },
+        {
+          "label": "Starring",
+          "value": "Roger Carel, Jacques Morel, Jean Martinelli"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7cZQZOYZFJcLjZnxWjO5PcUtmDZ.jpg",
+          "alt": "Poster for The Twelve Tasks of Asterix",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Twelve Tasks of Asterix – TMDB",
+            "url": "https://www.themoviedb.org/movie/9385",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9385",
+      "sources": [
+        {
+          "title": "The Twelve Tasks of Asterix – TMDB",
+          "url": "https://www.themoviedb.org/movie/9385",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10747",
+      "category": "movies",
+      "title": "The Outlaw Josey Wales",
+      "summary": "After avenging his family's brutal murder, Wales is pursued by a pack of soldiers.",
+      "quality": "single-source",
+      "date": "1976-06-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-06-30"
+        },
+        {
+          "label": "Director",
+          "value": "Clint Eastwood"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Chief Dan George, Sondra Locke"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/92BZIFPbyCPNhExyFScxA3xF1dy.jpg",
+          "alt": "Poster for The Outlaw Josey Wales",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Outlaw Josey Wales – TMDB",
+            "url": "https://www.themoviedb.org/movie/10747",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10747",
+      "sources": [
+        {
+          "title": "The Outlaw Josey Wales – TMDB",
+          "url": "https://www.themoviedb.org/movie/10747",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10518",
+      "category": "movies",
+      "title": "Marathon Man",
+      "summary": "A graduate student and obsessive runner in New York is drawn into a mysterious plot involving his brother, a member of the secretive Division.",
+      "quality": "single-source",
+      "date": "1976-10-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-10-08"
+        },
+        {
+          "label": "Director",
+          "value": "John Schlesinger"
+        },
+        {
+          "label": "Starring",
+          "value": "Dustin Hoffman, Laurence Olivier, Roy Scheider"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uPNgubSiri2yvBQRPtP77ViYjN.jpg",
+          "alt": "Poster for Marathon Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Marathon Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/10518",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10518",
+      "sources": [
+        {
+          "title": "Marathon Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/10518",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-17814",
+      "category": "movies",
+      "title": "Assault on Precinct 13",
+      "summary": "A highway patrol officer, two criminals, and a station secretary form an unlikely alliance to defend a defunct Los Angeles precinct against a siege by a bloodthirsty street gang.",
+      "quality": "single-source",
+      "date": "1976-10-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1976-10-08"
+        },
+        {
+          "label": "Director",
+          "value": "John Carpenter"
+        },
+        {
+          "label": "Starring",
+          "value": "Austin Stoker, Darwin Joston, Laurie Zimmer"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/RtGDEmXbSxE8NThCCY1SXFXLLw.jpg",
+          "alt": "Poster for Assault on Precinct 13",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Assault on Precinct 13 – TMDB",
+            "url": "https://www.themoviedb.org/movie/17814",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:51.168Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/17814",
+      "sources": [
+        {
+          "title": "Assault on Precinct 13 – TMDB",
+          "url": "https://www.themoviedb.org/movie/17814",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:51.168Z"
+        }
+      ]
+    }
+  ]
+}

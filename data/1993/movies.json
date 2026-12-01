@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1993,
+  "topic": "movies",
+  "contentVersion": "7a386e9c66e0",
+  "generatedAt": "2026-11-07T19:23:32.073Z",
+  "artifacts": [
+    {
+      "id": "tmdb-10285",
+      "category": "movies",
+      "horror": true,
+      "title": "Jason Goes to Hell: The Final Friday",
+      "summary": "Jason Voorhees is tracked down and blown to bits by a special FBI task force, reborn with the bone-chilling ability to assume the identity of anyone he touches.",
+      "quality": "single-source",
+      "date": "1993-08-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-08-13"
+        },
+        {
+          "label": "Director",
+          "value": "Adam Marcus"
+        },
+        {
+          "label": "Starring",
+          "value": "John D. LeMay, Kari Keegan, Kane Hodder"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/Aacq05foqiWdXqetFv02HBvMoJy.jpg",
+          "alt": "Poster for Jason Goes to Hell: The Final Friday",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Jason Goes to Hell: The Final Friday – TMDB",
+            "url": "https://www.themoviedb.org/movie/10285",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10285",
+      "sources": [
+        {
+          "title": "Jason Goes to Hell: The Final Friday – TMDB",
+          "url": "https://www.themoviedb.org/movie/10285",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-329",
+      "category": "movies",
+      "title": "Jurassic Park",
+      "summary": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA.",
+      "quality": "single-source",
+      "date": "1993-06-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-06-11"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Sam Neill, Laura Dern, Jeff Goldblum"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/d9mtMGQDLANKieb9PbD3yK7xxzo.jpg",
+          "alt": "Poster for Jurassic Park",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Jurassic Park – TMDB",
+            "url": "https://www.themoviedb.org/movie/329",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/329",
+      "sources": [
+        {
+          "title": "Jurassic Park – TMDB",
+          "url": "https://www.themoviedb.org/movie/329",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-424",
+      "category": "movies",
+      "title": "Schindler's List",
+      "summary": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+      "quality": "single-source",
+      "date": "1993-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-12-15"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Liam Neeson, Ben Kingsley, Ralph Fiennes"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+          "alt": "Poster for Schindler's List",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Schindler's List – TMDB",
+            "url": "https://www.themoviedb.org/movie/424",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/424",
+      "sources": [
+        {
+          "title": "Schindler's List – TMDB",
+          "url": "https://www.themoviedb.org/movie/424",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9479",
+      "category": "movies",
+      "title": "The Nightmare Before Christmas",
+      "summary": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place.",
+      "quality": "single-source",
+      "date": "1993-10-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-10-09"
+        },
+        {
+          "label": "Director",
+          "value": "Henry Selick"
+        },
+        {
+          "label": "Starring",
+          "value": "Danny Elfman, Chris Sarandon, Catherine O'Hara"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
+          "alt": "Poster for The Nightmare Before Christmas",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Nightmare Before Christmas – TMDB",
+            "url": "https://www.themoviedb.org/movie/9479",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9479",
+      "sources": [
+        {
+          "title": "The Nightmare Before Christmas – TMDB",
+          "url": "https://www.themoviedb.org/movie/9479",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-137",
+      "category": "movies",
+      "title": "Groundhog Day",
+      "summary": "A cynical TV weatherman, along with his idealistic producer and his sardonic cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over.",
+      "quality": "single-source",
+      "date": "1993-02-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-02-11"
+        },
+        {
+          "label": "Director",
+          "value": "Harold Ramis"
+        },
+        {
+          "label": "Starring",
+          "value": "Bill Murray, Andie MacDowell, Chris Elliott"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
+          "alt": "Poster for Groundhog Day",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Groundhog Day – TMDB",
+            "url": "https://www.themoviedb.org/movie/137",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/137",
+      "sources": [
+        {
+          "title": "Groundhog Day – TMDB",
+          "url": "https://www.themoviedb.org/movie/137",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-788",
+      "category": "movies",
+      "title": "Mrs. Doubtfire",
+      "summary": "Loving but irresponsible dad Daniel Hillard, estranged from his exasperated spouse, is crushed by a court order allowing only weekly visits with his kids.",
+      "quality": "single-source",
+      "date": "1993-11-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-11-24"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Columbus"
+        },
+        {
+          "label": "Starring",
+          "value": "Robin Williams, Sally Field, Lisa Jakub"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ualFkVe5zYDphGuJv37byW2Suim.jpg",
+          "alt": "Poster for Mrs. Doubtfire",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mrs. Doubtfire – TMDB",
+            "url": "https://www.themoviedb.org/movie/788",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/788",
+      "sources": [
+        {
+          "title": "Mrs. Doubtfire – TMDB",
+          "url": "https://www.themoviedb.org/movie/788",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5503",
+      "category": "movies",
+      "title": "The Fugitive",
+      "summary": "Wrongfully convicted of murdering his wife and sentenced to death, Richard Kimble escapes from the law in an attempt to find the real killer and clear his name.",
+      "quality": "single-source",
+      "date": "1993-08-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-08-06"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Davis"
+        },
+        {
+          "label": "Starring",
+          "value": "Harrison Ford, Tommy Lee Jones, Joe Pantoliano"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/b3rEtLKyOnF89mcK75GXDXdmOEf.jpg",
+          "alt": "Poster for The Fugitive",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Fugitive – TMDB",
+            "url": "https://www.themoviedb.org/movie/5503",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5503",
+      "sources": [
+        {
+          "title": "The Fugitive – TMDB",
+          "url": "https://www.themoviedb.org/movie/5503",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9800",
+      "category": "movies",
+      "title": "Philadelphia",
+      "summary": "Two lawyers join forces to sue a prestigious law firm for AIDS discrimination.",
+      "quality": "single-source",
+      "date": "1993-12-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-12-22"
+        },
+        {
+          "label": "Director",
+          "value": "Jonathan Demme"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hanks, Denzel Washington, Jason Robards"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tFe5Yoo5zT495okA49bq1vPPkiV.jpg",
+          "alt": "Poster for Philadelphia",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Philadelphia – TMDB",
+            "url": "https://www.themoviedb.org/movie/9800",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9800",
+      "sources": [
+        {
+          "title": "Philadelphia – TMDB",
+          "url": "https://www.themoviedb.org/movie/9800",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1587",
+      "category": "movies",
+      "title": "What's Eating Gilbert Grape",
+      "summary": "Gilbert Grape is a small-town young man with a lot of responsibility.",
+      "quality": "single-source",
+      "date": "1993-12-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-12-17"
+        },
+        {
+          "label": "Director",
+          "value": "Lasse Hallström"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Leonardo DiCaprio, Juliette Lewis"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8FxWgsfDNosewo7H65oE4QkOb7g.jpg",
+          "alt": "Poster for What's Eating Gilbert Grape",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "What's Eating Gilbert Grape – TMDB",
+            "url": "https://www.themoviedb.org/movie/1587",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1587",
+      "sources": [
+        {
+          "title": "What's Eating Gilbert Grape – TMDB",
+          "url": "https://www.themoviedb.org/movie/1587",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9739",
+      "category": "movies",
+      "title": "Demolition Man",
+      "summary": "In 1996, brash L.A. detective John Spartan and maniac killer Simon Phoenix are both sentenced to decades in a cryogenic prison as punishment for a rescue mission gone wrong.",
+      "quality": "single-source",
+      "date": "1993-10-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1993-10-08"
+        },
+        {
+          "label": "Director",
+          "value": "Marco Brambilla"
+        },
+        {
+          "label": "Starring",
+          "value": "Sylvester Stallone, Wesley Snipes, Sandra Bullock"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dq6AmlVFo92PRuoLCcIyFdoRuxf.jpg",
+          "alt": "Poster for Demolition Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Demolition Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/9739",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:32.487Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9739",
+      "sources": [
+        {
+          "title": "Demolition Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/9739",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:32.487Z"
+        }
+      ]
+    }
+  ]
+}

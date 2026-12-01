@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "year": 2005,
+  "topic": "news",
+  "contentVersion": "9320ef8daa74",
+  "generatedAt": "2026-11-07T19:26:37.858Z",
+  "artifacts": [
+    {
+      "id": "hl-2005-0a689d1f91",
+      "category": "news",
+      "title": "The Huygens Spacecraft Lands on Titan, the Largest Moon of Saturn",
+      "summary": "The Huygens spacecraft lands on Titan, the largest moon of Saturn.",
+      "quality": "single-source",
+      "date": "2005-01-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-01-14"
+        },
+        {
+          "label": "Byline",
+          "value": "January 14, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "Saturn"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saturn",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-30a8c6a4d4",
+      "category": "news",
+      "title": "China Ratifies an Anti-Secession Law, Aimed at Preventing Taiwan from Declaring Independence",
+      "summary": "China ratifies an anti-secession law, aimed at preventing Taiwan from declaring independence.",
+      "quality": "verified",
+      "date": "2005-03-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-03-14"
+        },
+        {
+          "label": "Byline",
+          "value": "March 14, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "Anti-Secession Law"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anti-Secession_Law",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        },
+        {
+          "title": "Wikidata Q574556",
+          "url": "https://www.wikidata.org/wiki/Q574556",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-3c86e29720",
+      "category": "news",
+      "title": "Syria Withdraws the Last of Its Military Garrison from Lebanon",
+      "summary": "Cedar Revolution: Syria withdraws the last of its military garrison from Lebanon, ending its 29-year military occupation of the country.",
+      "quality": "partial",
+      "date": "2005-04-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-04-26"
+        },
+        {
+          "label": "Byline",
+          "value": "April 26, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "Cedar Revolution"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cedar_Revolution",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        },
+        {
+          "title": "Wikidata Q184310",
+          "url": "https://www.wikidata.org/wiki/Q184310",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-f3ef99f37a",
+      "category": "news",
+      "title": "Kingda Ka Opened for the First Time to the Public",
+      "summary": "Kingda Ka is opened for the first time to the public at Six Flags Great Adventure, becoming the world's tallest and fastest roller coaster at the time.",
+      "quality": "single-source",
+      "date": "2005-05-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-05-21"
+        },
+        {
+          "label": "Byline",
+          "value": "May 21, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "Kingda Ka"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kingda_Ka",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-58e79df26f",
+      "category": "news",
+      "title": "The European Parliament Rejects the Proposed Directive",
+      "summary": "The European Parliament rejects the proposed directive on the patentability of computer-implemented inventions in its second reading.",
+      "quality": "single-source",
+      "date": "2005-07-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-07-06"
+        },
+        {
+          "label": "Byline",
+          "value": "July 6, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "European Parliament"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/European_Parliament",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-a4902ca093",
+      "category": "news",
+      "title": "Peace Mission 2005 Begins Its Eight-Day Training on the Shandong Peninsula",
+      "summary": "Peace Mission 2005, the first joint China–Russia military exercise, begins its eight-day training on the Shandong Peninsula.",
+      "quality": "verified",
+      "date": "2005-08-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-08-18"
+        },
+        {
+          "label": "Byline",
+          "value": "August 18, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "Peace Mission 2005"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Peace_Mission_2005",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        },
+        {
+          "title": "Wikidata Q4398181",
+          "url": "https://www.wikidata.org/wiki/Q4398181",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-df7eb7f0fe",
+      "category": "news",
+      "title": "Israel Demolishes Multiple Settlements and Withdraws Its Army from the Gaza Strip",
+      "summary": "Israel demolishes multiple settlements and withdraws its army from the Gaza Strip.",
+      "quality": "partial",
+      "date": "2005-09-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-09-12"
+        },
+        {
+          "label": "Byline",
+          "value": "September 12, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "Israeli disengagement from the Gaza Strip"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Israeli_disengagement_from_the_Gaza_Strip",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        },
+        {
+          "title": "Wikidata Q196122",
+          "url": "https://www.wikidata.org/wiki/Q196122",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-aafb6df8b2",
+      "category": "news",
+      "title": "Hurricane Wilma Makes Landfall Near Cape Romano",
+      "summary": "Hurricane Wilma, the most intense Atlantic hurricane on record, makes landfall near Cape Romano, causing an estimated $29.1 billion in damage.",
+      "quality": "verified",
+      "date": "2005-10-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-10-24"
+        },
+        {
+          "label": "Byline",
+          "value": "October 24, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "Hurricane Wilma"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hurricane_Wilma",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        },
+        {
+          "title": "Wikidata Q849719",
+          "url": "https://www.wikidata.org/wiki/Q849719",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-5bb962afc2",
+      "category": "news",
+      "title": "Ellen Johnson Sirleaf Wins the Liberian General Election",
+      "summary": "Ellen Johnson Sirleaf wins the Liberian general election, making her the first democratically elected female head of state in Africa.",
+      "quality": "verified",
+      "date": "2005-11-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-11-23"
+        },
+        {
+          "label": "Byline",
+          "value": "November 23, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "2005 Liberian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2005_Liberian_general_election",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        },
+        {
+          "title": "Wikidata Q839191",
+          "url": "https://www.wikidata.org/wiki/Q839191",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2005-1677796de6",
+      "category": "news",
+      "title": "Scientists Announce that They Have Created Mice",
+      "summary": "Scientists announce that they have created mice with small numbers of human neurons in an effort to make realistic models of neurological disorders.",
+      "quality": "single-source",
+      "date": "2005-12-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2005-12-12"
+        },
+        {
+          "label": "Byline",
+          "value": "December 12, 2005 · Wikipedia, events of 2005"
+        },
+        {
+          "label": "About",
+          "value": "Neuron"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Neuron",
+      "sources": [
+        {
+          "title": "2005 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:38.997Z"
+        }
+      ]
+    }
+  ]
+}

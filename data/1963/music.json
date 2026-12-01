@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "year": 1963,
+  "topic": "music",
+  "contentVersion": "3dfd546218a0",
+  "generatedAt": "2026-11-06T18:42:18.998Z",
+  "artifacts": [
+    {
+      "id": "mb-de208292-8db5-3aed-a14a-b37a84d8c521",
+      "category": "music",
+      "title": "Please Please Me — The Beatles",
+      "summary": "Album by The Beatles, first released 1963-03-22.",
+      "quality": "verified",
+      "date": "1963-03-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beatles"
+        },
+        {
+          "label": "Released",
+          "value": "1963-03-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/de208292-8db5-3aed-a14a-b37a84d8c521",
+      "sources": [
+        {
+          "title": "Please Please Me – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/de208292-8db5-3aed-a14a-b37a84d8c521",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q181826",
+          "url": "https://www.wikidata.org/wiki/Q181826",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3KzAvEXcqJKBF97HrXwlgf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dbeec63ad914c973e75c24df"
+    },
+    {
+      "id": "mb-169b62aa-c3a5-3ed9-bed1-cc47c4bc51ad",
+      "category": "music",
+      "title": "The Freewheelin’ Bob Dylan — Bob Dylan",
+      "summary": "Album by Bob Dylan, first released 1963-05-27.",
+      "quality": "verified",
+      "date": "1963-05-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bob Dylan"
+        },
+        {
+          "label": "Released",
+          "value": "1963-05-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/169b62aa-c3a5-3ed9-bed1-cc47c4bc51ad",
+      "sources": [
+        {
+          "title": "The Freewheelin’ Bob Dylan – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/169b62aa-c3a5-3ed9-bed1-cc47c4bc51ad",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q11632",
+          "url": "https://www.wikidata.org/wiki/Q11632",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0o1uFxZ1VTviqvNaYkTJek",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c7f7596cd80cbd6436086f80"
+    },
+    {
+      "id": "mb-9a7228ff-f6f9-3d90-a39b-65a2f1dabade",
+      "category": "music",
+      "title": "Surfin’ USA — The Beach Boys",
+      "summary": "Album by The Beach Boys, first released 1963-03-25.",
+      "quality": "verified",
+      "date": "1963-03-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beach Boys"
+        },
+        {
+          "label": "Released",
+          "value": "1963-03-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9a7228ff-f6f9-3d90-a39b-65a2f1dabade",
+      "sources": [
+        {
+          "title": "Surfin’ USA – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9a7228ff-f6f9-3d90-a39b-65a2f1dabade",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q915712",
+          "url": "https://www.wikidata.org/wiki/Q915712",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6u5tGarzvESDsQiIpC4SlI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027cb33b8fab5302942e6a78fb"
+    },
+    {
+      "id": "mb-96dc3087-fb61-45ff-a117-5a2aa6582a1b",
+      "category": "music",
+      "title": "Puff (The Magic Dragon) — Peter, Paul & Mary",
+      "summary": "Single by Peter, Paul & Mary, first released 1963-02.",
+      "quality": "partial",
+      "date": "1963-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Peter, Paul & Mary"
+        },
+        {
+          "label": "Released",
+          "value": "1963-02"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/96dc3087-fb61-45ff-a117-5a2aa6582a1b",
+      "sources": [
+        {
+          "title": "Puff (The Magic Dragon) – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/96dc3087-fb61-45ff-a117-5a2aa6582a1b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q2117625",
+          "url": "https://www.wikidata.org/wiki/Q2117625",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "17m5Pyu6NSRfFyYuwVQoEs",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d1ac088f9c68a6e7d3ffd966"
+    },
+    {
+      "id": "mb-5f491dad-4138-3f03-b3a0-655e6e15df2a",
+      "category": "music",
+      "title": "Seven Steps to Heaven — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1963-10.",
+      "quality": "verified",
+      "date": "1963-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1963-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5f491dad-4138-3f03-b3a0-655e6e15df2a",
+      "sources": [
+        {
+          "title": "Seven Steps to Heaven – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5f491dad-4138-3f03-b3a0-655e6e15df2a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q1930386",
+          "url": "https://www.wikidata.org/wiki/Q1930386",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "681qNWaeSksUBFBqXxAknQ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c903ecd24fc5e727aafd42fe"
+    },
+    {
+      "id": "mb-48070ee2-1865-3b11-ba36-360b1453a37a",
+      "category": "music",
+      "title": "The Black Saint and the Sinner Lady — Charles Mingus",
+      "summary": "Album by Charles Mingus, first released 1963-07.",
+      "quality": "verified",
+      "date": "1963-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Charles Mingus"
+        },
+        {
+          "label": "Released",
+          "value": "1963-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/48070ee2-1865-3b11-ba36-360b1453a37a",
+      "sources": [
+        {
+          "title": "The Black Saint and the Sinner Lady – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/48070ee2-1865-3b11-ba36-360b1453a37a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q738124",
+          "url": "https://www.wikidata.org/wiki/Q738124",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5K3hgJYRyL5H40e9a1940R",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0286f4db8d45a185214666b8a9"
+    },
+    {
+      "id": "mb-c022ad5d-c401-3e18-96c2-e2f803cdc763",
+      "category": "music",
+      "title": "Fun in Acapulco — Elvis Presley",
+      "summary": "Album by Elvis Presley, first released 1963-11-01.",
+      "quality": "verified",
+      "date": "1963-11-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elvis Presley"
+        },
+        {
+          "label": "Released",
+          "value": "1963-11-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c022ad5d-c401-3e18-96c2-e2f803cdc763",
+      "sources": [
+        {
+          "title": "Fun in Acapulco – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c022ad5d-c401-3e18-96c2-e2f803cdc763",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q1756991",
+          "url": "https://www.wikidata.org/wiki/Q1756991",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3XNmV8k7MjswpZrYmhruqb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024ee30409d17a3a0197d821ee"
+    },
+    {
+      "id": "mb-60d0803e-0b5c-3fd3-9ebb-0a876f5a6bf7",
+      "category": "music",
+      "title": "The Barbra Streisand Album — Barbra Streisand",
+      "summary": "Album by Barbra Streisand, first released 1963-02-25.",
+      "quality": "verified",
+      "date": "1963-02-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Barbra Streisand"
+        },
+        {
+          "label": "Released",
+          "value": "1963-02-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/60d0803e-0b5c-3fd3-9ebb-0a876f5a6bf7",
+      "sources": [
+        {
+          "title": "The Barbra Streisand Album – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/60d0803e-0b5c-3fd3-9ebb-0a876f5a6bf7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q1699113",
+          "url": "https://www.wikidata.org/wiki/Q1699113",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-46a247e5-4d60-3213-872a-b3345f8454e3",
+      "category": "music",
+      "title": "Blood, Sweat and Tears — Johnny Cash",
+      "summary": "Album by Johnny Cash, first released 1963-01-07.",
+      "quality": "verified",
+      "date": "1963-01-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Johnny Cash"
+        },
+        {
+          "label": "Released",
+          "value": "1963-01-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/46a247e5-4d60-3213-872a-b3345f8454e3",
+      "sources": [
+        {
+          "title": "Blood, Sweat and Tears – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/46a247e5-4d60-3213-872a-b3345f8454e3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q885050",
+          "url": "https://www.wikidata.org/wiki/Q885050",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4IvEuOgJtbbPYJLfrd8dQD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026d3bb1d0ff03c25720f74d17"
+    },
+    {
+      "id": "mb-a2bad96f-a572-38f2-b362-5865dedc0d35",
+      "category": "music",
+      "title": "The James Brown Show: Live At The Apollo — James Brown",
+      "summary": "Album by James Brown, first released 1963-05.",
+      "quality": "verified",
+      "date": "1963-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "James Brown"
+        },
+        {
+          "label": "Released",
+          "value": "1963-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a2bad96f-a572-38f2-b362-5865dedc0d35",
+      "sources": [
+        {
+          "title": "The James Brown Show: Live At The Apollo – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a2bad96f-a572-38f2-b362-5865dedc0d35",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q898420",
+          "url": "https://www.wikidata.org/wiki/Q898420",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-6324bb2f-8ff2-31f1-990d-cc6afc2d6614",
+      "category": "music",
+      "title": "John Coltrane and Johnny Hartman — John Coltrane and Johnny Hartman",
+      "summary": "Album by John Coltrane and Johnny Hartman, first released 1963.",
+      "quality": "verified",
+      "date": "1963",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Coltrane and Johnny Hartman"
+        },
+        {
+          "label": "Released",
+          "value": "1963"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6324bb2f-8ff2-31f1-990d-cc6afc2d6614",
+      "sources": [
+        {
+          "title": "John Coltrane and Johnny Hartman – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6324bb2f-8ff2-31f1-990d-cc6afc2d6614",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q1504773",
+          "url": "https://www.wikidata.org/wiki/Q1504773",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5e3mq4TT4RLn4VXfgKV6MU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b933190768f4cdfa4f487aaa"
+    },
+    {
+      "id": "mb-c9ef901d-b50a-3c41-8086-f070a89243f5",
+      "category": "music",
+      "title": "My Point of View — Herbie Hancock",
+      "summary": "Album by Herbie Hancock, first released 1963.",
+      "quality": "verified",
+      "date": "1963",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Herbie Hancock"
+        },
+        {
+          "label": "Released",
+          "value": "1963"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c9ef901d-b50a-3c41-8086-f070a89243f5",
+      "sources": [
+        {
+          "title": "My Point of View – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c9ef901d-b50a-3c41-8086-f070a89243f5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:26.347Z"
+        },
+        {
+          "title": "Wikidata Q3331253",
+          "url": "https://www.wikidata.org/wiki/Q3331253",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 1999,
+  "topic": "music",
+  "contentVersion": "f383c26857a5",
+  "generatedAt": "2026-11-06T19:25:26.388Z",
+  "artifacts": [
+    {
+      "id": "mb-faeb8741-2ca0-3ca6-8a1a-70bab1e67c82",
+      "category": "music",
+      "title": "…Baby One More Time — Britney Spears",
+      "summary": "Album by Britney Spears, first released 1999-01-12.",
+      "quality": "verified",
+      "date": "1999-01-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "1999-01-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/faeb8741-2ca0-3ca6-8a1a-70bab1e67c82",
+      "sources": [
+        {
+          "title": "…Baby One More Time – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/faeb8741-2ca0-3ca6-8a1a-70bab1e67c82",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q190911",
+          "url": "https://www.wikidata.org/wiki/Q190911",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3H6zStIXS0zThP8NZhcuzL",
+      "spotifyAlbumId": "7e2tD25UffSO1019rrrRPe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022fb00760cb64fc7271c28f79"
+    },
+    {
+      "id": "mb-ca5dfcc3-83fb-3eee-9061-c27296b77b2c",
+      "category": "music",
+      "title": "Californication — Red Hot Chili Peppers",
+      "summary": "Album by Red Hot Chili Peppers, first released 1999-04-30.",
+      "quality": "partial",
+      "date": "1999-04-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "1999-04-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ca5dfcc3-83fb-3eee-9061-c27296b77b2c",
+      "sources": [
+        {
+          "title": "Californication – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ca5dfcc3-83fb-3eee-9061-c27296b77b2c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q219425",
+          "url": "https://www.wikidata.org/wiki/Q219425",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "48UPSzbZjgc449aqz8bxox",
+      "spotifyAlbumId": "0fLhefnjlIV3pGNF9Wo8CD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a9249ebb15ca7a5b75f16a90"
+    },
+    {
+      "id": "mb-be725de4-4633-3c8a-9a03-f2c4392b6e0d",
+      "category": "music",
+      "title": "The Slim Shady LP — Eminem",
+      "summary": "Album by Eminem, first released 1999-02-23.",
+      "quality": "verified",
+      "date": "1999-02-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eminem"
+        },
+        {
+          "label": "Released",
+          "value": "1999-02-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/be725de4-4633-3c8a-9a03-f2c4392b6e0d",
+      "sources": [
+        {
+          "title": "The Slim Shady LP – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/be725de4-4633-3c8a-9a03-f2c4392b6e0d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q383459",
+          "url": "https://www.wikidata.org/wiki/Q383459",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0JnN0ZgNrYxz3Gk725HiAd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02453ae7a025c637725f9fc4a9"
+    },
+    {
+      "id": "mb-a842d860-a023-3a71-ad2e-a3a94cffabd7",
+      "category": "music",
+      "title": "Showbiz — Muse",
+      "summary": "Album by Muse, first released 1999-09-06.",
+      "quality": "partial",
+      "date": "1999-09-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muse"
+        },
+        {
+          "label": "Released",
+          "value": "1999-09-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a842d860-a023-3a71-ad2e-a3a94cffabd7",
+      "sources": [
+        {
+          "title": "Showbiz – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a842d860-a023-3a71-ad2e-a3a94cffabd7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q207974",
+          "url": "https://www.wikidata.org/wiki/Q207974",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2sCFFlnYg6Lk75GCcfSXEz",
+      "spotifyAlbumId": "6AyUVv7MnxxTuijp4WmrhO",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0234dd1b3a44cccef2d3c8bfce"
+    },
+    {
+      "id": "mb-6f47450a-6f77-3af2-80bb-4e7012c07180",
+      "category": "music",
+      "title": "Christina Aguilera — Christina Aguilera",
+      "summary": "Album by Christina Aguilera, first released 1999-08-24.",
+      "quality": "verified",
+      "date": "1999-08-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Christina Aguilera"
+        },
+        {
+          "label": "Released",
+          "value": "1999-08-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6f47450a-6f77-3af2-80bb-4e7012c07180",
+      "sources": [
+        {
+          "title": "Christina Aguilera – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6f47450a-6f77-3af2-80bb-4e7012c07180",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q243789",
+          "url": "https://www.wikidata.org/wiki/Q243789",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2alhzWaLZ5wXZ0oJAo38aS",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02312f482d9c5430a04390d228"
+    },
+    {
+      "id": "mb-49371adc-871d-38f6-bb60-fd9e5af6795f",
+      "category": "music",
+      "title": "S&M — Metallica with Michael Kamen conducting the San Francisco Symphony",
+      "summary": "Album by Metallica with Michael Kamen conducting the San Francisco Symphony, first released 1999-11-22.",
+      "quality": "partial",
+      "date": "1999-11-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica with Michael Kamen conducting the San Francisco Symphony"
+        },
+        {
+          "label": "Released",
+          "value": "1999-11-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/49371adc-871d-38f6-bb60-fd9e5af6795f",
+      "sources": [
+        {
+          "title": "S&M – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/49371adc-871d-38f6-bb60-fd9e5af6795f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q502167",
+          "url": "https://www.wikidata.org/wiki/Q502167",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1OZaosC2RtsE2TEqLziwAD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022a2e23c85aef280bffd824e7"
+    },
+    {
+      "id": "mb-d066f24b-e129-3ebf-be6c-0c789aabc5ee",
+      "category": "music",
+      "title": "Live aus Berlin — Rammstein",
+      "summary": "Album by Rammstein, first released 1999-08-30.",
+      "quality": "verified",
+      "date": "1999-08-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "1999-08-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d066f24b-e129-3ebf-be6c-0c789aabc5ee",
+      "sources": [
+        {
+          "title": "Live aus Berlin – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d066f24b-e129-3ebf-be6c-0c789aabc5ee",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q217021",
+          "url": "https://www.wikidata.org/wiki/Q217021",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5pCA8SReb0Slsify6rsb7h",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fc875da1fb03c233d7e5d8c5"
+    },
+    {
+      "id": "mb-d8ae7015-d78b-307e-bcde-5b0dd1e61528",
+      "category": "music",
+      "title": "Metropolis, Pt. 2: Scenes From a Memory — Dream Theater",
+      "summary": "Album by Dream Theater, first released 1999-10-25.",
+      "quality": "partial",
+      "date": "1999-10-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dream Theater"
+        },
+        {
+          "label": "Released",
+          "value": "1999-10-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d8ae7015-d78b-307e-bcde-5b0dd1e61528",
+      "sources": [
+        {
+          "title": "Metropolis, Pt. 2: Scenes From a Memory – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d8ae7015-d78b-307e-bcde-5b0dd1e61528",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q740475",
+          "url": "https://www.wikidata.org/wiki/Q740475",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1QZi8laY96nhaeGSklvN4D",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c049e60f5b91aa0bb12ad192"
+    },
+    {
+      "id": "mb-669e4101-afdb-3dc3-926d-779667e8a867",
+      "category": "music",
+      "title": "Greatest Hits III — Queen+",
+      "summary": "Album by Queen+, first released 1999-11-08.",
+      "quality": "verified",
+      "date": "1999-11-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen+"
+        },
+        {
+          "label": "Released",
+          "value": "1999-11-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/669e4101-afdb-3dc3-926d-779667e8a867",
+      "sources": [
+        {
+          "title": "Greatest Hits III – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/669e4101-afdb-3dc3-926d-779667e8a867",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q573716",
+          "url": "https://www.wikidata.org/wiki/Q573716",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2BY5L3fpnj4pEduW3T1qN7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a12daf02bea0c11ac2be610a"
+    },
+    {
+      "id": "mb-5140eef4-5b5d-309c-a3aa-5c5da107b1da",
+      "category": "music",
+      "title": "Slipknot — Slipknot",
+      "summary": "Album by Slipknot, first released 1999-06-29.",
+      "quality": "verified",
+      "date": "1999-06-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Slipknot"
+        },
+        {
+          "label": "Released",
+          "value": "1999-06-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5140eef4-5b5d-309c-a3aa-5c5da107b1da",
+      "sources": [
+        {
+          "title": "Slipknot – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5140eef4-5b5d-309c-a3aa-5c5da107b1da",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q743725",
+          "url": "https://www.wikidata.org/wiki/Q743725",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5lOFvOWAdy9G6p44noRILU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0281e0d9617e70d75e7ae11fa6"
+    },
+    {
+      "id": "mb-cd367c59-eb86-384b-bbc7-62f6d2d677b9",
+      "category": "music",
+      "title": "Enema of the State — blink‐182",
+      "summary": "Album by blink‐182, first released 1999-06-01.",
+      "quality": "verified",
+      "date": "1999-06-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "blink‐182"
+        },
+        {
+          "label": "Released",
+          "value": "1999-06-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cd367c59-eb86-384b-bbc7-62f6d2d677b9",
+      "sources": [
+        {
+          "title": "Enema of the State – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cd367c59-eb86-384b-bbc7-62f6d2d677b9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q532004",
+          "url": "https://www.wikidata.org/wiki/Q532004",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1fF8kYX49s5Ufv4XEY5sjW",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0215a7914ef11f09b4c537f078"
+    },
+    {
+      "id": "mb-b49f2176-899b-3262-9b08-0a2aa0f5fbd6",
+      "category": "music",
+      "title": "On the 6 — Jennifer Lopez",
+      "summary": "Album by Jennifer Lopez, first released 1999-06-01.",
+      "quality": "verified",
+      "date": "1999-06-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jennifer Lopez"
+        },
+        {
+          "label": "Released",
+          "value": "1999-06-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b49f2176-899b-3262-9b08-0a2aa0f5fbd6",
+      "sources": [
+        {
+          "title": "On the 6 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b49f2176-899b-3262-9b08-0a2aa0f5fbd6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:40.062Z"
+        },
+        {
+          "title": "Wikidata Q526575",
+          "url": "https://www.wikidata.org/wiki/Q526575",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "27n5XoBdAfUyfEHots85MG",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02086243095865927a8ec603b0"
+    }
+  ]
+}

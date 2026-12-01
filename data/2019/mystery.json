@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "year": 2019,
+  "topic": "mystery",
+  "contentVersion": "03beeb32c7d6",
+  "generatedAt": "2026-11-06T07:17:13.960Z",
+  "artifacts": [
+    {
+      "id": "mystery-blc1",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "BLC1",
+      "summary": "BLC1 (Breakthrough Listen Candidate 1) was a candidate SETI radio signal detected and observed during April and May 2019, and first reported on 18 December 2020, spatially coincident with the direction of the Solar System's closest neighboring star, Proxima Centauri.",
+      "quality": "partial",
+      "date": "2019-04",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2019-04"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/BLC1",
+      "sources": [
+        {
+          "title": "BLC1 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/BLC1",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:13:22.313Z"
+        },
+        {
+          "title": "Wikidata Q104393974",
+          "url": "https://www.wikidata.org/wiki/Q104393974",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    }
+  ]
+}

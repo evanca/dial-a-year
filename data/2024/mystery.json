@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "topic": "mystery",
+  "contentVersion": "1a40d69e4f31",
+  "generatedAt": "2026-11-06T07:17:14.961Z",
+  "artifacts": [
+    {
+      "id": "ufo-2024-united-states-drone-sightings",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "2024 United States drone sightings",
+      "summary": "A large number of sightings of lights in the sky over New Jersey and other states, primarily in the Northeastern United States. The reported objects were generally referred to as \"drones\", and thousands of sightings were reported.",
+      "quality": "partial",
+      "date": "2024-12",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2024-12"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2024_United_States_drone_sightings_map_%28states%29.png/960px-2024_United_States_drone_sightings_map_%28states%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2024 United States drone sightings",
+          "rights": "Public domain · Chetsford",
+          "source": {
+            "title": "File:2024_United_States_drone_sightings_map_(states).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2024_United_States_drone_sightings_map_(states).png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_United_States_drone_sightings",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "2024 United States drone sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_United_States_drone_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

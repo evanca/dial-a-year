@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "year": 1952,
+  "topic": "mystery",
+  "contentVersion": "c4596faee565",
+  "generatedAt": "2026-11-06T07:16:53.908Z",
+  "artifacts": [
+    {
+      "id": "ufo-flatwoods-monster",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "The Flatwoods Monster",
+      "summary": "Three local boys followed a bright object into the forest to what they believed was a UFO landing. They went to the nearby home of Kathleen May who accompanied them back to the spot along with two other children and teenage National Guardsman Eugene Lemon.",
+      "quality": "single-source",
+      "date": "1952-09-12",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1952-09-12"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Flatwoods, West Virginia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Flatwoods_monster",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Flatwoods monster – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flatwoods_monster",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-1952-washington-d-c-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "1952 Washington, D.C., UFO incident",
+      "summary": "A series of sightings accompanied radar contacts in the Washington area. These were the first sightings to be widely and seriously reported as potentially physical craft operated by intelligent life from another planet.",
+      "quality": "single-source",
+      "date": "1952-07-12",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1952-07-12"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Washington, D.C."
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1952_Washington%2C_D.C.%2C_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "1952 Washington, D.C., UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952_Washington%2C_D.C.%2C_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

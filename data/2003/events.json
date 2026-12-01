@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "year": 2003,
+  "topic": "events",
+  "contentVersion": "27e7a6d3f374",
+  "generatedAt": "2026-11-07T19:25:59.995Z",
+  "artifacts": [
+    {
+      "id": "wp-2003-599ebf8f2b",
+      "category": "events",
+      "title": "The Federal Republic of Yugoslavia is renamed to \"Serbia and Montenegro\" (after its two constituent states)…",
+      "summary": "The Federal Republic of Yugoslavia is renamed to \"Serbia and Montenegro\" (after its two constituent states) after its leaders reconstitute the country into a loose state-union between Montenegro and Serbia, marking an end to the 73-year-long use of the name \"Yugoslavia\" by a sovereign state.",
+      "quality": "single-source",
+      "date": "2003-02-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-02-04"
+        },
+        {
+          "label": "About",
+          "value": "Serbia and Montenegro"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg/960px-Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Serbia and Montenegro",
+          "rights": "Public domain · See File history below for details. ( www.gov.yu )",
+          "source": {
+            "title": "File:Flag_of_Serbia_and_Montenegro_(1992–2006).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Serbia_and_Montenegro_(1992%E2%80%932006).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Serbia_and_Montenegro",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-ff6ae1bd82",
+      "category": "events",
+      "title": "The 2003 Cricket World Cup begins. It is held in South Africa, Zimbabwe, and Kenya…",
+      "summary": "The 2003 Cricket World Cup begins. It is held in South Africa, Zimbabwe, and Kenya, and it ends on March 23 with Australia defeating India in the final.",
+      "quality": "verified",
+      "date": "2003-02-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-02-09"
+        },
+        {
+          "label": "About",
+          "value": "2003 Cricket World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q1139957",
+          "url": "https://www.wikidata.org/wiki/Q1139957",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-8d719df5c5",
+      "category": "events",
+      "title": "The Iraq War begins with the invasion of Iraq by the United States and allied forces.",
+      "summary": "The Iraq War begins with the invasion of Iraq by the United States and allied forces.",
+      "quality": "verified",
+      "date": "2003-03-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-03-20"
+        },
+        {
+          "label": "About",
+          "value": "Iraq War"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/UStanks_baghdad_2003.JPEG/960px-UStanks_baghdad_2003.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Iraq War",
+          "rights": "Public domain · Technical Sergeant John L. Houghton, Jr., United States Air Force",
+          "source": {
+            "title": "File:UStanks_baghdad_2003.JPEG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUStanks_baghdad_2003.JPEG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Iraq_War",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q545449",
+          "url": "https://www.wikidata.org/wiki/Q545449",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-335e726b4c",
+      "category": "events",
+      "title": "The iTunes Store launches.",
+      "summary": "The iTunes Store launches.",
+      "quality": "single-source",
+      "date": "2003-04-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-04-28"
+        },
+        {
+          "label": "About",
+          "value": "ITunes Store"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/ITunes_Store",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-aa8b7f6108",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2003 takes place in Riga, Latvia, and is won by Turkish entrant Sertab Erener…",
+      "summary": "The Eurovision Song Contest 2003 takes place in Riga, Latvia, and is won by Turkish entrant Sertab Erener with the song \"Everyway That I Can\".",
+      "quality": "verified",
+      "date": "2003-05-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-05-24"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2003"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/ESC_2003_Map_2.svg/960px-ESC_2003_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2003",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2003_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2003_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2003",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q10148",
+          "url": "https://www.wikidata.org/wiki/Q10148",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-ab9b80b0bb",
+      "category": "events",
+      "title": "The opening of a thousand-year-old coffin is broadcast live on Chinese television.",
+      "summary": "The opening of a thousand-year-old coffin is broadcast live on Chinese television.",
+      "quality": "single-source",
+      "date": "2003-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-06-12"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2003",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-0234d05fd1",
+      "category": "events",
+      "title": "The release of the novel Harry Potter and the Order of the Phoenix becomes a worldwide cultural event and boosts the literary industry.",
+      "summary": "The release of the novel Harry Potter and the Order of the Phoenix becomes a worldwide cultural event and boosts the literary industry.",
+      "quality": "single-source",
+      "date": "2003-06-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-06-21"
+        },
+        {
+          "label": "About",
+          "value": "Harry Potter and the Order of the Phoenix"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-c6bad1005a",
+      "category": "events",
+      "title": "NASA launches the Opportunity rover.",
+      "summary": "NASA launches the Opportunity rover.",
+      "quality": "single-source",
+      "date": "2003-07-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-07-07"
+        },
+        {
+          "label": "About",
+          "value": "Opportunity (rover)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/NASA_Mars_Rover.jpg/960px-NASA_Mars_Rover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Opportunity (rover)",
+          "rights": "Public domain · NASA/JPL/Cornell University, Maas Digital LLC",
+          "source": {
+            "title": "File:NASA_Mars_Rover.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANASA_Mars_Rover.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Opportunity_(rover)",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-7b7172c0de",
+      "category": "events",
+      "title": "The Three Gorges Dam in China begins operating when the first of its 34 generators is activated.",
+      "summary": "The Three Gorges Dam in China begins operating when the first of its 34 generators is activated.",
+      "quality": "single-source",
+      "date": "2003-07-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-07-10"
+        },
+        {
+          "label": "About",
+          "value": "Three Gorges Dam"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-42d88da7c8",
+      "category": "events",
+      "title": "The Spitzer Space Telescope is launched from Cape Canaveral, Florida.",
+      "summary": "The Spitzer Space Telescope is launched from Cape Canaveral, Florida.",
+      "quality": "single-source",
+      "date": "2003-08-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-08-25"
+        },
+        {
+          "label": "About",
+          "value": "Spitzer Space Telescope"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Spitzer_space_telescope.jpg/960px-Spitzer_space_telescope.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Spitzer Space Telescope",
+          "rights": "Public domain · NASA/JPL-Caltech",
+          "source": {
+            "title": "File:Spitzer_space_telescope.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASpitzer_space_telescope.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Spitzer_Space_Telescope",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-0c99990569",
+      "category": "events",
+      "title": "The 2003 FIFA Women's World Cup is held in the United States after the tournament is moved from China due to the SARS outbreak.",
+      "summary": "The 2003 FIFA Women's World Cup is held in the United States after the tournament is moved from China due to the SARS outbreak. Germany win their first title after they defeated Sweden in the final with a golden goal.",
+      "quality": "verified",
+      "date": "2003-09-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-09-20"
+        },
+        {
+          "label": "About",
+          "value": "2003 FIFA Women's World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2003_FIFA_Women's_World_Cup",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q500308",
+          "url": "https://www.wikidata.org/wiki/Q500308",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2003-4a72e664f6",
+      "category": "events",
+      "title": "The 2003 Rugby World Cup is held in Australia and is won by England who defeated Australia in the final after extra time.",
+      "summary": "The 2003 Rugby World Cup is held in Australia and is won by England who defeated Australia in the final after extra time.",
+      "quality": "verified",
+      "date": "2003-10-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-10-10"
+        },
+        {
+          "label": "About",
+          "value": "2003 Rugby World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2003_Rugby_World_Cup",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q861018",
+          "url": "https://www.wikidata.org/wiki/Q861018",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

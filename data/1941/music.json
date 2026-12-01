@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "year": 1941,
+  "topic": "music",
+  "contentVersion": "0da6aba664dc",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-eec44084-7ef9-4edc-a27a-0e0ca7b467bf",
+      "category": "music",
+      "title": "The Original Talking Union & Other Union Songs — The Almanac Singers & Pete Seeger and Chorus",
+      "summary": "Album by The Almanac Singers & Pete Seeger and Chorus, first released 1941-07.",
+      "quality": "verified",
+      "date": "1941-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Almanac Singers & Pete Seeger and Chorus"
+        },
+        {
+          "label": "Released",
+          "value": "1941-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/eec44084-7ef9-4edc-a27a-0e0ca7b467bf",
+      "sources": [
+        {
+          "title": "The Original Talking Union & Other Union Songs – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/eec44084-7ef9-4edc-a27a-0e0ca7b467bf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:40.035Z"
+        },
+        {
+          "title": "Wikidata Q7679850",
+          "url": "https://www.wikidata.org/wiki/Q7679850",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-eb971c21-5e1e-4d27-a49c-8e594dc66f80",
+      "category": "music",
+      "title": "I Know Why / Chattanooga Choo Choo — Glenn Miller and His Orchestra",
+      "summary": "Single by Glenn Miller and His Orchestra, first released 1941-06.",
+      "quality": "partial",
+      "date": "1941-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Glenn Miller and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1941-06"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/eb971c21-5e1e-4d27-a49c-8e594dc66f80",
+      "sources": [
+        {
+          "title": "I Know Why / Chattanooga Choo Choo – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/eb971c21-5e1e-4d27-a49c-8e594dc66f80",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:40.035Z"
+        },
+        {
+          "title": "Wikidata Q82555750",
+          "url": "https://www.wikidata.org/wiki/Q82555750",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1auQI1mvLEejthPL8Scpd1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028bfc24537a6a62e1b87a2905"
+    },
+    {
+      "id": "mb-de2f1278-463c-4383-90f2-9e6f18831bc1",
+      "category": "music",
+      "title": "8 to the Bar (Two Piano Boogie Woogie for Dancing) — Pete Johnson and Albert Ammons",
+      "summary": "Album by Pete Johnson and Albert Ammons, first released 1941-08-08.",
+      "quality": "partial",
+      "date": "1941-08-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pete Johnson and Albert Ammons"
+        },
+        {
+          "label": "Released",
+          "value": "1941-08-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/de2f1278-463c-4383-90f2-9e6f18831bc1",
+      "sources": [
+        {
+          "title": "8 to the Bar (Two Piano Boogie Woogie for Dancing) – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/de2f1278-463c-4383-90f2-9e6f18831bc1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:40.035Z"
+        },
+        {
+          "title": "Wikidata Q16207371",
+          "url": "https://www.wikidata.org/wiki/Q16207371",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-9996b9ab-977b-386d-8e7e-7a84edc75025",
+      "category": "music",
+      "title": "Maria Elena / Green Eyes (Aquellos ojos verdes) — Jimmy Dorsey and His Orchestra",
+      "summary": "Single by Jimmy Dorsey and His Orchestra, first released 1941-05.",
+      "quality": "verified",
+      "date": "1941-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jimmy Dorsey and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1941-05"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9996b9ab-977b-386d-8e7e-7a84edc75025",
+      "sources": [
+        {
+          "title": "Maria Elena / Green Eyes (Aquellos ojos verdes) – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9996b9ab-977b-386d-8e7e-7a84edc75025",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:40.035Z"
+        },
+        {
+          "title": "Wikidata Q64764195",
+          "url": "https://www.wikidata.org/wiki/Q64764195",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5ClTT6EuLbYsW7cQWh5hP5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ecba16e14f77d35e13514de8"
+    },
+    {
+      "id": "mb-a47f6a4d-a26b-423a-9294-af648c90ab46",
+      "category": "music",
+      "title": "Священная война / В поход — Краснознамённый ансамбль красноармейской песни и пляски СССР",
+      "summary": "Single by Краснознамённый ансамбль красноармейской песни и пляски СССР, first released 1941-06-28.",
+      "quality": "verified",
+      "date": "1941-06-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Краснознамённый ансамбль красноармейской песни и пляски СССР"
+        },
+        {
+          "label": "Released",
+          "value": "1941-06-28"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a47f6a4d-a26b-423a-9294-af648c90ab46",
+      "sources": [
+        {
+          "title": "Священная война / В поход – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a47f6a4d-a26b-423a-9294-af648c90ab46",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:40.035Z"
+        },
+        {
+          "title": "Wikidata Q114152121",
+          "url": "https://www.wikidata.org/wiki/Q114152121",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-3a01ee60-bf52-44fa-bc37-530c26553ee1",
+      "category": "music",
+      "title": "Why Don’t You Do Right / Love Me — Lil Green",
+      "summary": "Single by Lil Green, first released 1941-06-13.",
+      "quality": "verified",
+      "date": "1941-06-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lil Green"
+        },
+        {
+          "label": "Released",
+          "value": "1941-06-13"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3a01ee60-bf52-44fa-bc37-530c26553ee1",
+      "sources": [
+        {
+          "title": "Why Don’t You Do Right / Love Me – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3a01ee60-bf52-44fa-bc37-530c26553ee1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:40.035Z"
+        },
+        {
+          "title": "Wikidata Q114038774",
+          "url": "https://www.wikidata.org/wiki/Q114038774",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "371TAH5tf4BcwZIo0WJNAj",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021926c4cd68acf2619684ae7c"
+    },
+    {
+      "id": "mb-f6181400-0275-3a29-a4fd-8abc32b3d2ba",
+      "category": "music",
+      "title": "God Bless the Child / Solitude — Billie Holiday",
+      "summary": "Single by Billie Holiday, first released 1941-07.",
+      "quality": "verified",
+      "date": "1941-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Billie Holiday"
+        },
+        {
+          "label": "Released",
+          "value": "1941-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f6181400-0275-3a29-a4fd-8abc32b3d2ba",
+      "sources": [
+        {
+          "title": "God Bless the Child / Solitude – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f6181400-0275-3a29-a4fd-8abc32b3d2ba",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:40.035Z"
+        },
+        {
+          "title": "Wikidata Q62700791",
+          "url": "https://www.wikidata.org/wiki/Q62700791",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5gLjB1dHUekdi1qRwGLPtw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021d36acb68f19a0679a26c6f9"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "year": 1940,
+  "topic": "news",
+  "contentVersion": "98b96aa71696",
+  "generatedAt": "2026-11-20T12:05:47.773Z",
+  "artifacts": [
+    {
+      "id": "loc-sn84020323-1940-01-04-1",
+      "category": "news",
+      "title": "The Savannah Tribune, January 4, 1940",
+      "summary": "Front page of The Savannah Tribune (Savannah [Ga.]) for January 4, 1940, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1940-01-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The Savannah Tribune"
+        },
+        {
+          "label": "Place",
+          "value": "Savannah [Ga.]"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn84020323/1940-01-04/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The Savannah tribune, 1940-01-04",
+          "url": "https://www.loc.gov/resource/sn84020323/1940-01-04/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn83020847-1940-02-01-1",
+      "category": "news",
+      "title": "Springfield Weekly Republican, February 1, 1940",
+      "summary": "Front page of Springfield Weekly Republican (Springfield, Mass.) for February 1, 1940, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1940-02-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Springfield Weekly Republican"
+        },
+        {
+          "label": "Place",
+          "value": "Springfield, Mass."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn83020847/1940-02-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Springfield weekly Republican, 1940-02-01",
+          "url": "https://www.loc.gov/resource/sn83020847/1940-02-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn89075140-1940-03-07-1",
+      "category": "news",
+      "title": "The Tri-County News, March 7, 1940",
+      "summary": "Front page of The Tri-County News (Grand Rapids, Ohio) for March 7, 1940, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1940-03-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The Tri-County News"
+        },
+        {
+          "label": "Place",
+          "value": "Grand Rapids, Ohio"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn89075140/1940-03-07/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The Tri-county news, 1940-03-07",
+          "url": "https://www.loc.gov/resource/sn89075140/1940-03-07/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn82014200-1940-04-05-1",
+      "category": "news",
+      "title": "The Warm Springs Mirror, April 5, 1940",
+      "summary": "Front page of The Warm Springs Mirror (Warm Springs, Ga.) for April 5, 1940, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1940-04-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The Warm Springs Mirror"
+        },
+        {
+          "label": "Place",
+          "value": "Warm Springs, Ga."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn82014200/1940-04-05/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The Warm Springs mirror, 1940-04-05",
+          "url": "https://www.loc.gov/resource/sn82014200/1940-04-05/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn86089716-1940-05-01-1",
+      "category": "news",
+      "title": "McAllen Daily Press, May 1, 1940",
+      "summary": "Front page of McAllen Daily Press (McAllen, Tex.) for May 1, 1940, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1940-05-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "McAllen Daily Press"
+        },
+        {
+          "label": "Place",
+          "value": "McAllen, Tex."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn86089716/1940-05-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "McAllen daily press, 1940-05-01",
+          "url": "https://www.loc.gov/resource/sn86089716/1940-05-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn85055101-1940-06-01-1",
+      "category": "news",
+      "title": "Amerikanski Srbobran, June 1, 1940",
+      "summary": "Front page of Amerikanski Srbobran for June 1, 1940, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1940-06-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Amerikanski Srbobran"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn85055101/1940-06-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Amerikanski srbobran, 1940-06-01",
+          "url": "https://www.loc.gov/resource/sn85055101/1940-06-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn82015425-1940-07-01-1",
+      "category": "news",
+      "title": "Atlanta Daily World, July 1, 1940",
+      "summary": "Front page of Atlanta Daily World (Atlanta, Ga.) for July 1, 1940, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1940-07-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Atlanta Daily World"
+        },
+        {
+          "label": "Place",
+          "value": "Atlanta, Ga."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn82015425/1940-07-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Atlanta daily world, 1940-07-01",
+          "url": "https://www.loc.gov/resource/sn82015425/1940-07-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn90052158-1940-08-01-1",
+      "category": "news",
+      "title": "The Wiregrass Farmer And Stockman, August 1, 1940",
+      "summary": "Front page of The Wiregrass Farmer And Stockman (Ashburn, Ga.) for August 1, 1940, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1940-08-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The Wiregrass Farmer And Stockman"
+        },
+        {
+          "label": "Place",
+          "value": "Ashburn, Ga."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn90052158/1940-08-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The Wiregrass farmer and stockman, 1940-08-01",
+          "url": "https://www.loc.gov/resource/sn90052158/1940-08-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

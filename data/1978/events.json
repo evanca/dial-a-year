@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "year": 1978,
+  "topic": "events",
+  "contentVersion": "8e8957ab3873",
+  "generatedAt": "2026-11-07T19:18:17.441Z",
+  "artifacts": [
+    {
+      "id": "wp-1978-5081191ba4",
+      "category": "events",
+      "title": "Film director Roman Polanski skips bail in the United States and flees to France…",
+      "summary": "Film director Roman Polanski skips bail in the United States and flees to France, after pleading guilty to charges of engaging in sex with a 13-year-old girl.",
+      "quality": "single-source",
+      "date": "1978-02-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-02-01"
+        },
+        {
+          "label": "About",
+          "value": "Roman Polanski"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Roman_Polanski",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-29abc295fc",
+      "category": "events",
+      "title": "United States Senate proceedings are broadcast on radio for the first time.",
+      "summary": "United States Senate proceedings are broadcast on radio for the first time.",
+      "quality": "single-source",
+      "date": "1978-02-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-02-08"
+        },
+        {
+          "label": "About",
+          "value": "Radio"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Radio",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-111f4ce3bf",
+      "category": "events",
+      "title": "The 50th Academy Awards are held at the Dorothy Chandler Pavilion in Los Angeles, with Annie Hall winning Best Picture.",
+      "summary": "The 50th Academy Awards are held at the Dorothy Chandler Pavilion in Los Angeles, with Annie Hall winning Best Picture.",
+      "quality": "single-source",
+      "date": "1978-04-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-04-03"
+        },
+        {
+          "label": "About",
+          "value": "Annie Hall"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Annie_Hall",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-28788eadc4",
+      "category": "events",
+      "title": "The \"Democratic Republic of Afghanistan\" is proclaimed, under pro-communist leader Nur Muhammad Taraki.",
+      "summary": "The \"Democratic Republic of Afghanistan\" is proclaimed, under pro-communist leader Nur Muhammad Taraki.",
+      "quality": "single-source",
+      "date": "1978-04-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-04-30"
+        },
+        {
+          "label": "About",
+          "value": "Democratic Republic of Afghanistan"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Afghanistan_%281978%E2%80%931980%29.svg/960px-Flag_of_Afghanistan_%281978%E2%80%931980%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Democratic Republic of Afghanistan",
+          "rights": "Public domain · Orange Tuesday ( talk )",
+          "source": {
+            "title": "File:Flag_of_Afghanistan_(1978–1980).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Afghanistan_(1978%E2%80%931980).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Democratic_Republic_of_Afghanistan",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-2322584259",
+      "category": "events",
+      "title": "Sarajevo is selected to host the 1984 Winter Olympics, and Los Angeles is selected to host the 1984 Summer Olympics.",
+      "summary": "Sarajevo is selected to host the 1984 Winter Olympics, and Los Angeles is selected to host the 1984 Summer Olympics.",
+      "quality": "single-source",
+      "date": "1978-05-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-05-18"
+        },
+        {
+          "label": "About",
+          "value": "1984 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-7ff99f4e0f",
+      "category": "events",
+      "title": "The 1978 FIFA World Cup starts in Argentina.",
+      "summary": "The 1978 FIFA World Cup starts in Argentina.",
+      "quality": "verified",
+      "date": "1978-06-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-06-01"
+        },
+        {
+          "label": "About",
+          "value": "1978 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        },
+        {
+          "title": "Wikidata Q46943",
+          "url": "https://www.wikidata.org/wiki/Q46943",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-b60aa4a1cb",
+      "category": "events",
+      "title": "Garfield's first comic strip, originally published locally as Jon in 1976, goes into nationwide syndication.",
+      "summary": "Garfield's first comic strip, originally published locally as Jon in 1976, goes into nationwide syndication.",
+      "quality": "verified",
+      "date": "1978-06-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-06-19"
+        },
+        {
+          "label": "About",
+          "value": "Garfield"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Garfield",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        },
+        {
+          "title": "Wikidata Q72533",
+          "url": "https://www.wikidata.org/wiki/Q72533",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-edd73bd617",
+      "category": "events",
+      "title": "The Solomon Islands become independent from the United Kingdom.",
+      "summary": "The Solomon Islands become independent from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1978-07-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-07-07"
+        },
+        {
+          "label": "About",
+          "value": "Solomon Islands"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solomon_Islands",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-8bfae71223",
+      "category": "events",
+      "title": "Tuvalu becomes independent from the United Kingdom.",
+      "summary": "Tuvalu becomes independent from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1978-10-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-10-01"
+        },
+        {
+          "label": "About",
+          "value": "Tuvalu"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tuvalu",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-2a726f8ec3",
+      "category": "events",
+      "title": "Dominica gains its independence from the United Kingdom.",
+      "summary": "Dominica gains its independence from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1978-11-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-11-03"
+        },
+        {
+          "label": "About",
+          "value": "Dominica"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_Dominica.svg/960px-Flag_of_Dominica.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Dominica",
+          "rights": "Public domain · Alwin Bully",
+          "source": {
+            "title": "File:Flag_of_Dominica.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Dominica.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dominica",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-e50abed9d6",
+      "category": "events",
+      "title": "Spanish transition to democracy: The Spanish Constitution officially restores the country's democratic government.",
+      "summary": "Spanish transition to democracy: The Spanish Constitution officially restores the country's democratic government.",
+      "quality": "partial",
+      "date": "1978-12-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-12-06"
+        },
+        {
+          "label": "About",
+          "value": "Constitution of Spain"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Constituci%C3%B3n_Espa%C3%B1ola_de_1978.JPG/960px-Constituci%C3%B3n_Espa%C3%B1ola_de_1978.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Constitution of Spain",
+          "rights": "Public domain · Cortes Constituyentes",
+          "source": {
+            "title": "File:Constitución_Española_de_1978.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AConstituci%C3%B3n_Espa%C3%B1ola_de_1978.JPG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Constitution_of_Spain",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        },
+        {
+          "title": "Wikidata Q847664",
+          "url": "https://www.wikidata.org/wiki/Q847664",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1978-f29eb52d58",
+      "category": "events",
+      "title": "The pivotal Third Plenum of the 11th National Congress of the Chinese Communist Party is held in Beijing…",
+      "summary": "The pivotal Third Plenum of the 11th National Congress of the Chinese Communist Party is held in Beijing, with Deng Xiaoping reversing Mao-era policies to pursue the reform and opening up.",
+      "quality": "partial",
+      "date": "1978-12-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-12-22"
+        },
+        {
+          "label": "About",
+          "value": "Reform and opening up"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Reform_and_opening_up",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        },
+        {
+          "title": "Wikidata Q1205521",
+          "url": "https://www.wikidata.org/wiki/Q1205521",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

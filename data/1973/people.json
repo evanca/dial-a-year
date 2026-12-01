@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1973,
+  "topic": "people",
+  "contentVersion": "ce6993521c3d",
+  "generatedAt": "2026-11-07T19:16:46.932Z",
+  "artifacts": [
+    {
+      "id": "wd-q5593",
+      "category": "people",
+      "title": "Pablo Picasso",
+      "summary": "Pablo Ruiz Picasso (25 October 1881 – 8 April 1973) was a Spanish painter and sculptor who spent most of his adult life in France. One of the most influential artists of the 20th century, he is known for co-founding the Cubist movement, the invention of constructed sculpture, the co-invention of collage, and for the wide variety of styles that he helped develop and explore. Among his most famous works are the proto-Cubist Les Demoiselles d'Avignon (1907) and the anti-war painting Guernica (1937), a dramatic portrayal of the bombing of Guernica by German and Italian air forces during the Spanish Civil War.",
+      "quality": "verified",
+      "date": "1973-04-08",
+      "country": "ES",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-04-08"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "Spanish painter and sculptor (1881–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pablo_picasso_1.jpg/960px-Pablo_picasso_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Pablo Picasso",
+          "rights": "Public domain · Argentina . Revista Vea y Lea",
+          "source": {
+            "title": "File:Pablo_picasso_1.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APablo_picasso_1.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+      "sources": [
+        {
+          "title": "Wikidata Q5593",
+          "url": "https://www.wikidata.org/wiki/Q5593",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "Pablo Picasso – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q892",
+      "category": "people",
+      "title": "J. R. R. Tolkien",
+      "summary": "John Ronald Reuel Tolkien (3 January 1892 – 2 September 1973) was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955). From 1925 to 1945 Tolkien was the Rawlinson and Bosworth Professor of Anglo-Saxon and a Fellow of Pembroke College, both at the University of Oxford.",
+      "quality": "verified",
+      "date": "1973-09-02",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-09-02"
+        },
+        {
+          "label": "Born",
+          "value": "1892"
+        },
+        {
+          "label": "Known as",
+          "value": "English writer and philologist (1892–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/J._R._R._Tolkien%2C_ca._1925.jpg/960px-J._R._R._Tolkien%2C_ca._1925.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "J. R. R. Tolkien",
+          "rights": "Public domain · Unknown photo studio commissioned by Tolkien's students 1925/6 (private communication from Catherine McIlwaine, Tolkien Archivist, Bodleian Library)",
+          "source": {
+            "title": "File:J._R._R._Tolkien,_ca._1925.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJ._R._R._Tolkien%2C_ca._1925.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+      "sources": [
+        {
+          "title": "Wikidata Q892",
+          "url": "https://www.wikidata.org/wiki/Q892",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "J. R. R. Tolkien – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q9640",
+      "category": "people",
+      "title": "Lyndon B. Johnson",
+      "summary": "Lyndon Baines Johnson (August 27, 1908 – January 22, 1973), also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969. The 37th vice president, he assumed the presidency following the assassination of John F. Kennedy. Johnson was a Southern Democrat who represented Texas in both houses of the U.S. Congress and earned a reputation as a talented and persuasive legislator.",
+      "quality": "verified",
+      "date": "1973-01-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-01-22"
+        },
+        {
+          "label": "Born",
+          "value": "1908"
+        },
+        {
+          "label": "Known as",
+          "value": "president of the United States from 1963 to 1969 (1908–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg/960px-Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Lyndon B. Johnson",
+          "rights": "Public domain · Arnold Newman",
+          "source": {
+            "title": "File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALyndon_B._Johnson%2C_photo_portrait%2C_color_(3x4_cropped)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+      "sources": [
+        {
+          "title": "Wikidata Q9640",
+          "url": "https://www.wikidata.org/wiki/Q9640",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "Lyndon B. Johnson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q16397",
+      "category": "people",
+      "title": "Bruce Lee",
+      "summary": "Bruce Lee (born Lee Jun-fan; November 27, 1940 – July 20, 1973) was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed fighting and self-defense—as well as eclectic, Zen Buddhist, and Taoist philosophies—as a new school of martial arts thought. With a career spanning Hong Kong and the United States, Lee is regarded as the first global Chinese film star and one of the most influential martial artists in the history of cinema.",
+      "quality": "verified",
+      "date": "1973-07-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-07-20"
+        },
+        {
+          "label": "Born",
+          "value": "1940"
+        },
+        {
+          "label": "Known as",
+          "value": "Hong Kong–American martial artist and actor (1940–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg/960px-Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Bruce Lee",
+          "rights": "Public domain · National General Pictures (original photo); uploaded by User:999real , cropped by User:Wabbuh",
+          "source": {
+            "title": "File:Bruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bruce_Lee",
+      "sources": [
+        {
+          "title": "Wikidata Q16397",
+          "url": "https://www.wikidata.org/wiki/Q16397",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "Bruce Lee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q34189",
+      "category": "people",
+      "title": "Pablo Neruda",
+      "summary": "Pablo Neruda (nə-ROO-də; born Ricardo Eliécer Neftalí Reyes Basoalto; 12 July 1904 – 23 September 1973) was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including surrealist poems, historical epics, political manifestos, a prose autobiography, and passionate love poems such as the ones in his collection Twenty Love Poems and a Song of Despair (1924). Neruda occupied many diplomatic positions in various countries during his lifetime and served a term as a senator for the Chilean Communist Party.",
+      "quality": "verified",
+      "date": "1973-09-23",
+      "country": "CL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-09-23"
+        },
+        {
+          "label": "Born",
+          "value": "1904"
+        },
+        {
+          "label": "Known as",
+          "value": "Chilean poet and politician (1904-1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pablo_Neruda_1963.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pablo Neruda",
+          "rights": "Public domain · Unknown ( Mondadori Publishers )",
+          "source": {
+            "title": "File:Pablo_Neruda_1963.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APablo_Neruda_1963.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+      "sources": [
+        {
+          "title": "Wikidata Q34189",
+          "url": "https://www.wikidata.org/wiki/Q34189",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "Pablo Neruda – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q80900",
+      "category": "people",
+      "title": "Pearl S. Buck",
+      "summary": "Pearl Comfort Sydenstricker Buck (June 26, 1892 – March 6, 1973) was an American writer and humanitarian. She is best known for The Good Earth, the best-selling novel in the United States in 1931 and 1932, which won her the Pulitzer Prize in 1932. In 1938, Buck became the first American woman to win the Nobel Prize in Literature \"for her rich and truly epic descriptions of peasant life in China\" and for her \"masterpieces\", two memoir-biographies of her missionary parents.",
+      "quality": "verified",
+      "date": "1973-03-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-03-06"
+        },
+        {
+          "label": "Born",
+          "value": "1892"
+        },
+        {
+          "label": "Known as",
+          "value": "Chinese women Nobel Prize winner, author, teacher, missionary (1892–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Pearl_S._Buck_-_1960.jpg/960px-Pearl_S._Buck_-_1960.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Pearl S. Buck",
+          "rights": "Public domain · AP",
+          "source": {
+            "title": "File:Pearl_S._Buck_-_1960.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APearl_S._Buck_-_1960.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pearl_S._Buck",
+      "sources": [
+        {
+          "title": "Wikidata Q80900",
+          "url": "https://www.wikidata.org/wiki/Q80900",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "Pearl S. Buck – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pearl_S._Buck",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q37610",
+      "category": "people",
+      "title": "David Ben-Gurion",
+      "summary": "David Ben-Gurion (ben GOOR-ee-ən; born David Grün; 16 October 1886 – 1 December 1973) was the primary national founder and first prime minister of the State of Israel. As head of the Jewish Agency from 1935, and later president of the Jewish Agency Executive, he was the de facto leader of the Jewish community in Palestine, and largely led the movement for an independent Jewish state in Mandatory Palestine. Born in Płońsk, then part of Congress Poland, to Polish Jewish parents, he immigrated to the Palestine region of the Ottoman Empire in 1906.",
+      "quality": "verified",
+      "date": "1973-12-01",
+      "country": "IL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-12-01"
+        },
+        {
+          "label": "Born",
+          "value": "1886"
+        },
+        {
+          "label": "Known as",
+          "value": "Israeli politician, Zionist leader, prime minister of Israel (1948–1953, 1955–1963) - (born1886–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/David_Ben-Gurion_%28D597-087%29.jpg/960px-David_Ben-Gurion_%28D597-087%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "David Ben-Gurion",
+          "rights": "Public domain · Fritz Cohen",
+          "source": {
+            "title": "File:David_Ben-Gurion_(D597-087).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADavid_Ben-Gurion_(D597-087).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+      "sources": [
+        {
+          "title": "Wikidata Q37610",
+          "url": "https://www.wikidata.org/wiki/Q37610",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "David Ben-Gurion – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q440",
+      "category": "people",
+      "title": "Salvador Allende",
+      "summary": "Salvador Guillermo Allende Gossens (26 June 1908 – 11 September 1973) was a Chilean socialist politician who served as the 29th president of Chile from 1970 until his death in 1973. He has been described as the first Marxist to be elected president in a liberal democracy in Latin America. Due to his commitment to democracy in the pursuit of socialism, and the manner of his death and deposition, he is revered as a hero and martyr by many socialists worldwide, across many different strains of beliefs, to a degree unusual in socialist politics.",
+      "quality": "verified",
+      "date": "1973-09-11",
+      "country": "CL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-09-11"
+        },
+        {
+          "label": "Born",
+          "value": "1908"
+        },
+        {
+          "label": "Known as",
+          "value": "28th president of Chile (1908–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Salvador_Allende_Gossens-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Salvador Allende",
+          "rights": "CC BY 3.0 cl · Biblioteca del Congreso Nacional de Chile",
+          "source": {
+            "title": "File:Salvador_Allende_Gossens-.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASalvador_Allende_Gossens-.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0 cl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Salvador_Allende",
+      "sources": [
+        {
+          "title": "Wikidata Q440",
+          "url": "https://www.wikidata.org/wiki/Q440",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "Salvador Allende – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Salvador_Allende",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q178698",
+      "category": "people",
+      "title": "W. H. Auden",
+      "summary": "Wystan Hugh Auden ( WIST-ən HYOO AWD-ən; 21 February 1907 – 29 September 1973) was a British-American poet. Auden's poetry is noted for its stylistic and technical achievement, its engagement with politics, morals, love, and religion, and its variety in tone, form, and content. Some of his best known poems are about love, such as \"Funeral Blues\"; on political and social themes, such as \"September 1, 1939\" and \"The Shield of Achilles\"; on cultural and psychological themes, such as The Age of Anxiety; and on religious themes, such as \"For the Time Being\" and \"Horae Canonicae\".",
+      "quality": "verified",
+      "date": "1973-09-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-09-29"
+        },
+        {
+          "label": "Born",
+          "value": "1907"
+        },
+        {
+          "label": "Known as",
+          "value": "British-American poet (1907–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/AudenVanVechten1939.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "W. H. Auden",
+          "rights": "Public domain · Carl Van Vechten",
+          "source": {
+            "title": "File:AudenVanVechten1939.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAudenVanVechten1939.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/W._H._Auden",
+      "sources": [
+        {
+          "title": "Wikidata Q178698",
+          "url": "https://www.wikidata.org/wiki/Q178698",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "W. H. Auden – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/W._H._Auden",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q51114",
+      "category": "people",
+      "title": "John Ford",
+      "summary": "John Martin Feeney (February 1, 1894 – August 31, 1973), better known as John Ford, was an American film director and producer. He is regarded as one of the most important and influential filmmakers during the Golden Age of Hollywood, and was one of the first American directors to be recognized as an auteur. In a career of more than 50 years, he directed over 130 films between 1917 and 1970 (although most of his silent films are now lost), and received a record four Academy Awards for Best Director for The Informer (1935), The Grapes of Wrath (1940), How Green Was My Valley (1941), and The Quiet Man (1952).",
+      "quality": "verified",
+      "date": "1973-08-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-08-31"
+        },
+        {
+          "label": "Born",
+          "value": "1894"
+        },
+        {
+          "label": "Known as",
+          "value": "American film director (1894–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/John_Ford_1946.jpg/960px-John_Ford_1946.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "John Ford",
+          "rights": "Public domain · Los Angeles Daily News",
+          "source": {
+            "title": "File:John_Ford_1946.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Ford_1946.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_Ford",
+      "sources": [
+        {
+          "title": "Wikidata Q51114",
+          "url": "https://www.wikidata.org/wiki/Q51114",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "John Ford – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Ford",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q11270",
+      "category": "people",
+      "title": "Fulgencio Batista",
+      "summary": "Fulgencio Batista y Zaldívar (born Rubén Zaldívar; 16 January 1901 – 6 August 1973) was a Cuban military officer and politician who served as president of Cuba from 1940 to 1944, from 1952 to 1954 and again from 1955 to his resignation in 1959, when he was overthrown in the Cuban Revolution. From 1934 till 1940 he was the de facto leader of Cuba. Batista first came to prominence in the Revolt of the Sergeants, which overthrew the provisional government of Carlos Manuel de Céspedes y Quesada.",
+      "quality": "verified",
+      "date": "1973-08-06",
+      "country": "CU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-08-06"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Cuba, 1940–1944; dictator, 1952-1959 (1901-1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Fulg%C3%AAncio_Batista_e_esposa%2C_1955_%28cropped%29.tif/lossy-page1-330px-Fulg%C3%AAncio_Batista_e_esposa%2C_1955_%28cropped%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Fulgencio Batista",
+          "rights": "Public domain · Unknown Unknown",
+          "source": {
+            "title": "File:Fulgêncio_Batista_e_esposa,_1955_(cropped).tif",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFulg%C3%AAncio_Batista_e_esposa%2C_1955_(cropped).tif",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fulgencio_Batista",
+      "sources": [
+        {
+          "title": "Wikidata Q11270",
+          "url": "https://www.wikidata.org/wiki/Q11270",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "Fulgencio Batista – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fulgencio_Batista",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q183297",
+      "category": "people",
+      "title": "İsmet İnönü",
+      "summary": "Mustafa İsmet İnönü (24 September 1884 – 25 December 1973) was a Turkish politician and military officer who served as the president of Turkey from 1938 to 1950, and as its prime minister three times: from 1923 to 1924, 1925 to 1937, and 1961 to 1965. İnönü is acknowledged by many as Mustafa Kemal Atatürk's right-hand man, with their friendship going back to the Caucasus campaign. In the Greco-Turkish campaign of the Turkish War of Independence, he served as the first chief of the General Staff from 1920 to 1921 for the regular Turkish army, during which he commanded forces during the First and Second Battles of İnönü.",
+      "quality": "verified",
+      "date": "1973-12-25",
+      "country": "TR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1973-12-25"
+        },
+        {
+          "label": "Born",
+          "value": "1884"
+        },
+        {
+          "label": "Known as",
+          "value": "2nd President of the Republic of Turkey (1884–1973)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Inonu_Ismet_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "İsmet İnönü",
+          "rights": "Public domain · Unknown. Official photo of President.",
+          "source": {
+            "title": "File:Inonu_Ismet_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AInonu_Ismet_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/%C4%B0smet_%C4%B0n%C3%B6n%C3%BC",
+      "sources": [
+        {
+          "title": "Wikidata Q183297",
+          "url": "https://www.wikidata.org/wiki/Q183297",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:50.318Z"
+        },
+        {
+          "title": "İsmet İnönü – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C4%B0smet_%C4%B0n%C3%B6n%C3%BC",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

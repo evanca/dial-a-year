@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "year": 1978,
+  "topic": "news",
+  "contentVersion": "55d500fe62a9",
+  "generatedAt": "2026-11-07T19:18:17.441Z",
+  "artifacts": [
+    {
+      "id": "hl-1978-c2a7761eda",
+      "category": "news",
+      "title": "Bülent Ecevit, of CHP, Forms the New Government of Turkey",
+      "summary": "Bülent Ecevit, of CHP, forms the new government of Turkey (42nd government).",
+      "quality": "single-source",
+      "date": "1978-01-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-01-05"
+        },
+        {
+          "label": "Byline",
+          "value": "January 5, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Bülent Ecevit"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/B%C3%BClent_Ecevit",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-9f2000bbd3",
+      "category": "news",
+      "title": "The Reunion Tower Opens in Dallas Texas",
+      "summary": "the Reunion Tower opens in Dallas Texas.",
+      "quality": "single-source",
+      "date": "1978-02-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-02-02"
+        },
+        {
+          "label": "Byline",
+          "value": "February 2, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Reunion Tower"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Reunion_Tower",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-9f1f77d52e",
+      "category": "news",
+      "title": "Soyuz 28 Lands",
+      "summary": "Soyuz 28 lands.",
+      "quality": "single-source",
+      "date": "1978-03-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-03-10"
+        },
+        {
+          "label": "Byline",
+          "value": "March 10, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz 28"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_28",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-9f728ff495",
+      "category": "news",
+      "title": "Dallas Debuts on CBS",
+      "summary": "Dallas debuts on CBS, and gives birth to the modern day primetime soap opera.",
+      "quality": "verified",
+      "date": "1978-04-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-04-02"
+        },
+        {
+          "label": "Byline",
+          "value": "April 2, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Dallas (TV series)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dallas_(TV_series)",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        },
+        {
+          "title": "Wikidata Q168708",
+          "url": "https://www.wikidata.org/wiki/Q168708",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-a025dd1450",
+      "category": "news",
+      "title": "Norway Opens a Natural Gas Field, in the Polar Sea",
+      "summary": "Norway opens a natural gas field, in the Polar Sea.",
+      "quality": "single-source",
+      "date": "1978-05-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-05-08"
+        },
+        {
+          "label": "Byline",
+          "value": "May 8, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Natural gas"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Natural_gas",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-ff85902e3d",
+      "category": "news",
+      "title": "Charon, a Satellite of Pluto, Discovered",
+      "summary": "Charon, a satellite of Pluto, is discovered.",
+      "quality": "single-source",
+      "date": "1978-06-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-06-22"
+        },
+        {
+          "label": "Byline",
+          "value": "June 22, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Pluto"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pluto",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-1532eb429b",
+      "category": "news",
+      "title": "Pope John Paul I Succeeds Pope Paul VI as the 263rd Pope",
+      "summary": "Pope John Paul I succeeds Pope Paul VI as the 263rd Pope.",
+      "quality": "single-source",
+      "date": "1978-08-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-08-26"
+        },
+        {
+          "label": "Byline",
+          "value": "August 26, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Pope John Paul I"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_I",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-270e31000d",
+      "category": "news",
+      "title": "General Rahimuddin Khan Assumes the Post of Martial Law Governor of Balochistan",
+      "summary": "General Rahimuddin Khan assumes the post of martial law Governor of Balochistan.",
+      "quality": "single-source",
+      "date": "1978-09-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-09-20"
+        },
+        {
+          "label": "Byline",
+          "value": "September 20, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Martial law"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Martial_law",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-c7f2341308",
+      "category": "news",
+      "title": "Massive Short Circuit in Seasat's Electrical System Ends the Satellite's Scientific Mission",
+      "summary": "A massive short circuit in Seasat's electrical system ends the satellite's scientific mission.",
+      "quality": "single-source",
+      "date": "1978-10-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-10-10"
+        },
+        {
+          "label": "Byline",
+          "value": "October 10, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Seasat"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Seasat",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1978-d63a9a33fb",
+      "category": "news",
+      "title": "The Mystery of Mamo Released in Cinemas in Japan",
+      "summary": "The Mystery of Mamo is released in cinemas in Japan.",
+      "quality": "single-source",
+      "date": "1978-12-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1978-12-16"
+        },
+        {
+          "label": "Byline",
+          "value": "December 16, 1978 · Wikipedia, events of 1978"
+        },
+        {
+          "label": "About",
+          "value": "Lupin the 3rd: The Mystery of Mamo"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lupin_the_3rd%3A_The_Mystery_of_Mamo",
+      "sources": [
+        {
+          "title": "1978 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:18.569Z"
+        }
+      ]
+    }
+  ]
+}

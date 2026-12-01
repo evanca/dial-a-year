@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2004,
+  "topic": "movies",
+  "contentVersion": "cd22a0467d3b",
+  "generatedAt": "2026-11-07T19:26:11.281Z",
+  "artifacts": [
+    {
+      "id": "tmdb-176",
+      "category": "movies",
+      "horror": true,
+      "title": "Saw",
+      "summary": "Two men wake up to find themselves shackled in a grimy, abandoned bathroom.",
+      "quality": "single-source",
+      "date": "2004-10-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-10-01"
+        },
+        {
+          "label": "Director",
+          "value": "James Wan"
+        },
+        {
+          "label": "Starring",
+          "value": "Leigh Whannell, Cary Elwes, Tobin Bell"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rLNSOudrayDBo1uqXjrhxcjODIC.jpg",
+          "alt": "Poster for Saw",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Saw – TMDB",
+            "url": "https://www.themoviedb.org/movie/176",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/176",
+      "sources": [
+        {
+          "title": "Saw – TMDB",
+          "url": "https://www.themoviedb.org/movie/176",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-673",
+      "category": "movies",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "summary": "Year three at Hogwarts means new fun and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time.",
+      "quality": "single-source",
+      "date": "2004-05-31",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-05-31"
+        },
+        {
+          "label": "Director",
+          "value": "Alfonso Cuarón"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Radcliffe, Rupert Grint, Emma Watson"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+          "alt": "Poster for Harry Potter and the Prisoner of Azkaban",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harry Potter and the Prisoner of Azkaban – TMDB",
+            "url": "https://www.themoviedb.org/movie/673",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/673",
+      "sources": [
+        {
+          "title": "Harry Potter and the Prisoner of Azkaban – TMDB",
+          "url": "https://www.themoviedb.org/movie/673",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9806",
+      "category": "movies",
+      "title": "The Incredibles",
+      "summary": "Bob Parr has given up his superhero days to log in time as an insurance adjuster and raise his three children with his formerly heroic wife in suburbia.",
+      "quality": "single-source",
+      "date": "2004-10-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-10-27"
+        },
+        {
+          "label": "Director",
+          "value": "Brad Bird"
+        },
+        {
+          "label": "Starring",
+          "value": "Craig T. Nelson, Holly Hunter, Sarah Vowell"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+          "alt": "Poster for The Incredibles",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Incredibles – TMDB",
+            "url": "https://www.themoviedb.org/movie/9806",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9806",
+      "sources": [
+        {
+          "title": "The Incredibles – TMDB",
+          "url": "https://www.themoviedb.org/movie/9806",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-558",
+      "category": "movies",
+      "title": "Spider-Man 2",
+      "summary": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock.",
+      "quality": "single-source",
+      "date": "2004-06-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-06-25"
+        },
+        {
+          "label": "Director",
+          "value": "Sam Raimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Tobey Maguire, Kirsten Dunst, James Franco"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg",
+          "alt": "Poster for Spider-Man 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spider-Man 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/558",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/558",
+      "sources": [
+        {
+          "title": "Spider-Man 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/558",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-38",
+      "category": "movies",
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "summary": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same.",
+      "quality": "single-source",
+      "date": "2004-03-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-03-19"
+        },
+        {
+          "label": "Director",
+          "value": "Michel Gondry"
+        },
+        {
+          "label": "Starring",
+          "value": "Jim Carrey, Kate Winslet, Kirsten Dunst"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+          "alt": "Poster for Eternal Sunshine of the Spotless Mind",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Eternal Sunshine of the Spotless Mind – TMDB",
+            "url": "https://www.themoviedb.org/movie/38",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/38",
+      "sources": [
+        {
+          "title": "Eternal Sunshine of the Spotless Mind – TMDB",
+          "url": "https://www.themoviedb.org/movie/38",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-393",
+      "category": "movies",
+      "title": "Kill Bill: Vol. 2",
+      "summary": "The Bride unwaveringly continues on her roaring rampage of revenge against the band of assassins who had tried to kill her and her unborn child.",
+      "quality": "single-source",
+      "date": "2004-04-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-04-16"
+        },
+        {
+          "label": "Director",
+          "value": "Quentin Tarantino"
+        },
+        {
+          "label": "Starring",
+          "value": "Uma Thurman, David Carradine, Daryl Hannah"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
+          "alt": "Poster for Kill Bill: Vol. 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Kill Bill: Vol. 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/393",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/393",
+      "sources": [
+        {
+          "title": "Kill Bill: Vol. 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/393",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-809",
+      "category": "movies",
+      "title": "Shrek 2",
+      "summary": "Happily ever after never seemed so far far away when a trip to meet the in-laws turns into a hilariously twisted adventure for Shrek and Fiona.",
+      "quality": "single-source",
+      "date": "2004-05-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-05-19"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Adamson"
+        },
+        {
+          "label": "Starring",
+          "value": "Mike Myers, Eddie Murphy, Cameron Diaz"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+          "alt": "Poster for Shrek 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Shrek 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/809",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/809",
+      "sources": [
+        {
+          "title": "Shrek 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/809",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11036",
+      "category": "movies",
+      "title": "The Notebook",
+      "summary": "An epic love story centered around an older man who reads aloud to a woman with Alzheimer's.",
+      "quality": "single-source",
+      "date": "2004-06-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-06-25"
+        },
+        {
+          "label": "Director",
+          "value": "Nick Cassavetes"
+        },
+        {
+          "label": "Starring",
+          "value": "Ryan Gosling, Rachel McAdams, Gena Rowlands"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg",
+          "alt": "Poster for The Notebook",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Notebook – TMDB",
+            "url": "https://www.themoviedb.org/movie/11036",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11036",
+      "sources": [
+        {
+          "title": "The Notebook – TMDB",
+          "url": "https://www.themoviedb.org/movie/11036",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-652",
+      "category": "movies",
+      "title": "Troy",
+      "summary": "In year 1250 B.C. during the late Bronze age, two emerging nations begin to clash.",
+      "quality": "single-source",
+      "date": "2004-05-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-05-13"
+        },
+        {
+          "label": "Director",
+          "value": "Wolfgang Petersen"
+        },
+        {
+          "label": "Starring",
+          "value": "Brad Pitt, Orlando Bloom, Eric Bana"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
+          "alt": "Poster for Troy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Troy – TMDB",
+            "url": "https://www.themoviedb.org/movie/652",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/652",
+      "sources": [
+        {
+          "title": "Troy – TMDB",
+          "url": "https://www.themoviedb.org/movie/652",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4935",
+      "category": "movies",
+      "title": "Howl's Moving Castle",
+      "summary": "Sophie, a young milliner, is turned into an elderly woman by a witch who enters her shop and curses her.",
+      "quality": "single-source",
+      "date": "2004-09-09",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2004-09-09"
+        },
+        {
+          "label": "Director",
+          "value": "Hayao Miyazaki"
+        },
+        {
+          "label": "Starring",
+          "value": "Chieko Baisho, Takuya Kimura, Akihiro Miwa"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+          "alt": "Poster for Howl's Moving Castle",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Howl's Moving Castle – TMDB",
+            "url": "https://www.themoviedb.org/movie/4935",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:11.840Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4935",
+      "sources": [
+        {
+          "title": "Howl's Moving Castle – TMDB",
+          "url": "https://www.themoviedb.org/movie/4935",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:11.840Z"
+        }
+      ]
+    }
+  ]
+}

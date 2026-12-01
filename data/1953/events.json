@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "year": 1953,
+  "topic": "events",
+  "contentVersion": "f58c62738a45",
+  "generatedAt": "2026-11-07T19:12:20.655Z",
+  "artifacts": [
+    {
+      "id": "wp-1953-0a70cba7ec",
+      "category": "events",
+      "title": "Estonian émigrés found a government-in-exile in Oslo.",
+      "summary": "Estonian émigrés found a government-in-exile in Oslo.",
+      "quality": "single-source",
+      "date": "1953-01-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-01-12"
+        },
+        {
+          "label": "About",
+          "value": "Estonian government-in-exile"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Estonian_government-in-exile",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-bb2f2c5ff3",
+      "category": "events",
+      "title": "71.1% of all television sets in the United States are tuned into I Love Lucy, to watch Lucy give birth to Little Ricky…",
+      "summary": "71.1% of all television sets in the United States are tuned into I Love Lucy, to watch Lucy give birth to Little Ricky, which is more people than those who tune into Dwight Eisenhower's inauguration the next day.",
+      "quality": "single-source",
+      "date": "1953-01-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-01-19"
+        },
+        {
+          "label": "About",
+          "value": "I Love Lucy"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-caaeb55764",
+      "category": "events",
+      "title": "The surge of the North Sea flood continues from the previous day.",
+      "summary": "The surge of the North Sea flood continues from the previous day.",
+      "quality": "partial",
+      "date": "1953-02-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-02-01"
+        },
+        {
+          "label": "About",
+          "value": "North Sea flood of 1953"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Watersnoodramp_1953.jpg/960px-Watersnoodramp_1953.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "North Sea flood of 1953",
+          "rights": "Public domain · Agency for International Development",
+          "source": {
+            "title": "File:Watersnoodramp_1953.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWatersnoodramp_1953.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        },
+        {
+          "title": "Wikidata Q504934",
+          "url": "https://www.wikidata.org/wiki/Q504934",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-b652ace3f9",
+      "category": "events",
+      "title": "The 25th Academy Awards Ceremony is held (the first one broadcast on television).",
+      "summary": "The 25th Academy Awards Ceremony is held (the first one broadcast on television).",
+      "quality": "verified",
+      "date": "1953-03-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-03-19"
+        },
+        {
+          "label": "About",
+          "value": "25th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/25th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        },
+        {
+          "title": "Wikidata Q614408",
+          "url": "https://www.wikidata.org/wiki/Q614408",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-a851699197",
+      "category": "events",
+      "title": "Elizabeth II is crowned Queen of the United Kingdom and the other Commonwealth realms, at Westminster Abbey.",
+      "summary": "Elizabeth II is crowned Queen of the United Kingdom and the other Commonwealth realms, at Westminster Abbey.",
+      "quality": "verified",
+      "date": "1953-06-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-06-02"
+        },
+        {
+          "label": "About",
+          "value": "Coronation of Elizabeth II"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Queen_Elizabeth_II_on_her_Coronation_Day.jpg/960px-Queen_Elizabeth_II_on_her_Coronation_Day.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Coronation of Elizabeth II",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Queen_Elizabeth_II_on_her_Coronation_Day.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AQueen_Elizabeth_II_on_her_Coronation_Day.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Coronation_of_Elizabeth_II",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        },
+        {
+          "title": "Wikidata Q3797766",
+          "url": "https://www.wikidata.org/wiki/Q3797766",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-cbe2f1c34b",
+      "category": "events",
+      "title": "Fidel Castro and his brother lead a disastrous assault on the Moncada Barracks, preliminary to the Cuban Revolution.",
+      "summary": "Fidel Castro and his brother lead a disastrous assault on the Moncada Barracks, preliminary to the Cuban Revolution.",
+      "quality": "verified",
+      "date": "1953-07-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-07-26"
+        },
+        {
+          "label": "About",
+          "value": "Cuban Revolution"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Moncadabarracks1953.jpg/960px-Moncadabarracks1953.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Attack on the Moncada Barracks",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Moncadabarracks1953.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMoncadabarracks1953.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cuban_Revolution",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        },
+        {
+          "title": "Wikidata Q11264",
+          "url": "https://www.wikidata.org/wiki/Q11264",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-8b428af67c",
+      "category": "events",
+      "title": "Cold War: 1953 Iranian coup d'état – Overthrow of the democratically elected Prime Minister of Iran, Mohammad Mosaddegh…",
+      "summary": "Cold War: 1953 Iranian coup d'état – Overthrow of the democratically elected Prime Minister of Iran, Mohammad Mosaddegh, by Iranian military in favour of strengthening the monarchical rule of the Shah, Mohammad Reza Pahlavi, with the support of the United States Central Intelligence Agency (as \"Operation Ajax\") and the United Kingdom.",
+      "quality": "partial",
+      "date": "1953-08-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-08-15"
+        },
+        {
+          "label": "About",
+          "value": "1953 Iranian coup d'état"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Operationajax.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "1953 Iranian coup d'état",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Operationajax.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOperationajax.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1953_Iranian_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        },
+        {
+          "title": "Wikidata Q593774",
+          "url": "https://www.wikidata.org/wiki/Q593774",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-2965e6b46f",
+      "category": "events",
+      "title": "West German federal election, 1953: Konrad Adenauer is re-elected as German chancellor.",
+      "summary": "West German federal election, 1953: Konrad Adenauer is re-elected as German chancellor.",
+      "quality": "partial",
+      "date": "1953-10-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-10-09"
+        },
+        {
+          "label": "About",
+          "value": "1953 West German federal election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Konrad_Adenauer_Bouserath2_1953_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "1953 West German federal election",
+          "rights": "CC BY-SA 3.0 de · Peter Bouserath",
+          "source": {
+            "title": "File:Konrad_Adenauer_Bouserath2_1953_(3x4_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKonrad_Adenauer_Bouserath2_1953_(3x4_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1953_West_German_federal_election",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        },
+        {
+          "title": "Wikidata Q699784",
+          "url": "https://www.wikidata.org/wiki/Q699784",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-f2b1e7a49b",
+      "category": "events",
+      "title": "Alto Broadcasting System (ABS) in the Philippines makes the first television broadcast in southeast Asia, through DZAQ-TV.",
+      "summary": "Alto Broadcasting System (ABS) in the Philippines makes the first television broadcast in southeast Asia, through DZAQ-TV. Alto Broadcasting System is the predecessor of what will later become ABS-CBN Corporation.",
+      "quality": "single-source",
+      "date": "1953-10-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-10-23"
+        },
+        {
+          "label": "About",
+          "value": "DWWX-TV"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/DWWX-TV",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-f6a5a0ef2d",
+      "category": "events",
+      "title": "Cambodia becomes independent from France.",
+      "summary": "Cambodia becomes independent from France.",
+      "quality": "single-source",
+      "date": "1953-11-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-11-09"
+        },
+        {
+          "label": "About",
+          "value": "Kingdom of Cambodia (1953–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_Cambodia.svg/960px-Flag_of_Cambodia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Kingdom of Cambodia (1953–1970)",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Flag_of_Cambodia.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Cambodia.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kingdom_of_Cambodia_(1953%E2%80%931970)",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-b4d60adac1",
+      "category": "events",
+      "title": "With the NBC Symphony Orchestra, conductor Arturo Toscanini performs what he claims is his favorite Beethoven symphony, Eroica…",
+      "summary": "With the NBC Symphony Orchestra, conductor Arturo Toscanini performs what he claims is his favorite Beethoven symphony, Eroica, for the last time. The live performance is broadcast across the United States on radio, and later released on records and CD.",
+      "quality": "single-source",
+      "date": "1953-12-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-12-06"
+        },
+        {
+          "label": "About",
+          "value": "Ludwig van Beethoven"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1953-3b08ebe0b8",
+      "category": "events",
+      "title": "The U.S. Federal Communications Commission (FCC) approves color television (using the NTSC standard).",
+      "summary": "The U.S. Federal Communications Commission (FCC) approves color television (using the NTSC standard).",
+      "quality": "single-source",
+      "date": "1953-12-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1953-12-17"
+        },
+        {
+          "label": "About",
+          "value": "NTSC"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/NTSC",
+      "sources": [
+        {
+          "title": "1953 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1953",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:21.618Z"
+        }
+      ]
+    }
+  ]
+}

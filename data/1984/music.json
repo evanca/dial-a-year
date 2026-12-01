@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "year": 1984,
+  "topic": "music",
+  "contentVersion": "414876a59202",
+  "generatedAt": "2026-11-06T19:24:14.619Z",
+  "artifacts": [
+    {
+      "id": "mb-0da580f2-6768-498f-af9d-2becaddf15e0",
+      "category": "music",
+      "title": "Ride the Lightning — Metallica",
+      "summary": "Album by Metallica, first released 1984-07-27.",
+      "quality": "verified",
+      "date": "1984-07-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "1984-07-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0da580f2-6768-498f-af9d-2becaddf15e0",
+      "sources": [
+        {
+          "title": "Ride the Lightning – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0da580f2-6768-498f-af9d-2becaddf15e0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q190989",
+          "url": "https://www.wikidata.org/wiki/Q190989",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4d50VgYqfw1Rd0knRRL3qv",
+      "spotifyAlbumId": "4K5E5mWQbECn9aThu6Xnkx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0296a926d07aea417327ea024a"
+    },
+    {
+      "id": "mb-44c90c72-76b5-3c13-890e-3d37f21c10c9",
+      "category": "music",
+      "title": "The Works — Queen",
+      "summary": "Album by Queen, first released 1984-02-27.",
+      "quality": "verified",
+      "date": "1984-02-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1984-02-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/44c90c72-76b5-3c13-890e-3d37f21c10c9",
+      "sources": [
+        {
+          "title": "The Works – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/44c90c72-76b5-3c13-890e-3d37f21c10c9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q224641",
+          "url": "https://www.wikidata.org/wiki/Q224641",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5RS9xkMuDmeVISqGDBmnSa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025be5f807f6f0549e198a44b4"
+    },
+    {
+      "id": "mb-60a20bc8-acac-3cbb-99f9-ce458317233a",
+      "category": "music",
+      "title": "Powerslave — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1984-09-03.",
+      "quality": "verified",
+      "date": "1984-09-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1984-09-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/60a20bc8-acac-3cbb-99f9-ce458317233a",
+      "sources": [
+        {
+          "title": "Powerslave – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/60a20bc8-acac-3cbb-99f9-ce458317233a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q308899",
+          "url": "https://www.wikidata.org/wiki/Q308899",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "70wXUzmg3tk3Ci2Ixg1YwO",
+      "spotifyAlbumId": "4hFcwazEjeg3gJEu0AuxM7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022dfddae87fa3a8a09bc5b666"
+    },
+    {
+      "id": "mb-b69580b9-7050-3994-b544-4407a22c097a",
+      "category": "music",
+      "title": "Like a Virgin — Madonna",
+      "summary": "Album by Madonna, first released 1984-11-13.",
+      "quality": "partial",
+      "date": "1984-11-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1984-11-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b69580b9-7050-3994-b544-4407a22c097a",
+      "sources": [
+        {
+          "title": "Like a Virgin – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b69580b9-7050-3994-b544-4407a22c097a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q250406",
+          "url": "https://www.wikidata.org/wiki/Q250406",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1ZPlNanZsJSPK5h9YZZFbZ",
+      "spotifyAlbumId": "2IU9ftOgyRL2caQGWK1jjX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0299d424b0873a9a714279a9f3"
+    },
+    {
+      "id": "mb-c84d00f4-afd3-3184-be62-6ae5f135aa38",
+      "category": "music",
+      "title": "The Unforgettable Fire — U2",
+      "summary": "Album by U2, first released 1984-10-01.",
+      "quality": "verified",
+      "date": "1984-10-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "1984-10-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c84d00f4-afd3-3184-be62-6ae5f135aa38",
+      "sources": [
+        {
+          "title": "The Unforgettable Fire – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c84d00f4-afd3-3184-be62-6ae5f135aa38",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q536336",
+          "url": "https://www.wikidata.org/wiki/Q536336",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5wtQT1RkWaSKxbmVMMo0FU",
+      "spotifyAlbumId": "3FFosIE1A9HGRrinKTcBQ3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f3a97984c9fb5074f87e938d"
+    },
+    {
+      "id": "mb-cb453955-e748-31c2-91e6-db01681886a5",
+      "category": "music",
+      "title": "The Red Hot Chili Peppers — The Red Hot Chili Peppers",
+      "summary": "Album by The Red Hot Chili Peppers, first released 1984-08-10.",
+      "quality": "verified",
+      "date": "1984-08-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "1984-08-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cb453955-e748-31c2-91e6-db01681886a5",
+      "sources": [
+        {
+          "title": "The Red Hot Chili Peppers – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cb453955-e748-31c2-91e6-db01681886a5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q330725",
+          "url": "https://www.wikidata.org/wiki/Q330725",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5QxFTj8ar3blXVyVEo2rxD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0229e7d4966ce2ec927224b730"
+    },
+    {
+      "id": "mb-3c39a076-8e52-38f2-8076-260d0672fb23",
+      "category": "music",
+      "title": "Born in the U.S.A. — Bruce Springsteen",
+      "summary": "Album by Bruce Springsteen, first released 1984-05.",
+      "quality": "partial",
+      "date": "1984-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bruce Springsteen"
+        },
+        {
+          "label": "Released",
+          "value": "1984-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3c39a076-8e52-38f2-8076-260d0672fb23",
+      "sources": [
+        {
+          "title": "Born in the U.S.A. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3c39a076-8e52-38f2-8076-260d0672fb23",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q40425",
+          "url": "https://www.wikidata.org/wiki/Q40425",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0PMasrHdpaoIRuHuhHp72O",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77"
+    },
+    {
+      "id": "mb-b3100982-db15-3a4b-a3ed-363c91cb40de",
+      "category": "music",
+      "title": "Some Great Reward — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 1984-09-24.",
+      "quality": "verified",
+      "date": "1984-09-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "1984-09-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b3100982-db15-3a4b-a3ed-363c91cb40de",
+      "sources": [
+        {
+          "title": "Some Great Reward – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b3100982-db15-3a4b-a3ed-363c91cb40de",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q734543",
+          "url": "https://www.wikidata.org/wiki/Q734543",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1jqM7FMhL5DXqBSGQhVBel",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022ed1d0bdbc3deeed5a453d53"
+    },
+    {
+      "id": "mb-961c7742-3311-32ee-beee-58ac8dbe08f4",
+      "category": "music",
+      "title": "The Pros and Cons of Hitch Hiking — Roger Waters",
+      "summary": "Album by Roger Waters, first released 1984-04-30.",
+      "quality": "partial",
+      "date": "1984-04-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Roger Waters"
+        },
+        {
+          "label": "Released",
+          "value": "1984-04-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/961c7742-3311-32ee-beee-58ac8dbe08f4",
+      "sources": [
+        {
+          "title": "The Pros and Cons of Hitch Hiking – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/961c7742-3311-32ee-beee-58ac8dbe08f4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q653957",
+          "url": "https://www.wikidata.org/wiki/Q653957",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7nCAVgLq6kcrCb4pw2uXGH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0284d0334f13e94af359872454"
+    },
+    {
+      "id": "mb-41a276ce-ea2b-377c-9ad8-0ef0bfd1f5c2",
+      "category": "music",
+      "title": "Perfect Strangers — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1984-11-12.",
+      "quality": "partial",
+      "date": "1984-11-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1984-11-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/41a276ce-ea2b-377c-9ad8-0ef0bfd1f5c2",
+      "sources": [
+        {
+          "title": "Perfect Strangers – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/41a276ce-ea2b-377c-9ad8-0ef0bfd1f5c2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q375030",
+          "url": "https://www.wikidata.org/wiki/Q375030",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2JhJOPGvtqMpj5RQC8cIYf",
+      "spotifyAlbumId": "6qbsMDJ0kNKlROFRiK3uQB",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d517e371476b4420131ede41"
+    },
+    {
+      "id": "mb-d60113b0-ab11-3c61-b74b-160cb1ed5fc6",
+      "category": "music",
+      "title": "Bon Jovi — Bon Jovi",
+      "summary": "Album by Bon Jovi, first released 1984-01-23.",
+      "quality": "partial",
+      "date": "1984-01-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bon Jovi"
+        },
+        {
+          "label": "Released",
+          "value": "1984-01-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d60113b0-ab11-3c61-b74b-160cb1ed5fc6",
+      "sources": [
+        {
+          "title": "Bon Jovi – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d60113b0-ab11-3c61-b74b-160cb1ed5fc6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q834415",
+          "url": "https://www.wikidata.org/wiki/Q834415",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1UUOBzIHw0noiRGRpbt3sz",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ede118b5f0e159dd18d42b90"
+    },
+    {
+      "id": "mb-a00ff762-f474-39f0-9fa2-b5e24db7fd97",
+      "category": "music",
+      "title": "Defenders of the Faith — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1984-01-04.",
+      "quality": "verified",
+      "date": "1984-01-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1984-01-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a00ff762-f474-39f0-9fa2-b5e24db7fd97",
+      "sources": [
+        {
+          "title": "Defenders of the Faith – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a00ff762-f474-39f0-9fa2-b5e24db7fd97",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:47.214Z"
+        },
+        {
+          "title": "Wikidata Q830956",
+          "url": "https://www.wikidata.org/wiki/Q830956",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3OLD4pHbtPtGmlU3YdLjaW",
+      "spotifyAlbumId": "14XCQIisgyMIY55Tj3gCEP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a1e9704ccf1605da2f625b3c"
+    }
+  ]
+}

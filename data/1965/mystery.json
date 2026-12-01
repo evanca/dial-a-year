@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "year": 1965,
+  "topic": "mystery",
+  "contentVersion": "612e9ea9f3b6",
+  "generatedAt": "2026-11-06T07:16:56.152Z",
+  "artifacts": [
+    {
+      "id": "ufo-kecksburg-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Kecksburg UFO incident",
+      "summary": "Local newspapers and newscasts reported a fireball observed in the skies over Kecksburg. According to some residents, they found an acorn-shaped object in the woods.",
+      "quality": "single-source",
+      "date": "1965-12-09",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1965-12-09"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Kecksburg, Pennsylvania"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Kecksburg UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-exeter-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "The Incident at Exeter",
+      "summary": "Numerous people reported pulsating UFOs in Exeter, New Hampshire. The events were the subject of The Incident at Exeter by John G. Fuller.",
+      "quality": "single-source",
+      "date": "1965-09-03",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1965-09-03"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Exeter, New Hampshire"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Exeter_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Exeter incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Exeter_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-ufo-sightings-in-france",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "The Valensole UFO incident",
+      "summary": "French farmer, Maurice Massé, witnessed a spherical vehicle in his lavender field. He noticed and approached two individuals that he observed near the vehicle, but after one pointed a tube in his direction, he stood still feeling paralyzed.",
+      "quality": "single-source",
+      "date": "1965-07-01",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1965-07-01"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "France; Valensole, Provence-Alpes-Côte d'Azur"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UFO_sightings_in_France",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "UFO sightings in France – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_France",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

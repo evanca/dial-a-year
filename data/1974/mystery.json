@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 1974,
+  "topic": "mystery",
+  "contentVersion": "cfbf46c0ba3f",
+  "generatedAt": "2026-11-06T07:16:59.825Z",
+  "artifacts": [
+    {
+      "id": "ufo-nobody-told-me",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "John Lennon UFO incident",
+      "summary": "Musician John Lennon and then-assistant May Pang report seeing a craft emitting lights that changed color in the night sky above their Manhattan penthouse. Lennon would later reference this experience in his song \"Nobody Told Me\". |}",
+      "quality": "single-source",
+      "date": "1974-08-23",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1974-08-23"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; New York City, New York"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nobody_Told_Me",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Nobody Told Me – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nobody_Told_Me",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

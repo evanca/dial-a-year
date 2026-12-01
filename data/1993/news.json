@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 1993,
+  "topic": "news",
+  "contentVersion": "9a1b50429c59",
+  "generatedAt": "2026-11-07T19:23:32.073Z",
+  "artifacts": [
+    {
+      "id": "hl-1993-2fb245707d",
+      "category": "news",
+      "title": "The Red Line Officially Begins Service in Los Angeles",
+      "summary": "The Red Line (later known as the B Line) officially begins service in Los Angeles, becoming the first underground rapid transit line to open in almost 70 years.",
+      "quality": "single-source",
+      "date": "1993-01-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-01-30"
+        },
+        {
+          "label": "Byline",
+          "value": "January 30, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "B Line (Los Angeles Metro)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/B_Line_(Los_Angeles_Metro)",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-60884ebc6a",
+      "category": "news",
+      "title": "Members of the Right-Wing Austrian Freedom Party of Austria Split",
+      "summary": "Members of the right-wing Austrian Freedom Party of Austria split to form the Liberal Forum in protest against the increasing nationalistic bent of the party.",
+      "quality": "single-source",
+      "date": "1993-02-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-02-04"
+        },
+        {
+          "label": "Byline",
+          "value": "February 4, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "Liberal Forum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Liberal_Forum",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-1e65931b39",
+      "category": "news",
+      "title": "The 65th Academy Awards Held at the Dorothy Chandler Pavilion",
+      "summary": "The 65th Academy Awards, hosted by Billy Crystal, are held at the Dorothy Chandler Pavilion in Los Angeles, with Unforgiven winning Best Picture.",
+      "quality": "verified",
+      "date": "1993-03-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-03-29"
+        },
+        {
+          "label": "Byline",
+          "value": "March 29, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "65th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/65th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q222461",
+          "url": "https://www.wikidata.org/wiki/Q222461",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-db25c06eb1",
+      "category": "news",
+      "title": "The General People's Congress of Yemen Wins a Plurality of 121 Seats",
+      "summary": "1993 Yemeni parliamentary election: The General People's Congress of Yemen wins a plurality of 121 seats.",
+      "quality": "verified",
+      "date": "1993-04-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-04-27"
+        },
+        {
+          "label": "Byline",
+          "value": "April 27, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "1993 Yemeni parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1993_Yemeni_parliamentary_election",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q8052130",
+          "url": "https://www.wikidata.org/wiki/Q8052130",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-29c88557d3",
+      "category": "news",
+      "title": "UNOSOM II Assumes the Somali Duties of the Dissolved UNITAF",
+      "summary": "UNOSOM II assumes the Somali duties of the dissolved UNITAF.",
+      "quality": "partial",
+      "date": "1993-05-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-05-04"
+        },
+        {
+          "label": "Byline",
+          "value": "May 4, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "United Nations Operation in Somalia II"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations_Operation_in_Somalia_II",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q1778229",
+          "url": "https://www.wikidata.org/wiki/Q1778229",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-af516d8da5",
+      "category": "news",
+      "title": "Japan's New Party Sakigake Breaks Away from the Liberal Democratic Party",
+      "summary": "Japan's New Party Sakigake breaks away from the Liberal Democratic Party.",
+      "quality": "single-source",
+      "date": "1993-06-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-06-22"
+        },
+        {
+          "label": "Byline",
+          "value": "June 22, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "New Party Sakigake"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/New_Party_Sakigake",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-9493644279",
+      "category": "news",
+      "title": "Miguel Indurain Wins the 1993 Tour de France",
+      "summary": "Miguel Indurain wins the 1993 Tour de France.",
+      "quality": "partial",
+      "date": "1993-07-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-07-26"
+        },
+        {
+          "label": "Byline",
+          "value": "July 26, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "1993 Tour de France"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1993_Tour_de_France",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q830097",
+          "url": "https://www.wikidata.org/wiki/Q830097",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-f2788fcf2e",
+      "category": "news",
+      "title": "PoSAT-1 Launched on Board French Rocket Ariane 4",
+      "summary": "PoSAT-1 (the first Portuguese satellite) is launched on board French rocket Ariane 4.",
+      "quality": "single-source",
+      "date": "1993-09-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-09-26"
+        },
+        {
+          "label": "Byline",
+          "value": "September 26, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "PoSAT-1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/PoSAT-1",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-d6b1cf40a8",
+      "category": "news",
+      "title": "Andreas Papandreou Begins His Second Term as Prime Minister of Greece",
+      "summary": "1993 Greek legislative election: Andreas Papandreou begins his second term as Prime Minister of Greece.",
+      "quality": "partial",
+      "date": "1993-10-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-10-13"
+        },
+        {
+          "label": "Byline",
+          "value": "October 13, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "1993 Greek parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1993_Greek_parliamentary_election",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q2052966",
+          "url": "https://www.wikidata.org/wiki/Q2052966",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1993-fe5ef2c657",
+      "category": "news",
+      "title": "NASA Launches the Space Shuttle Endeavour on a Mission",
+      "summary": "STS-61: NASA launches the Space Shuttle Endeavour on a mission to repair an optical flaw in the Hubble Space Telescope.",
+      "quality": "single-source",
+      "date": "1993-12-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-12-02"
+        },
+        {
+          "label": "Byline",
+          "value": "December 2, 1993 · Wikipedia, events of 1993"
+        },
+        {
+          "label": "About",
+          "value": "STS-61"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-61",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    }
+  ]
+}

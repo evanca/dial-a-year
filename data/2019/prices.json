@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 2019,
+  "topic": "prices",
+  "contentVersion": "efc33d75a568",
+  "generatedAt": "2026-11-02T14:44:54.657Z",
+  "reference": {
+    "year": 2026,
+    "through": "2026-09",
+    "months": 9,
+    "source": {
+      "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, Jan–Sep 2026 average",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "license": "Public domain (U.S. government work)"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "bls-cpi-2019",
+      "category": "prices",
+      "title": "$1 in 2019 = $1.30 in 2026",
+      "summary": "By the US consumer price index (CPI-U, US city average, all items), what cost $1 in 2019 cost $1.30 in 2026. This is inflation equivalence in US dollars, not the price of any one thing.",
+      "quality": "single-source",
+      "date": "2019",
+      "country": "US",
+      "facts": [
+        {
+          "label": "CPI-U 2019 average",
+          "value": "255.7"
+        },
+        {
+          "label": "CPI-U 2026 average",
+          "value": "332.2"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "CUUR0000SA0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, not seasonally adjusted",
+          "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:54.439Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-eggs-2019",
+      "category": "prices",
+      "title": "A dozen eggs: $1.40",
+      "summary": "The average US price of a dozen grade A large eggs in 2019, from BLS monthly price surveys; in 2026 it was $2.30.",
+      "quality": "single-source",
+      "date": "2019",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2019 average",
+          "value": "$1.40"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$1.81"
+        },
+        {
+          "label": "2026 average",
+          "value": "$2.30"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000708111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000708111: average price, a dozen grade A large eggs, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000708111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:54.439Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bread-2019",
+      "category": "prices",
+      "title": "A pound of white bread: $1.30",
+      "summary": "The average US price of a pound of white bread in 2019, from BLS monthly price surveys; in 2026 it was $1.83.",
+      "quality": "single-source",
+      "date": "2019",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2019 average",
+          "value": "$1.30"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$1.69"
+        },
+        {
+          "label": "2026 average",
+          "value": "$1.83"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000702111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000702111: average price, a pound of white bread, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000702111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:54.439Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-milk-2019",
+      "category": "prices",
+      "title": "A gallon of milk: $3.04",
+      "summary": "The average US price of a gallon of whole milk in 2019, from BLS monthly price surveys; in 2026 it was $4.17.",
+      "quality": "single-source",
+      "date": "2019",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2019 average",
+          "value": "$3.04"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$3.95"
+        },
+        {
+          "label": "2026 average",
+          "value": "$4.17"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000709112"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000709112: average price, a gallon of whole milk, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000709112",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:54.439Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-gas-2019",
+      "category": "prices",
+      "title": "A gallon of gas: $2.64",
+      "summary": "The average US price of a gallon of unleaded regular gasoline in 2019, from BLS monthly price surveys; in 2026 it was $3.97.",
+      "quality": "single-source",
+      "date": "2019",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2019 average",
+          "value": "$2.64"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$3.43"
+        },
+        {
+          "label": "2026 average",
+          "value": "$3.97"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU000074714"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU000074714: average price, a gallon of unleaded regular gasoline, US city average",
+          "url": "https://data.bls.gov/timeseries/APU000074714",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:54.439Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bananas-2019",
+      "category": "prices",
+      "title": "A pound of bananas: $0.57",
+      "summary": "The average US price of a pound of bananas in 2019, from BLS monthly price surveys; in 2026 it was $0.65.",
+      "quality": "single-source",
+      "date": "2019",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2019 average",
+          "value": "$0.57"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$0.75"
+        },
+        {
+          "label": "2026 average",
+          "value": "$0.65"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000711211"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000711211: average price, a pound of bananas, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000711211",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:54.439Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-usa-2019-07-09",
+      "category": "prices",
+      "title": "Big Mac in the United States: $4.71",
+      "summary": "A Big Mac cost 4.71 USD in the United States in The Economist's July 2019 Big Mac index survey.",
+      "quality": "single-source",
+      "date": "2019-07-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "4.71 USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2019-07-09"
+        },
+        {
+          "label": "Country",
+          "value": "United States"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-euz-2019-07-09",
+      "category": "prices",
+      "title": "Big Mac in the Euro area: 4.08 EUR ($4.57)",
+      "summary": "A Big Mac cost 4.08 EUR in the Euro area in The Economist's July 2019 Big Mac index survey, about $4.57 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2019-07-09",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "4.08 EUR"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$4.57"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "0.8923 EUR per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2019-07-09"
+        },
+        {
+          "label": "Country",
+          "value": "Euro area"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-gbr-2019-07-09",
+      "category": "prices",
+      "title": "Big Mac in Britain: 3.29 GBP ($4.10)",
+      "summary": "A Big Mac cost 3.29 GBP in Britain in The Economist's July 2019 Big Mac index survey, about $4.10 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2019-07-09",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "3.29 GBP"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$4.10"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "0.8022 GBP per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2019-07-09"
+        },
+        {
+          "label": "Country",
+          "value": "Britain"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-jpn-2019-07-09",
+      "category": "prices",
+      "title": "Big Mac in Japan: 390 JPY ($3.59)",
+      "summary": "A Big Mac cost 390 JPY in Japan in The Economist's July 2019 Big Mac index survey, about $3.59 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2019-07-09",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "390 JPY"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$3.59"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "108.8 JPY per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2019-07-09"
+        },
+        {
+          "label": "Country",
+          "value": "Japan"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-chn-2019-07-09",
+      "category": "prices",
+      "title": "Big Mac in China: 21 CNY ($3.05)",
+      "summary": "A Big Mac cost 21 CNY in China in The Economist's July 2019 Big Mac index survey, about $3.05 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2019-07-09",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "21 CNY"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$3.05"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "6.885 CNY per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2019-07-09"
+        },
+        {
+          "label": "Country",
+          "value": "China"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-bra-2019-07-09",
+      "category": "prices",
+      "title": "Big Mac in Brazil: 17.50 BRL ($4.60)",
+      "summary": "A Big Mac cost 17.50 BRL in Brazil in The Economist's July 2019 Big Mac index survey, about $4.60 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2019-07-09",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "17.50 BRL"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$4.60"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "3.807 BRL per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2019-07-09"
+        },
+        {
+          "label": "Country",
+          "value": "Brazil"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    }
+  ]
+}

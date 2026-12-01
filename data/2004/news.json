@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "year": 2004,
+  "topic": "news",
+  "contentVersion": "2a267c6f46c0",
+  "generatedAt": "2026-11-07T19:26:11.281Z",
+  "artifacts": [
+    {
+      "id": "hl-2004-95dc20f3f0",
+      "category": "news",
+      "title": "NASA's Spirit Rover Lands on the Surface of Mars",
+      "summary": "NASA's Spirit rover lands on the surface of Mars.",
+      "quality": "single-source",
+      "date": "2004-01-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-01-04"
+        },
+        {
+          "label": "Byline",
+          "value": "January 4, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "Mars"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-e32832cdd0",
+      "category": "news",
+      "title": "Haitian President Jean-Bertrand Aristide Overthrown in a Coup D'état",
+      "summary": "Haitian president Jean-Bertrand Aristide is overthrown in a coup d'état.",
+      "quality": "verified",
+      "date": "2004-02-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-02-29"
+        },
+        {
+          "label": "Byline",
+          "value": "February 29, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "2004 Haitian coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2004_Haitian_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        },
+        {
+          "title": "Wikidata Q2883469",
+          "url": "https://www.wikidata.org/wiki/Q2883469",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-e0d797219b",
+      "category": "news",
+      "title": "Russia Launches the Soyuz TMA-4 Mission",
+      "summary": "Russia launches the Soyuz TMA-4 mission.",
+      "quality": "single-source",
+      "date": "2004-04-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-04-19"
+        },
+        {
+          "label": "Byline",
+          "value": "April 19, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz TMA-4"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_TMA-4",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-082670dff4",
+      "category": "news",
+      "title": "The Seattle Central Library Opens in Seattle, Washington",
+      "summary": "The Seattle Central Library opens in Seattle, Washington.",
+      "quality": "single-source",
+      "date": "2004-05-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-05-23"
+        },
+        {
+          "label": "Byline",
+          "value": "May 23, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "Seattle Central Library"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Seattle_Central_Library",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-f84d81644b",
+      "category": "news",
+      "title": "The United Nations Stabilisation Mission in Haiti Peacekeeping Mission Begins in Haiti",
+      "summary": "The United Nations Stabilisation Mission in Haiti (MINUSTAH) peacekeeping mission begins in Haiti.",
+      "quality": "single-source",
+      "date": "2004-06-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-06-01"
+        },
+        {
+          "label": "Byline",
+          "value": "June 1, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "United Nations Stabilisation Mission in Haiti"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations_Stabilisation_Mission_in_Haiti",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-207e385579",
+      "category": "news",
+      "title": "The Cassini–Huygens Orbiter Reaches the Orbit of Saturn",
+      "summary": "The Cassini–Huygens orbiter reaches the orbit of Saturn.",
+      "quality": "single-source",
+      "date": "2004-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-07-01"
+        },
+        {
+          "label": "Byline",
+          "value": "July 1, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "Saturn"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saturn",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-392b250310",
+      "category": "news",
+      "title": "The Rio–Antirrio Bridge Opens in Greece",
+      "summary": "The Rio–Antirrio Bridge opens in Greece.",
+      "quality": "single-source",
+      "date": "2004-08-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-08-12"
+        },
+        {
+          "label": "Byline",
+          "value": "August 12, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "Rio–Antirrio Bridge"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rio%E2%80%93Antirrio_Bridge",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-a0732f237d",
+      "category": "news",
+      "title": "The Scottish Parliament Building Opens",
+      "summary": "The Scottish Parliament Building opens.",
+      "quality": "single-source",
+      "date": "2004-09-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-09-07"
+        },
+        {
+          "label": "Byline",
+          "value": "September 7, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "Scottish Parliament Building"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Scottish_Parliament_Building",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-df9ec8fa1d",
+      "category": "news",
+      "title": "Afghanistan Holds Its First Presidential Election",
+      "summary": "Afghanistan holds its first presidential election. Hamid Karzai wins with 55.4 percent of the vote.",
+      "quality": "verified",
+      "date": "2004-10-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-10-09"
+        },
+        {
+          "label": "Byline",
+          "value": "October 9, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "2004 Afghan presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2004_Afghan_presidential_election",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        },
+        {
+          "title": "Wikidata Q8464",
+          "url": "https://www.wikidata.org/wiki/Q8464",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2004-a66feb6966",
+      "category": "news",
+      "title": "NASA Launches the Swift Gamma-Ray Burst Explorer Telescope",
+      "summary": "NASA launches the Swift Gamma-Ray Burst Explorer telescope.",
+      "quality": "single-source",
+      "date": "2004-11-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-11-20"
+        },
+        {
+          "label": "Byline",
+          "value": "November 20, 2004 · Wikipedia, events of 2004"
+        },
+        {
+          "label": "About",
+          "value": "Neil Gehrels Swift Observatory"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "topic": "events",
+  "contentVersion": "e0192189995c",
+  "generatedAt": "2026-11-07T19:34:41.497Z",
+  "artifacts": [
+    {
+      "id": "wp-2024-d18e0012cd",
+      "category": "events",
+      "title": "2024 Taiwanese presidential election: Lai Ching-te of the ruling Democratic Progressive Party wins with 40% of the vote.",
+      "summary": "2024 Taiwanese presidential election: Lai Ching-te of the ruling Democratic Progressive Party wins with 40% of the vote.",
+      "quality": "verified",
+      "date": "2024-01-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-01-13"
+        },
+        {
+          "label": "About",
+          "value": "2024 Taiwanese presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/ROC_2024_Presidential_Election_County_level.svg/960px-ROC_2024_Presidential_Election_County_level.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2024 Taiwanese presidential election",
+          "rights": "CC BY-SA 4.0 · 沁水湾",
+          "source": {
+            "title": "File:ROC_2024_Presidential_Election_County_level.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AROC_2024_Presidential_Election_County_level.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_Taiwanese_presidential_election",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q84026635",
+          "url": "https://www.wikidata.org/wiki/Q84026635",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-9a9c99a8a2",
+      "category": "events",
+      "title": "2024 Russian presidential election: Incumbent Vladimir Putin is reelected for a fifth term.",
+      "summary": "2024 Russian presidential election: Incumbent Vladimir Putin is reelected for a fifth term.",
+      "quality": "verified",
+      "date": "2024-03-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-03-15"
+        },
+        {
+          "label": "About",
+          "value": "2024 Russian presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2024-russian-presidential-election-by-subject.svg/960px-2024-russian-presidential-election-by-subject.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2024 Russian presidential election",
+          "rights": "CC0 · GlebRyabov",
+          "source": {
+            "title": "File:2024-russian-presidential-election-by-subject.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2024-russian-presidential-election-by-subject.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_Russian_presidential_election",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q28810950",
+          "url": "https://www.wikidata.org/wiki/Q28810950",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-59ac100a06",
+      "category": "events",
+      "title": "Iran launches retaliatory strikes against Israel after an Israeli airstrike on the Iranian consulate in Damascus earlier in the month.",
+      "summary": "Iran launches retaliatory strikes against Israel after an Israeli airstrike on the Iranian consulate in Damascus earlier in the month.",
+      "quality": "verified",
+      "date": "2024-04-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-04-13"
+        },
+        {
+          "label": "About",
+          "value": "April 2024 Iranian strikes on Israel"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q125464497",
+          "url": "https://www.wikidata.org/wiki/Q125464497",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-4bc7323137",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2024 is held in Malmö, Sweden. Swiss contestant Nemo wins with the song \"The Code\".",
+      "summary": "The Eurovision Song Contest 2024 is held in Malmö, Sweden. Swiss contestant Nemo wins with the song \"The Code\".",
+      "quality": "verified",
+      "date": "2024-05-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-05-07"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2024"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ESC_2024_Map_2.svg/960px-ESC_2024_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2024",
+          "rights": "CC BY-SA 4.0 · ImStevan",
+          "source": {
+            "title": "File:ESC_2024_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2024_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2024",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q114565318",
+          "url": "https://www.wikidata.org/wiki/Q114565318",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-4315f65671",
+      "category": "events",
+      "title": "The 2024 ICC Men's T20 World Cup is co-hosted by the West Indies and the United States, and is won by India.",
+      "summary": "The 2024 ICC Men's T20 World Cup is co-hosted by the West Indies and the United States, and is won by India.",
+      "quality": "verified",
+      "date": "2024-06-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-06-01"
+        },
+        {
+          "label": "About",
+          "value": "2024 Men's T20 World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_Men's_T20_World_Cup",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q111568723",
+          "url": "https://www.wikidata.org/wiki/Q111568723",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-9a03ed4c0a",
+      "category": "events",
+      "title": "UEFA Euro 2024 is held in Germany, and is won by Spain.",
+      "summary": "UEFA Euro 2024 is held in Germany, and is won by Spain.",
+      "quality": "verified",
+      "date": "2024-06-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-06-14"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 2024"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2024",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q15098367",
+          "url": "https://www.wikidata.org/wiki/Q15098367",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-a9bf413cdc",
+      "category": "events",
+      "title": "While campaigning for the 2024 United States presidential election, former President Donald Trump is shot in the right ear…",
+      "summary": "While campaigning for the 2024 United States presidential election, former President Donald Trump is shot in the right ear in an assassination attempt at a rally he held near Butler, Pennsylvania.",
+      "quality": "partial",
+      "date": "2024-07-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-07-13"
+        },
+        {
+          "label": "About",
+          "value": "2024 United States presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Butler_Farm_Show_Airport_Trump_Rally_2024_02_%28cropped%29.jpg/960px-Butler_Farm_Show_Airport_Trump_Rally_2024_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Attempted assassination of Donald Trump in Pennsylvania",
+          "rights": "CC0 · Designism",
+          "source": {
+            "title": "File:Butler_Farm_Show_Airport_Trump_Rally_2024_02_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AButler_Farm_Show_Airport_Trump_Rally_2024_02_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q101110072",
+          "url": "https://www.wikidata.org/wiki/Q101110072",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-af4642ee5e",
+      "category": "events",
+      "title": "The 2024 Summer Olympics are held in Paris, France.",
+      "summary": "The 2024 Summer Olympics are held in Paris, France. The controversial opening ceremony and the boxing match of Luca Hámori and Imane Khelif spark international debate.",
+      "quality": "verified",
+      "date": "2024-07-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-07-26"
+        },
+        {
+          "label": "About",
+          "value": "2024 Summer Olympics"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/U_S_Olympic_Team_participates_in_2024_Opening_Ceremonies_in_Paris_%288554785%29.jpg/960px-U_S_Olympic_Team_participates_in_2024_Opening_Ceremonies_in_Paris_%288554785%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2024 Summer Olympics opening ceremony",
+          "rights": "Public domain · U.S. Army * by Sgt. 1st Class Kulani Lakanaria",
+          "source": {
+            "title": "File:U_S_Olympic_Team_participates_in_2024_Opening_Ceremonies_in_Paris_(8554785).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AU_S_Olympic_Team_participates_in_2024_Opening_Ceremonies_in_Paris_(8554785).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_Summer_Olympics",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q995653",
+          "url": "https://www.wikidata.org/wiki/Q995653",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-4fa5138c2e",
+      "category": "events",
+      "title": "The 2024 Summer Paralympics are held in Paris, France.",
+      "summary": "The 2024 Summer Paralympics are held in Paris, France.",
+      "quality": "verified",
+      "date": "2024-08-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-08-28"
+        },
+        {
+          "label": "About",
+          "value": "2024 Summer Paralympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_Summer_Paralympics",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q30748385",
+          "url": "https://www.wikidata.org/wiki/Q30748385",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-1e3f4e77a9",
+      "category": "events",
+      "title": "The 2024 ICC Women's T20 World Cup is held in the United Arab Emirates, and is won by New Zealand.",
+      "summary": "The 2024 ICC Women's T20 World Cup is held in the United Arab Emirates, and is won by New Zealand.",
+      "quality": "verified",
+      "date": "2024-10-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-10-03"
+        },
+        {
+          "label": "About",
+          "value": "2024 Women's T20 World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_Women's_T20_World_Cup",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q115937535",
+          "url": "https://www.wikidata.org/wiki/Q115937535",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-04e4aff0e9",
+      "category": "events",
+      "title": "South Korean President Yoon Suk Yeol declares martial law during a late-night address broadcast live on YTN television…",
+      "summary": "South Korean President Yoon Suk Yeol declares martial law during a late-night address broadcast live on YTN television, accusing the country's main opposition Democratic Party of sympathizing with North Korea and engaging in anti-state activities.",
+      "quality": "verified",
+      "date": "2024-12-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-12-03"
+        },
+        {
+          "label": "About",
+          "value": "2024 South Korean martial law crisis"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg/960px-2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2024 South Korean martial law crisis",
+          "rights": "CC BY-SA 4.0 · Hashflu",
+          "source": {
+            "title": "File:2024년_대한민국_계엄_반대_시위대_깃발.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q131380778",
+          "url": "https://www.wikidata.org/wiki/Q131380778",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2024-61e07eb446",
+      "category": "events",
+      "title": "FIFA announces that Morocco, Portugal and Spain will jointly host the 2030 World Cup, with anniversary matches to be held in Argentina…",
+      "summary": "FIFA announces that Morocco, Portugal and Spain will jointly host the 2030 World Cup, with anniversary matches to be held in Argentina, Paraguay and Uruguay, while Saudi Arabia is confirmed as the host for 2034.",
+      "quality": "single-source",
+      "date": "2024-12-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-12-11"
+        },
+        {
+          "label": "About",
+          "value": "FIFA"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/FIFA",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        }
+      ]
+    }
+  ]
+}

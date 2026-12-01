@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "year": 1946,
+  "topic": "music",
+  "contentVersion": "9d040e7ede74",
+  "generatedAt": "2026-11-07T19:35:39.969Z",
+  "artifacts": [
+    {
+      "id": "mb-48f05fdb-0a7b-3c7f-b62d-78923d167da7",
+      "category": "music",
+      "title": "The Voice of Frank Sinatra — Frank Sinatra",
+      "summary": "Album by Frank Sinatra, first released 1946-03-04.",
+      "quality": "verified",
+      "date": "1946-03-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra"
+        },
+        {
+          "label": "Released",
+          "value": "1946-03-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/48f05fdb-0a7b-3c7f-b62d-78923d167da7",
+      "sources": [
+        {
+          "title": "The Voice of Frank Sinatra – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/48f05fdb-0a7b-3c7f-b62d-78923d167da7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q1408639",
+          "url": "https://www.wikidata.org/wiki/Q1408639",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5OuCiNujsYnygLhJBm6MTr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fc19cc4b96e22c6e2d553154"
+    },
+    {
+      "id": "mb-8d864d7b-fd90-4a7b-885b-d9b206218a5c",
+      "category": "music",
+      "title": "Negroe Folksongs Sung by Lead Belly — Leadbelly",
+      "summary": "Album by Leadbelly, first released 1946.",
+      "quality": "verified",
+      "date": "1946",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Leadbelly"
+        },
+        {
+          "label": "Released",
+          "value": "1946"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8d864d7b-fd90-4a7b-885b-d9b206218a5c",
+      "sources": [
+        {
+          "title": "Negroe Folksongs Sung by Lead Belly – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8d864d7b-fd90-4a7b-885b-d9b206218a5c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q107272212",
+          "url": "https://www.wikidata.org/wiki/Q107272212",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-b9ebcd8b-4f00-452d-9706-3b1834d0bc36",
+      "category": "music",
+      "title": "King Cole Trio, Vol. 2 — King Cole Trio",
+      "summary": "Album by King Cole Trio, first released 1946-07.",
+      "quality": "verified",
+      "date": "1946-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "King Cole Trio"
+        },
+        {
+          "label": "Released",
+          "value": "1946-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b9ebcd8b-4f00-452d-9706-3b1834d0bc36",
+      "sources": [
+        {
+          "title": "King Cole Trio, Vol. 2 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b9ebcd8b-4f00-452d-9706-3b1834d0bc36",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q56677553",
+          "url": "https://www.wikidata.org/wiki/Q56677553",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-e320faa3-d962-39a8-91da-f5635dd3d561",
+      "category": "music",
+      "title": "Annie Get Your Gun — Irving Berlin",
+      "summary": "Album by Irving Berlin, first released 1946-07.",
+      "quality": "verified",
+      "date": "1946-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Irving Berlin"
+        },
+        {
+          "label": "Released",
+          "value": "1946-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e320faa3-d962-39a8-91da-f5635dd3d561",
+      "sources": [
+        {
+          "title": "Annie Get Your Gun – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e320faa3-d962-39a8-91da-f5635dd3d561",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q134375821",
+          "url": "https://www.wikidata.org/wiki/Q134375821",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-83e56562-56ae-426a-a2a3-0f3388526410",
+      "category": "music",
+      "title": "Vol. 1 — Ink Spots",
+      "summary": "Album by Ink Spots, first released 1946.",
+      "quality": "verified",
+      "date": "1946",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ink Spots"
+        },
+        {
+          "label": "Released",
+          "value": "1946"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/83e56562-56ae-426a-a2a3-0f3388526410",
+      "sources": [
+        {
+          "title": "Vol. 1 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/83e56562-56ae-426a-a2a3-0f3388526410",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q134462094",
+          "url": "https://www.wikidata.org/wiki/Q134462094",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-d7c2be43-2a15-4435-a5f2-7bd9221d2a33",
+      "category": "music",
+      "title": "A Cole Porter Review — David Rose & His Orchestra",
+      "summary": "Album by David Rose & His Orchestra, first released 1946-07.",
+      "quality": "verified",
+      "date": "1946-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Rose & His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1946-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d7c2be43-2a15-4435-a5f2-7bd9221d2a33",
+      "sources": [
+        {
+          "title": "A Cole Porter Review – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d7c2be43-2a15-4435-a5f2-7bd9221d2a33",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q134464147",
+          "url": "https://www.wikidata.org/wiki/Q134464147",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-b8219667-1592-4b67-b20e-4f0f79f01ea4",
+      "category": "music",
+      "title": "Selections From Rodgers and Hammerstein’s State Fair — Dick Haymes",
+      "summary": "Album by Dick Haymes, first released 1946.",
+      "quality": "verified",
+      "date": "1946",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dick Haymes"
+        },
+        {
+          "label": "Released",
+          "value": "1946"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b8219667-1592-4b67-b20e-4f0f79f01ea4",
+      "sources": [
+        {
+          "title": "Selections From Rodgers and Hammerstein’s State Fair – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b8219667-1592-4b67-b20e-4f0f79f01ea4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q134465776",
+          "url": "https://www.wikidata.org/wiki/Q134465776",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-13d06c0e-9aa0-413c-8a94-b31ca0da2122",
+      "category": "music",
+      "title": "Les Trois Cloches / Perrine était servante — Édith Piaf & Les Compagnons de la Chanson",
+      "summary": "Single by Édith Piaf & Les Compagnons de la Chanson, first released 1946-07.",
+      "quality": "verified",
+      "date": "1946-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Édith Piaf & Les Compagnons de la Chanson"
+        },
+        {
+          "label": "Released",
+          "value": "1946-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/13d06c0e-9aa0-413c-8a94-b31ca0da2122",
+      "sources": [
+        {
+          "title": "Les Trois Cloches / Perrine était servante – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/13d06c0e-9aa0-413c-8a94-b31ca0da2122",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q108127209",
+          "url": "https://www.wikidata.org/wiki/Q108127209",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1wA4s1idhULeofSpKHImYl",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023d63220e9481ebca4909c111"
+    },
+    {
+      "id": "mb-dd308810-7bce-3cd3-9bf1-a21c8c43bbeb",
+      "category": "music",
+      "title": "(I Love You) For Sentimental Reasons / It’s a Pity to Say Goodnight — Ella Fitzgerald & The Delta Rhythm Boys",
+      "summary": "Single by Ella Fitzgerald & The Delta Rhythm Boys, first released 1946-09.",
+      "quality": "verified",
+      "date": "1946-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ella Fitzgerald & The Delta Rhythm Boys"
+        },
+        {
+          "label": "Released",
+          "value": "1946-09"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/dd308810-7bce-3cd3-9bf1-a21c8c43bbeb",
+      "sources": [
+        {
+          "title": "(I Love You) For Sentimental Reasons / It’s a Pity to Say Goodnight – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/dd308810-7bce-3cd3-9bf1-a21c8c43bbeb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:35:43.387Z"
+        },
+        {
+          "title": "Wikidata Q96977531",
+          "url": "https://www.wikidata.org/wiki/Q96977531",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4WeqsfaEXNP18NSlFAcRoA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025be078f4f33a8ce904c96763"
+    }
+  ]
+}

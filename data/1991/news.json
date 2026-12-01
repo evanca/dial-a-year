@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "year": 1991,
+  "topic": "news",
+  "contentVersion": "1d361db672e2",
+  "generatedAt": "2026-11-07T19:22:24.622Z",
+  "artifacts": [
+    {
+      "id": "hl-1991-0e8da4056a",
+      "category": "news",
+      "title": "Python, a Programming Language Created by Guido van Rossum, Is Released",
+      "summary": "Python, a programming language created by Guido van Rossum, Is released.",
+      "quality": "single-source",
+      "date": "1991-02-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-02-20"
+        },
+        {
+          "label": "Byline",
+          "value": "February 20, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "Python (programming language)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-7edb510492",
+      "category": "news",
+      "title": "Emir of Kuwait Jaber Al-Ahmad Al-Sabah Returns to Kuwait",
+      "summary": "Gulf War: Emir of Kuwait Jaber Al-Ahmad Al-Sabah returns to Kuwait after seven months of exile in Saudi Arabia.",
+      "quality": "single-source",
+      "date": "1991-03-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-03-14"
+        },
+        {
+          "label": "Byline",
+          "value": "March 14, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "Kuwait"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kuwait",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-7dfa4f3cac",
+      "category": "news",
+      "title": "The Warsaw Stock Exchange Opens in Poland",
+      "summary": "The Warsaw Stock Exchange opens in Poland.",
+      "quality": "single-source",
+      "date": "1991-04-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-04-12"
+        },
+        {
+          "label": "Byline",
+          "value": "April 12, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "Warsaw Stock Exchange"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Warsaw_Stock_Exchange",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-0aea5aef6d",
+      "category": "news",
+      "title": "Operation Solomon Commences to Airlift Most of the Remaining Beta Israel Community",
+      "summary": "Following authorisation by Israeli Prime Minister Yitzhak Shamir, Operation Solomon commences to airlift most of the remaining Beta Israel community from Ethiopia to Israel. The same day the Eritrean People's Liberation Front enters Asmara, the capital of Eritrea.",
+      "quality": "verified",
+      "date": "1991-05-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-05-24"
+        },
+        {
+          "label": "Byline",
+          "value": "May 24, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "Operation Solomon"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Operation_Solomon",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        },
+        {
+          "title": "Wikidata Q1351498",
+          "url": "https://www.wikidata.org/wiki/Q1351498",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-79c211d004",
+      "category": "news",
+      "title": "Boris Yeltsin Elected President of the Russian SFSR",
+      "summary": "Boris Yeltsin is elected President of the Russian SFSR; he officially begins his term on July 10.",
+      "quality": "single-source",
+      "date": "1991-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-06-12"
+        },
+        {
+          "label": "Byline",
+          "value": "June 12, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "President of Russia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/President_of_Russia",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-017502c6e5",
+      "category": "news",
+      "title": "The Brioni Agreement Ends the Ten-Day War in Slovenia",
+      "summary": "Dissolution of Yugoslavia: The Brioni Agreement ends the Ten-Day War in Slovenia.",
+      "quality": "single-source",
+      "date": "1991-07-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-07-07"
+        },
+        {
+          "label": "Byline",
+          "value": "July 7, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "Slovenia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Slovenia",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-5b74de3a2a",
+      "category": "news",
+      "title": "Kyrgyzstan and Uzbekistan Declare Their Independence",
+      "summary": "Dissolution of the Soviet Union: Kyrgyzstan and Uzbekistan declare their independence; Tajikistan follows suit on September 9.",
+      "quality": "single-source",
+      "date": "1991-08-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-08-31"
+        },
+        {
+          "label": "Byline",
+          "value": "August 31, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "Kyrgyzstan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-c4b83537c7",
+      "category": "news",
+      "title": "The Republic of Macedonia Becomes Independent, Beginning a Name Dispute with Greece",
+      "summary": "Dissolution of Yugoslavia: The Republic of Macedonia becomes independent, beginning a name dispute with Greece.",
+      "quality": "single-source",
+      "date": "1991-09-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-09-08"
+        },
+        {
+          "label": "Byline",
+          "value": "September 8, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "North Macedonia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/North_Macedonia",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-2bc9921ea3",
+      "category": "news",
+      "title": "The KGB Replaced by the SVR",
+      "summary": "In the Russian SFSR, the KGB is replaced by the SVR, with the KGB officially ending operations on November 6.",
+      "quality": "single-source",
+      "date": "1991-10-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-10-11"
+        },
+        {
+          "label": "Byline",
+          "value": "October 11, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "Foreign Intelligence Service (Russia)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Foreign_Intelligence_Service_(Russia)",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1991-1410fce6e5",
+      "category": "news",
+      "title": "Armed Opposition Groups Launch a Military Coup",
+      "summary": "Armed opposition groups launch a military coup against President of Georgia Zviad Gamsakhurdia.",
+      "quality": "single-source",
+      "date": "1991-12-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1991-12-22"
+        },
+        {
+          "label": "Byline",
+          "value": "December 22, 1991 · Wikipedia, events of 1991"
+        },
+        {
+          "label": "About",
+          "value": "President of Georgia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/President_of_Georgia",
+      "sources": [
+        {
+          "title": "1991 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1991",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:22:25.401Z"
+        }
+      ]
+    }
+  ]
+}

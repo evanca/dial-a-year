@@ -1,0 +1,196 @@
+/* S07 year corkboard: tokens, the scene, frame, cork, lamp and the room's
+   own things. Every rule sits under .yb (the board
+   scene and the hand-off flight layer), so board class names never reach
+   the artifact panel or the dialogs. Pins: pins.css; slots: layout.css;
+   states: states.css; motion: motion.css; skins: skins/*.css. */
+.yb {
+  --color-paper: #ece2cb;
+  --color-paper-2: #e3d6b8;
+  --color-paper-ink: #2b1f17;
+  --color-paper-muted: #5c4838;
+  --color-paper-link: #7a2e10;
+  --color-paper-focus: #4a2a7a;
+  --color-stamp: #4a2a7a;
+  --color-chrome: rgba(16, 10, 24, 0.86);
+  --color-chrome-ink: #f2e6cc;
+  --color-focus: #b99cff;
+  --font-super: "IM Fell English SC", "Iowan Old Style", Georgia, serif;
+  --font-date: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-ui: "Courier Prime", "Courier New", monospace;
+  --font-read: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", -apple-system, system-ui, sans-serif;
+  --font-hand: "Rock Salt", "Marker Felt", "Bradley Hand", cursive;
+  --shadow-obj: 0 14px 28px rgba(8, 3, 2, 0.55), 0 2px 4px rgba(8, 3, 2, 0.45);
+  --shadow-lift: 0 26px 40px rgba(8, 3, 2, 0.6), 0 4px 8px rgba(8, 3, 2, 0.4);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  font: 16px/1.45 var(--font-read);
+  color: var(--color-paper-ink);
+
+  & *, & *::before, & *::after { box-sizing: border-box; }
+  & ::selection { background: #ffb066; color: #2b1f17; }
+  & :is(h1, h2, h3, p, ul) { margin: 0; padding: 0; }
+  & ul { list-style: none; }
+  & .nobr { white-space: nowrap; }
+  & .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  & [hidden] { display: none !important; }
+}
+
+/* The scene: a fixed layer over the 3D room. Wide boards fit the viewport;
+   tall and phone boards scroll inside it. */
+/* The fixed utility cluster sits over the scrolling board (one row, 16–20
+   px from the top, 44 tall: the view button is hidden here, so the row has
+   the width it needs). Scroll padding keeps a pin that Tab scrolls back up
+   to clear below it, not under it (WCAG 2.4.11). */
+.yb.board-scene { position: fixed; inset: 0; z-index: 5; overflow: hidden auto; overscroll-behavior: contain; scroll-padding-top: 76px; }
+body:has(.board-scene) .utility-cluster { z-index: 30; max-width: calc(100vw - 32px); }
+body:has(.board-scene) :is(.whisper, .view-toggle, .dial-panel, .dial-hit) { display: none; }
+
+.yb {
+  /* The wall around the board: stand-in for the room's S07_board shot.
+     Dark: the lamp's pool on the wall is faint and the corners fall
+     to near black. */
+  & .wall {
+    position: fixed; inset: 0; z-index: -1;
+    background:
+      radial-gradient(ellipse 46% 30% at 50% -6%, rgba(255, 176, 102, 0.2), transparent 70%),
+      linear-gradient(90deg, rgba(52, 58, 131, 0.3), transparent 30%),
+      radial-gradient(ellipse 90% 80% at 50% 40%, #1c0905, #070201 80%);
+  }
+
+  /* The board: a wood frame around cork. All of it is DOM. Each skin
+     sets how dark its cork is: --cork-lamp, the lamp's pool on the
+     cork; --cork-vignette, the shadow its edges fall into; --lamp-light, the
+     lamp layer over the papers. Text never sits on cork, and the lamp layer
+     only lightens, so no face loses contrast. --cork-lamp stays at most .2,
+     so the focus ring (#b99cff) keeps 3:1 under the lamp's pool too. */
+  & .board {
+    position: relative; margin: 0 auto; padding: var(--frame);
+    --frame: 20px;
+    --cork-lamp: 0.2;
+    --cork-vignette: rgba(10, 3, 0, 0.62);
+    --lamp-light: 0.32;
+    background:
+      linear-gradient(90deg, rgba(52, 58, 131, 0.32), transparent 24%),
+      linear-gradient(#8a4a22, #6e2a09 40%, #561f06);
+    border-radius: 3px;
+    box-shadow:
+      inset 0 2px 0 rgba(255, 210, 160, 0.24), inset 0 -3px 0 rgba(0, 0, 0, 0.45),
+      0 30px 60px rgba(4, 1, 1, 0.8), 0 8px 18px rgba(4, 1, 1, 0.6);
+  }
+  & .cork {
+    position: relative; height: 100%; container-type: size;
+    box-shadow: inset 0 0 0 2px rgba(40, 12, 2, 0.6), inset 0 6px 14px rgba(20, 6, 0, 0.55),
+      inset 0 0 90px 24px var(--cork-vignette);
+    background-color: #6a2c0c;
+    background-image:
+      radial-gradient(ellipse 60% 55% at 50% 0%, rgba(255, 176, 102, var(--cork-lamp)), transparent 70%),
+      linear-gradient(90deg, rgba(43, 35, 86, 0.45), transparent 32%, transparent 80%, rgba(20, 6, 2, 0.35)),
+      linear-gradient(transparent 60%, rgba(20, 6, 2, 0.35)),
+      radial-gradient(circle at 12% 18%, rgba(30, 8, 0, 0.5) 1px, transparent 1.8px),
+      radial-gradient(circle at 63% 71%, rgba(30, 8, 0, 0.45) 1.3px, transparent 2.1px),
+      radial-gradient(circle at 81% 29%, rgba(240, 168, 104, 0.32) 1px, transparent 1.8px),
+      radial-gradient(circle at 37% 52%, rgba(25, 6, 0, 0.38) 2px, transparent 3px),
+      radial-gradient(circle at 74% 88%, rgba(236, 160, 98, 0.26) 1.6px, transparent 2.6px),
+      radial-gradient(circle at 22% 77%, rgba(28, 8, 0, 0.42) 0.9px, transparent 1.6px),
+      radial-gradient(circle at 55% 12%, rgba(242, 172, 110, 0.3) 0.9px, transparent 1.6px),
+      radial-gradient(circle at 90% 60%, rgba(25, 6, 0, 0.32) 2.6px, transparent 3.8px);
+    background-size: auto, auto, auto, 17px 19px, 23px 21px, 29px 31px, 37px 41px, 43px 47px, 13px 11px, 19px 17px, 61px 53px;
+  }
+
+  /* Pushpin heads, in the cork: they stay when the paper flies or crumbles. */
+  & .tack {
+    position: absolute; z-index: 6; top: -9px; left: calc(50% - 9px); width: 18px; height: 18px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.75) 0 12%, var(--pin, #ec5109) 34%, color-mix(in srgb, var(--pin, #ec5109) 55%, #000) 100%);
+    box-shadow: 3px 5px 4px rgba(0, 0, 0, 0.55); pointer-events: none;
+  }
+  & .tack--violet { --pin: #6b3fb0; }
+  & .tack--cream { --pin: #efe3c6; }
+  & .tack--blue { --pin: #557cba; }
+  & .tack--red { --pin: #c8301e; }
+
+  /* The room's own things on the board, the same in every skin. */
+  & .dont {
+    position: absolute; z-index: 2; width: 128px; padding: 14px 10px 12px; rotate: 7deg;
+    background: #efe0bd; box-shadow: var(--shadow-obj);
+    font: 20px/1.3 var(--font-hand); color: #7a1410; text-align: center; opacity: 0.9;
+  }
+  & .thread { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+  & .thread path { fill: none; stroke: #9e1b14; stroke-width: 1.6; stroke-linecap: round; filter: drop-shadow(2px 4px 2px rgba(0, 0, 0, 0.5)); }
+
+  /* Operator line: TXT_BOARD_01 on arrival, held 3.2 s, then gone. */
+  & .operator {
+    position: fixed; left: 0; right: 0; bottom: 14px; z-index: 20; text-align: center; padding: 0 16px; pointer-events: none;
+    font: 400 clamp(18px, 1.8vw, 24px)/1.2 var(--font-super); letter-spacing: 0.06em; color: #f2e6cc;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9), 0 0 2px rgba(0, 0, 0, 0.9);
+  }
+  & .operator:not(:empty) { animation: board-operator 3600ms var(--ease-out) both; }
+
+  /* Prices footnote explaining "2026*", while the prices pin is on
+     screen: 2 px from the bottom, and the Operator line rises clear of it.
+     On phone there is no room under the Operator scrim, so the footnote
+     hides and the prices face ends with its short form. It never
+     covers a card: a wide board ends 58 px above the screen's foot,
+     and a scrolling board's scene stops 24 px short of it while the board
+     has a footnote, so the papers scroll out above the footnote's strip.
+     The chrome's dark backing keeps it readable on the wall either way. */
+  & .footnote {
+    position: fixed; right: 16px; bottom: 2px; z-index: 19; max-width: calc(100% - 32px); margin: 0; padding: 1px 8px;
+    text-align: right; pointer-events: none;
+    font: 12px/1.3 var(--font-ui); color: var(--color-chrome-ink); background: var(--color-chrome); border-radius: 2px;
+  }
+  @media (min-width: 601px) and (not ((min-width: 1024px) and (min-height: 640px))) {
+    &.board-scene:has(> .footnote:not(:empty)) { bottom: 24px; }
+  }
+  & .price-note { display: none; margin-top: 4px; font: 15px/1.3 var(--font-ui); color: var(--color-paper-muted); }
+  & .shiptag .price-note { color: #3a2618; }
+  @media (min-width: 601px) { & .operator { bottom: 36px; } }
+  /* Wide: the line stays left of the handset on the ledge (right 5%, 168 px). */
+  @media (min-width: 1024px) and (min-height: 640px) { & .operator { right: 25vw; } }
+  @media (max-width: 600px) {
+    & .footnote { display: none; }
+    & .price-note { display: block; }
+  }
+
+  /* Lamp: one light across the whole board, dipping twice every 7 s. */
+  & .lamp {
+    position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: soft-light;
+    background: radial-gradient(ellipse 55% 60% at 50% 4%, rgba(255, 190, 120, var(--lamp-light)), transparent 75%);
+    animation: board-lamp 7s steps(1, end) infinite;
+  }
+
+  /* Share pin: a black-edged envelope with a wax seal (S08). */
+  & .share {
+    position: absolute; z-index: 3; width: 190px; rotate: -5deg; cursor: pointer; display: block;
+    padding: 78px 18px 18px; border: 0; text-align: left; color: var(--color-paper-ink);
+    background: linear-gradient(#f1e8d3, #e4d4b2); box-shadow: var(--shadow-obj), inset 0 0 0 4px #f1e8d3, inset 0 0 0 6px #1d0f17;
+  }
+  & .share::before {
+    content: ""; position: absolute; inset: 0 0 auto; height: 40%; pointer-events: none;
+    background: linear-gradient(to bottom right, transparent 49.5%, rgba(29, 15, 23, 0.55) 50%, transparent 51%) left / 50% 100% no-repeat,
+                linear-gradient(to bottom left, transparent 49.5%, rgba(29, 15, 23, 0.55) 50%, transparent 51%) right / 50% 100% no-repeat;
+  }
+  & .share__text { position: relative; display: block; font: 16px/1.7 var(--font-hand); }
+  & .share__seal {
+    position: absolute; left: calc(50% - 13px); top: calc(40% - 14px); width: 26px; height: 25px; border-radius: 48% 52% 46% 54%;
+    background: radial-gradient(circle at 38% 34%, #b53526, #7a1410 62%, #4d0b08); box-shadow: 0 3px 5px rgba(0, 0, 0, 0.5);
+  }
+  & .share:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }
+
+  /* The cream handset on the frame's ledge (S09). */
+  & .room-btn {
+    position: absolute; z-index: 8; padding: 0; border: 0; background: none; cursor: pointer;
+    width: 168px; height: 64px; border-radius: 30px;
+  }
+  & .room-btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }
+  & .handset-art { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.6)); }
+  & .handset { fill: #efe3c6; }
+  & .handset-shade { fill: #c9b48c; }
+  & .handset-cord { fill: none; stroke: #e2d3b2; stroke-width: 5; stroke-linecap: round; }
+  & .room-btn__tip {
+    position: absolute; right: 8px; top: -40px; padding: 6px 10px; white-space: nowrap; opacity: 0;
+    font: 15px/1 var(--font-ui); color: var(--color-chrome-ink); background: var(--color-chrome); transition: opacity 160ms;
+  }
+  & .room-btn:is(:hover, :focus-visible) .room-btn__tip { opacity: 1; }
+}
+
+@keyframes board-operator { 0% { opacity: 0; translate: 0 8px; } 9%, 89% { opacity: 1; translate: 0 0; } 100% { opacity: 0; } }
+@keyframes board-lamp { 0%, 61%, 66%, 100% { opacity: 1; } 62% { opacity: 0.55; } 64% { opacity: 0.85; } }

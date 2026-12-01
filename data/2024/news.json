@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "topic": "news",
+  "contentVersion": "548ff77906f2",
+  "generatedAt": "2026-11-07T19:34:41.497Z",
+  "artifacts": [
+    {
+      "id": "hl-2024-78024c734d",
+      "category": "news",
+      "title": "Margrethe II Formally Abdicates as Queen of Denmark",
+      "summary": "Margrethe II formally abdicates as Queen of Denmark on the 52nd anniversary of her accession, with her eldest son Frederik succeeding her as King Frederik X.",
+      "quality": "verified",
+      "date": "2024-01-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-01-14"
+        },
+        {
+          "label": "Byline",
+          "value": "January 14, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "Abdication of Margrethe II"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Abdication_of_Margrethe_II",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q124058909",
+          "url": "https://www.wikidata.org/wiki/Q124058909",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-ce39bf1933",
+      "category": "news",
+      "title": "Alexander Stubb Elected President in the Second Round",
+      "summary": "2024 Finnish presidential election: In the closest presidential election in Finnish history, Alexander Stubb is elected president in the second round.",
+      "quality": "verified",
+      "date": "2024-02-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-02-11"
+        },
+        {
+          "label": "Byline",
+          "value": "February 11, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "2024 Finnish presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_Finnish_presidential_election",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q56400471",
+          "url": "https://www.wikidata.org/wiki/Q56400471",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-c4b47e66ec",
+      "category": "news",
+      "title": "The Artificial Intelligence Act Passed by the European Union",
+      "summary": "The Artificial Intelligence Act, the world's first comprehensive legal and regulatory framework for artificial intelligence, is passed by the European Union.",
+      "quality": "single-source",
+      "date": "2024-03-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-03-13"
+        },
+        {
+          "label": "Byline",
+          "value": "March 13, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "Artificial Intelligence Act"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-f7a892bb67",
+      "category": "news",
+      "title": "Total Solar Eclipse Is Visible Across North America",
+      "summary": "A total solar eclipse is visible across North America.",
+      "quality": "verified",
+      "date": "2024-04-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-04-08"
+        },
+        {
+          "label": "Byline",
+          "value": "April 8, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of April 8, 2024"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8%2C_2024",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q2620078",
+          "url": "https://www.wikidata.org/wiki/Q2620078",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-d9a6d98244",
+      "category": "news",
+      "title": "The ANC Party Fails to Win a Majority of the Vote",
+      "summary": "2024 South African general election: The ANC party fails to win a majority of the vote for the first time in South Africa's democratic history.",
+      "quality": "verified",
+      "date": "2024-05-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-05-29"
+        },
+        {
+          "label": "Byline",
+          "value": "May 29, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "2024 South African general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_South_African_general_election",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q85738071",
+          "url": "https://www.wikidata.org/wiki/Q85738071",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-67b8fe940c",
+      "category": "news",
+      "title": "The 2024 Indian General Election, Which Began on April 19, Concludes",
+      "summary": "The 2024 Indian general election, which began on April 19, concludes. In the Lok Sabha, the BJP party loses its outright majority, but its electoral alliance, the National Democratic Alliance, retains its majority.",
+      "quality": "partial",
+      "date": "2024-06-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-06-01"
+        },
+        {
+          "label": "Byline",
+          "value": "June 1, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "2024 Indian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_Indian_general_election",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q65042773",
+          "url": "https://www.wikidata.org/wiki/Q65042773",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-7db97a2da5",
+      "category": "news",
+      "title": "Sir Keir Starmer Leads the Labour Party to Victory, Returning the Party",
+      "summary": "2024 United Kingdom general election: Sir Keir Starmer leads the Labour Party to victory, returning the party to government for the first time in 14 years.",
+      "quality": "verified",
+      "date": "2024-07-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-07-04"
+        },
+        {
+          "label": "Byline",
+          "value": "July 4, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "2024 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q78851988",
+          "url": "https://www.wikidata.org/wiki/Q78851988",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-f194bec71d",
+      "category": "news",
+      "title": "First Commercial Spacewalk Conducted by Entrepreneur Jared Isaacman",
+      "summary": "The first commercial spacewalk is conducted by entrepreneur Jared Isaacman as part of the Polaris Dawn mission, which also includes the highest altitude orbit by a human crew since the Apollo program.",
+      "quality": "single-source",
+      "date": "2024-09-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-09-12"
+        },
+        {
+          "label": "Byline",
+          "value": "September 12, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "Polaris Dawn"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Polaris_Dawn",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-a8edf4bed0",
+      "category": "news",
+      "title": "The Europa Clipper Spacecraft Launched to Investigate Europa",
+      "summary": "The Europa Clipper spacecraft is launched to investigate Europa, an icy moon of Jupiter.",
+      "quality": "single-source",
+      "date": "2024-10-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-10-14"
+        },
+        {
+          "label": "Byline",
+          "value": "October 14, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "Europa Clipper"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Europa_Clipper",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2024-2ea5307946",
+      "category": "news",
+      "title": "COP29 Held in Baku, Azerbaijan",
+      "summary": "COP29 is held in Baku, Azerbaijan.",
+      "quality": "verified",
+      "date": "2024-11-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2024-11-11"
+        },
+        {
+          "label": "Byline",
+          "value": "November 11, 2024 · Wikipedia, events of 2024"
+        },
+        {
+          "label": "About",
+          "value": "2024 United Nations Climate Change Conference"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2024_United_Nations_Climate_Change_Conference",
+      "sources": [
+        {
+          "title": "2024 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:42.649Z"
+        },
+        {
+          "title": "Wikidata Q115322834",
+          "url": "https://www.wikidata.org/wiki/Q115322834",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

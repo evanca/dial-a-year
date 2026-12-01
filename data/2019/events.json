@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "year": 2019,
+  "topic": "events",
+  "contentVersion": "c7a081d30427",
+  "generatedAt": "2026-11-07T19:32:11.019Z",
+  "artifacts": [
+    {
+      "id": "wp-2019-99b66addc8",
+      "category": "events",
+      "title": "During Holy Week, a major fire engulfs Notre-Dame Cathedral in Paris, resulting in the roof and main spire collapsing.",
+      "summary": "During Holy Week, a major fire engulfs Notre-Dame Cathedral in Paris, resulting in the roof and main spire collapsing.",
+      "quality": "verified",
+      "date": "2019-04-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-04-15"
+        },
+        {
+          "label": "About",
+          "value": "Notre-Dame fire"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Incendie_Notre_Dame_de_Paris.jpg/960px-Incendie_Notre_Dame_de_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Notre-Dame fire",
+          "rights": "CC BY-SA 4.0 · LeLaisserPasserA38",
+          "source": {
+            "title": "File:Incendie_Notre_Dame_de_Paris.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIncendie_Notre_Dame_de_Paris.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Notre-Dame_fire",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q63167656",
+          "url": "https://www.wikidata.org/wiki/Q63167656",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-2c224073af",
+      "category": "events",
+      "title": "2019 Ukrainian presidential election: Volodymyr Zelenskyy is elected the President of Ukraine in a landslide victory in the second round…",
+      "summary": "2019 Ukrainian presidential election: Volodymyr Zelenskyy is elected the President of Ukraine in a landslide victory in the second round of voting. He took office on May 20, 2019.",
+      "quality": "partial",
+      "date": "2019-04-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-04-21"
+        },
+        {
+          "label": "About",
+          "value": "2019 Ukrainian presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2019_Ukrainian_presidential_election%2C_round_1.svg/960px-2019_Ukrainian_presidential_election%2C_round_1.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2019 Ukrainian presidential election",
+          "rights": "CC BY-SA 4.0 · 沁水湾",
+          "source": {
+            "title": "File:2019_Ukrainian_presidential_election,_round_1.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2019_Ukrainian_presidential_election%2C_round_1.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_Ukrainian_presidential_election",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q16948747",
+          "url": "https://www.wikidata.org/wiki/Q16948747",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-7b34a72645",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2019 takes place in Tel Aviv, Israel, and is won by Dutch entrant Duncan Laurence with the song \"Arcade\".",
+      "summary": "The Eurovision Song Contest 2019 takes place in Tel Aviv, Israel, and is won by Dutch entrant Duncan Laurence with the song \"Arcade\".",
+      "quality": "verified",
+      "date": "2019-05-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-05-14"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2019"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/ESC_2019_Map_2.svg/960px-ESC_2019_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2019",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2019_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2019_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2019",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q9095390",
+          "url": "https://www.wikidata.org/wiki/Q9095390",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-fad2c39143",
+      "category": "events",
+      "title": "Liverpool F.C win their 6th UEFA Champions League title against fellow English club Tottenham Hotspur F.C. 2–0 at the Metropolitano…",
+      "summary": "Liverpool F.C win their 6th UEFA Champions League title against fellow English club Tottenham Hotspur F.C. 2–0 at the Metropolitano Stadium, with goals from Mohamed Salah and Divock Origi.",
+      "quality": "single-source",
+      "date": "2019-06-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-06-01"
+        },
+        {
+          "label": "About",
+          "value": "Liverpool F.C."
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-e19da55f8e",
+      "category": "events",
+      "title": "The 2019 FIFA Women's World Cup is held in France and is won by the United States.",
+      "summary": "The 2019 FIFA Women's World Cup is held in France and is won by the United States.",
+      "quality": "verified",
+      "date": "2019-06-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-06-07"
+        },
+        {
+          "label": "About",
+          "value": "2019 FIFA Women's World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_FIFA_Women's_World_Cup",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q4630361",
+          "url": "https://www.wikidata.org/wiki/Q4630361",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-aed38e473c",
+      "category": "events",
+      "title": "2019–2020 Hong Kong protests: During the annual July 1 protests that mark the anniversary of the British handover of the city to China…",
+      "summary": "2019–2020 Hong Kong protests: During the annual July 1 protests that mark the anniversary of the British handover of the city to China, a group of a few hundred protesters stormed the Legislative Council of Hong Kong, defacing various portraits and destroying furniture before being dispersed by police using tear gas.",
+      "quality": "partial",
+      "date": "2019-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-07-01"
+        },
+        {
+          "label": "About",
+          "value": "2019–2020 Hong Kong protests"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Hong_Kong_anti-extradition_bill_protest_%2848108527758%29.jpg/960px-Hong_Kong_anti-extradition_bill_protest_%2848108527758%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2019–2020 Hong Kong protests",
+          "rights": "CC BY 2.0 · Studio Incendo",
+          "source": {
+            "title": "File:Hong_Kong_anti-extradition_bill_protest_(48108527758).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHong_Kong_anti-extradition_bill_protest_(48108527758).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019%E2%80%932020_Hong_Kong_protests",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q64509602",
+          "url": "https://www.wikidata.org/wiki/Q64509602",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-1c40675ad8",
+      "category": "events",
+      "title": "In the United States, the Federal Trade Commission threatens to fine YouTube…",
+      "summary": "In the United States, the Federal Trade Commission threatens to fine YouTube and Google up to $170 million for violation of collecting personal information from children under 13. Google tracked children's YouTube history to regulate targeted advertising and the FTC took notice and took action.",
+      "quality": "single-source",
+      "date": "2019-09-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-09-04"
+        },
+        {
+          "label": "About",
+          "value": "YouTube"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/YouTube",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-807a1b7fcb",
+      "category": "events",
+      "title": "The 2019 Rugby World Cup is held in Japan and is won by South Africa who defeated England in the final.",
+      "summary": "The 2019 Rugby World Cup is held in Japan and is won by South Africa who defeated England in the final.",
+      "quality": "verified",
+      "date": "2019-09-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-09-20"
+        },
+        {
+          "label": "About",
+          "value": "2019 Rugby World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_Rugby_World_Cup",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q2724176",
+          "url": "https://www.wikidata.org/wiki/Q2724176",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-4ad360e106",
+      "category": "events",
+      "title": "Social media website Twitter bans all political advertising worldwide.",
+      "summary": "Social media website Twitter bans all political advertising worldwide.",
+      "quality": "single-source",
+      "date": "2019-10-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-10-30"
+        },
+        {
+          "label": "About",
+          "value": "X (social network)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/X_(social_network)",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-5755f7ebeb",
+      "category": "events",
+      "title": "Google enters the video game market with the launch of Stadia.",
+      "summary": "Google enters the video game market with the launch of Stadia.",
+      "quality": "single-source",
+      "date": "2019-11-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-11-19"
+        },
+        {
+          "label": "About",
+          "value": "Google Stadia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Google_Stadia",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-592dbac18f",
+      "category": "events",
+      "title": "COVID-19 pandemic: First known human case of Coronavirus disease 2019, in Wuhan, Hubei, China.",
+      "summary": "COVID-19 pandemic: First known human case of Coronavirus disease 2019, in Wuhan, Hubei, China.",
+      "quality": "verified",
+      "date": "2019-12-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-12-01"
+        },
+        {
+          "label": "About",
+          "value": "COVID-19 pandemic"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q81068910",
+          "url": "https://www.wikidata.org/wiki/Q81068910",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2019-57648eddfa",
+      "category": "events",
+      "title": "The United States founds the United States Space Force, a branch of the United States Armed Forces dedicated to space warfare.",
+      "summary": "The United States founds the United States Space Force, a branch of the United States Armed Forces dedicated to space warfare.",
+      "quality": "single-source",
+      "date": "2019-12-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-12-20"
+        },
+        {
+          "label": "About",
+          "value": "United States Space Force"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States_Space_Force",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        }
+      ]
+    }
+  ]
+}

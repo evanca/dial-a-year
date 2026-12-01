@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "year": 2023,
+  "topic": "news",
+  "contentVersion": "b7facad31208",
+  "generatedAt": "2026-11-07T19:34:18.938Z",
+  "artifacts": [
+    {
+      "id": "hl-2023-4aba1fb690",
+      "category": "news",
+      "title": "Second Round of the 2023 Czech Presidential Election Held",
+      "summary": "The second round of the 2023 Czech presidential election is held, with Petr Pavel declared winner.",
+      "quality": "partial",
+      "date": "2023-01-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-01-27"
+        },
+        {
+          "label": "Byline",
+          "value": "January 27, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2023 Czech presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Czech_presidential_election",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q48854751",
+          "url": "https://www.wikidata.org/wiki/Q48854751",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-7ff83d71d7",
+      "category": "news",
+      "title": "The 2023 Estonian Parliamentary Election Held",
+      "summary": "The 2023 Estonian parliamentary election is held, with two centre-right liberal parties gaining an absolute majority for the first time.",
+      "quality": "verified",
+      "date": "2023-03-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-03-05"
+        },
+        {
+          "label": "Byline",
+          "value": "March 5, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2023 Estonian parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Estonian_parliamentary_election",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q62116538",
+          "url": "https://www.wikidata.org/wiki/Q62116538",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-ff2d012fb7",
+      "category": "news",
+      "title": "The 2023 Finnish Parliamentary Election Held",
+      "summary": "The 2023 Finnish parliamentary election is held, with the centre-right National Coalition led by Petteri Orpo receiving the most votes.",
+      "quality": "verified",
+      "date": "2023-04-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-04-02"
+        },
+        {
+          "label": "Byline",
+          "value": "April 2, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2023 Finnish parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q63301809",
+          "url": "https://www.wikidata.org/wiki/Q63301809",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-8219779db9",
+      "category": "news",
+      "title": "Second Round of the 2023 Turkish Presidential Election Held",
+      "summary": "The second round of the 2023 Turkish presidential election is held; Recep Tayyip Erdoğan defeats Kemal Kılıçdaroğlu with 52.18% of the vote to win a third term as president.",
+      "quality": "partial",
+      "date": "2023-05-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-05-28"
+        },
+        {
+          "label": "Byline",
+          "value": "May 28, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2023 Turkish presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Turkish_presidential_election",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q55636316",
+          "url": "https://www.wikidata.org/wiki/Q55636316",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-e77a3bb6cb",
+      "category": "news",
+      "title": "The June 2023 Greek Legislative Election Held",
+      "summary": "The June 2023 Greek legislative election is held; Kyriakos Mitsotakis becomes prime minister after his centre-right party, New Democracy, wins a majority of seats in the Greek parliament.",
+      "quality": "verified",
+      "date": "2023-06-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-06-25"
+        },
+        {
+          "label": "Byline",
+          "value": "June 25, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "June 2023 Greek parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q118616507",
+          "url": "https://www.wikidata.org/wiki/Q118616507",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-5d88f0df99",
+      "category": "news",
+      "title": "President Mohamed Bazoum of Niger Toppled in a Coup D'état",
+      "summary": "President Mohamed Bazoum of Niger is toppled in a coup d'état after members of his presidential guard and the armed forces seize control of the country and install General Abdourahamane Tiani as leader of a military junta.",
+      "quality": "verified",
+      "date": "2023-07-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-07-26"
+        },
+        {
+          "label": "Byline",
+          "value": "July 26, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2023 Nigerien coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Nigerien_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q117100709",
+          "url": "https://www.wikidata.org/wiki/Q117100709",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-de4e8de792",
+      "category": "news",
+      "title": "The 2022 Asian Games Held in Hangzhou",
+      "summary": "The 2022 Asian Games are held in Hangzhou, China in 2023 instead of 2022 due to COVID-19 pandemic.",
+      "quality": "verified",
+      "date": "2023-09-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-09-23"
+        },
+        {
+          "label": "Byline",
+          "value": "September 23, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2022 Asian Games"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Asian_Games",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q7269643",
+          "url": "https://www.wikidata.org/wiki/Q7269643",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-7c7615f73c",
+      "category": "news",
+      "title": "The Law and Justice Party Wins the Most Seats",
+      "summary": "2023 Polish parliamentary election: The Law and Justice party wins the most seats, but loses its majority, with its incumbent prime minister Mateusz Morawiecki being succeeded by the Civic Platform party's Donald Tusk on 13 December.",
+      "quality": "verified",
+      "date": "2023-10-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-10-15"
+        },
+        {
+          "label": "Byline",
+          "value": "October 15, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2023 Polish parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q84081860",
+          "url": "https://www.wikidata.org/wiki/Q84081860",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-fad202787a",
+      "category": "news",
+      "title": "Far-Right Geert Wilders' Party for Freedom Wins the Most Seats",
+      "summary": "2023 Dutch general election: Far-right Geert Wilders' Party for Freedom (PVV) wins the most seats.",
+      "quality": "verified",
+      "date": "2023-11-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-11-22"
+        },
+        {
+          "label": "Byline",
+          "value": "November 22, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2023 Dutch general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Dutch_general_election",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q106625072",
+          "url": "https://www.wikidata.org/wiki/Q106625072",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2023-8b0b3d5ea5",
+      "category": "news",
+      "title": "Venezuela Votes in a Symbolic Referendum on Whether Voters Agreed",
+      "summary": "2023 Guyana–Venezuela crisis: Venezuela votes in a symbolic referendum on whether voters agreed with creating a subdivision in the disputed territory of Guayana Esequiba currently under the control of neighboring Guyana. Analysts say the referendum's practical implications are likely to be minimal.",
+      "quality": "verified",
+      "date": "2023-12-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-12-03"
+        },
+        {
+          "label": "Byline",
+          "value": "December 3, 2023 · Wikipedia, events of 2023"
+        },
+        {
+          "label": "About",
+          "value": "2023 Venezuelan referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Venezuelan_referendum",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q123324182",
+          "url": "https://www.wikidata.org/wiki/Q123324182",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2012,
+  "topic": "people",
+  "contentVersion": "bd1a6fb5db40",
+  "generatedAt": "2026-11-07T19:28:48.548Z",
+  "artifacts": [
+    {
+      "id": "wd-q1615",
+      "category": "people",
+      "title": "Neil Armstrong",
+      "summary": "Neil Alden Armstrong (August 5, 1930 – August 25, 2012) was an American astronaut and aeronautical engineer who, as the commander of the 1969 Apollo 11 mission, became the first person to walk on the Moon. He was also a naval aviator, test pilot and university professor. Armstrong was born and raised near Wapakoneta, Ohio.",
+      "quality": "verified",
+      "date": "2012-08-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-08-25"
+        },
+        {
+          "label": "Born",
+          "value": "1930"
+        },
+        {
+          "label": "Known as",
+          "value": "American astronaut and lunar explorer (1930–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/960px-Neil_Armstrong_pose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Neil Armstrong",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Neil_Armstrong_pose.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANeil_Armstrong_pose.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+      "sources": [
+        {
+          "title": "Wikidata Q1615",
+          "url": "https://www.wikidata.org/wiki/Q1615",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Neil Armstrong – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q6105",
+      "category": "people",
+      "title": "Hebe Camargo",
+      "summary": "Hebe Maria Monteiro de Camargo Ravagnani (8 March 1929 – 29 September 2012) was a Brazilian television host, singer and actress. She is considered the \"Queen of Brazilian Television\". Camargo began her career as a singer in the 1940s before transitioning to radio and television.",
+      "quality": "verified",
+      "date": "2012-09-29",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-09-29"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "Brazilian recording artist, television host, actress and singer (1929–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Hebe_Camargo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Hebe Camargo",
+          "rights": "CC BY-SA 2.0 · Sergio Savarese",
+          "source": {
+            "title": "File:Hebe_Camargo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHebe_Camargo.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hebe_Camargo",
+      "sources": [
+        {
+          "title": "Wikidata Q6105",
+          "url": "https://www.wikidata.org/wiki/Q6105",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Hebe Camargo – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hebe_Camargo",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q34389",
+      "category": "people",
+      "title": "Whitney Houston",
+      "summary": "Whitney Elizabeth Houston (August 9, 1963 – February 11, 2012) was an American singer, actress, film producer, and record producer. Commonly referred to as \"the Voice\", Houston is one of the best-selling music artists of all time, with sales of more than 220 million records worldwide. She is among the most awarded artists of all time.",
+      "quality": "verified",
+      "date": "2012-02-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-02-11"
+        },
+        {
+          "label": "Born",
+          "value": "1963"
+        },
+        {
+          "label": "Known as",
+          "value": "American singer, actress, and film producer (1963–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Whitney_Houston_%28cropped3%29.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Whitney Houston",
+          "rights": "Public domain · PH2 Mark Kettenhofen",
+          "source": {
+            "title": "File:Whitney_Houston_(cropped3).JPEG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWhitney_Houston_(cropped3).JPEG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Whitney_Houston",
+      "sources": [
+        {
+          "title": "Wikidata Q34389",
+          "url": "https://www.wikidata.org/wiki/Q34389",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Whitney Houston – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Whitney_Houston",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q42552",
+      "category": "people",
+      "title": "Wisława Szymborska",
+      "summary": "Maria Wisława Anna Szymborska (2 July 1923 – 1 February 2012) was a Polish poet, essayist, translator, and recipient of the 1996 Nobel Prize in Literature. Born in Prowent (now part of Kórnik in west-central Poland), she resided in Kraków until the end of her life. In Poland, Szymborska's books have reached sales rivaling prominent prose authors, though she wrote in a poem, \"Some Like Poetry\" (\"Niektórzy lubią poezję\"), that \"perhaps\" two in a thousand people like poetry.",
+      "quality": "verified",
+      "date": "2012-02-01",
+      "country": "PL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-02-01"
+        },
+        {
+          "label": "Born",
+          "value": "1923"
+        },
+        {
+          "label": "Known as",
+          "value": "Polish poet, Nobel Prize winner (1923–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Wis%C5%82awa_Szymborska_2009.10.23_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Wisława Szymborska",
+          "rights": "CC BY 3.0 · Mariusz Kubik",
+          "source": {
+            "title": "File:Wisława_Szymborska_2009.10.23_(1).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWis%C5%82awa_Szymborska_2009.10.23_(1).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wis%C5%82awa_Szymborska",
+      "sources": [
+        {
+          "title": "Wikidata Q42552",
+          "url": "https://www.wikidata.org/wiki/Q42552",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Wisława Szymborska – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wis%C5%82awa_Szymborska",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q40640",
+      "category": "people",
+      "title": "Ray Bradbury",
+      "summary": "Ray Douglas Bradbury (August 22, 1920 – June 5, 2012) was an American author and screenwriter. One of the most celebrated 20th-century American writers, he worked in a variety of genres, including fantasy, science fiction, horror, mystery, and realistic fiction. Bradbury is best known for his novel Fahrenheit 451 (1953) and his short-story collections The Martian Chronicles (1950), The Illustrated Man (1951), and The October Country (1955).",
+      "quality": "verified",
+      "date": "2012-06-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-06-05"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "American author and screenwriter (1920–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ray_Bradbury_%281975%29_-cropped-.jpg/960px-Ray_Bradbury_%281975%29_-cropped-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ray Bradbury",
+          "rights": "CC BY 2.0 · Alan Light",
+          "source": {
+            "title": "File:Ray_Bradbury_(1975)_-cropped-.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARay_Bradbury_(1975)_-cropped-.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ray_Bradbury",
+      "sources": [
+        {
+          "title": "Wikidata Q40640",
+          "url": "https://www.wikidata.org/wiki/Q40640",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Ray Bradbury – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ray_Bradbury",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q185007",
+      "category": "people",
+      "title": "Rita Levi-Montalcini",
+      "summary": "Rita Levi-Montalcini (born Rita Levi; 22 April 1909 – 30 December 2012) was an Italian neurobiologist. She was awarded the 1986 Nobel Prize in Physiology or Medicine jointly with colleague Stanley Cohen for the discovery of nerve growth factor (NGF). From 2001 until her death, she also served in the Italian Senate as a senator for life, an honor she was bestowed upon in light of her significant scientific contributions.",
+      "quality": "verified",
+      "date": "2012-12-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-12-30"
+        },
+        {
+          "label": "Born",
+          "value": "1909"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian neurologist (1909–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Rita_Levi-Montalcini_%281986%29.png/960px-Rita_Levi-Montalcini_%281986%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Rita Levi-Montalcini",
+          "rights": "Public domain · Kurt Hagblom , Firma Hagblom-Foto, restored by Adam Cuerden",
+          "source": {
+            "title": "File:Rita_Levi-Montalcini_(1986).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARita_Levi-Montalcini_(1986).png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rita_Levi-Montalcini",
+      "sources": [
+        {
+          "title": "Wikidata Q185007",
+          "url": "https://www.wikidata.org/wiki/Q185007",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Rita Levi-Montalcini – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rita_Levi-Montalcini",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q134165",
+      "category": "people",
+      "title": "Oscar Niemeyer",
+      "summary": "Oscar Ribeiro de Almeida Niemeyer Soares Filho (15 December 1907 – 5 December 2012), known as Oscar Niemeyer, was a Brazilian architect considered to be one of the key figures in the development of modern architecture. Niemeyer was best known for his design of civic buildings for Brasília, a planned city that became Brazil's capital in 1960, as well as his collaboration with other architects on the headquarters of the United Nations in New York. His exploration of the aesthetic possibilities of reinforced concrete was highly influential in the late 20th and early 21st centuries.",
+      "quality": "verified",
+      "date": "2012-12-05",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-12-05"
+        },
+        {
+          "label": "Born",
+          "value": "1907"
+        },
+        {
+          "label": "Known as",
+          "value": "Brazilian architect (1907–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Oscar_Niemeyer_1968b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Oscar Niemeyer",
+          "rights": "Public domain · Unknown (Mondadori Publishers)",
+          "source": {
+            "title": "File:Oscar_Niemeyer_1968b.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOscar_Niemeyer_1968b.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Oscar_Niemeyer",
+      "sources": [
+        {
+          "title": "Wikidata Q134165",
+          "url": "https://www.wikidata.org/wiki/Q134165",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Oscar Niemeyer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Oscar_Niemeyer",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q103774",
+      "category": "people",
+      "title": "Ravi Shankar",
+      "summary": "Pandit Ravi Shankar (born Robindro Shaunkor Chowdhury, sometimes spelled as Ravindra Shankar Chowdhury; 7 April 1920 – 11 December 2012) was an Indian sitarist and composer. A sitar virtuoso, he was, together with sarod virtuoso Ali Akbar Khan, among the most prominent exponents of Hindustani classical music in the second half of the 20th century, and played a major role in bringing Indian classical music to international audiences. Shankar influenced many musicians in India and throughout the world.",
+      "quality": "verified",
+      "date": "2012-12-11",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-12-11"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian sitar player (1920–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ravi_Shankar.jpg/960px-Ravi_Shankar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ravi Shankar",
+          "rights": "CC BY-SA 4.0 · Markgoff2972",
+          "source": {
+            "title": "File:Ravi_Shankar.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARavi_Shankar.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+      "sources": [
+        {
+          "title": "Wikidata Q103774",
+          "url": "https://www.wikidata.org/wiki/Q103774",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Ravi Shankar – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q153761",
+      "category": "people",
+      "title": "Elinor Ostrom",
+      "summary": "Elinor Claire \"Lin\" Ostrom (née Awan; August 7, 1933 – June 12, 2012) was an American political scientist and political economist whose work was associated with New Institutional Economics and the resurgence of political economy. In 2009, she was awarded the Nobel Memorial Prize in Economic Sciences for her \"analysis of economic governance, especially the commons\", which she shared with Oliver E. Williamson; she was the first woman to win the prize. Trained in political science at UCLA, Ostrom was a faculty member at Indiana University Bloomington for 47 years.",
+      "quality": "verified",
+      "date": "2012-06-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-06-12"
+        },
+        {
+          "label": "Born",
+          "value": "1933"
+        },
+        {
+          "label": "Known as",
+          "value": "American political economist (1933-2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Nobel_Prize_2009-Press_Conference_KVA-30.jpg/960px-Nobel_Prize_2009-Press_Conference_KVA-30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Elinor Ostrom",
+          "rights": "CC BY-SA 3.0 · Holger Motzkau",
+          "source": {
+            "title": "File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANobel_Prize_2009-Press_Conference_KVA-30.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
+      "sources": [
+        {
+          "title": "Wikidata Q153761",
+          "url": "https://www.wikidata.org/wiki/Q153761",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Elinor Ostrom – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q483148",
+      "category": "people",
+      "title": "Michael Clarke Duncan",
+      "summary": "Michael Clarke Duncan (December 10, 1957 – September 3, 2012) was an American actor best known for his breakout role as John Coffey in The Green Mile (1999), for which he was nominated for the Academy Award for Best Supporting Actor and other honors. He also played Kingpin in Daredevil and Spider-Man: The New Animated Series (both 2003). In addition, he appeared in movies such as Armageddon (1998), The Whole Nine Yards (2000), Planet of the Apes (2001), The Scorpion King (2002), Sin City (2005), and Talladega Nights: The Ballad of Ricky Bobby (2006), as well as in the role of Leo Knox in the television series Bones (2011) its spin-off The Finder (2012); and also in episodes of Two and a Half Men.",
+      "quality": "verified",
+      "date": "2012-09-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-09-03"
+        },
+        {
+          "label": "Born",
+          "value": "1957"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1957–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/MClarkeDuncan021109-R106_%2850094589037%29.jpg/960px-MClarkeDuncan021109-R106_%2850094589037%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Michael Clarke Duncan",
+          "rights": "CC BY-SA 2.0 · Movieguide®",
+          "source": {
+            "title": "File:MClarkeDuncan021109-R106_(50094589037).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMClarkeDuncan021109-R106_(50094589037).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Michael_Clarke_Duncan",
+      "sources": [
+        {
+          "title": "Wikidata Q483148",
+          "url": "https://www.wikidata.org/wiki/Q483148",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Michael Clarke Duncan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Clarke_Duncan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q160318",
+      "category": "people",
+      "title": "Norodom Sihanouk",
+      "summary": "Norodom Sihanouk (31 October 1922 – 15 October 2012) was King, Chief of State and Prime Minister of Cambodia. He is known as Samdech Euv (meaning \"King Father\") or by his nickname The Pink Prince. During his lifetime, Cambodia was under various regimes, from French colonial rule (until 1953), a Japanese puppet state (1945), an independent kingdom (1953–1970), a military republic (1970–1975), the Khmer Rouge regime (1975–1979), a Vietnamese-backed communist regime (1979–1989), a transitional communist regime (1989–1993) to eventually another kingdom (since 1993).",
+      "quality": "verified",
+      "date": "2012-10-15",
+      "country": "KH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-10-15"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "Cambodian monarch and politician (1922–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Norodom_Sihanouk_in_1941.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Norodom Sihanouk",
+          "rights": "Public domain · (unknown, Abaca Press claims ownership but claim is doubtful)",
+          "source": {
+            "title": "File:Norodom_Sihanouk_in_1941.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANorodom_Sihanouk_in_1941.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+      "sources": [
+        {
+          "title": "Wikidata Q160318",
+          "url": "https://www.wikidata.org/wiki/Q160318",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Norodom Sihanouk – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q49285",
+      "category": "people",
+      "title": "Sally Ride",
+      "summary": "Sally Kristen Ride (May 26, 1951 – July 23, 2012) was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space. She was the youngest American astronaut to have flown in space, having done so at the age of 32.",
+      "quality": "verified",
+      "date": "2012-07-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2012-07-23"
+        },
+        {
+          "label": "Born",
+          "value": "1951"
+        },
+        {
+          "label": "Known as",
+          "value": "American astronaut and physicist (1951–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Sally_Ride_%281984%29.jpg/960px-Sally_Ride_%281984%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Sally Ride",
+          "rights": "Public domain · NASA; retouched by Coffeeandcrumbs",
+          "source": {
+            "title": "File:Sally_Ride_(1984).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASally_Ride_(1984).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sally_Ride",
+      "sources": [
+        {
+          "title": "Wikidata Q49285",
+          "url": "https://www.wikidata.org/wiki/Q49285",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:00.758Z"
+        },
+        {
+          "title": "Sally Ride – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sally_Ride",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "year": 2004,
+  "topic": "music",
+  "contentVersion": "bd5e51636352",
+  "generatedAt": "2026-11-06T19:25:27.171Z",
+  "artifacts": [
+    {
+      "id": "mb-abf5cb29-ec37-3d15-937e-e648570b8522",
+      "category": "music",
+      "title": "The Monsterican Dream — Lordi",
+      "summary": "Album by Lordi, first released 2004-04-15.",
+      "quality": "partial",
+      "date": "2004-04-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lordi"
+        },
+        {
+          "label": "Released",
+          "value": "2004-04-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/abf5cb29-ec37-3d15-937e-e648570b8522",
+      "sources": [
+        {
+          "title": "The Monsterican Dream – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/abf5cb29-ec37-3d15-937e-e648570b8522",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q487626",
+          "url": "https://www.wikidata.org/wiki/Q487626",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "73IY8PHrJv7yrlaaKiK2BT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0228014e91fa273614bc107721"
+    },
+    {
+      "id": "mb-de9bf827-a9b0-348b-a7c9-556c03c3fb07",
+      "category": "music",
+      "title": "American Idiot — Green Day",
+      "summary": "Album by Green Day, first released 2004-09-20.",
+      "quality": "partial",
+      "date": "2004-09-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Green Day"
+        },
+        {
+          "label": "Released",
+          "value": "2004-09-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/de9bf827-a9b0-348b-a7c9-556c03c3fb07",
+      "sources": [
+        {
+          "title": "American Idiot – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/de9bf827-a9b0-348b-a7c9-556c03c3fb07",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q151714",
+          "url": "https://www.wikidata.org/wiki/Q151714",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6nTiIhLmQ3FWhvrGafw2zj",
+      "spotifyAlbumId": "5Qhn2FpGWmTjCuntF09j7g",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029079e678be6b947cc2b3b5c6"
+    },
+    {
+      "id": "mb-b0b44108-b4d7-363a-9417-bfaaf0ce9f3f",
+      "category": "music",
+      "title": "Under My Skin — Avril Lavigne",
+      "summary": "Album by Avril Lavigne, first released 2004-05-12.",
+      "quality": "partial",
+      "date": "2004-05-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Avril Lavigne"
+        },
+        {
+          "label": "Released",
+          "value": "2004-05-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b0b44108-b4d7-363a-9417-bfaaf0ce9f3f",
+      "sources": [
+        {
+          "title": "Under My Skin – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b0b44108-b4d7-363a-9417-bfaaf0ce9f3f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q204617",
+          "url": "https://www.wikidata.org/wiki/Q204617",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7851Vsjv3apS52sXUik6iF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029c291af4bf0c3071847f2b80"
+    },
+    {
+      "id": "mb-ea9bf147-abbd-39df-b927-46fc945a5140",
+      "category": "music",
+      "title": "Reise, Reise — Rammstein",
+      "summary": "Album by Rammstein, first released 2004-09-27.",
+      "quality": "verified",
+      "date": "2004-09-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "2004-09-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ea9bf147-abbd-39df-b927-46fc945a5140",
+      "sources": [
+        {
+          "title": "Reise, Reise – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ea9bf147-abbd-39df-b927-46fc945a5140",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q208642",
+          "url": "https://www.wikidata.org/wiki/Q208642",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "74ydDCcXTco741y42ceRJ5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cbe7573e1175f842e24b34c2"
+    },
+    {
+      "id": "mb-84d8f181-8307-360f-bd50-8b6ce1309751",
+      "category": "music",
+      "title": "Once — Nightwish",
+      "summary": "Album by Nightwish, first released 2004-06-07.",
+      "quality": "partial",
+      "date": "2004-06-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nightwish"
+        },
+        {
+          "label": "Released",
+          "value": "2004-06-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/84d8f181-8307-360f-bd50-8b6ce1309751",
+      "sources": [
+        {
+          "title": "Once – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/84d8f181-8307-360f-bd50-8b6ce1309751",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q628963",
+          "url": "https://www.wikidata.org/wiki/Q628963",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2vaeoAzATVgE2npjBCnH5x",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02eb56285e5977b1c57a3484a9"
+    },
+    {
+      "id": "mb-38a1cae8-d480-3a44-835a-19b0fe768813",
+      "category": "music",
+      "title": "Encore — Eminem",
+      "summary": "Album by Eminem, first released 2004-11-12.",
+      "quality": "verified",
+      "date": "2004-11-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eminem"
+        },
+        {
+          "label": "Released",
+          "value": "2004-11-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/38a1cae8-d480-3a44-835a-19b0fe768813",
+      "sources": [
+        {
+          "title": "Encore – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/38a1cae8-d480-3a44-835a-19b0fe768813",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q638412",
+          "url": "https://www.wikidata.org/wiki/Q638412",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4F1k3oxk5iTQKenjkBpDe4",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02edc3b754981904bae77321f9"
+    },
+    {
+      "id": "mb-3ab33753-c16f-3e44-ae67-2fba4fd0e823",
+      "category": "music",
+      "title": "How to Dismantle an Atomic Bomb — U2",
+      "summary": "Album by U2, first released 2004-11-17.",
+      "quality": "partial",
+      "date": "2004-11-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "2004-11-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3ab33753-c16f-3e44-ae67-2fba4fd0e823",
+      "sources": [
+        {
+          "title": "How to Dismantle an Atomic Bomb – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3ab33753-c16f-3e44-ae67-2fba4fd0e823",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q370769",
+          "url": "https://www.wikidata.org/wiki/Q370769",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7HVUvA5qvOdfhCEVOR3ufP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028b68b354036ff6f30cff6514"
+    },
+    {
+      "id": "mb-1d563513-87dc-308f-8bac-418fab4054cf",
+      "category": "music",
+      "title": "Three Cheers for Sweet Revenge — My Chemical Romance",
+      "summary": "Album by My Chemical Romance, first released 2004-01-08.",
+      "quality": "partial",
+      "date": "2004-01-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "My Chemical Romance"
+        },
+        {
+          "label": "Released",
+          "value": "2004-01-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1d563513-87dc-308f-8bac-418fab4054cf",
+      "sources": [
+        {
+          "title": "Three Cheers for Sweet Revenge – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1d563513-87dc-308f-8bac-418fab4054cf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q854644",
+          "url": "https://www.wikidata.org/wiki/Q854644",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3DuiGV3J09SUhvp8gqNx8h",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cab7ae4868e9f9ce6bdfdf43"
+    },
+    {
+      "id": "mb-e8c09b4e-33ae-368b-8f70-24b4e14fb9ad",
+      "category": "music",
+      "title": "Hot Fuss — The Killers",
+      "summary": "Album by The Killers, first released 2004-06-07.",
+      "quality": "verified",
+      "date": "2004-06-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Killers"
+        },
+        {
+          "label": "Released",
+          "value": "2004-06-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e8c09b4e-33ae-368b-8f70-24b4e14fb9ad",
+      "sources": [
+        {
+          "title": "Hot Fuss – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e8c09b4e-33ae-368b-8f70-24b4e14fb9ad",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q215223",
+          "url": "https://www.wikidata.org/wiki/Q215223",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4OHNH3sDzIxnmUADXzv2kT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029c284a6855f4945dc5a3cd73"
+    },
+    {
+      "id": "mb-8a01217e-6947-3927-a39b-6691104694f1",
+      "category": "music",
+      "title": "The College Dropout — Kanye West",
+      "summary": "Album by Kanye West, first released 2004-02-09.",
+      "quality": "partial",
+      "date": "2004-02-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kanye West"
+        },
+        {
+          "label": "Released",
+          "value": "2004-02-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8a01217e-6947-3927-a39b-6691104694f1",
+      "sources": [
+        {
+          "title": "The College Dropout – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8a01217e-6947-3927-a39b-6691104694f1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q747526",
+          "url": "https://www.wikidata.org/wiki/Q747526",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1NRRN5RWwfuLmQdjshz0L7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d992045c8e6766ee46502180"
+    },
+    {
+      "id": "mb-35f4c727-8b32-3457-a2e7-42a697dd39c2",
+      "category": "music",
+      "title": "Greatest Hits: My Prerogative — Britney Spears",
+      "summary": "Album by Britney Spears, first released 2004-01-01.",
+      "quality": "partial",
+      "date": "2004-01-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "2004-01-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/35f4c727-8b32-3457-a2e7-42a697dd39c2",
+      "sources": [
+        {
+          "title": "Greatest Hits: My Prerogative – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/35f4c727-8b32-3457-a2e7-42a697dd39c2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q382449",
+          "url": "https://www.wikidata.org/wiki/Q382449",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3caKTh2tJMowPiMz0cguLI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0238a33970ad21a2a1d1315875"
+    },
+    {
+      "id": "mb-aa38e6f0-e748-35c8-a8d4-04ff660e9354",
+      "category": "music",
+      "title": "Vol. 3: (The Subliminal Verses) — Slipknot",
+      "summary": "Album by Slipknot, first released 2004-05-21.",
+      "quality": "partial",
+      "date": "2004-05-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Slipknot"
+        },
+        {
+          "label": "Released",
+          "value": "2004-05-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/aa38e6f0-e748-35c8-a8d4-04ff660e9354",
+      "sources": [
+        {
+          "title": "Vol. 3: (The Subliminal Verses) – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/aa38e6f0-e748-35c8-a8d4-04ff660e9354",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:17.130Z"
+        },
+        {
+          "title": "Wikidata Q734600",
+          "url": "https://www.wikidata.org/wiki/Q734600",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4ZDBQSIDIZRUBOG2OHcN3T",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026b3463e7160d333ada4b175a"
+    }
+  ]
+}

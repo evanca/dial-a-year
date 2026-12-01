@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "topic": "music",
+  "contentVersion": "8c1ef5e09602",
+  "generatedAt": "2026-11-06T19:16:35.893Z",
+  "artifacts": [
+    {
+      "id": "mb-4d9ec1c2-58ec-48a4-aa0a-916718adead0",
+      "category": "music",
+      "title": "1989 — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2014-10-24.",
+      "quality": "partial",
+      "date": "2014-10-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2014-10-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4d9ec1c2-58ec-48a4-aa0a-916718adead0",
+      "sources": [
+        {
+          "title": "1989 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4d9ec1c2-58ec-48a4-aa0a-916718adead0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q17544553",
+          "url": "https://www.wikidata.org/wiki/Q17544553",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1yGbNOtRIgdIiGHOEBaZWf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0252b2a3824413eefe9e33817a"
+    },
+    {
+      "id": "mb-20292abb-7023-495b-8081-4b7be106a3b1",
+      "category": "music",
+      "title": "The Hunting Party — Linkin Park",
+      "summary": "Album by Linkin Park, first released 2014-06-13.",
+      "quality": "verified",
+      "date": "2014-06-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2014-06-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/20292abb-7023-495b-8081-4b7be106a3b1",
+      "sources": [
+        {
+          "title": "The Hunting Party – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/20292abb-7023-495b-8081-4b7be106a3b1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q15975469",
+          "url": "https://www.wikidata.org/wiki/Q15975469",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3XB2yloP7l00tEUmaODtVi",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025721adac031512b903f10d03"
+    },
+    {
+      "id": "mb-38b4c840-16ce-40fa-b7c0-a354b7c87178",
+      "category": "music",
+      "title": "The Endless River — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 2014-11-07.",
+      "quality": "verified",
+      "date": "2014-11-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "2014-11-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/38b4c840-16ce-40fa-b7c0-a354b7c87178",
+      "sources": [
+        {
+          "title": "The Endless River – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/38b4c840-16ce-40fa-b7c0-a354b7c87178",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q17319538",
+          "url": "https://www.wikidata.org/wiki/Q17319538",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0fXAlQ9wTG2glNJvZEkBZc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026629d9c703949d7fdbb7ac7b"
+    },
+    {
+      "id": "mb-7815e9a2-4a1c-4bf3-b8d3-48a794090218",
+      "category": "music",
+      "title": "Cheek to Cheek — Tony Bennett & Lady Gaga",
+      "summary": "Album by Tony Bennett & Lady Gaga, first released 2014-09-13.",
+      "quality": "partial",
+      "date": "2014-09-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tony Bennett & Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2014-09-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7815e9a2-4a1c-4bf3-b8d3-48a794090218",
+      "sources": [
+        {
+          "title": "Cheek to Cheek – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7815e9a2-4a1c-4bf3-b8d3-48a794090218",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q15125228",
+          "url": "https://www.wikidata.org/wiki/Q15125228",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6gmmK1JQf938kdVnOmZxic",
+      "spotifyAlbumId": "2VX9rp6NAC19TQN4IgkmYu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024883efb117dd51c4f3f88e93"
+    },
+    {
+      "id": "mb-1a59a87b-24b1-41fa-8d84-ee7ebcb6f0af",
+      "category": "music",
+      "title": "Four — One Direction",
+      "summary": "Album by One Direction, first released 2014-11-17.",
+      "quality": "verified",
+      "date": "2014-11-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "One Direction"
+        },
+        {
+          "label": "Released",
+          "value": "2014-11-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1a59a87b-24b1-41fa-8d84-ee7ebcb6f0af",
+      "sources": [
+        {
+          "title": "Four – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1a59a87b-24b1-41fa-8d84-ee7ebcb6f0af",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q18003476",
+          "url": "https://www.wikidata.org/wiki/Q18003476",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4gCNyS7pidfK3rKWhB3JOY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0234a29f220057810cce98e1b4"
+    },
+    {
+      "id": "mb-9d9b3ac3-e630-4644-92c7-fb14d4d68d86",
+      "category": "music",
+      "title": "Ultraviolence — Lana Del Rey",
+      "summary": "Album by Lana Del Rey, first released 2014-06-01.",
+      "quality": "partial",
+      "date": "2014-06-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lana Del Rey"
+        },
+        {
+          "label": "Released",
+          "value": "2014-06-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9d9b3ac3-e630-4644-92c7-fb14d4d68d86",
+      "sources": [
+        {
+          "title": "Ultraviolence – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9d9b3ac3-e630-4644-92c7-fb14d4d68d86",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q15303771",
+          "url": "https://www.wikidata.org/wiki/Q15303771",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5TaNBj5l3VSA1F4dfJWNC4",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a8992ab125fac5747fdabc42"
+    },
+    {
+      "id": "mb-17fd3576-b584-4f32-8ff0-12206d4cb66c",
+      "category": "music",
+      "title": "My Everything — Ariana Grande",
+      "summary": "Album by Ariana Grande, first released 2014-08-22.",
+      "quality": "verified",
+      "date": "2014-08-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ariana Grande"
+        },
+        {
+          "label": "Released",
+          "value": "2014-08-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/17fd3576-b584-4f32-8ff0-12206d4cb66c",
+      "sources": [
+        {
+          "title": "My Everything – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/17fd3576-b584-4f32-8ff0-12206d4cb66c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q17297888",
+          "url": "https://www.wikidata.org/wiki/Q17297888",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0GSEYyijZUvmHtl8jdZO50",
+      "spotifyAlbumId": "2TrMNIWGgLtQwAcPjOIwW8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028f3854c4a2891598859a9b80"
+    },
+    {
+      "id": "mb-c78abbe0-82a4-4868-9344-401ec34f5b69",
+      "category": "music",
+      "title": "Xscape — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 2014-05-09.",
+      "quality": "partial",
+      "date": "2014-05-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "2014-05-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c78abbe0-82a4-4868-9344-401ec34f5b69",
+      "sources": [
+        {
+          "title": "Xscape – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c78abbe0-82a4-4868-9344-401ec34f5b69",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q15990452",
+          "url": "https://www.wikidata.org/wiki/Q15990452",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7pomP86PUhoJpY3fsC0WDQ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0"
+    },
+    {
+      "id": "mb-caea95a2-5275-40fe-b40f-a0d5dd58b475",
+      "category": "music",
+      "title": "Kiss Me Once — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 2014-03-14.",
+      "quality": "verified",
+      "date": "2014-03-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "2014-03-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/caea95a2-5275-40fe-b40f-a0d5dd58b475",
+      "sources": [
+        {
+          "title": "Kiss Me Once – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/caea95a2-5275-40fe-b40f-a0d5dd58b475",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q15664485",
+          "url": "https://www.wikidata.org/wiki/Q15664485",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2pG9y6EneumVlXvAk5sAUz",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026edd5b65aaf74f72b1e4278a"
+    },
+    {
+      "id": "mb-4a2d4a5c-f5c1-41c4-b55c-7ac64ae7f1e3",
+      "category": "music",
+      "title": "Chandelier — Sia",
+      "summary": "Single by Sia, first released 2014-03-17.",
+      "quality": "verified",
+      "date": "2014-03-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Sia"
+        },
+        {
+          "label": "Released",
+          "value": "2014-03-17"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4a2d4a5c-f5c1-41c4-b55c-7ac64ae7f1e3",
+      "sources": [
+        {
+          "title": "Chandelier – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4a2d4a5c-f5c1-41c4-b55c-7ac64ae7f1e3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q16028874",
+          "url": "https://www.wikidata.org/wiki/Q16028874",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2s1sdSqGcKxpPr5lCl7jAV",
+      "spotifyAlbumId": "2VawBjnDpK1sa3iEERjiAq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02297b2c53224bd19162f526e3"
+    },
+    {
+      "id": "mb-9c5aa9d2-068b-4626-b352-ae6f4f4e0b15",
+      "category": "music",
+      "title": "Ghost Stories — Coldplay",
+      "summary": "Album by Coldplay, first released 2014-05-16.",
+      "quality": "verified",
+      "date": "2014-05-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2014-05-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9c5aa9d2-068b-4626-b352-ae6f4f4e0b15",
+      "sources": [
+        {
+          "title": "Ghost Stories – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9c5aa9d2-068b-4626-b352-ae6f4f4e0b15",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q15885808",
+          "url": "https://www.wikidata.org/wiki/Q15885808",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2G4AUqfwxcV1UdQjm2ouYr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e5a95573f1b91234630fd2cf"
+    },
+    {
+      "id": "mb-bce20d09-d903-4370-8047-0f589a5258c2",
+      "category": "music",
+      "title": "Uptown Funk! — Mark Ronson feat. Bruno Mars",
+      "summary": "Single by Mark Ronson feat. Bruno Mars, first released 2014-11-10.",
+      "quality": "verified",
+      "date": "2014-11-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mark Ronson feat. Bruno Mars"
+        },
+        {
+          "label": "Released",
+          "value": "2014-11-10"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bce20d09-d903-4370-8047-0f589a5258c2",
+      "sources": [
+        {
+          "title": "Uptown Funk! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bce20d09-d903-4370-8047-0f589a5258c2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:16:49.747Z"
+        },
+        {
+          "title": "Wikidata Q18559542",
+          "url": "https://www.wikidata.org/wiki/Q18559542",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "32OlwWuMpZ6b0aN2RZOeMS",
+      "spotifyAlbumId": "0tWBtc7le3TMo1gDdGyJVI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026369508349de21f3f97a0ed3"
+    }
+  ]
+}

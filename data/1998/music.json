@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1998,
+  "topic": "music",
+  "contentVersion": "bd70447c434d",
+  "generatedAt": "2026-11-06T19:25:26.244Z",
+  "artifacts": [
+    {
+      "id": "mb-97f37409-b91a-3495-8e70-56fd9f7658c2",
+      "category": "music",
+      "title": "System of a Down — System of a Down",
+      "summary": "Album by System of a Down, first released 1998-06-30.",
+      "quality": "verified",
+      "date": "1998-06-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "System of a Down"
+        },
+        {
+          "label": "Released",
+          "value": "1998-06-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/97f37409-b91a-3495-8e70-56fd9f7658c2",
+      "sources": [
+        {
+          "title": "System of a Down – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/97f37409-b91a-3495-8e70-56fd9f7658c2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q220348",
+          "url": "https://www.wikidata.org/wiki/Q220348",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3kQs7B3H8jmWbzNecTrn1i",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0219362bd633b79c8fd88aa14c"
+    },
+    {
+      "id": "mb-330d46a3-bd4e-3f5a-83c1-ec2b47f9a8d3",
+      "category": "music",
+      "title": "Oceanborn — Nightwish",
+      "summary": "Album by Nightwish, first released 1998-12-07.",
+      "quality": "verified",
+      "date": "1998-12-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nightwish"
+        },
+        {
+          "label": "Released",
+          "value": "1998-12-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/330d46a3-bd4e-3f5a-83c1-ec2b47f9a8d3",
+      "sources": [
+        {
+          "title": "Oceanborn – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/330d46a3-bd4e-3f5a-83c1-ec2b47f9a8d3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q333655",
+          "url": "https://www.wikidata.org/wiki/Q333655",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2GnQpLIBWJvSQZ103D1Zox",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b20f95a100408f23455cf5b2"
+    },
+    {
+      "id": "mb-cb93e87f-5d21-3447-a6e8-22d44f9b0d7a",
+      "category": "music",
+      "title": "Ray of Light — Madonna",
+      "summary": "Album by Madonna, first released 1998-02-23.",
+      "quality": "partial",
+      "date": "1998-02-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1998-02-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cb93e87f-5d21-3447-a6e8-22d44f9b0d7a",
+      "sources": [
+        {
+          "title": "Ray of Light – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cb93e87f-5d21-3447-a6e8-22d44f9b0d7a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q155335",
+          "url": "https://www.wikidata.org/wiki/Q155335",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6oX34UtgcLnYPK57q5kuJh",
+      "spotifyAlbumId": "6cuNyrSmRjBeekioLdLkvI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0291d080c66f2425c23c6eadf8"
+    },
+    {
+      "id": "mb-e683880a-b1d7-3599-9f70-680ac56d8667",
+      "category": "music",
+      "title": "Garage Inc. — Metallica",
+      "summary": "Album by Metallica, first released 1998-11-24.",
+      "quality": "verified",
+      "date": "1998-11-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "1998-11-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e683880a-b1d7-3599-9f70-680ac56d8667",
+      "sources": [
+        {
+          "title": "Garage Inc. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e683880a-b1d7-3599-9f70-680ac56d8667",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q476874",
+          "url": "https://www.wikidata.org/wiki/Q476874",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0vshXZYhBkbIoqxyC2fXcF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0275e6375e11550746705a9645"
+    },
+    {
+      "id": "mb-c4a2262d-08bf-35ba-846c-79209b1121c9",
+      "category": "music",
+      "title": "Virtual XI — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1998-03-18.",
+      "quality": "partial",
+      "date": "1998-03-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1998-03-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c4a2262d-08bf-35ba-846c-79209b1121c9",
+      "sources": [
+        {
+          "title": "Virtual XI – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c4a2262d-08bf-35ba-846c-79209b1121c9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q200725",
+          "url": "https://www.wikidata.org/wiki/Q200725",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1MEdO4bgB9LrfENUTx1PH5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0236a02daef76d4f690bc046a7"
+    },
+    {
+      "id": "mb-e47ad139-89f6-39e8-aa84-fe84c45aeb7d",
+      "category": "music",
+      "title": "Follow the Leader — Korn",
+      "summary": "Album by Korn, first released 1998-08-12.",
+      "quality": "partial",
+      "date": "1998-08-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Korn"
+        },
+        {
+          "label": "Released",
+          "value": "1998-08-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e47ad139-89f6-39e8-aa84-fe84c45aeb7d",
+      "sources": [
+        {
+          "title": "Follow the Leader – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e47ad139-89f6-39e8-aa84-fe84c45aeb7d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q256447",
+          "url": "https://www.wikidata.org/wiki/Q256447",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3X5HF5XBFZSzQvq4UsVbPu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d81e2c950696237e16bd1bda"
+    },
+    {
+      "id": "mb-ca8b119f-376c-3e8c-840a-4a9e572dfa25",
+      "category": "music",
+      "title": "Abandon — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1998-05-13.",
+      "quality": "verified",
+      "date": "1998-05-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1998-05-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ca8b119f-376c-3e8c-840a-4a9e572dfa25",
+      "sources": [
+        {
+          "title": "Abandon – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ca8b119f-376c-3e8c-840a-4a9e572dfa25",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q479275",
+          "url": "https://www.wikidata.org/wiki/Q479275",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-0b30588f-b838-3aa8-a0b5-3cd07a45902e",
+      "category": "music",
+      "title": "Mechanical Animals — Marilyn Manson",
+      "summary": "Album by Marilyn Manson, first released 1998-09-14.",
+      "quality": "verified",
+      "date": "1998-09-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Marilyn Manson"
+        },
+        {
+          "label": "Released",
+          "value": "1998-09-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0b30588f-b838-3aa8-a0b5-3cd07a45902e",
+      "sources": [
+        {
+          "title": "Mechanical Animals – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0b30588f-b838-3aa8-a0b5-3cd07a45902e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q752883",
+          "url": "https://www.wikidata.org/wiki/Q752883",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5Ljq72RxzQfkKaOtxPf3Zq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b9cfd134fd15e1921df33f99"
+    },
+    {
+      "id": "mb-fb43ac3a-8d28-3686-8653-bbf15a5e4389",
+      "category": "music",
+      "title": "Americana — The Offspring",
+      "summary": "Album by The Offspring, first released 1998-11-16.",
+      "quality": "partial",
+      "date": "1998-11-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Offspring"
+        },
+        {
+          "label": "Released",
+          "value": "1998-11-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fb43ac3a-8d28-3686-8653-bbf15a5e4389",
+      "sources": [
+        {
+          "title": "Americana – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fb43ac3a-8d28-3686-8653-bbf15a5e4389",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q179137",
+          "url": "https://www.wikidata.org/wiki/Q179137",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0CUYFHDVPANZRwa2SQsoWs",
+      "spotifyAlbumId": "4R2blKzIP9cEhgz7bMsRSt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0240185614b0846b156d253f43"
+    },
+    {
+      "id": "mb-3a5d9bb8-8e19-379d-b294-ee8fcf743f77",
+      "category": "music",
+      "title": "Nightfall in Middle‐Earth — Blind Guardian",
+      "summary": "Album by Blind Guardian, first released 1998-04-24.",
+      "quality": "verified",
+      "date": "1998-04-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Blind Guardian"
+        },
+        {
+          "label": "Released",
+          "value": "1998-04-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3a5d9bb8-8e19-379d-b294-ee8fcf743f77",
+      "sources": [
+        {
+          "title": "Nightfall in Middle‐Earth – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3a5d9bb8-8e19-379d-b294-ee8fcf743f77",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q170262",
+          "url": "https://www.wikidata.org/wiki/Q170262",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7EPGJTyG9MQ6gJWANmL4n3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025e77d3ce3a4f7f382daaf46f"
+    },
+    {
+      "id": "mb-e88ee520-a5d1-40bd-84d4-649974435492",
+      "category": "music",
+      "title": "Yield — Pearl Jam",
+      "summary": "Album by Pearl Jam, first released 1998-01-28.",
+      "quality": "verified",
+      "date": "1998-01-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pearl Jam"
+        },
+        {
+          "label": "Released",
+          "value": "1998-01-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e88ee520-a5d1-40bd-84d4-649974435492",
+      "sources": [
+        {
+          "title": "Yield – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e88ee520-a5d1-40bd-84d4-649974435492",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q339078",
+          "url": "https://www.wikidata.org/wiki/Q339078",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3i9P1IqWRubDVy2zalzaYk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fe6d1354ec850b4c09400077"
+    },
+    {
+      "id": "mb-70e2423a-6a30-3ea0-a977-d1a21084f31a",
+      "category": "music",
+      "title": "Greatest Hits — 2Pac",
+      "summary": "Album by 2Pac, first released 1998-11-24.",
+      "quality": "verified",
+      "date": "1998-11-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "2Pac"
+        },
+        {
+          "label": "Released",
+          "value": "1998-11-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/70e2423a-6a30-3ea0-a977-d1a21084f31a",
+      "sources": [
+        {
+          "title": "Greatest Hits – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/70e2423a-6a30-3ea0-a977-d1a21084f31a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:08:14.084Z"
+        },
+        {
+          "title": "Wikidata Q847697",
+          "url": "https://www.wikidata.org/wiki/Q847697",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1WBZyULtlANBKed7Zf9cDP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d81a092eb373ded457d94eec"
+    }
+  ]
+}

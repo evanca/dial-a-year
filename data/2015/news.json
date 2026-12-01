@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 2015,
+  "topic": "news",
+  "contentVersion": "195e72102598",
+  "generatedAt": "2026-11-07T19:29:43.572Z",
+  "artifacts": [
+    {
+      "id": "hl-2015-7cd418678b",
+      "category": "news",
+      "title": "Lithuania Officially Adopts the Euro as Its Currency, Replacing the Litas",
+      "summary": "Lithuania officially adopts the euro as its currency, replacing the litas, and becomes the 19th Eurozone country.",
+      "quality": "single-source",
+      "date": "2015-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-01-01"
+        },
+        {
+          "label": "Byline",
+          "value": "January 1, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "Euro"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Euro",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-65e4d6c427",
+      "category": "news",
+      "title": "Ancient City Sites of Nimrud, Hatra and Dur-Sharrukin in Iraq Demolished",
+      "summary": "The ancient city sites of Nimrud, Hatra and Dur-Sharrukin in Iraq are demolished by the Islamic State of Iraq and the Levant.",
+      "quality": "single-source",
+      "date": "2015-03-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-03-05"
+        },
+        {
+          "label": "Byline",
+          "value": "March 5, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "Islamic State"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Islamic_State",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-02f5d90311",
+      "category": "news",
+      "title": "The April 2015 Lunar Eclipse Is Visible in Asia, Australia",
+      "summary": "The April 2015 lunar eclipse is visible in Asia, Australia, Pacific and the Americas. It is a shallow total lunar eclipse, with 0.08% of that diameter inside of Earth's umbral shadow, and is the 30th eclipse of the 132nd saros cycle.",
+      "quality": "verified",
+      "date": "2015-04-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-04-04"
+        },
+        {
+          "label": "Byline",
+          "value": "April 4, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "April 2015 lunar eclipse"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/April_2015_lunar_eclipse",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q2887066",
+          "url": "https://www.wikidata.org/wiki/Q2887066",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-909e5512e3",
+      "category": "news",
+      "title": "Expo 2015 Held in Milan, Italy",
+      "summary": "Expo 2015 is held in Milan, Italy.",
+      "quality": "verified",
+      "date": "2015-05-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-05-01"
+        },
+        {
+          "label": "Byline",
+          "value": "May 1, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "Expo 2015"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Expo_2015",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q210022",
+          "url": "https://www.wikidata.org/wiki/Q210022",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-6db760494e",
+      "category": "news",
+      "title": "The FIFA President Sepp Blatter Announces His Intention",
+      "summary": "The FIFA President Sepp Blatter announces his intention to resign amidst an FBI-led corruption investigation, and calls for an extraordinary congress to elect a new president as soon as possible.",
+      "quality": "single-source",
+      "date": "2015-06-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-06-02"
+        },
+        {
+          "label": "Byline",
+          "value": "June 2, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "FIFA"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/FIFA",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-ca00511c78",
+      "category": "news",
+      "title": "Microsoft Releases the Desktop Operating System Windows 10",
+      "summary": "Microsoft releases the desktop operating system Windows 10.",
+      "quality": "single-source",
+      "date": "2015-07-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-07-29"
+        },
+        {
+          "label": "Byline",
+          "value": "July 29, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "Windows 10"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_10",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-2370d71ecf",
+      "category": "news",
+      "title": "Snap Legislative Elections Held in Greece",
+      "summary": "Snap legislative elections are held in Greece, following the resignation of prime minister Alexis Tsipras, to elect all 300 members of the Hellenic Parliament and the SYRIZA party, led by Alexis Tsipras comes out as the largest party winning 145 out of 300 seats.",
+      "quality": "verified",
+      "date": "2015-09-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-09-20"
+        },
+        {
+          "label": "Byline",
+          "value": "September 20, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "September 2015 Greek parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/September_2015_Greek_parliamentary_election",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q20853340",
+          "url": "https://www.wikidata.org/wiki/Q20853340",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-10bf38e654",
+      "category": "news",
+      "title": "The 2015 Polish Parliamentary Election Held",
+      "summary": "The 2015 Polish parliamentary election is held for the Sejm of the Republic of Poland, with the election being won by the largest opposition party, the right-wing Law and Justice (PiS).",
+      "quality": "verified",
+      "date": "2015-10-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-10-25"
+        },
+        {
+          "label": "Byline",
+          "value": "October 25, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "2015 Polish parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2015_Polish_parliamentary_election",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q17507754",
+          "url": "https://www.wikidata.org/wiki/Q17507754",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-c9a7f87ec2",
+      "category": "news",
+      "title": "CCP General Secretary Xi Jinping and ROC President Ma Ying-Jeou Formally Meet",
+      "summary": "CCP general secretary Xi Jinping and ROC president Ma Ying-jeou formally meet for the first time.",
+      "quality": "verified",
+      "date": "2015-11-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-11-07"
+        },
+        {
+          "label": "Byline",
+          "value": "November 7, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "2015 meeting of Ma Ying-jeou and Xi Jinping"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2015_meeting_of_Ma_Ying-jeou_and_Xi_Jinping",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q19849335",
+          "url": "https://www.wikidata.org/wiki/Q19849335",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2015-94eb8894df",
+      "category": "news",
+      "title": "SpaceX Lands an Uncrewed Falcon 9 Rocket",
+      "summary": "SpaceX lands an uncrewed Falcon 9 rocket, the first reusable rocket to successfully enter orbital space and return.",
+      "quality": "single-source",
+      "date": "2015-12-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-12-22"
+        },
+        {
+          "label": "Byline",
+          "value": "December 22, 2015 · Wikipedia, events of 2015"
+        },
+        {
+          "label": "About",
+          "value": "SpaceX"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/SpaceX",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "year": 1966,
+  "topic": "music",
+  "contentVersion": "6ce9e9ab9ea0",
+  "generatedAt": "2026-11-06T18:43:29.898Z",
+  "artifacts": [
+    {
+      "id": "mb-72d15666-99a7-321e-b1f3-a3f8c09dff9f",
+      "category": "music",
+      "title": "Revolver — The Beatles",
+      "summary": "Album by The Beatles, first released 1966-08-05.",
+      "quality": "verified",
+      "date": "1966-08-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beatles"
+        },
+        {
+          "label": "Released",
+          "value": "1966-08-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/72d15666-99a7-321e-b1f3-a3f8c09dff9f",
+      "sources": [
+        {
+          "title": "Revolver – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/72d15666-99a7-321e-b1f3-a3f8c09dff9f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q185121",
+          "url": "https://www.wikidata.org/wiki/Q185121",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3PRoXYsngSwjEQWR5PsHWR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0228b8b9b46428896e6491e97a"
+    },
+    {
+      "id": "mb-fdd96703-7b21-365e-bdea-38029fbeb84e",
+      "category": "music",
+      "title": "Pet Sounds — The Beach Boys",
+      "summary": "Album by The Beach Boys, first released 1966-05-16.",
+      "quality": "verified",
+      "date": "1966-05-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beach Boys"
+        },
+        {
+          "label": "Released",
+          "value": "1966-05-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fdd96703-7b21-365e-bdea-38029fbeb84e",
+      "sources": [
+        {
+          "title": "Pet Sounds – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fdd96703-7b21-365e-bdea-38029fbeb84e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q212863",
+          "url": "https://www.wikidata.org/wiki/Q212863",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1RDva71oSm8zSnRLMQm6Gx",
+      "spotifyAlbumId": "2CNEkSE8TADXRT2AzcEt1b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0250eb0c521d2d3b2f599bff04"
+    },
+    {
+      "id": "mb-7b0b86e4-0104-3c2f-80c1-233ca36a6fc4",
+      "category": "music",
+      "title": "Paint It Black / Long Long While — The Rolling Stones",
+      "summary": "Single by The Rolling Stones, first released 1966-05-07.",
+      "quality": "partial",
+      "date": "1966-05-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1966-05-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7b0b86e4-0104-3c2f-80c1-233ca36a6fc4",
+      "sources": [
+        {
+          "title": "Paint It Black / Long Long While – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7b0b86e4-0104-3c2f-80c1-233ca36a6fc4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q1046717",
+          "url": "https://www.wikidata.org/wiki/Q1046717",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5DJ0uWOwU1kPcKPAwARdOY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fbf1cc20744dc138f1bfb9bc"
+    },
+    {
+      "id": "mb-44895ae9-5c04-3e65-8ead-672d1b24ac84",
+      "category": "music",
+      "title": "Freak Out! — The Mothers of Invention",
+      "summary": "Album by The Mothers of Invention, first released 1966-06-27.",
+      "quality": "verified",
+      "date": "1966-06-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Mothers of Invention"
+        },
+        {
+          "label": "Released",
+          "value": "1966-06-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/44895ae9-5c04-3e65-8ead-672d1b24ac84",
+      "sources": [
+        {
+          "title": "Freak Out! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/44895ae9-5c04-3e65-8ead-672d1b24ac84",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q835474",
+          "url": "https://www.wikidata.org/wiki/Q835474",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6IMRXGiuck95q5i1p3cZuf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02491be683dcd3cba0b7f3fd76"
+    },
+    {
+      "id": "mb-475af630-84df-3243-9888-c03c67d54d1a",
+      "category": "music",
+      "title": "A Quick One — The Who",
+      "summary": "Album by The Who, first released 1966-12-03.",
+      "quality": "partial",
+      "date": "1966-12-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Who"
+        },
+        {
+          "label": "Released",
+          "value": "1966-12-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/475af630-84df-3243-9888-c03c67d54d1a",
+      "sources": [
+        {
+          "title": "A Quick One – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/475af630-84df-3243-9888-c03c67d54d1a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q300531",
+          "url": "https://www.wikidata.org/wiki/Q300531",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-329fb554-2a81-3d8a-8e22-ec2c66810019",
+      "category": "music",
+      "title": "Blonde on Blonde — Bob Dylan",
+      "summary": "Album by Bob Dylan, first released 1966-05-16.",
+      "quality": "partial",
+      "date": "1966-05-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bob Dylan"
+        },
+        {
+          "label": "Released",
+          "value": "1966-05-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/329fb554-2a81-3d8a-8e22-ec2c66810019",
+      "sources": [
+        {
+          "title": "Blonde on Blonde – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/329fb554-2a81-3d8a-8e22-ec2c66810019",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q598116",
+          "url": "https://www.wikidata.org/wiki/Q598116",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4NP1rhnsPdYpnyJP0p0k0L",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028ca88d5178d1ac6f679f144f"
+    },
+    {
+      "id": "mb-38d65202-a589-38ad-bf19-6161193340ee",
+      "category": "music",
+      "title": "Fresh Cream — Cream",
+      "summary": "Album by Cream, first released 1966-12-09.",
+      "quality": "verified",
+      "date": "1966-12-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Cream"
+        },
+        {
+          "label": "Released",
+          "value": "1966-12-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/38d65202-a589-38ad-bf19-6161193340ee",
+      "sources": [
+        {
+          "title": "Fresh Cream – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/38d65202-a589-38ad-bf19-6161193340ee",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q841457",
+          "url": "https://www.wikidata.org/wiki/Q841457",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-499a8142-b8a7-3ab1-a3db-641a41860afb",
+      "category": "music",
+      "title": "Sounds of Silence — Simon & Garfunkel",
+      "summary": "Album by Simon & Garfunkel, first released 1966-01-17.",
+      "quality": "verified",
+      "date": "1966-01-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Simon & Garfunkel"
+        },
+        {
+          "label": "Released",
+          "value": "1966-01-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/499a8142-b8a7-3ab1-a3db-641a41860afb",
+      "sources": [
+        {
+          "title": "Sounds of Silence – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/499a8142-b8a7-3ab1-a3db-641a41860afb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q768587",
+          "url": "https://www.wikidata.org/wiki/Q768587",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "07RAGILF28QweYQSZasr5k",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024b139bf6224f8f7eae9b4b0e"
+    },
+    {
+      "id": "mb-1e9428ef-9c74-3bb8-8b14-e53defab3b48",
+      "category": "music",
+      "title": "Parsley, Sage, Rosemary and Thyme — Simon and Garfunkel",
+      "summary": "Album by Simon and Garfunkel, first released 1966-10-10.",
+      "quality": "verified",
+      "date": "1966-10-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Simon and Garfunkel"
+        },
+        {
+          "label": "Released",
+          "value": "1966-10-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1e9428ef-9c74-3bb8-8b14-e53defab3b48",
+      "sources": [
+        {
+          "title": "Parsley, Sage, Rosemary and Thyme – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1e9428ef-9c74-3bb8-8b14-e53defab3b48",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q747405",
+          "url": "https://www.wikidata.org/wiki/Q747405",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1sh32o99zA04PJIUJUpEj7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02829468fa0ea3f4d41af8ad35"
+    },
+    {
+      "id": "mb-2b031a2e-9d80-3240-b065-9445fb37f00b",
+      "category": "music",
+      "title": "Blues Breakers With Eric Clapton — John Mayall & the Bluesbreakers",
+      "summary": "Album by John Mayall & the Bluesbreakers, first released 1966-07-22.",
+      "quality": "verified",
+      "date": "1966-07-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Mayall & the Bluesbreakers"
+        },
+        {
+          "label": "Released",
+          "value": "1966-07-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2b031a2e-9d80-3240-b065-9445fb37f00b",
+      "sources": [
+        {
+          "title": "Blues Breakers With Eric Clapton – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2b031a2e-9d80-3240-b065-9445fb37f00b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q19260",
+          "url": "https://www.wikidata.org/wiki/Q19260",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-7580fcad-3459-3f5c-a300-d7d0df98e14e",
+      "category": "music",
+      "title": "Jefferson Airplane Takes Off — Jefferson Airplane",
+      "summary": "Album by Jefferson Airplane, first released 1966-08-15.",
+      "quality": "verified",
+      "date": "1966-08-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jefferson Airplane"
+        },
+        {
+          "label": "Released",
+          "value": "1966-08-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7580fcad-3459-3f5c-a300-d7d0df98e14e",
+      "sources": [
+        {
+          "title": "Jefferson Airplane Takes Off – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7580fcad-3459-3f5c-a300-d7d0df98e14e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q1072096",
+          "url": "https://www.wikidata.org/wiki/Q1072096",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-0c9a7f8b-6f72-48b3-9e12-6d8063727f0f",
+      "category": "music",
+      "title": "Spicks and Specks — Bee Gees",
+      "summary": "Album by Bee Gees, first released 1966-11.",
+      "quality": "verified",
+      "date": "1966-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bee Gees"
+        },
+        {
+          "label": "Released",
+          "value": "1966-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0c9a7f8b-6f72-48b3-9e12-6d8063727f0f",
+      "sources": [
+        {
+          "title": "Spicks and Specks – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0c9a7f8b-6f72-48b3-9e12-6d8063727f0f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:43:34.243Z"
+        },
+        {
+          "title": "Wikidata Q746808",
+          "url": "https://www.wikidata.org/wiki/Q746808",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1nsQ5BoBdv91qXxLlHMXE7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ba535e94b6871b53e40fa9f0"
+    }
+  ]
+}

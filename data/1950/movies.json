@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1950,
+  "topic": "movies",
+  "contentVersion": "f44a34c30cd7",
+  "generatedAt": "2026-11-07T19:11:41.023Z",
+  "artifacts": [
+    {
+      "id": "tmdb-87203",
+      "category": "movies",
+      "horror": true,
+      "title": "The Cuckoo Clock",
+      "summary": "A cat is driven up the wall by the inhabitant of the cuckoo clock, so he spends the film trying to catch him.",
+      "quality": "single-source",
+      "date": "1950-06-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-06-10"
+        },
+        {
+          "label": "Director",
+          "value": "Tex Avery"
+        },
+        {
+          "label": "Starring",
+          "value": "Daws Butler"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oUZsAAtCH8sv3D2GDlBeiyFLbpg.jpg",
+          "alt": "Poster for The Cuckoo Clock",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Cuckoo Clock – TMDB",
+            "url": "https://www.themoviedb.org/movie/87203",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/87203",
+      "sources": [
+        {
+          "title": "The Cuckoo Clock – TMDB",
+          "url": "https://www.themoviedb.org/movie/87203",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11224",
+      "category": "movies",
+      "title": "Cinderella",
+      "summary": "Cinderella has faith her dreams of a better life will come true.",
+      "quality": "single-source",
+      "date": "1950-02-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-02-22"
+        },
+        {
+          "label": "Director",
+          "value": "Clyde Geronimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Ilene Woods, Eleanor Audley, Verna Felton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4nssBcQUBadCTBjrAkX46mVEKts.jpg",
+          "alt": "Poster for Cinderella",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cinderella – TMDB",
+            "url": "https://www.themoviedb.org/movie/11224",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11224",
+      "sources": [
+        {
+          "title": "Cinderella – TMDB",
+          "url": "https://www.themoviedb.org/movie/11224",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-599",
+      "category": "movies",
+      "title": "Sunset Boulevard",
+      "summary": "A hack screenwriter writes a screenplay for a former silent film star who has faded into Hollywood obscurity.",
+      "quality": "single-source",
+      "date": "1950-08-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-08-10"
+        },
+        {
+          "label": "Director",
+          "value": "Billy Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "William Holden, Gloria Swanson, Erich von Stroheim"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg",
+          "alt": "Poster for Sunset Boulevard",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Sunset Boulevard – TMDB",
+            "url": "https://www.themoviedb.org/movie/599",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/599",
+      "sources": [
+        {
+          "title": "Sunset Boulevard – TMDB",
+          "url": "https://www.themoviedb.org/movie/599",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-705",
+      "category": "movies",
+      "title": "All About Eve",
+      "summary": "From the moment she glimpses her idol at the stage door, Eve Harrington is determined to take the reins of power away from the great actress Margo Channing.",
+      "quality": "single-source",
+      "date": "1950-11-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-11-09"
+        },
+        {
+          "label": "Director",
+          "value": "Joseph L. Mankiewicz"
+        },
+        {
+          "label": "Starring",
+          "value": "Bette Davis, Anne Baxter, George Sanders"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/blBzZaatPWVuWpXEnPscMA4Xp6m.jpg",
+          "alt": "Poster for All About Eve",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "All About Eve – TMDB",
+            "url": "https://www.themoviedb.org/movie/705",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/705",
+      "sources": [
+        {
+          "title": "All About Eve – TMDB",
+          "url": "https://www.themoviedb.org/movie/705",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11787",
+      "category": "movies",
+      "title": "Harvey",
+      "summary": "The story of Elwood P. Dowd who makes friends with a spirit taking the form of a human-sized rabbit named Harvey that only he sees (and a few privileged others on occasion also.)",
+      "quality": "single-source",
+      "date": "1950-12-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-12-04"
+        },
+        {
+          "label": "Director",
+          "value": "Henry Koster"
+        },
+        {
+          "label": "Starring",
+          "value": "James Stewart, Josephine Hull, Peggy Dow"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dgd82hYmpiXDM1G867HqNaWe8wj.jpg",
+          "alt": "Poster for Harvey",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harvey – TMDB",
+            "url": "https://www.themoviedb.org/movie/11787",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11787",
+      "sources": [
+        {
+          "title": "Harvey – TMDB",
+          "url": "https://www.themoviedb.org/movie/11787",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-17057",
+      "category": "movies",
+      "title": "In a Lonely Place",
+      "summary": "A violent screenwriter and a female neighbor fall in love after she clears him of murder, but she begins to have second thoughts.",
+      "quality": "single-source",
+      "date": "1950-05-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-05-17"
+        },
+        {
+          "label": "Director",
+          "value": "Nicholas Ray"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Gloria Grahame, Frank Lovejoy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jBlYBQdDGqE0RdhEvuEdyqNOkcb.jpg",
+          "alt": "Poster for In a Lonely Place",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "In a Lonely Place – TMDB",
+            "url": "https://www.themoviedb.org/movie/17057",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/17057",
+      "sources": [
+        {
+          "title": "In a Lonely Place – TMDB",
+          "url": "https://www.themoviedb.org/movie/17057",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-800",
+      "category": "movies",
+      "title": "The Young and the Damned",
+      "summary": "A group of juvenile delinquents live a violent life in the infamous slums of Mexico City; among them Pedro, whose morality is gradually corrupted and destroyed by the others.",
+      "quality": "single-source",
+      "date": "1950-12-09",
+      "country": "MX",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-12-09"
+        },
+        {
+          "label": "Director",
+          "value": "Luis Buñuel"
+        },
+        {
+          "label": "Starring",
+          "value": "Estela Inda, Miguel Inclán, Alfonso Mejía"
+        },
+        {
+          "label": "Country",
+          "value": "MX"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/cDCvmYoyqFg4CuSMtGMvCpfOIEw.jpg",
+          "alt": "Poster for The Young and the Damned",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Young and the Damned – TMDB",
+            "url": "https://www.themoviedb.org/movie/800",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/800",
+      "sources": [
+        {
+          "title": "The Young and the Damned – TMDB",
+          "url": "https://www.themoviedb.org/movie/800",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16958",
+      "category": "movies",
+      "title": "The Asphalt Jungle",
+      "summary": "Recently paroled from prison, legendary burglar \"Doc\" Riedenschneider, with funding from Alonzo Emmerich, a crooked lawyer, gathers a small group of veteran criminals together in the Midwest for a big jewel heist.",
+      "quality": "single-source",
+      "date": "1950-05-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-05-12"
+        },
+        {
+          "label": "Director",
+          "value": "John Huston"
+        },
+        {
+          "label": "Starring",
+          "value": "Sterling Hayden, Louis Calhern, Jean Hagen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8xsUnT0P2fJWQv9jGDhs3i9Zx2l.jpg",
+          "alt": "Poster for The Asphalt Jungle",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Asphalt Jungle – TMDB",
+            "url": "https://www.themoviedb.org/movie/16958",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16958",
+      "sources": [
+        {
+          "title": "The Asphalt Jungle – TMDB",
+          "url": "https://www.themoviedb.org/movie/16958",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-14551",
+      "category": "movies",
+      "title": "Winchester '73",
+      "summary": "Lin McAdam rides into town on the trail of Dutch Henry Brown, only to find himself in a shooting competition against him.",
+      "quality": "single-source",
+      "date": "1950-07-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-07-06"
+        },
+        {
+          "label": "Director",
+          "value": "Anthony Mann"
+        },
+        {
+          "label": "Starring",
+          "value": "James Stewart, Shelley Winters, Dan Duryea"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rqRgjWqSmK9oI6duvigPmn49aVG.jpg",
+          "alt": "Poster for Winchester '73",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Winchester '73 – TMDB",
+            "url": "https://www.themoviedb.org/movie/14551",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/14551",
+      "sources": [
+        {
+          "title": "Winchester '73 – TMDB",
+          "url": "https://www.themoviedb.org/movie/14551",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11617",
+      "category": "movies",
+      "title": "Rio Grande",
+      "summary": "Lt. Col. Kirby Yorke is posted on the Texas frontier to defend settlers against depredations of marauding Apaches.",
+      "quality": "single-source",
+      "date": "1950-11-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1950-11-15"
+        },
+        {
+          "label": "Director",
+          "value": "John Ford"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Maureen O'Hara, Ben Johnson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zYoK2RkBCmyhIV6UUb6EZLqxmZq.jpg",
+          "alt": "Poster for Rio Grande",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rio Grande – TMDB",
+            "url": "https://www.themoviedb.org/movie/11617",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:41.321Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11617",
+      "sources": [
+        {
+          "title": "Rio Grande – TMDB",
+          "url": "https://www.themoviedb.org/movie/11617",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:41.321Z"
+        }
+      ]
+    }
+  ]
+}

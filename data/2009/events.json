@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "year": 2009,
+  "topic": "events",
+  "contentVersion": "1d2ba832e986",
+  "generatedAt": "2026-11-07T19:27:51.315Z",
+  "artifacts": [
+    {
+      "id": "wp-2009-5b713a1c1f",
+      "category": "events",
+      "title": "US Airways Flight 1549 ditches in the Hudson River in an accident that becomes known as the \"Miracle on the Hudson\"…",
+      "summary": "US Airways Flight 1549 ditches in the Hudson River in an accident that becomes known as the \"Miracle on the Hudson\", as all 155 people on board are rescued.",
+      "quality": "verified",
+      "date": "2009-01-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-01-15"
+        },
+        {
+          "label": "About",
+          "value": "US Airways Flight 1549"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/US_Airways_Flight_1549_%28N106US%29_after_crashing_into_the_Hudson_River_%28crop_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "US Airways Flight 1549",
+          "rights": "CC BY 2.0 · Greg L",
+          "source": {
+            "title": "File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUS_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_2).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        },
+        {
+          "title": "Wikidata Q251039",
+          "url": "https://www.wikidata.org/wiki/Q251039",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-621ee57442",
+      "category": "events",
+      "title": "At 23:31:30 UTC, the decimal representation of Unix time reached 1234567890 seconds.",
+      "summary": "At 23:31:30 UTC, the decimal representation of Unix time reached 1234567890 seconds. Celebrations were held around the world, among various technical subcultures, to celebrate the 1234567890th second.",
+      "quality": "single-source",
+      "date": "2009-02-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-02-13"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2009",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-a3f69db6e1",
+      "category": "events",
+      "title": "NASA's Kepler Mission, a space photometer that will search for extrasolar planets in the Milky Way galaxy…",
+      "summary": "NASA's Kepler Mission, a space photometer that will search for extrasolar planets in the Milky Way galaxy, is launched from Cape Canaveral Air Force Station, Florida, USA.",
+      "quality": "single-source",
+      "date": "2009-03-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-03-07"
+        },
+        {
+          "label": "About",
+          "value": "Kepler space telescope"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Kepler_Space_Telescope_spacecraft_model_2.png/960px-Kepler_Space_Telescope_spacecraft_model_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Kepler space telescope",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Kepler_Space_Telescope_spacecraft_model_2.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKepler_Space_Telescope_spacecraft_model_2.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-ba927a37b3",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2009 takes place in Moscow, Russia, and is won by Norwegian entrant Alexander Rybak with the song \"Fairytale\".",
+      "summary": "The Eurovision Song Contest 2009 takes place in Moscow, Russia, and is won by Norwegian entrant Alexander Rybak with the song \"Fairytale\".",
+      "quality": "verified",
+      "date": "2009-05-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-05-12"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2009"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/ESC_2009_Map_2.svg/960px-ESC_2009_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2009",
+          "rights": "CC0 · ImStevan",
+          "source": {
+            "title": "File:ESC_2009_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2009_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2009",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        },
+        {
+          "title": "Wikidata Q10157",
+          "url": "https://www.wikidata.org/wiki/Q10157",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-f33ec7244e",
+      "category": "events",
+      "title": "Video game Minecraft, the best-selling video game of all time, is first released to the public.",
+      "summary": "Video game Minecraft, the best-selling video game of all time, is first released to the public.",
+      "quality": "single-source",
+      "date": "2009-05-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-05-17"
+        },
+        {
+          "label": "About",
+          "value": "Minecraft"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Minecraft",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-c0eaac16aa",
+      "category": "events",
+      "title": "The outbreak of the H1N1 influenza strain, commonly referred to as \"swine flu\", is deemed a global pandemic.",
+      "summary": "The outbreak of the H1N1 influenza strain, commonly referred to as \"swine flu\", is deemed a global pandemic.",
+      "quality": "partial",
+      "date": "2009-06-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-06-11"
+        },
+        {
+          "label": "About",
+          "value": "2009 swine flu pandemic"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/H1N1_map_by_confirmed_cases.svg/960px-H1N1_map_by_confirmed_cases.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2009 swine flu pandemic",
+          "rights": "Public domain · HotWikiBR",
+          "source": {
+            "title": "File:H1N1_map_by_confirmed_cases.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AH1N1_map_by_confirmed_cases.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2009_swine_flu_pandemic",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        },
+        {
+          "title": "Wikidata Q101452",
+          "url": "https://www.wikidata.org/wiki/Q101452",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-a394eba6a6",
+      "category": "events",
+      "title": "Analog television ends in the United States as part of the digital television transition.",
+      "summary": "Analog television ends in the United States as part of the digital television transition.",
+      "quality": "single-source",
+      "date": "2009-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-06-12"
+        },
+        {
+          "label": "About",
+          "value": "Analog television"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Analog_television",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-e89e080c09",
+      "category": "events",
+      "title": "The Dubai Metro, the first urban train network in the Arabian Peninsula, officials opens.",
+      "summary": "The Dubai Metro, the first urban train network in the Arabian Peninsula, officials opens.",
+      "quality": "single-source",
+      "date": "2009-09-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-09-09"
+        },
+        {
+          "label": "About",
+          "value": "Dubai Metro"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dubai_Metro",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-0202a001c1",
+      "category": "events",
+      "title": "The International Olympic Committee awards Rio de Janeiro the right to host the 2016 Summer Olympics.",
+      "summary": "The International Olympic Committee awards Rio de Janeiro the right to host the 2016 Summer Olympics.",
+      "quality": "single-source",
+      "date": "2009-10-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-10-02"
+        },
+        {
+          "label": "About",
+          "value": "2016 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_Summer_Olympics",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-011b3d8eaa",
+      "category": "events",
+      "title": "Microsoft releases Windows 7 to all computers and laptops, including an edition for ATMs.",
+      "summary": "Microsoft releases Windows 7 to all computers and laptops, including an edition for ATMs.",
+      "quality": "single-source",
+      "date": "2009-10-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-10-22"
+        },
+        {
+          "label": "About",
+          "value": "Windows 7"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/960px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Microsoft",
+          "rights": "Public domain · Jelson25",
+          "source": {
+            "title": "File:Aerial_Microsoft_West_Campus_August_2009.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAerial_Microsoft_West_Campus_August_2009.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_7",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-918a825235",
+      "category": "events",
+      "title": "Call of Duty: Modern Warfare 2 was released.",
+      "summary": "Call of Duty: Modern Warfare 2 was released.",
+      "quality": "single-source",
+      "date": "2009-11-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-11-10"
+        },
+        {
+          "label": "About",
+          "value": "Call of Duty: Modern Warfare 2"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Modern_Warfare_2",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2009-5c9b293419",
+      "category": "events",
+      "title": "First flight of the Boeing 787 Dreamliner.",
+      "summary": "First flight of the Boeing 787 Dreamliner.",
+      "quality": "single-source",
+      "date": "2009-12-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-12-15"
+        },
+        {
+          "label": "About",
+          "value": "Boeing 787 Dreamliner"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Boeing_787_Dreamliner",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    }
+  ]
+}

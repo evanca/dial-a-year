@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2025,
+  "topic": "movies",
+  "contentVersion": "5bdb14100c5b",
+  "generatedAt": "2026-11-07T19:35:04.372Z",
+  "artifacts": [
+    {
+      "id": "tmdb-1233413",
+      "category": "movies",
+      "horror": true,
+      "title": "Sinners",
+      "summary": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "quality": "single-source",
+      "date": "2025-04-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-04-16"
+        },
+        {
+          "label": "Director",
+          "value": "Ryan Coogler"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael B. Jordan, Hailee Steinfeld, Miles Caton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+          "alt": "Poster for Sinners",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Sinners – TMDB",
+            "url": "https://www.themoviedb.org/movie/1233413",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1233413",
+      "sources": [
+        {
+          "title": "Sinners – TMDB",
+          "url": "https://www.themoviedb.org/movie/1233413",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1061474",
+      "category": "movies",
+      "title": "Superman",
+      "summary": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
+      "quality": "single-source",
+      "date": "2025-07-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-07-09"
+        },
+        {
+          "label": "Director",
+          "value": "James Gunn"
+        },
+        {
+          "label": "Starring",
+          "value": "David Corenswet, Rachel Brosnahan, Nicholas Hoult"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+          "alt": "Poster for Superman",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Superman – TMDB",
+            "url": "https://www.themoviedb.org/movie/1061474",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1061474",
+      "sources": [
+        {
+          "title": "Superman – TMDB",
+          "url": "https://www.themoviedb.org/movie/1061474",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-911430",
+      "category": "movies",
+      "title": "F1",
+      "summary": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory.",
+      "quality": "single-source",
+      "date": "2025-06-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-06-25"
+        },
+        {
+          "label": "Director",
+          "value": "Joseph Kosinski"
+        },
+        {
+          "label": "Starring",
+          "value": "Brad Pitt, Damson Idris, Javier Bardem"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
+          "alt": "Poster for F1",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "F1 – TMDB",
+            "url": "https://www.themoviedb.org/movie/911430",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/911430",
+      "sources": [
+        {
+          "title": "F1 – TMDB",
+          "url": "https://www.themoviedb.org/movie/911430",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-83533",
+      "category": "movies",
+      "title": "Avatar: Fire and Ash",
+      "summary": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang.",
+      "quality": "single-source",
+      "date": "2025-12-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-12-17"
+        },
+        {
+          "label": "Director",
+          "value": "James Cameron"
+        },
+        {
+          "label": "Starring",
+          "value": "Sam Worthington, Zoe Saldaña, Sigourney Weaver"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+          "alt": "Poster for Avatar: Fire and Ash",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Avatar: Fire and Ash – TMDB",
+            "url": "https://www.themoviedb.org/movie/83533",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/83533",
+      "sources": [
+        {
+          "title": "Avatar: Fire and Ash – TMDB",
+          "url": "https://www.themoviedb.org/movie/83533",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1054867",
+      "category": "movies",
+      "title": "One Battle After Another",
+      "summary": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa.",
+      "quality": "single-source",
+      "date": "2025-09-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-09-23"
+        },
+        {
+          "label": "Director",
+          "value": "Paul Thomas Anderson"
+        },
+        {
+          "label": "Starring",
+          "value": "Leonardo DiCaprio, Sean Penn, Chase Infiniti"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+          "alt": "Poster for One Battle After Another",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "One Battle After Another – TMDB",
+            "url": "https://www.themoviedb.org/movie/1054867",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1054867",
+      "sources": [
+        {
+          "title": "One Battle After Another – TMDB",
+          "url": "https://www.themoviedb.org/movie/1054867",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-950396",
+      "category": "movies",
+      "title": "The Gorge",
+      "summary": "Two highly trained operatives grow close from a distance after being sent to guard opposite sides of a mysterious gorge.",
+      "quality": "single-source",
+      "date": "2025-02-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-02-13"
+        },
+        {
+          "label": "Director",
+          "value": "Scott Derrickson"
+        },
+        {
+          "label": "Starring",
+          "value": "Miles Teller, Anya Taylor-Joy, Sigourney Weaver"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7iMBZzVZtG0oBug4TfqDb9ZxAOa.jpg",
+          "alt": "Poster for The Gorge",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Gorge – TMDB",
+            "url": "https://www.themoviedb.org/movie/950396",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/950396",
+      "sources": [
+        {
+          "title": "The Gorge – TMDB",
+          "url": "https://www.themoviedb.org/movie/950396",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-986056",
+      "category": "movies",
+      "title": "Thunderbolts*",
+      "summary": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+      "quality": "single-source",
+      "date": "2025-04-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-04-30"
+        },
+        {
+          "label": "Director",
+          "value": "Jake Schreier"
+        },
+        {
+          "label": "Starring",
+          "value": "Florence Pugh, Sebastian Stan, Julia Louis-Dreyfus"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+          "alt": "Poster for Thunderbolts*",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Thunderbolts* – TMDB",
+            "url": "https://www.themoviedb.org/movie/986056",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/986056",
+      "sources": [
+        {
+          "title": "Thunderbolts* – TMDB",
+          "url": "https://www.themoviedb.org/movie/986056",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1078605",
+      "category": "movies",
+      "title": "Weapons",
+      "summary": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
+      "quality": "single-source",
+      "date": "2025-08-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-08-04"
+        },
+        {
+          "label": "Director",
+          "value": "Zach Cregger"
+        },
+        {
+          "label": "Starring",
+          "value": "Julia Garner, Josh Brolin, Alden Ehrenreich"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+          "alt": "Poster for Weapons",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Weapons – TMDB",
+            "url": "https://www.themoviedb.org/movie/1078605",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1078605",
+      "sources": [
+        {
+          "title": "Weapons – TMDB",
+          "url": "https://www.themoviedb.org/movie/1078605",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-696506",
+      "category": "movies",
+      "title": "Mickey 17",
+      "summary": "Unlikely hero Mickey Barnes finds himself in the extraordinary circumstance of working for an employer who demands the ultimate commitment to the job… to die, for a living.",
+      "quality": "single-source",
+      "date": "2025-02-28",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-02-28"
+        },
+        {
+          "label": "Director",
+          "value": "Bong Joon Ho"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Pattinson, Naomi Ackie, Steven Yeun"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/edKpE9B5qN3e559OuMCLZdW1iBZ.jpg",
+          "alt": "Poster for Mickey 17",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mickey 17 – TMDB",
+            "url": "https://www.themoviedb.org/movie/696506",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/696506",
+      "sources": [
+        {
+          "title": "Mickey 17 – TMDB",
+          "url": "https://www.themoviedb.org/movie/696506",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-617126",
+      "category": "movies",
+      "title": "The Fantastic 4: First Steps",
+      "summary": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+      "quality": "single-source",
+      "date": "2025-07-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2025-07-23"
+        },
+        {
+          "label": "Director",
+          "value": "Matt Shakman"
+        },
+        {
+          "label": "Starring",
+          "value": "Pedro Pascal, Vanessa Kirby, Ebon Moss-Bachrach"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+          "alt": "Poster for The Fantastic 4: First Steps",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Fantastic 4: First Steps – TMDB",
+            "url": "https://www.themoviedb.org/movie/617126",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:35:04.719Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/617126",
+      "sources": [
+        {
+          "title": "The Fantastic 4: First Steps – TMDB",
+          "url": "https://www.themoviedb.org/movie/617126",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:35:04.719Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+/* S02: the dare (C02) and the coward branch. The object is a trunk-call ticket on the share dialogs' shell
+   (share/dialogs.css), with the exit slip's paper buttons, caption and
+   black (exit/exit.css). Tokens from artifact-panel.css and share/dialogs.css. */
+:root {
+  --color-ticket: #ecdfbd;
+  --color-ticket-edge: #e2d1a6;
+  --color-ivory: #efe6d2;
+}
+
+/* ---- Shell: the ticket sits low, so the room and the note stay in view
+   above it. The veil only pools shadow round the ticket. ---- */
+.share-dialog--dare {
+  place-items: end center;
+  padding: 24px 24px 10vh;
+  overflow: hidden;
+}
+.share-dialog--dare:focus { outline: none; }
+.share-dialog--dare .sd-veil {
+  background: radial-gradient(ellipse 70% 46% at 50% 92%, rgba(8, 3, 14, 0.72), rgba(8, 3, 14, 0) 100%);
+  backdrop-filter: none;
+}
+.share-dialog--dare .sd-veil::after {
+  background: radial-gradient(ellipse 36% 26% at 50% 80%, rgba(255, 176, 102, 0.12), transparent 70%);
+}
+.sd-obj--dare { width: min(480px, 100%); }
+
+/* ---- The ticket: buff card, a punched stub behind a perforation, the
+   exchange's red rule, and REFUSED stamped on it in the coward branch. ---- */
+.dr-ticket {
+  position: relative; padding: 22px 26px 24px 54px;
+  color: var(--color-paper-ink);
+  background:
+    radial-gradient(ellipse 90% 80% at 50% 40%, transparent 60%, rgba(84, 46, 18, 0.2) 100%),
+    linear-gradient(var(--color-ticket), var(--color-ticket-edge));
+  border-radius: 3px; box-shadow: var(--shadow-deep); transform: rotate(-0.8deg);
+}
+.dr-ticket::before {
+  content: ""; position: absolute; top: 12px; bottom: 12px; left: 36px;
+  border-left: 2px dotted rgba(43, 31, 23, 0.4);
+}
+.dr-ticket::after {
+  content: ""; position: absolute; left: 13px; top: 50%; width: 12px; height: 12px; margin-top: -6px;
+  border-radius: 50%; background: rgba(12, 8, 22, 0.9); box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+.dr-head {
+  display: flex; justify-content: space-between; gap: 12px;
+  margin: 0 0 16px; padding-bottom: 8px; border-bottom: 2px solid rgba(122, 20, 16, 0.55);
+  font: 700 14px/1 var(--font-ui); letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-wax);
+}
+.dr-title { margin: 0 0 10px; font: 400 26px/1.2 var(--font-super); letter-spacing: 0.01em; }
+.dr-title[hidden] { display: none; }
+.dr-body { margin: 0 0 22px; font: 17px/1.5 var(--font-read); }
+.dr-actions { display: flex; gap: 12px; }
+.dr-actions .ex-btn { flex: 1; }
+/* The dare places focus itself, so the ring shows on Yes at once. */
+.share-dialog--dare .ex-btn:focus { outline: 3px solid var(--color-paper-focus); outline-offset: 3px; }
+
+/* The stamp lands beside the coward line, below the printed head. */
+.share-dialog--dare[data-mode="coward"] .dr-content:not(.dr-ghost) .dr-body { padding-right: 150px; }
+.dr-stamp {
+  position: absolute; right: 22px; top: 62px; padding: 4px 10px;
+  font: 700 22px/1 var(--font-ui); letter-spacing: 0.2em; text-transform: uppercase;
+  color: rgba(122, 20, 16, 0.82); border: 3px solid rgba(122, 20, 16, 0.72); border-radius: 3px;
+  transform: rotate(-9deg); mix-blend-mode: multiply; pointer-events: none;
+}
+.dr-stamp[hidden] { display: none; }
+/* The dare's old face, fading out over the REFUSED one (dare/ghost.js). */
+.dr-ghost { position: absolute; pointer-events: none; }
+.dr-ghost .ex-btn { display: flex; align-items: center; justify-content: center; box-sizing: border-box; }
+
+/* ---- YOU. COWARD! in the air (an air line, src/air-text/air-text.css):
+   ivory letters edged in dried crimson over a dark under-shadow, no halo,
+   its baseline at 26% of the viewport height (portrait 20%). No flash. ---- */
+.air-line.dare-taunt {
+  top: auto; bottom: 79vh;
+  font-size: clamp(40px, 6vw, 84px); line-height: 1; letter-spacing: 0.04em;
+  color: var(--color-ivory);
+  text-shadow:
+    0 1px 0 rgba(122, 20, 16, 0.9), 0 0 3px #0a040e, 0 1px 5px #0a040e, 0 1px 5px #0a040e,
+    0 2px 10px #0a040e, 0 2px 10px #0a040e, 0 3px 18px #0a040e, 0 4px 30px rgba(10, 4, 14, 0.9);
+}
+.dare-taunt .air-word { margin: 0 0.14em; }
+
+/* ---- The utility cluster rides inside the open dare (dialog.js `lend`),
+   so Mute and Settings stay in reach; it keeps the room's own ring. ---- */
+.share-dialog--dare .utility-cluster :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+/* The room's chrome waits while the dare is up. */
+body.at-dare .whisper,
+body.at-dare .view-toggle { visibility: hidden; }
+
+/* After the dare the caption speaks OP_DIAL_01, so the resting Operator line
+   at the bottom stays hidden on the dial view while captions are on; the
+   Operator's reaction lines (is-operator) still show there. */
+body.dare-taken.captions-on .whisper:not(.is-operator) { visibility: hidden; }
+
+/* After Yes, focus lands on the dial panel itself (tabindex -1) so the next
+   Tab reaches its controls; the section is not a control, so no ring. */
+.dial-panel:focus { outline: none; }
+
+@media (orientation: portrait) {
+  .share-dialog--dare { padding: 16px 12px max(16px, 4vh, calc(env(safe-area-inset-bottom) + 12px)); }
+  .sd-obj--dare { width: min(380px, 100%); }
+  .dr-ticket { padding: 18px 18px 18px 44px; }
+  .dr-ticket::before { left: 30px; }
+  .dr-ticket::after { left: 10px; }
+  .dr-head { margin-bottom: 12px; font-size: 12px; }
+  .dr-title { font-size: 22px; }
+  .dr-body { font-size: 16px; margin-bottom: 16px; }
+  .dr-actions { flex-direction: column; gap: 8px; }
+  .dr-stamp { top: 52px; right: 14px; font-size: 16px; letter-spacing: 0.16em; }
+  .share-dialog--dare[data-mode="coward"] .dr-content:not(.dr-ghost) .dr-body { padding-right: 128px; }
+  .air-line.dare-taunt { bottom: 80vh; }
+}
+@media (orientation: portrait) and (min-width: 700px) {
+  .sd-obj--dare { width: min(440px, 80vw); }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .share-dialog--dare { padding-bottom: 12px; }
+  .dr-ticket { padding: 14px 20px 14px 50px; }
+  .dr-head { margin-bottom: 8px; }
+  .dr-body { margin-bottom: 12px; }
+  /* Hung from under the one-row utility cluster (16 + 44 + 6 of air). */
+  .air-line.dare-taunt { top: 66px; bottom: auto; }
+  body:has(.sound-prompt:not([hidden])) .air-line.dare-taunt { top: 120px; }
+}

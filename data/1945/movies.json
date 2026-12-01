@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1945,
+  "topic": "movies",
+  "contentVersion": "e678d512f7c4",
+  "generatedAt": "2026-11-07T19:10:03.618Z",
+  "artifacts": [
+    {
+      "id": "tmdb-30346",
+      "category": "movies",
+      "horror": true,
+      "title": "The Body Snatcher",
+      "summary": "Edinburgh, 1831. Among those who undertake the illegal trade of grave robbery is Gray, ostensibly a cab driver.",
+      "quality": "single-source",
+      "date": "1945-05-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Wise"
+        },
+        {
+          "label": "Starring",
+          "value": "Boris Karloff, Bela Lugosi, Henry Daniell"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1dOCP2ahMVlA95SivxhEdVvcXZE.jpg",
+          "alt": "Poster for The Body Snatcher",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Body Snatcher – TMDB",
+            "url": "https://www.themoviedb.org/movie/30346",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/30346",
+      "sources": [
+        {
+          "title": "The Body Snatcher – TMDB",
+          "url": "https://www.themoviedb.org/movie/30346",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4174",
+      "category": "movies",
+      "title": "Spellbound",
+      "summary": "When Dr. Anthony Edwardes arrives at a Vermont mental hospital to replace the outgoing hospital director, Dr. Constance Peterson, a psychoanalyst, discovers Edwardes is actually an impostor.",
+      "quality": "single-source",
+      "date": "1945-10-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-10-31"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Ingrid Bergman, Gregory Peck, Michael Chekhov"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dPAox7jGScLBvxKLeRptJIBF7v.jpg",
+          "alt": "Poster for Spellbound",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spellbound – TMDB",
+            "url": "https://www.themoviedb.org/movie/4174",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4174",
+      "sources": [
+        {
+          "title": "Spellbound – TMDB",
+          "url": "https://www.themoviedb.org/movie/4174",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-307",
+      "category": "movies",
+      "title": "Rome, Open City",
+      "summary": "During the Nazi occupation of 1944 Rome, Resistance leader Giorgio Manfredi is pursued by the Nazis as he seeks refuge and a means of escape.",
+      "quality": "single-source",
+      "date": "1945-10-08",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-10-08"
+        },
+        {
+          "label": "Director",
+          "value": "Roberto Rossellini"
+        },
+        {
+          "label": "Starring",
+          "value": "Aldo Fabrizi, Marcello Pagliero, Harry Feist"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ijGV4v8JxgbNzgEhqKdzHdaZn8a.jpg",
+          "alt": "Poster for Rome, Open City",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rome, Open City – TMDB",
+            "url": "https://www.themoviedb.org/movie/307",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/307",
+      "sources": [
+        {
+          "title": "Rome, Open City – TMDB",
+          "url": "https://www.themoviedb.org/movie/307",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-851",
+      "category": "movies",
+      "title": "Brief Encounter",
+      "summary": "Returning home from a shopping trip to a nearby town, bored suburban housewife Laura Jesson is thrown by happenstance into an acquaintance with virtuous doctor Alec Harvey.",
+      "quality": "single-source",
+      "date": "1945-11-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-11-24"
+        },
+        {
+          "label": "Director",
+          "value": "David Lean"
+        },
+        {
+          "label": "Starring",
+          "value": "Celia Johnson, Trevor Howard, Stanley Holloway"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jC9EwLJcGhYMSQAHu2LxkKN5v7O.jpg",
+          "alt": "Poster for Brief Encounter",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Brief Encounter – TMDB",
+            "url": "https://www.themoviedb.org/movie/851",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/851",
+      "sources": [
+        {
+          "title": "Brief Encounter – TMDB",
+          "url": "https://www.themoviedb.org/movie/851",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-28580",
+      "category": "movies",
+      "title": "The Lost Weekend",
+      "summary": "Longtime alcoholic Don Birnam has been sober for ten days and appears to be over the worst... but his craving has just become more insidious.",
+      "quality": "single-source",
+      "date": "1945-11-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-11-29"
+        },
+        {
+          "label": "Director",
+          "value": "Billy Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "Ray Milland, Jane Wyman, Phillip Terry"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yL6EJxPeYIcB9TChm56lHqXKzHC.jpg",
+          "alt": "Poster for The Lost Weekend",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Lost Weekend – TMDB",
+            "url": "https://www.themoviedb.org/movie/28580",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/28580",
+      "sources": [
+        {
+          "title": "The Lost Weekend – TMDB",
+          "url": "https://www.themoviedb.org/movie/28580",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-22584",
+      "category": "movies",
+      "title": "To Have and Have Not",
+      "summary": "A Martinique charter boat skipper gets mixed up with the underground French resistance operatives during WWII.",
+      "quality": "single-source",
+      "date": "1945-01-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-01-20"
+        },
+        {
+          "label": "Director",
+          "value": "Howard Hawks"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Lauren Bacall, Walter Brennan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/m6EjBAY7gA6tx5RMutXGtZWFzyI.jpg",
+          "alt": "Poster for To Have and Have Not",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "To Have and Have Not – TMDB",
+            "url": "https://www.themoviedb.org/movie/22584",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/22584",
+      "sources": [
+        {
+          "title": "To Have and Have Not – TMDB",
+          "url": "https://www.themoviedb.org/movie/22584",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2457",
+      "category": "movies",
+      "title": "Children of Paradise",
+      "summary": "In a chaotic 19th-century Paris teeming with aristocrats, thieves, psychics, and courtesans, theater mime Baptiste is in love with the mysterious actress Garance.",
+      "quality": "single-source",
+      "date": "1945-03-15",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-03-15"
+        },
+        {
+          "label": "Director",
+          "value": "Marcel Carné"
+        },
+        {
+          "label": "Starring",
+          "value": "Arletty, Jean-Louis Barrault, Pierre Brasseur"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yiy9stl1jjVhW44ypkWMFDT8Ix3.jpg",
+          "alt": "Poster for Children of Paradise",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Children of Paradise – TMDB",
+            "url": "https://www.themoviedb.org/movie/2457",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2457",
+      "sources": [
+        {
+          "title": "Children of Paradise – TMDB",
+          "url": "https://www.themoviedb.org/movie/2457",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3309",
+      "category": "movies",
+      "title": "Mildred Pierce",
+      "summary": "A hard-working mother inches towards disaster as she divorces her husband and starts a successful restaurant business to support her spoiled daughter.",
+      "quality": "single-source",
+      "date": "1945-10-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-10-20"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Curtiz"
+        },
+        {
+          "label": "Starring",
+          "value": "Joan Crawford, Jack Carson, Zachary Scott"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3bqF5bJPjeITNeC8ydbUOQZfuqP.jpg",
+          "alt": "Poster for Mildred Pierce",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mildred Pierce – TMDB",
+            "url": "https://www.themoviedb.org/movie/3309",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3309",
+      "sources": [
+        {
+          "title": "Mildred Pierce – TMDB",
+          "url": "https://www.themoviedb.org/movie/3309",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-17058",
+      "category": "movies",
+      "title": "Scarlet Street",
+      "summary": "Cashier and part-time starving artist Christopher Cross is absolutely smitten with the beautiful Kitty March.",
+      "quality": "single-source",
+      "date": "1945-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Fritz Lang"
+        },
+        {
+          "label": "Starring",
+          "value": "Edward G. Robinson, Joan Bennett, Dan Duryea"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eGEDor1BWSQGaLtOntPHUSqNzRC.jpg",
+          "alt": "Poster for Scarlet Street",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Scarlet Street – TMDB",
+            "url": "https://www.themoviedb.org/movie/17058",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/17058",
+      "sources": [
+        {
+          "title": "Scarlet Street – TMDB",
+          "url": "https://www.themoviedb.org/movie/17058",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4886",
+      "category": "movies",
+      "title": "And Then There Were None",
+      "summary": "Ten strangers are summoned to a remote island and while they are waiting for the mysterious host to appear, a recording levels serious accusations at each of the guests.",
+      "quality": "single-source",
+      "date": "1945-10-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1945-10-31"
+        },
+        {
+          "label": "Director",
+          "value": "René Clair"
+        },
+        {
+          "label": "Starring",
+          "value": "Barry Fitzgerald, Walter Huston, Louis Hayward"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/maV1jQZ58NZIjwRbdtmRcaW3fZo.jpg",
+          "alt": "Poster for And Then There Were None",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "And Then There Were None – TMDB",
+            "url": "https://www.themoviedb.org/movie/4886",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:03.901Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4886",
+      "sources": [
+        {
+          "title": "And Then There Were None – TMDB",
+          "url": "https://www.themoviedb.org/movie/4886",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:03.901Z"
+        }
+      ]
+    }
+  ]
+}

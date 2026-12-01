@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "index.schema.json",
+  "title": "The topic list of one year: data/<year>/index.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "year", "theme", "generatedAt", "topics", "unavailable"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "year": { "type": "integer", "minimum": 1940, "maximum": 2025 },
+    "theme": { "enum": ["1940s", "1950s", "1960s", "1970s", "1980s", "1990s", "2000s", "2010s", "2020s"] },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "topics": {
+      "type": "array",
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["topic", "file", "contentVersion", "generatedAt", "count"],
+        "properties": {
+          "topic": { "$ref": "#/$defs/topic" },
+          "file": { "type": "string", "pattern": "^[a-z]+\\.json$" },
+          "contentVersion": { "type": "string", "pattern": "^[0-9a-f]{12}$" },
+          "generatedAt": { "type": "string", "format": "date-time" },
+          "count": { "type": "integer", "minimum": 1, "maximum": 50 }
+        }
+      }
+    },
+    "unavailable": {
+      "type": "array",
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["topic", "status"],
+        "properties": {
+          "topic": { "$ref": "#/$defs/topic" },
+          "status": { "enum": ["missing", "failed"] },
+          "reason": { "type": "string", "minLength": 1, "maxLength": 200 }
+        }
+      }
+    },
+    "images": { "type": "boolean" }
+  },
+  "$defs": {
+    "topic": { "enum": ["music", "news", "movies", "events", "prices", "people", "mystery"] }
+  }
+}

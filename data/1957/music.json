@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "year": 1957,
+  "topic": "music",
+  "contentVersion": "ecf0af71be58",
+  "generatedAt": "2026-11-07T19:38:05.471Z",
+  "artifacts": [
+    {
+      "id": "mb-288b58ea-6b89-3dae-8428-2822fb15c7cb",
+      "category": "music",
+      "title": "Johnny Cash With His Hot and Blue Guitar — Johnny Cash",
+      "summary": "Album by Johnny Cash, first released 1957-10-11.",
+      "quality": "verified",
+      "date": "1957-10-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Johnny Cash"
+        },
+        {
+          "label": "Released",
+          "value": "1957-10-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/288b58ea-6b89-3dae-8428-2822fb15c7cb",
+      "sources": [
+        {
+          "title": "Johnny Cash With His Hot and Blue Guitar – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/288b58ea-6b89-3dae-8428-2822fb15c7cb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q1462960",
+          "url": "https://www.wikidata.org/wiki/Q1462960",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "17zRiRHTZcE86qmVnsy25L",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0243839850e3cc4e0568cf0dca"
+    },
+    {
+      "id": "mb-d8538ba0-c8a0-4c40-af94-6151e9f162c5",
+      "category": "music",
+      "title": "That’ll Be the Day / I’m Lookin’ for Someone to Love — The Crickets",
+      "summary": "Single by The Crickets, first released 1957-05-27.",
+      "quality": "verified",
+      "date": "1957-05-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Crickets"
+        },
+        {
+          "label": "Released",
+          "value": "1957-05-27"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d8538ba0-c8a0-4c40-af94-6151e9f162c5",
+      "sources": [
+        {
+          "title": "That’ll Be the Day / I’m Lookin’ for Someone to Love – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d8538ba0-c8a0-4c40-af94-6151e9f162c5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q5251956",
+          "url": "https://www.wikidata.org/wiki/Q5251956",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "71fdocVjG8vHUovSdEpdpb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ea4a7de2bff6284830ad873a"
+    },
+    {
+      "id": "mb-626a3486-a3ef-3cf6-bdda-11c55b529509",
+      "category": "music",
+      "title": "Elvis’ Christmas Album — Elvis Presley",
+      "summary": "Album by Elvis Presley, first released 1957-10-15.",
+      "quality": "verified",
+      "date": "1957-10-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elvis Presley"
+        },
+        {
+          "label": "Released",
+          "value": "1957-10-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/626a3486-a3ef-3cf6-bdda-11c55b529509",
+      "sources": [
+        {
+          "title": "Elvis’ Christmas Album – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/626a3486-a3ef-3cf6-bdda-11c55b529509",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q1753839",
+          "url": "https://www.wikidata.org/wiki/Q1753839",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6zk4RKl6JFlgLCV4Z7DQ7N",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a2a6d54759001ebdfe9a37a1"
+    },
+    {
+      "id": "mb-6477da93-2286-4919-a898-031caa34c307",
+      "category": "music",
+      "title": "’Round About Midnight — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1957-03-18.",
+      "quality": "partial",
+      "date": "1957-03-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1957-03-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6477da93-2286-4919-a898-031caa34c307",
+      "sources": [
+        {
+          "title": "’Round About Midnight – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6477da93-2286-4919-a898-031caa34c307",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q425741",
+          "url": "https://www.wikidata.org/wiki/Q425741",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3pINVX7qD70F8U4EUKQoyO",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023272eb678cda1849cb44e26e"
+    },
+    {
+      "id": "mb-7269c9cc-f0e8-304f-83a3-361c37d7a3f7",
+      "category": "music",
+      "title": "Diana / Don’t Gamble With Love — Paul Anka",
+      "summary": "Single by Paul Anka, first released 1957-06.",
+      "quality": "partial",
+      "date": "1957-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Paul Anka"
+        },
+        {
+          "label": "Released",
+          "value": "1957-06"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7269c9cc-f0e8-304f-83a3-361c37d7a3f7",
+      "sources": [
+        {
+          "title": "Diana / Don’t Gamble With Love – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7269c9cc-f0e8-304f-83a3-361c37d7a3f7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q1208770",
+          "url": "https://www.wikidata.org/wiki/Q1208770",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0FXYORye18luPJz5rMKv8O",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a069df71f3dcf35bff47e65f"
+    },
+    {
+      "id": "mb-a987042b-4fe0-35bb-9cca-7ff44b1ff5b4",
+      "category": "music",
+      "title": "Here’s Little Richard — Little Richard",
+      "summary": "Album by Little Richard, first released 1957-03.",
+      "quality": "verified",
+      "date": "1957-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Little Richard"
+        },
+        {
+          "label": "Released",
+          "value": "1957-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a987042b-4fe0-35bb-9cca-7ff44b1ff5b4",
+      "sources": [
+        {
+          "title": "Here’s Little Richard – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a987042b-4fe0-35bb-9cca-7ff44b1ff5b4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q1035513",
+          "url": "https://www.wikidata.org/wiki/Q1035513",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6mwRcKeUwVpI4WkdYEGreS",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0237aeb66d300d1525ced34e14"
+    },
+    {
+      "id": "mb-5afd7290-cd77-3a52-afac-01043240db5a",
+      "category": "music",
+      "title": "After School Session — Chuck Berry",
+      "summary": "Album by Chuck Berry, first released 1957-05-01.",
+      "quality": "verified",
+      "date": "1957-05-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chuck Berry"
+        },
+        {
+          "label": "Released",
+          "value": "1957-05-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5afd7290-cd77-3a52-afac-01043240db5a",
+      "sources": [
+        {
+          "title": "After School Session – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5afd7290-cd77-3a52-afac-01043240db5a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q514204",
+          "url": "https://www.wikidata.org/wiki/Q514204",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "30Z9EV75CiO2nw0I6s8ATP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cc46c8b51dce3498434db31a"
+    },
+    {
+      "id": "mb-118f8ca9-fd25-4a16-a999-0ead9aa8b185",
+      "category": "music",
+      "title": "Got My Mojo Working / Rock Me — Muddy Waters",
+      "summary": "Single by Muddy Waters, first released 1957-03.",
+      "quality": "verified",
+      "date": "1957-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muddy Waters"
+        },
+        {
+          "label": "Released",
+          "value": "1957-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/118f8ca9-fd25-4a16-a999-0ead9aa8b185",
+      "sources": [
+        {
+          "title": "Got My Mojo Working / Rock Me – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/118f8ca9-fd25-4a16-a999-0ead9aa8b185",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q5587671",
+          "url": "https://www.wikidata.org/wiki/Q5587671",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "18n0zch7bRo453Iwq98xYf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dc8136afa6d14e89c8c321e6"
+    },
+    {
+      "id": "mb-c2db7427-fab9-3a84-aa3c-06ff5a04ce68",
+      "category": "music",
+      "title": "Wake Up Little Susie / Maybe Tomorrow — The Everly Brothers",
+      "summary": "Single by The Everly Brothers, first released 1957-09-02.",
+      "quality": "verified",
+      "date": "1957-09-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Everly Brothers"
+        },
+        {
+          "label": "Released",
+          "value": "1957-09-02"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c2db7427-fab9-3a84-aa3c-06ff5a04ce68",
+      "sources": [
+        {
+          "title": "Wake Up Little Susie / Maybe Tomorrow – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c2db7427-fab9-3a84-aa3c-06ff5a04ce68",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q2540869",
+          "url": "https://www.wikidata.org/wiki/Q2540869",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1TigJKPliSy8SUFcpk7vYZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026d587685a84d02a7bd3f5748"
+    },
+    {
+      "id": "mb-764d0d9e-68b1-39fe-b1d1-eda104926777",
+      "category": "music",
+      "title": "Brilliant Corners — Thelonious Monk",
+      "summary": "Album by Thelonious Monk, first released 1957.",
+      "quality": "verified",
+      "date": "1957",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Thelonious Monk"
+        },
+        {
+          "label": "Released",
+          "value": "1957"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/764d0d9e-68b1-39fe-b1d1-eda104926777",
+      "sources": [
+        {
+          "title": "Brilliant Corners – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/764d0d9e-68b1-39fe-b1d1-eda104926777",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q849707",
+          "url": "https://www.wikidata.org/wiki/Q849707",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5gWF47eGSbv4BOfxoFcQtd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026f955e40e9783400a004ae55"
+    },
+    {
+      "id": "mb-505ccc55-cfcd-3deb-aaef-1fce83eddd53",
+      "category": "music",
+      "title": "A Jolly Christmas From Frank Sinatra — Frank Sinatra",
+      "summary": "Album by Frank Sinatra, first released 1957-09-21.",
+      "quality": "verified",
+      "date": "1957-09-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra"
+        },
+        {
+          "label": "Released",
+          "value": "1957-09-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/505ccc55-cfcd-3deb-aaef-1fce83eddd53",
+      "sources": [
+        {
+          "title": "A Jolly Christmas From Frank Sinatra – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/505ccc55-cfcd-3deb-aaef-1fce83eddd53",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q2898071",
+          "url": "https://www.wikidata.org/wiki/Q2898071",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0ny6mZMBrYSO0s8HAKbcVq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0294fd2e614d0862bdd2592594"
+    },
+    {
+      "id": "mb-addc3ee7-1a0b-3d63-9e44-7385345ed677",
+      "category": "music",
+      "title": "New Jazz Conceptions — Bill Evans",
+      "summary": "Album by Bill Evans, first released 1957-02.",
+      "quality": "verified",
+      "date": "1957-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bill Evans"
+        },
+        {
+          "label": "Released",
+          "value": "1957-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/addc3ee7-1a0b-3d63-9e44-7385345ed677",
+      "sources": [
+        {
+          "title": "New Jazz Conceptions – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/addc3ee7-1a0b-3d63-9e44-7385345ed677",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:06.852Z"
+        },
+        {
+          "title": "Wikidata Q1055889",
+          "url": "https://www.wikidata.org/wiki/Q1055889",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "year": 1987,
+  "topic": "mystery",
+  "contentVersion": "732455f60c86",
+  "generatedAt": "2026-11-06T07:17:06.810Z",
+  "artifacts": [
+    {
+      "id": "mystery-max-headroom-signal-hijackings",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Max Headroom signal hijackings",
+      "summary": "On November 22, 1987, two television stations based in Chicago, Illinois, were hijacked two hours apart from one another by unidentified perpetrators. Both hijackings briefly sent pirate broadcasts of an unidentified person wearing a Max Headroom mask and costume to thousands of homes in the Chicago metropolitan area.",
+      "quality": "single-source",
+      "date": "1987-11-22",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1987-11-22"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Max_Headroom_broadcast_signal_intrusion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Max Headroom signal hijackings",
+          "rights": "Public domain · Unknown, see en:Max Headroom broadcast signal intrusion incident .",
+          "source": {
+            "title": "File:Max_Headroom_broadcast_signal_intrusion.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMax_Headroom_broadcast_signal_intrusion.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Max_Headroom_signal_hijackings",
+      "sources": [
+        {
+          "title": "Max Headroom signal hijackings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Headroom_signal_hijackings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:13:21.600Z"
+        },
+        {
+          "title": "Wikidata Q955075",
+          "url": "https://www.wikidata.org/wiki/Q955075",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-gulf-breeze-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Gulf Breeze UFO incident",
+      "summary": "Florida contractor Ed Walters took a series of photographs that he claimed were of a spacecraft piloted by alien creatures that paralyzed him with a blue beam of light. After Walters moved, the next homeowners found a small model that resembled the purported spacecraft.",
+      "quality": "partial",
+      "date": "1987",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1987"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Gulf Breeze, Florida"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gulf_Breeze_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Gulf Breeze UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gulf_Breeze_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

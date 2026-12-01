@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "year": 2018,
+  "topic": "news",
+  "contentVersion": "c5967b98d026",
+  "generatedAt": "2026-11-07T19:31:46.678Z",
+  "artifacts": [
+    {
+      "id": "hl-2018-04af979f33",
+      "category": "news",
+      "title": "Total Lunar Eclipse Takes Place, the 49th Eclipse of Lunar Saros 124",
+      "summary": "A total lunar eclipse takes place, the 49th eclipse of Lunar Saros 124. This was referred to by the media as a 'super blue blood moon' as it was close to a supermoon, with perigee being on January 30, and a blue moon eclipse, the first since 1982.",
+      "quality": "verified",
+      "date": "2018-01-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-01-31"
+        },
+        {
+          "label": "Byline",
+          "value": "January 31, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "January 2018 lunar eclipse"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/January_2018_lunar_eclipse",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q6155803",
+          "url": "https://www.wikidata.org/wiki/Q6155803",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-56876baab7",
+      "category": "news",
+      "title": "The 2018 Winter Paralympics Held in Pyeongchang, South Korea",
+      "summary": "The 2018 Winter Paralympics are held in Pyeongchang, South Korea.",
+      "quality": "verified",
+      "date": "2018-03-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-03-09"
+        },
+        {
+          "label": "Byline",
+          "value": "March 9, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "2018 Winter Paralympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2018_Winter_Paralympics",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q487313",
+          "url": "https://www.wikidata.org/wiki/Q487313",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-29dce1feff",
+      "category": "news",
+      "title": "NASA's Transiting Exoplanet Survey Satellite Launched",
+      "summary": "NASA's Transiting Exoplanet Survey Satellite (TESS) is launched.",
+      "quality": "single-source",
+      "date": "2018-04-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-04-18"
+        },
+        {
+          "label": "Byline",
+          "value": "April 18, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "Transiting Exoplanet Survey Satellite"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-c5bc737085",
+      "category": "news",
+      "title": "Wedding of Prince Harry and Meghan Markle Was Held",
+      "summary": "The wedding of Prince Harry and Meghan Markle was held at St George's Chapel, Windsor, with an estimated global audience of 1.9 billion.",
+      "quality": "verified",
+      "date": "2018-05-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-05-19"
+        },
+        {
+          "label": "Byline",
+          "value": "May 19, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "Wedding of Prince Harry and Meghan Markle"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wedding_of_Prince_Harry_and_Meghan_Markle",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q43890449",
+          "url": "https://www.wikidata.org/wiki/Q43890449",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-cdf1760108",
+      "category": "news",
+      "title": "Early General Elections Was Held in Turkey",
+      "summary": "Early general elections was held in Turkey to elect the president of Turkey and all 600 members of the Grand National Assembly of Turkey, Turkey's unicameral legislature. Justice and Development Party candidate, incumbent president Recep Tayyip Erdoğan is reelected and the Justice and Development Party, led by Recep Tayyip Erdoğan comes out as the largest party winning 295 out of 600 seats.",
+      "quality": "verified",
+      "date": "2018-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-06-24"
+        },
+        {
+          "label": "Byline",
+          "value": "June 24, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "2018 Turkish presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2018_Turkish_presidential_election",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q51955238",
+          "url": "https://www.wikidata.org/wiki/Q51955238",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-7c631dff2b",
+      "category": "news",
+      "title": "The 2018 Mexican General Election Held to Elect the President of Mexico",
+      "summary": "The 2018 Mexican general election is held to elect the president of Mexico, all 128 members of the Senate of the Republic and all 500 members of the Chamber of Deputies.The presidential candidate of the Juntos Haremos Historia coalition, Andrés Manuel López Obrador is elected president and the Juntos Haremos Historia coalition wins a majority of 69 out of 128 out of seats in the Senate and 312 out of 500 seats in the Chamber of Deputies.",
+      "quality": "verified",
+      "date": "2018-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-07-01"
+        },
+        {
+          "label": "Byline",
+          "value": "July 1, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "2018 Mexican general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2018_Mexican_general_election",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q24961165",
+          "url": "https://www.wikidata.org/wiki/Q24961165",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-68a5776464",
+      "category": "news",
+      "title": "The 2018 Asian Games Held in Jakarta and Palembang, Indonesia",
+      "summary": "The 2018 Asian Games are held in Jakarta and Palembang, Indonesia.",
+      "quality": "verified",
+      "date": "2018-08-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-08-18"
+        },
+        {
+          "label": "Byline",
+          "value": "August 18, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "2018 Asian Games"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2018_Asian_Games",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q1209909",
+          "url": "https://www.wikidata.org/wiki/Q1209909",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-eb2f4dcd8f",
+      "category": "news",
+      "title": "The 2018 Swedish General Election Held",
+      "summary": "The 2018 Swedish general election is held to elect all 349 members of the Riksdag, Sweden's unicameral legislature.",
+      "quality": "verified",
+      "date": "2018-09-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-09-09"
+        },
+        {
+          "label": "Byline",
+          "value": "September 9, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "2018 Swedish general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2018_Swedish_general_election",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q18332247",
+          "url": "https://www.wikidata.org/wiki/Q18332247",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-fef99d21ce",
+      "category": "news",
+      "title": "The Hong Kong–Zhuhai–Macau Bridge Opened by Chinese Paramount Leader Xi Jinping",
+      "summary": "The Hong Kong–Zhuhai–Macau Bridge, the world's longest sea crossing bridge, is opened by Chinese Paramount leader Xi Jinping.",
+      "quality": "single-source",
+      "date": "2018-10-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-10-23"
+        },
+        {
+          "label": "Byline",
+          "value": "October 23, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "Hong Kong–Zhuhai–Macau Bridge"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hong_Kong%E2%80%93Zhuhai%E2%80%93Macau_Bridge",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2018-600a627230",
+      "category": "news",
+      "title": "The 2018 United States Midterm Elections Take Place",
+      "summary": "the 2018 United States midterm elections take place.",
+      "quality": "verified",
+      "date": "2018-11-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-11-06"
+        },
+        {
+          "label": "Byline",
+          "value": "November 6, 2018 · Wikipedia, events of 2018"
+        },
+        {
+          "label": "About",
+          "value": "2018 United States elections"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2018_United_States_elections",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q7892468",
+          "url": "https://www.wikidata.org/wiki/Q7892468",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

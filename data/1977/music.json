@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1977,
+  "topic": "music",
+  "contentVersion": "bedfcc56e369",
+  "generatedAt": "2026-11-06T18:58:45.634Z",
+  "artifacts": [
+    {
+      "id": "mb-c172ea98-3a82-3254-b8ad-25a4f465ba03",
+      "category": "music",
+      "title": "News of the World — Queen",
+      "summary": "Album by Queen, first released 1977-10-28.",
+      "quality": "verified",
+      "date": "1977-10-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1977-10-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c172ea98-3a82-3254-b8ad-25a4f465ba03",
+      "sources": [
+        {
+          "title": "News of the World – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c172ea98-3a82-3254-b8ad-25a4f465ba03",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q309021",
+          "url": "https://www.wikidata.org/wiki/Q309021",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6Di4m5k1BtMJ0R44bWNutu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0293c65b02f4a72cd6eccf446d"
+    },
+    {
+      "id": "mb-20c77fb4-1c9f-33c8-9d7e-c4977f11e847",
+      "category": "music",
+      "title": "Animals — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1977-01-23.",
+      "quality": "verified",
+      "date": "1977-01-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1977-01-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/20c77fb4-1c9f-33c8-9d7e-c4977f11e847",
+      "sources": [
+        {
+          "title": "Animals – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/20c77fb4-1c9f-33c8-9d7e-c4977f11e847",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q206216",
+          "url": "https://www.wikidata.org/wiki/Q206216",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-e959a4b3-6306-3c45-9df6-e7241dae9ea3",
+      "category": "music",
+      "title": "Never Mind the Bollocks Here’s the Sex Pistols — Sex Pistols",
+      "summary": "Album by Sex Pistols, first released 1977-10-28.",
+      "quality": "verified",
+      "date": "1977-10-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Sex Pistols"
+        },
+        {
+          "label": "Released",
+          "value": "1977-10-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e959a4b3-6306-3c45-9df6-e7241dae9ea3",
+      "sources": [
+        {
+          "title": "Never Mind the Bollocks Here’s the Sex Pistols – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e959a4b3-6306-3c45-9df6-e7241dae9ea3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q457275",
+          "url": "https://www.wikidata.org/wiki/Q457275",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6",
+      "category": "music",
+      "title": "Rumours — Fleetwood Mac",
+      "summary": "Album by Fleetwood Mac, first released 1977-02-04.",
+      "quality": "verified",
+      "date": "1977-02-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Fleetwood Mac"
+        },
+        {
+          "label": "Released",
+          "value": "1977-02-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6",
+      "sources": [
+        {
+          "title": "Rumours – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q695405",
+          "url": "https://www.wikidata.org/wiki/Q695405",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "63k57x0qOkUWEMR0dkMivh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025e66bc0df2bd18e746dbb823"
+    },
+    {
+      "id": "mb-08bf1119-22bf-3740-af9c-a6215437414b",
+      "category": "music",
+      "title": "Love Gun — KISS",
+      "summary": "Album by KISS, first released 1977-06-17.",
+      "quality": "partial",
+      "date": "1977-06-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "KISS"
+        },
+        {
+          "label": "Released",
+          "value": "1977-06-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/08bf1119-22bf-3740-af9c-a6215437414b",
+      "sources": [
+        {
+          "title": "Love Gun – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/08bf1119-22bf-3740-af9c-a6215437414b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q755019",
+          "url": "https://www.wikidata.org/wiki/Q755019",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "77opKywcxPnBu5aBMASS2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024c03f567f05a884f4382392a"
+    },
+    {
+      "id": "mb-1f5ef8d3-10ca-30eb-b41e-85b16987d412",
+      "category": "music",
+      "title": "“Heroes” — David Bowie",
+      "summary": "Album by David Bowie, first released 1977-10-14.",
+      "quality": "verified",
+      "date": "1977-10-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1977-10-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1f5ef8d3-10ca-30eb-b41e-85b16987d412",
+      "sources": [
+        {
+          "title": "“Heroes” – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1f5ef8d3-10ca-30eb-b41e-85b16987d412",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q595352",
+          "url": "https://www.wikidata.org/wiki/Q595352",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0WkxEasbtL1Z6KKxerPDtG",
+      "spotifyAlbumId": "4I5zzKYd2SKDgZ9DRf5LVk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02204f41d52743c6a9efd62985"
+    },
+    {
+      "id": "mb-ca91cb5a-7ecc-3c46-84a0-0d4951889374",
+      "category": "music",
+      "title": "The Clash — The Clash",
+      "summary": "Album by The Clash, first released 1977-04-08.",
+      "quality": "verified",
+      "date": "1977-04-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Clash"
+        },
+        {
+          "label": "Released",
+          "value": "1977-04-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ca91cb5a-7ecc-3c46-84a0-0d4951889374",
+      "sources": [
+        {
+          "title": "The Clash – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ca91cb5a-7ecc-3c46-84a0-0d4951889374",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q775208",
+          "url": "https://www.wikidata.org/wiki/Q775208",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1184u2MotesLLCUTxyBIW8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c6aa2462564b203fa68e76dc"
+    },
+    {
+      "id": "mb-43b4c679-bb92-3479-8763-501fd5173d3d",
+      "category": "music",
+      "title": "Motörhead — Motörhead",
+      "summary": "Album by Motörhead, first released 1977-08-21.",
+      "quality": "verified",
+      "date": "1977-08-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Motörhead"
+        },
+        {
+          "label": "Released",
+          "value": "1977-08-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/43b4c679-bb92-3479-8763-501fd5173d3d",
+      "sources": [
+        {
+          "title": "Motörhead – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/43b4c679-bb92-3479-8763-501fd5173d3d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q846065",
+          "url": "https://www.wikidata.org/wiki/Q846065",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1EpGrPyeNZvgeDTOmUJN48",
+      "spotifyAlbumId": "3qOQvnylGN20y9Wrg5VcmA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fce7edcc9e0ba41fd862868a"
+    },
+    {
+      "id": "mb-819a08ac-170e-3c0e-8a1d-8e3138d56f77",
+      "category": "music",
+      "title": "The Album — ABBA",
+      "summary": "Album by ABBA, first released 1977-12-12.",
+      "quality": "verified",
+      "date": "1977-12-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "ABBA"
+        },
+        {
+          "label": "Released",
+          "value": "1977-12-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/819a08ac-170e-3c0e-8a1d-8e3138d56f77",
+      "sources": [
+        {
+          "title": "The Album – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/819a08ac-170e-3c0e-8a1d-8e3138d56f77",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q832259",
+          "url": "https://www.wikidata.org/wiki/Q832259",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5fLOHW1UXr1cJrnXiU3FBt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026f705bef76c1d861c4d51d8c"
+    },
+    {
+      "id": "mb-7ce1b3f3-4524-3db3-a228-5624bafec8e0",
+      "category": "music",
+      "title": "Sin After Sin — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1977-04-08.",
+      "quality": "verified",
+      "date": "1977-04-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1977-04-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7ce1b3f3-4524-3db3-a228-5624bafec8e0",
+      "sources": [
+        {
+          "title": "Sin After Sin – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7ce1b3f3-4524-3db3-a228-5624bafec8e0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q430779",
+          "url": "https://www.wikidata.org/wiki/Q430779",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2GXeHOkRouW0LnKBMUnVtv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d05908f25aa68cae852a54f2"
+    },
+    {
+      "id": "mb-c9673ff0-15b5-394d-a5ec-3d2a27dfce83",
+      "category": "music",
+      "title": "Let There Be Rock — AC/DC",
+      "summary": "Album by AC/DC, first released 1977-03-21.",
+      "quality": "partial",
+      "date": "1977-03-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "AC/DC"
+        },
+        {
+          "label": "Released",
+          "value": "1977-03-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c9673ff0-15b5-394d-a5ec-3d2a27dfce83",
+      "sources": [
+        {
+          "title": "Let There Be Rock – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c9673ff0-15b5-394d-a5ec-3d2a27dfce83",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q832786",
+          "url": "https://www.wikidata.org/wiki/Q832786",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "753KutoAy00apPsplMRetG",
+      "spotifyAlbumId": "3JwFNl80WWeXPiKEjIFbqa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ff9064748ad3e70d76a55c66"
+    },
+    {
+      "id": "mb-33101a28-ae05-3a69-873c-684e336fe2df",
+      "category": "music",
+      "title": "Trans Europa Express — Kraftwerk",
+      "summary": "Album by Kraftwerk, first released 1977.",
+      "quality": "verified",
+      "date": "1977",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kraftwerk"
+        },
+        {
+          "label": "Released",
+          "value": "1977"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/33101a28-ae05-3a69-873c-684e336fe2df",
+      "sources": [
+        {
+          "title": "Trans Europa Express – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/33101a28-ae05-3a69-873c-684e336fe2df",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:47.881Z"
+        },
+        {
+          "title": "Wikidata Q523372",
+          "url": "https://www.wikidata.org/wiki/Q523372",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "41QCxCnkReBEvY2PqaTxpR",
+      "spotifyAlbumId": "3eB8X3S4gPMQHiLdmxvvhg",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02aa46532db7c678a61b394de2"
+    }
+  ]
+}

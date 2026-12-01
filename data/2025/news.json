@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "year": 2025,
+  "topic": "news",
+  "contentVersion": "4604587a7322",
+  "generatedAt": "2026-11-07T19:35:04.372Z",
+  "artifacts": [
+    {
+      "id": "hl-2025-f6d78f6714",
+      "category": "news",
+      "title": "The 2025 World Men's Handball Championship Held in Croatia, Denmark and Norway",
+      "summary": "The 2025 World Men's Handball Championship is held in Croatia, Denmark and Norway, and is won by Denmark.",
+      "quality": "verified",
+      "date": "2025-01-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-01-14"
+        },
+        {
+          "label": "Byline",
+          "value": "January 14, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "2025 World Men's Handball Championship"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2025_World_Men's_Handball_Championship",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q78210015",
+          "url": "https://www.wikidata.org/wiki/Q78210015",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-f7685e3fe5",
+      "category": "news",
+      "title": "The Trump Administration Pauses Military Aid to Ukraine",
+      "summary": "The Trump administration pauses military aid to Ukraine, following the Oval Office meeting with Zelenskyy the previous week.",
+      "quality": "partial",
+      "date": "2025-03-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-03-03"
+        },
+        {
+          "label": "Byline",
+          "value": "March 3, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "Second presidency of Donald Trump"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Second_presidency_of_Donald_Trump",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q130979044",
+          "url": "https://www.wikidata.org/wiki/Q130979044",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-f0d3171e5d",
+      "category": "news",
+      "title": "Funeral of Pope Francis Attended by Delegations",
+      "summary": "The funeral of Pope Francis is attended by delegations from 164 countries, including 82 leaders, and 250,000 members of the public.",
+      "quality": "partial",
+      "date": "2025-04-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-04-26"
+        },
+        {
+          "label": "Byline",
+          "value": "April 26, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "Death and funeral of Pope Francis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Death_and_funeral_of_Pope_Francis",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q133999690",
+          "url": "https://www.wikidata.org/wiki/Q133999690",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-5d54ffab59",
+      "category": "news",
+      "title": "Bucharest Mayor Nicușor Dan Wins in the Second Round, Beating George Simion",
+      "summary": "2025 Romanian presidential election: Following the annulment of the previous election, Bucharest mayor Nicușor Dan wins in the second round, beating George Simion.",
+      "quality": "verified",
+      "date": "2025-05-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-05-18"
+        },
+        {
+          "label": "Byline",
+          "value": "May 18, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "2025 Romanian presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2025_Romanian_presidential_election",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q131398188",
+          "url": "https://www.wikidata.org/wiki/Q131398188",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-da07707df9",
+      "category": "news",
+      "title": "Lee Jae Myung Wins the Election, Beating Kim Moon-Soo",
+      "summary": "2025 South Korean presidential election: After being pushed forward as a result of the impeachment of Yoon Suk Yeol, Lee Jae Myung wins the election, beating Kim Moon-soo.",
+      "quality": "verified",
+      "date": "2025-06-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-06-03"
+        },
+        {
+          "label": "Byline",
+          "value": "June 3, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "2025 South Korean presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q117433900",
+          "url": "https://www.wikidata.org/wiki/Q117433900",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-10e09835ee",
+      "category": "news",
+      "title": "The 2025 World Aquatics Championships Held in Singapore",
+      "summary": "The 2025 World Aquatics Championships are held in Singapore.",
+      "quality": "verified",
+      "date": "2025-07-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-07-11"
+        },
+        {
+          "label": "Byline",
+          "value": "July 11, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "2025 World Aquatics Championships"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2025_World_Aquatics_Championships",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q73633794",
+          "url": "https://www.wikidata.org/wiki/Q73633794",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-b52126a418",
+      "category": "news",
+      "title": "The 2025 World Games Held in Chengdu, China",
+      "summary": "The 2025 World Games are held in Chengdu, China.",
+      "quality": "verified",
+      "date": "2025-08-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-08-07"
+        },
+        {
+          "label": "Byline",
+          "value": "August 7, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "2025 World Games"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2025_World_Games",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q65056329",
+          "url": "https://www.wikidata.org/wiki/Q65056329",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-fda4c88ba2",
+      "category": "news",
+      "title": "The 2025 World Athletics Championships Held in Tokyo, Japan",
+      "summary": "The 2025 World Athletics Championships are held in Tokyo, Japan.",
+      "quality": "verified",
+      "date": "2025-09-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-09-13"
+        },
+        {
+          "label": "Byline",
+          "value": "September 13, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "2025 World Athletics Championships"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2025_World_Athletics_Championships",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q74124045",
+          "url": "https://www.wikidata.org/wiki/Q74124045",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-fe904148bf",
+      "category": "news",
+      "title": "Israel Intercepts the Global Sumud Flotilla in International Waters",
+      "summary": "Israel intercepts the Global Sumud Flotilla, a fleet carrying humanitarian aid to the Gaza Strip, in international waters, arresting 443 activists from 47 countries.",
+      "quality": "partial",
+      "date": "2025-10-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-10-01"
+        },
+        {
+          "label": "Byline",
+          "value": "October 1, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "2025 Global Sumud Flotilla"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2025_Global_Sumud_Flotilla",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q135726547",
+          "url": "https://www.wikidata.org/wiki/Q135726547",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2025-d40d60ff10",
+      "category": "news",
+      "title": "Major Protests Emerge in Iran",
+      "summary": "2025 Iranian protests: Major protests emerge in Iran following an intense inflation spike that saw a severe depreciation in the Iranian rial. These protests are accompanied with demands for an end to the Islamic republic.",
+      "quality": "verified",
+      "date": "2025-12-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2025-12-28"
+        },
+        {
+          "label": "Byline",
+          "value": "December 28, 2025 · Wikipedia, events of 2025"
+        },
+        {
+          "label": "About",
+          "value": "2025–2026 Iranian protests"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests",
+      "sources": [
+        {
+          "title": "2025 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:35:05.247Z"
+        },
+        {
+          "title": "Wikidata Q137612545",
+          "url": "https://www.wikidata.org/wiki/Q137612545",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

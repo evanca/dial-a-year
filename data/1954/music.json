@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "year": 1954,
+  "topic": "music",
+  "contentVersion": "4050454130d1",
+  "generatedAt": "2026-11-07T19:36:31.013Z",
+  "artifacts": [
+    {
+      "id": "mb-c7315613-04b3-3952-a44a-0f9762e24a9d",
+      "category": "music",
+      "title": "Earth Angel (Will You Be Mine) / Hey Señorita — The Penguins",
+      "summary": "Single by The Penguins, first released 1954-09.",
+      "quality": "partial",
+      "date": "1954-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Penguins"
+        },
+        {
+          "label": "Released",
+          "value": "1954-09"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c7315613-04b3-3952-a44a-0f9762e24a9d",
+      "sources": [
+        {
+          "title": "Earth Angel (Will You Be Mine) / Hey Señorita – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c7315613-04b3-3952-a44a-0f9762e24a9d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q281624",
+          "url": "https://www.wikidata.org/wiki/Q281624",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "543oCDvtKBlkhU1399QQSO",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0262edbd6bd191200de1581b4c"
+    },
+    {
+      "id": "mb-2e645383-6654-3c42-89f4-662eab42d71d",
+      "category": "music",
+      "title": "Mr. Sandman / I Don't Want to See You Crying — The Chordettes",
+      "summary": "Single by The Chordettes, first released 1954-10.",
+      "quality": "verified",
+      "date": "1954-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Chordettes"
+        },
+        {
+          "label": "Released",
+          "value": "1954-10"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2e645383-6654-3c42-89f4-662eab42d71d",
+      "sources": [
+        {
+          "title": "Mr. Sandman / I Don't Want to See You Crying – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2e645383-6654-3c42-89f4-662eab42d71d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q931296",
+          "url": "https://www.wikidata.org/wiki/Q931296",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4fhSam5co5j5k9vRxO4v35",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b0f84193efda250afc528ef4"
+    },
+    {
+      "id": "mb-a0aabd83-2341-335d-a0d6-e0ea609b0b3f",
+      "category": "music",
+      "title": "Chet Baker Sings — Chet Baker",
+      "summary": "Album by Chet Baker, first released 1954-05.",
+      "quality": "verified",
+      "date": "1954-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chet Baker"
+        },
+        {
+          "label": "Released",
+          "value": "1954-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a0aabd83-2341-335d-a0d6-e0ea609b0b3f",
+      "sources": [
+        {
+          "title": "Chet Baker Sings – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a0aabd83-2341-335d-a0d6-e0ea609b0b3f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q1763873",
+          "url": "https://www.wikidata.org/wiki/Q1763873",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5JJ779nrbHx0KB2lBrMMa4",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f12f8e33e377ba119ecbd26b"
+    },
+    {
+      "id": "mb-5e9cb79f-be3f-331e-ad1f-b831982d7869",
+      "category": "music",
+      "title": "Sh-Boom / Little Maiden — The Chords",
+      "summary": "Single by The Chords, first released 1954-06.",
+      "quality": "verified",
+      "date": "1954-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Chords"
+        },
+        {
+          "label": "Released",
+          "value": "1954-06"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5e9cb79f-be3f-331e-ad1f-b831982d7869",
+      "sources": [
+        {
+          "title": "Sh-Boom / Little Maiden – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5e9cb79f-be3f-331e-ad1f-b831982d7869",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q1346474",
+          "url": "https://www.wikidata.org/wiki/Q1346474",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0RX37HHWNSu9zFMtG35nQg",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020eff06cb3348c2a9ce489f4e"
+    },
+    {
+      "id": "mb-2bd54233-55d8-312c-98c1-09a794c6a6f1",
+      "category": "music",
+      "title": "Songs for Young Lovers — Frank Sinatra",
+      "summary": "Album by Frank Sinatra, first released 1954-02.",
+      "quality": "verified",
+      "date": "1954-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra"
+        },
+        {
+          "label": "Released",
+          "value": "1954-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2bd54233-55d8-312c-98c1-09a794c6a6f1",
+      "sources": [
+        {
+          "title": "Songs for Young Lovers – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2bd54233-55d8-312c-98c1-09a794c6a6f1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q1408680",
+          "url": "https://www.wikidata.org/wiki/Q1408680",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "19sNgSx2E2F6IhlYsmRcur",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024ad936718c2e69b45868bd44"
+    },
+    {
+      "id": "mb-f7e65e2b-020e-4ba4-a7bf-d5fa485f2581",
+      "category": "music",
+      "title": "Ella-Songs in a Mellow Mood — Ella Fitzgerald",
+      "summary": "Album by Ella Fitzgerald, first released 1954.",
+      "quality": "verified",
+      "date": "1954",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ella Fitzgerald"
+        },
+        {
+          "label": "Released",
+          "value": "1954"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f7e65e2b-020e-4ba4-a7bf-d5fa485f2581",
+      "sources": [
+        {
+          "title": "Ella-Songs in a Mellow Mood – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f7e65e2b-020e-4ba4-a7bf-d5fa485f2581",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q1279475",
+          "url": "https://www.wikidata.org/wiki/Q1279475",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-e0556695-7228-4f8d-935d-b877d568211e",
+      "category": "music",
+      "title": "I’m Ready / I Don’t Know Why — Muddy Waters",
+      "summary": "Single by Muddy Waters, first released 1954.",
+      "quality": "verified",
+      "date": "1954",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muddy Waters"
+        },
+        {
+          "label": "Released",
+          "value": "1954"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e0556695-7228-4f8d-935d-b877d568211e",
+      "sources": [
+        {
+          "title": "I’m Ready / I Don’t Know Why – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e0556695-7228-4f8d-935d-b877d568211e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q3146412",
+          "url": "https://www.wikidata.org/wiki/Q3146412",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1oTfQVELbw7Gq2SNAyRbyM",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021063bd72c8de25474308ccc9"
+    },
+    {
+      "id": "mb-b3b6fa9e-ee4e-3e5f-95d6-a635daf59a9f",
+      "category": "music",
+      "title": "Selections from Irving Berlin’s White Christmas — Bing Crosby, Danny Kaye and Peggy Lee",
+      "summary": "Album by Bing Crosby, Danny Kaye and Peggy Lee, first released 1954.",
+      "quality": "verified",
+      "date": "1954",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bing Crosby, Danny Kaye and Peggy Lee"
+        },
+        {
+          "label": "Released",
+          "value": "1954"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b3b6fa9e-ee4e-3e5f-95d6-a635daf59a9f",
+      "sources": [
+        {
+          "title": "Selections from Irving Berlin’s White Christmas – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b3b6fa9e-ee4e-3e5f-95d6-a635daf59a9f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q17032045",
+          "url": "https://www.wikidata.org/wiki/Q17032045",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5rG6Ih8hHqJ6MX6ml5QiOl",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02beba2a8484aa025bb0607d66"
+    },
+    {
+      "id": "mb-25aa41f8-8235-415d-a421-5575afc97ab8",
+      "category": "music",
+      "title": "Miles Davis Quartet — Miles Davis Quartet",
+      "summary": "Album by Miles Davis Quartet, first released 1954.",
+      "quality": "verified",
+      "date": "1954",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis Quartet"
+        },
+        {
+          "label": "Released",
+          "value": "1954"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/25aa41f8-8235-415d-a421-5575afc97ab8",
+      "sources": [
+        {
+          "title": "Miles Davis Quartet – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/25aa41f8-8235-415d-a421-5575afc97ab8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q3857859",
+          "url": "https://www.wikidata.org/wiki/Q3857859",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-3c6e5005-cad2-4444-825f-71e4b8324d51",
+      "category": "music",
+      "title": "Louis Armstrong Plays W.C. Handy — Louis Armstrong",
+      "summary": "Album by Louis Armstrong, first released 1954.",
+      "quality": "verified",
+      "date": "1954",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Louis Armstrong"
+        },
+        {
+          "label": "Released",
+          "value": "1954"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3c6e5005-cad2-4444-825f-71e4b8324d51",
+      "sources": [
+        {
+          "title": "Louis Armstrong Plays W.C. Handy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3c6e5005-cad2-4444-825f-71e4b8324d51",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q4043204",
+          "url": "https://www.wikidata.org/wiki/Q4043204",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6yvbyi8LOzXI59WkW6QzG2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c5392877745722417fbd5157"
+    },
+    {
+      "id": "mb-93bff1e4-e438-462a-b202-1ffbcef5a993",
+      "category": "music",
+      "title": "Rock With Bill Haley and the Comets — Bill Haley and the Comets",
+      "summary": "Album by Bill Haley and the Comets, first released 1954.",
+      "quality": "verified",
+      "date": "1954",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bill Haley and the Comets"
+        },
+        {
+          "label": "Released",
+          "value": "1954"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/93bff1e4-e438-462a-b202-1ffbcef5a993",
+      "sources": [
+        {
+          "title": "Rock With Bill Haley and the Comets – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/93bff1e4-e438-462a-b202-1ffbcef5a993",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q4048377",
+          "url": "https://www.wikidata.org/wiki/Q4048377",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-30834222-15fd-3087-93e5-c3112c7b5f8a",
+      "category": "music",
+      "title": "Jazz at the Philharmonic — Billie Holiday",
+      "summary": "Album by Billie Holiday, first released 1954.",
+      "quality": "verified",
+      "date": "1954",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Billie Holiday"
+        },
+        {
+          "label": "Released",
+          "value": "1954"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/30834222-15fd-3087-93e5-c3112c7b5f8a",
+      "sources": [
+        {
+          "title": "Jazz at the Philharmonic – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/30834222-15fd-3087-93e5-c3112c7b5f8a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:36:41.752Z"
+        },
+        {
+          "title": "Wikidata Q4911851",
+          "url": "https://www.wikidata.org/wiki/Q4911851",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5OPgAeBZSMAsASByhQveAl",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02aed2c4e5297f7c51d2d67542"
+    }
+  ]
+}

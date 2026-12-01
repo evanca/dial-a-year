@@ -1,0 +1,58 @@
+/* The birthday card: a small landscape card, the
+   black-candle cake on the left and MANY UNHAPPY RETURNS on the right,
+   pinned in the gap under the year card. Here: its shape, the cake's base
+   colours, the flame flicker and its place per layout. The skins dress it
+   in birthday-skins.css. */
+.yb {
+  & .bday {
+    display: grid; grid-template-columns: 50% 1fr; align-items: center; gap: 8px;
+    padding: 10px 12px 10px 10px; rotate: 3deg;
+    background: var(--color-paper); box-shadow: var(--shadow-obj);
+  }
+  & .bday-cake { display: block; width: 100%; height: auto; overflow: visible; }
+  & .bday-plate { fill: #b9ad9a; }
+  & .bday-tier { fill: #15100f; }
+  & .bday-icing { fill: #ece4d4; }
+  & .bday-candle { fill: #0b0809; stroke: #4a3f45; stroke-width: 0.8; }
+  & .bday-wick { stroke: #2b1f17; stroke-width: 1.4; stroke-linecap: round; }
+  /* `scale`, not `transform`: the path's own transform places it. */
+  & .bday-flame {
+    fill: #ffb066; transform-box: fill-box; transform-origin: 50% 100%;
+    animation: bday-flicker 2.4s ease-in-out var(--flicker, 0s) infinite;
+  }
+  & .bday__text {
+    font: 700 15px/1.2 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--color-paper-ink); overflow-wrap: normal; text-wrap: balance;
+  }
+
+  /* Reduced motion: the flames hold still. */
+  &[data-motion="reduced"] .bday-flame { animation: none; }
+
+  /* The birthday Operator line (OP_BDAY_01) is twice as long as
+     TXT_BOARD_01, so it holds 6 s instead of 3.6 s, in both motion modes. */
+  & .operator--long:not(:empty),
+  &[data-motion="reduced"] .operator--long:not(:empty) { animation-duration: 6000ms; }
+
+  /* Wide: under the year card, in the gap above the left column's pin. */
+  @media (min-width: 1024px) and (min-height: 640px) {
+    & .slot--bday { --x: 4; --y: 37; --w: 16; --h: 28; }
+  }
+  /* Tall: beside the year card, in the row's third column. */
+  @media not ((min-width: 1024px) and (min-height: 640px)) {
+    & .slot--bday { align-self: center; max-width: 260px; }
+  }
+  /* Phone: beside the year card, half the row each. */
+  @media (max-width: 600px) {
+    & .slot--bday { grid-column: span 3; }
+    & .bday { grid-template-columns: 44% 1fr; padding: 8px; gap: 6px; }
+    /* Over every skin's size: the card is narrow here. */
+    & .board .bday .bday__text { font-size: 13px; letter-spacing: 0.03em; }
+  }
+}
+
+@keyframes bday-flicker {
+  0%, 100% { scale: 1 1; opacity: 1; }
+  30% { scale: 0.86 1.12; opacity: 0.9; }
+  55% { scale: 1.08 0.92; opacity: 1; }
+  80% { scale: 0.94 1.06; opacity: 0.85; }
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1941,
+  "topic": "movies",
+  "contentVersion": "113500e810ac",
+  "generatedAt": "2026-11-07T19:08:21.546Z",
+  "artifacts": [
+    {
+      "id": "tmdb-13666",
+      "category": "movies",
+      "horror": true,
+      "title": "The Wolf Man",
+      "summary": "After his brother's death, Larry Talbot returns home to his father and the family estate.",
+      "quality": "single-source",
+      "date": "1941-12-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-12-09"
+        },
+        {
+          "label": "Director",
+          "value": "George Waggner"
+        },
+        {
+          "label": "Starring",
+          "value": "Lon Chaney Jr., Claude Rains, Ralph Bellamy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vG8fu5syTtQLzK1hQXyi3ugOPNF.jpg",
+          "alt": "Poster for The Wolf Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Wolf Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/13666",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13666",
+      "sources": [
+        {
+          "title": "The Wolf Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/13666",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-15",
+      "category": "movies",
+      "title": "Citizen Kane",
+      "summary": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist.",
+      "quality": "single-source",
+      "date": "1941-04-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-04-17"
+        },
+        {
+          "label": "Director",
+          "value": "Orson Welles"
+        },
+        {
+          "label": "Starring",
+          "value": "Orson Welles, Joseph Cotten, Dorothy Comingore"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg",
+          "alt": "Poster for Citizen Kane",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Citizen Kane – TMDB",
+            "url": "https://www.themoviedb.org/movie/15",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/15",
+      "sources": [
+        {
+          "title": "Citizen Kane – TMDB",
+          "url": "https://www.themoviedb.org/movie/15",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11360",
+      "category": "movies",
+      "title": "Dumbo",
+      "summary": "Dumbo is a baby elephant born with over-sized ears and a supreme lack of confidence.",
+      "quality": "single-source",
+      "date": "1941-10-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-10-31"
+        },
+        {
+          "label": "Director",
+          "value": "Ben Sharpsteen"
+        },
+        {
+          "label": "Starring",
+          "value": "Edward Brophy, Margaret Wright, Verna Felton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hKDdllslMtsU9JixAv5HR9biXlp.jpg",
+          "alt": "Poster for Dumbo",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dumbo – TMDB",
+            "url": "https://www.themoviedb.org/movie/11360",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11360",
+      "sources": [
+        {
+          "title": "Dumbo – TMDB",
+          "url": "https://www.themoviedb.org/movie/11360",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-963",
+      "category": "movies",
+      "title": "The Maltese Falcon",
+      "summary": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
+      "quality": "single-source",
+      "date": "1941-10-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-10-18"
+        },
+        {
+          "label": "Director",
+          "value": "John Huston"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Mary Astor, Gladys George"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
+          "alt": "Poster for The Maltese Falcon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Maltese Falcon – TMDB",
+            "url": "https://www.themoviedb.org/movie/963",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/963",
+      "sources": [
+        {
+          "title": "The Maltese Falcon – TMDB",
+          "url": "https://www.themoviedb.org/movie/963",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11462",
+      "category": "movies",
+      "title": "Suspicion",
+      "summary": "A sheltered heiress falls for a charming playboy and elopes with him, but soon discovers his gambling vice and mounting debts.",
+      "quality": "single-source",
+      "date": "1941-11-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-11-14"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Grant, Joan Fontaine, Cedric Hardwicke"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/clWNlzlbyaEoIK63lcFjqBmXoQz.jpg",
+          "alt": "Poster for Suspicion",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Suspicion – TMDB",
+            "url": "https://www.themoviedb.org/movie/11462",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11462",
+      "sources": [
+        {
+          "title": "Suspicion – TMDB",
+          "url": "https://www.themoviedb.org/movie/11462",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16305",
+      "category": "movies",
+      "title": "Sullivan's Travels",
+      "summary": "Successful movie director John L. Sullivan, convinced he won't be able to film his ambitious masterpiece until he has suffered, dons a hobo disguise and sets off on a journey, aiming to \"know trouble\" first-hand.",
+      "quality": "single-source",
+      "date": "1941-11-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-11-30"
+        },
+        {
+          "label": "Director",
+          "value": "Preston Sturges"
+        },
+        {
+          "label": "Starring",
+          "value": "Joel McCrea, Veronica Lake, Robert Warwick"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/z5cqIM0ysVjkCmaDfyTQnlozdIp.jpg",
+          "alt": "Poster for Sullivan's Travels",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Sullivan's Travels – TMDB",
+            "url": "https://www.themoviedb.org/movie/16305",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16305",
+      "sources": [
+        {
+          "title": "Sullivan's Travels – TMDB",
+          "url": "https://www.themoviedb.org/movie/16305",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-43266",
+      "category": "movies",
+      "title": "How Green Was My Valley",
+      "summary": "Huw Morgan, the academically inclined youngest son in a proud family of Welsh coal miners, witnesses the tumultuous events of his young life during a period of rapid social change.",
+      "quality": "single-source",
+      "date": "1941-10-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-10-28"
+        },
+        {
+          "label": "Director",
+          "value": "John Ford"
+        },
+        {
+          "label": "Starring",
+          "value": "Walter Pidgeon, Maureen O'Hara, Anna Lee"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8N7OmxBqjRVUrqergUduGgr6exy.jpg",
+          "alt": "Poster for How Green Was My Valley",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "How Green Was My Valley – TMDB",
+            "url": "https://www.themoviedb.org/movie/43266",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/43266",
+      "sources": [
+        {
+          "title": "How Green Was My Valley – TMDB",
+          "url": "https://www.themoviedb.org/movie/43266",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3086",
+      "category": "movies",
+      "title": "The Lady Eve",
+      "summary": "It's no accident when wealthy Charles falls for Jean. Jean is a con artist with her sights set on Charles' fortune.",
+      "quality": "single-source",
+      "date": "1941-02-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-02-25"
+        },
+        {
+          "label": "Director",
+          "value": "Preston Sturges"
+        },
+        {
+          "label": "Starring",
+          "value": "Barbara Stanwyck, Henry Fonda, Charles Coburn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lJYD3CMgKtv12hazSHc7xt3i2uq.jpg",
+          "alt": "Poster for The Lady Eve",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Lady Eve – TMDB",
+            "url": "https://www.themoviedb.org/movie/3086",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3086",
+      "sources": [
+        {
+          "title": "The Lady Eve – TMDB",
+          "url": "https://www.themoviedb.org/movie/3086",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-27725",
+      "category": "movies",
+      "title": "High Sierra",
+      "summary": "Given a pardon from jail, Roy Earle gets back into the swing of things as he robs a swanky resort.",
+      "quality": "single-source",
+      "date": "1941-01-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-01-23"
+        },
+        {
+          "label": "Director",
+          "value": "Raoul Walsh"
+        },
+        {
+          "label": "Starring",
+          "value": "Ida Lupino, Humphrey Bogart, Alan Curtis"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fkP6yy25Wja6Sn3AIlZ4F1BWsy0.jpg",
+          "alt": "Poster for High Sierra",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "High Sierra – TMDB",
+            "url": "https://www.themoviedb.org/movie/27725",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/27725",
+      "sources": [
+        {
+          "title": "High Sierra – TMDB",
+          "url": "https://www.themoviedb.org/movie/27725",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-24197",
+      "category": "movies",
+      "title": "Mr. & Mrs. Smith",
+      "summary": "Happily married for three years, Ann and David Smith live in New York.",
+      "quality": "single-source",
+      "date": "1941-01-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1941-01-31"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Carole Lombard, Robert Montgomery, Gene Raymond"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lIFBvhh9EbQpwkYa135dQvMHXSj.jpg",
+          "alt": "Poster for Mr. & Mrs. Smith",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mr. & Mrs. Smith – TMDB",
+            "url": "https://www.themoviedb.org/movie/24197",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:21.856Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/24197",
+      "sources": [
+        {
+          "title": "Mr. & Mrs. Smith – TMDB",
+          "url": "https://www.themoviedb.org/movie/24197",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:21.856Z"
+        }
+      ]
+    }
+  ]
+}

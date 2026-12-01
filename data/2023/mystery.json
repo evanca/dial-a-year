@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "year": 2023,
+  "topic": "mystery",
+  "contentVersion": "16b6b97c407c",
+  "generatedAt": "2026-11-06T07:17:14.931Z",
+  "artifacts": [
+    {
+      "id": "ufo-2023-yukon-high-altitude-object",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "2023 Yukon high-altitude object",
+      "summary": "On February 11, 2023, NORAD, at the direction of the Canadian Minister of National Defence and Chief of the Defence Staff, downed an unidentified object over Yukon. After snowfall in the area made the debris difficult to find, the search was called off on February 17.",
+      "quality": "single-source",
+      "date": "2023-02-11",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2023-02-11"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Yukon_high-altitude_object",
+      "sources": [
+        {
+          "title": "2023 Yukon high-altitude object – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023_Yukon_high-altitude_object",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:55.585Z"
+        },
+        {
+          "title": "Wikidata Q116762334",
+          "url": "https://www.wikidata.org/wiki/Q116762334",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "year": 1995,
+  "topic": "news",
+  "contentVersion": "cfe4e9973bb9",
+  "generatedAt": "2026-11-07T19:24:09.419Z",
+  "artifacts": [
+    {
+      "id": "hl-1995-2d5fe803c0",
+      "category": "news",
+      "title": "U.S. President Bill Clinton Invokes Emergency Powers",
+      "summary": "Mexican peso crisis: U.S. President Bill Clinton invokes emergency powers to extend a $20 billion loan to help Mexico avert financial collapse.",
+      "quality": "single-source",
+      "date": "1995-01-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-01-31"
+        },
+        {
+          "label": "Byline",
+          "value": "January 31, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "Bill Clinton"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bill_Clinton",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-30056bdbf7",
+      "category": "news",
+      "title": "Cosmonaut Valeri Polyakov Returns After Setting a Record for 438 Days",
+      "summary": "Cosmonaut Valeri Polyakov returns after setting a record for 438 days in outer space.",
+      "quality": "single-source",
+      "date": "1995-03-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-03-22"
+        },
+        {
+          "label": "Byline",
+          "value": "March 22, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "Outer space"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Outer_space",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-43601340eb",
+      "category": "news",
+      "title": "The United States Government Stops Funding the NSFNET",
+      "summary": "The United States government stops funding the NSFNET, making the Internet a wholly privatized system.",
+      "quality": "single-source",
+      "date": "1995-04-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-04-30"
+        },
+        {
+          "label": "Byline",
+          "value": "April 30, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "Internet"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Internet",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-d3540e9863",
+      "category": "news",
+      "title": "The Dalai Lama Proclaims 6-year-old Gedhun Choekyi Nyima",
+      "summary": "The Dalai Lama proclaims 6-year-old Gedhun Choekyi Nyima as the 11th reincarnation of the Panchen Lama, but 3 days later the boy is detained by Chinese authorities and not seen again.",
+      "quality": "single-source",
+      "date": "1995-05-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-05-14"
+        },
+        {
+          "label": "Byline",
+          "value": "May 14, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "14th Dalai Lama"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-24c162d2f4",
+      "category": "news",
+      "title": "The Constitutional Court of South Africa Abolishes Capital Punishment in South Africa",
+      "summary": "The Constitutional Court of South Africa abolishes capital punishment in South Africa in the case of S v Makwanyane and Another.",
+      "quality": "single-source",
+      "date": "1995-06-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-06-06"
+        },
+        {
+          "label": "Byline",
+          "value": "June 6, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "Constitutional Court of South Africa"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Constitutional_Court_of_South_Africa",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-6dd651385f",
+      "category": "news",
+      "title": "Prime Minister of the United Kingdom John Major Is Re-Elected",
+      "summary": "Prime Minister of the United Kingdom John Major is re-elected as leader of the Conservative Party, ending an internal challenge to his position.",
+      "quality": "verified",
+      "date": "1995-07-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-07-04"
+        },
+        {
+          "label": "Byline",
+          "value": "July 4, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "1995 Conservative Party leadership election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1995_Conservative_Party_leadership_election",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        },
+        {
+          "title": "Wikidata Q5163065",
+          "url": "https://www.wikidata.org/wiki/Q5163065",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-af9356c91a",
+      "category": "news",
+      "title": "The International Rugby Football Board Declares that Rugby Union Players May Be Professional",
+      "summary": "The International Rugby Football Board declares that rugby union players may be professional.",
+      "quality": "partial",
+      "date": "1995-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-08"
+        },
+        {
+          "label": "Byline",
+          "value": "August 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "Rugby union"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rugby_union",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-464eff93e2",
+      "category": "news",
+      "title": "Total Solar Eclipse Is Visible from Iran, India, Thailand and Southeast Asia",
+      "summary": "A total solar eclipse is visible from Iran, India, Thailand and Southeast Asia.",
+      "quality": "verified",
+      "date": "1995-10-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-10-24"
+        },
+        {
+          "label": "Byline",
+          "value": "October 24, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of October 24, 1995"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_October_24%2C_1995",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        },
+        {
+          "title": "Wikidata Q1640337",
+          "url": "https://www.wikidata.org/wiki/Q1640337",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-af7518db54",
+      "category": "news",
+      "title": "Last Signal Received from NASA's Pioneer 11 Spacecraft",
+      "summary": "The last signal is received from NASA's Pioneer 11 spacecraft.",
+      "quality": "single-source",
+      "date": "1995-11-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-11-01"
+        },
+        {
+          "label": "Byline",
+          "value": "November 1, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "Pioneer 11"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pioneer_11",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1995-632e60bedd",
+      "category": "news",
+      "title": "NASA's Galileo Probe Enters Jupiter's Atmosphere",
+      "summary": "NASA's Galileo probe enters Jupiter's atmosphere.",
+      "quality": "single-source",
+      "date": "1995-12-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-12-07"
+        },
+        {
+          "label": "Byline",
+          "value": "December 7, 1995 · Wikipedia, events of 1995"
+        },
+        {
+          "label": "About",
+          "value": "Jupiter"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jupiter",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    }
+  ]
+}

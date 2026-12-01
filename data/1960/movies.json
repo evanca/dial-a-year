@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1960,
+  "topic": "movies",
+  "contentVersion": "f2174318bac5",
+  "generatedAt": "2026-11-07T19:13:31.970Z",
+  "artifacts": [
+    {
+      "id": "tmdb-539",
+      "category": "movies",
+      "horror": true,
+      "title": "Psycho",
+      "summary": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother.",
+      "quality": "single-source",
+      "date": "1960-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-06-22"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Anthony Perkins, Janet Leigh, Vera Miles"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+          "alt": "Poster for Psycho",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Psycho – TMDB",
+            "url": "https://www.themoviedb.org/movie/539",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/539",
+      "sources": [
+        {
+          "title": "Psycho – TMDB",
+          "url": "https://www.themoviedb.org/movie/539",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-284",
+      "category": "movies",
+      "title": "The Apartment",
+      "summary": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder.",
+      "quality": "single-source",
+      "date": "1960-06-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-06-21"
+        },
+        {
+          "label": "Director",
+          "value": "Billy Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "Jack Lemmon, Shirley MacLaine, Fred MacMurray"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+          "alt": "Poster for The Apartment",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Apartment – TMDB",
+            "url": "https://www.themoviedb.org/movie/284",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/284",
+      "sources": [
+        {
+          "title": "The Apartment – TMDB",
+          "url": "https://www.themoviedb.org/movie/284",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-967",
+      "category": "movies",
+      "title": "Spartacus",
+      "summary": "The rebellious Thracian Spartacus, born and raised a slave, is sold to Gladiator trainer Batiatus.",
+      "quality": "single-source",
+      "date": "1960-10-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-10-13"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Kirk Douglas, Laurence Olivier, Jean Simmons"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xLPpQlFWE12cbqNJQ5Vf4eJU8ij.jpg",
+          "alt": "Poster for Spartacus",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spartacus – TMDB",
+            "url": "https://www.themoviedb.org/movie/967",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/967",
+      "sources": [
+        {
+          "title": "Spartacus – TMDB",
+          "url": "https://www.themoviedb.org/movie/967",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-269",
+      "category": "movies",
+      "title": "Breathless",
+      "summary": "A small-time thief steals a car and impulsively murders a motorcycle policeman.",
+      "quality": "single-source",
+      "date": "1960-03-16",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-03-16"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Luc Godard"
+        },
+        {
+          "label": "Starring",
+          "value": "Jean-Paul Belmondo, Jean Seberg, Daniel Boulanger"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg",
+          "alt": "Poster for Breathless",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Breathless – TMDB",
+            "url": "https://www.themoviedb.org/movie/269",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/269",
+      "sources": [
+        {
+          "title": "Breathless – TMDB",
+          "url": "https://www.themoviedb.org/movie/269",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-439",
+      "category": "movies",
+      "title": "La Dolce Vita",
+      "summary": "Episodic journey of journalist Marcello who struggles to find his place in the world, torn between the allure of Rome's elite social scene and the stifling domesticity offered by his girlfriend, all the while searching for a way to become a serious writer.",
+      "quality": "single-source",
+      "date": "1960-02-05",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-02-05"
+        },
+        {
+          "label": "Director",
+          "value": "Federico Fellini"
+        },
+        {
+          "label": "Starring",
+          "value": "Marcello Mastroianni, Anita Ekberg, Anouk Aimée"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dZ2v0DAX4aCZartCzZdg4ZinSW2.jpg",
+          "alt": "Poster for La Dolce Vita",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "La Dolce Vita – TMDB",
+            "url": "https://www.themoviedb.org/movie/439",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/439",
+      "sources": [
+        {
+          "title": "La Dolce Vita – TMDB",
+          "url": "https://www.themoviedb.org/movie/439",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-966",
+      "category": "movies",
+      "title": "The Magnificent Seven",
+      "summary": "An oppressed Mexican peasant village hires seven gunfighters to help defend their homes.",
+      "quality": "single-source",
+      "date": "1960-10-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-10-12"
+        },
+        {
+          "label": "Director",
+          "value": "John Sturges"
+        },
+        {
+          "label": "Starring",
+          "value": "Yul Brynner, Eli Wallach, Steve McQueen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/e5ToxOyJwuZD4VOfI0qEn5uIjeJ.jpg",
+          "alt": "Poster for The Magnificent Seven",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Magnificent Seven – TMDB",
+            "url": "https://www.themoviedb.org/movie/966",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/966",
+      "sources": [
+        {
+          "title": "The Magnificent Seven – TMDB",
+          "url": "https://www.themoviedb.org/movie/966",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2134",
+      "category": "movies",
+      "title": "The Time Machine",
+      "summary": "A Victorian Englishman travels to the far future and finds that humanity has divided into two hostile species.",
+      "quality": "single-source",
+      "date": "1960-05-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "George Pal"
+        },
+        {
+          "label": "Starring",
+          "value": "Rod Taylor, Alan Young, Yvette Mimieux"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sotBnRlFJ67cPisjAUXzbPxi9kC.jpg",
+          "alt": "Poster for The Time Machine",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Time Machine – TMDB",
+            "url": "https://www.themoviedb.org/movie/2134",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2134",
+      "sources": [
+        {
+          "title": "The Time Machine – TMDB",
+          "url": "https://www.themoviedb.org/movie/2134",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11167",
+      "category": "movies",
+      "title": "Peeping Tom",
+      "summary": "Loner Mark Lewis works at a film studio during the day and, at night, takes racy photographs of women.",
+      "quality": "single-source",
+      "date": "1960-04-07",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-04-07"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Powell"
+        },
+        {
+          "label": "Starring",
+          "value": "Karlheinz Böhm, Moira Shearer, Anna Massey"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kM4AfLIlbcuRZ621vYjyeBFkuba.jpg",
+          "alt": "Poster for Peeping Tom",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Peeping Tom – TMDB",
+            "url": "https://www.themoviedb.org/movie/11167",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11167",
+      "sources": [
+        {
+          "title": "Peeping Tom – TMDB",
+          "url": "https://www.themoviedb.org/movie/11167",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-31417",
+      "category": "movies",
+      "title": "Eyes Without a Face",
+      "summary": "Dr. Génessier is riddled with guilt after an accident that he caused disfigures the face of his daughter, the once beautiful Christiane, who outsiders believe is dead.",
+      "quality": "single-source",
+      "date": "1960-01-11",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-01-11"
+        },
+        {
+          "label": "Director",
+          "value": "Georges Franju"
+        },
+        {
+          "label": "Starring",
+          "value": "Pierre Brasseur, Alida Valli, Édith Scob"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8y7Z9Gvcq52uOlJlUWyn2epGGRd.jpg",
+          "alt": "Poster for Eyes Without a Face",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Eyes Without a Face – TMDB",
+            "url": "https://www.themoviedb.org/movie/31417",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/31417",
+      "sources": [
+        {
+          "title": "Eyes Without a Face – TMDB",
+          "url": "https://www.themoviedb.org/movie/31417",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5165",
+      "category": "movies",
+      "title": "L'Avventura",
+      "summary": "Claudia and Anna join Anna's lover, Sandro, on a boat trip to a remote volcanic island.",
+      "quality": "single-source",
+      "date": "1960-09-14",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1960-09-14"
+        },
+        {
+          "label": "Director",
+          "value": "Michelangelo Antonioni"
+        },
+        {
+          "label": "Starring",
+          "value": "Monica Vitti, Gabriele Ferzetti, Lea Massari"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7kUXAS8K7Ihw1T1mhARjnLuMVk3.jpg",
+          "alt": "Poster for L'Avventura",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "L'Avventura – TMDB",
+            "url": "https://www.themoviedb.org/movie/5165",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:13:32.293Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5165",
+      "sources": [
+        {
+          "title": "L'Avventura – TMDB",
+          "url": "https://www.themoviedb.org/movie/5165",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:13:32.293Z"
+        }
+      ]
+    }
+  ]
+}

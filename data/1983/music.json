@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 1983,
+  "topic": "music",
+  "contentVersion": "1ec5dd28127b",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-f44f4f73-a714-31a1-a4b8-bfcaaf311f50",
+      "category": "music",
+      "title": "Kill ’Em All — Metallica",
+      "summary": "Album by Metallica, first released 1983-07-25.",
+      "quality": "verified",
+      "date": "1983-07-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "1983-07-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f44f4f73-a714-31a1-a4b8-bfcaaf311f50",
+      "sources": [
+        {
+          "title": "Kill ’Em All – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f44f4f73-a714-31a1-a4b8-bfcaaf311f50",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q182826",
+          "url": "https://www.wikidata.org/wiki/Q182826",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1aGapZGHBovnmhwqVNI6JZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d30fcf6340831edbafb45e38"
+    },
+    {
+      "id": "mb-df354d5a-7144-49ba-8b20-bee877183cdd",
+      "category": "music",
+      "title": "Beat It — Michael Jackson",
+      "summary": "Single by Michael Jackson, first released 1983-02-01.",
+      "quality": "verified",
+      "date": "1983-02-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1983-02-01"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/df354d5a-7144-49ba-8b20-bee877183cdd",
+      "sources": [
+        {
+          "title": "Beat It – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/df354d5a-7144-49ba-8b20-bee877183cdd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q210218",
+          "url": "https://www.wikidata.org/wiki/Q210218",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0vAZAAtJptSeLLP4NUXNY4",
+      "spotifyAlbumId": "4TQkWXwLWigs6PAWHMOiv3",
+      "coverUrl": "https://i.scdn.co/image/ab6742d3000052b73a7f3181dfd66e51285f8927"
+    },
+    {
+      "id": "mb-e8b7e7a3-ef56-34a5-bedf-085783c9a076",
+      "category": "music",
+      "title": "The Final Cut — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1983-03-21.",
+      "quality": "verified",
+      "date": "1983-03-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1983-03-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e8b7e7a3-ef56-34a5-bedf-085783c9a076",
+      "sources": [
+        {
+          "title": "The Final Cut – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e8b7e7a3-ef56-34a5-bedf-085783c9a076",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q208227",
+          "url": "https://www.wikidata.org/wiki/Q208227",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5ChHkKb5VhZe0pgQRsvpek",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02595784db483907aa32b6bfe3"
+    },
+    {
+      "id": "mb-cf44c73c-650d-3c67-9327-c99426ce464f",
+      "category": "music",
+      "title": "Madonna — Madonna",
+      "summary": "Album by Madonna, first released 1983-07-26.",
+      "quality": "partial",
+      "date": "1983-07-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1983-07-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cf44c73c-650d-3c67-9327-c99426ce464f",
+      "sources": [
+        {
+          "title": "Madonna – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cf44c73c-650d-3c67-9327-c99426ce464f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q177943",
+          "url": "https://www.wikidata.org/wiki/Q177943",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1DWWb4Q39mp1T3NgyscowF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0267ab9c5b44fdad8d669d5850"
+    },
+    {
+      "id": "mb-169361b5-af6f-34ca-b8f2-13605a7f9691",
+      "category": "music",
+      "title": "Piece of Mind — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1983-05-16.",
+      "quality": "verified",
+      "date": "1983-05-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1983-05-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/169361b5-af6f-34ca-b8f2-13605a7f9691",
+      "sources": [
+        {
+          "title": "Piece of Mind – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/169361b5-af6f-34ca-b8f2-13605a7f9691",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q476977",
+          "url": "https://www.wikidata.org/wiki/Q476977",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6iVSpex7UohpwPOYZEYmvm",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02291b0e8f1a74c2bc9f9d3110"
+    },
+    {
+      "id": "mb-c6b36664-7e60-3b3e-a24d-d096c67a11e9",
+      "category": "music",
+      "title": "War — U2",
+      "summary": "Album by U2, first released 1983-02-28.",
+      "quality": "verified",
+      "date": "1983-02-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "1983-02-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c6b36664-7e60-3b3e-a24d-d096c67a11e9",
+      "sources": [
+        {
+          "title": "War – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c6b36664-7e60-3b3e-a24d-d096c67a11e9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q331811",
+          "url": "https://www.wikidata.org/wiki/Q331811",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2jVgzuKDPUnFzgtkAIzdZo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022885112d0da4f7ec356c2d61"
+    },
+    {
+      "id": "mb-9f331029-840f-46f8-8c80-bd01def11224",
+      "category": "music",
+      "title": "Say Say Say — Paul McCartney & Michael Jackson",
+      "summary": "Single by Paul McCartney & Michael Jackson, first released 1983-10-03.",
+      "quality": "verified",
+      "date": "1983-10-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Paul McCartney & Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1983-10-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9f331029-840f-46f8-8c80-bd01def11224",
+      "sources": [
+        {
+          "title": "Say Say Say – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9f331029-840f-46f8-8c80-bd01def11224",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q725537",
+          "url": "https://www.wikidata.org/wiki/Q725537",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2iwhqrveOYC8XLB7GZm63G",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0254c5b44fb18030a3385c7b88"
+    },
+    {
+      "id": "mb-f8d0b912-ac57-3365-a2bb-89de094bb3db",
+      "category": "music",
+      "title": "Construction Time Again — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 1983-08-22.",
+      "quality": "verified",
+      "date": "1983-08-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "1983-08-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f8d0b912-ac57-3365-a2bb-89de094bb3db",
+      "sources": [
+        {
+          "title": "Construction Time Again – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f8d0b912-ac57-3365-a2bb-89de094bb3db",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q263257",
+          "url": "https://www.wikidata.org/wiki/Q263257",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "69HSNO7TbaN0PhT2g7yYme",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02948ef6fe82ba65a6259190c7"
+    },
+    {
+      "id": "mb-8c102670-f3d4-45e9-be3b-72c96ef69c88",
+      "category": "music",
+      "title": "Every Breath You Take — The Police",
+      "summary": "Single by The Police, first released 1983-05-20.",
+      "quality": "verified",
+      "date": "1983-05-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Police"
+        },
+        {
+          "label": "Released",
+          "value": "1983-05-20"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8c102670-f3d4-45e9-be3b-72c96ef69c88",
+      "sources": [
+        {
+          "title": "Every Breath You Take – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8c102670-f3d4-45e9-be3b-72c96ef69c88",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q1330171",
+          "url": "https://www.wikidata.org/wiki/Q1330171",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1JSTJqkT5qHq8MDJnJbRE1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c8e97cafeb2acb85b21a777e"
+    },
+    {
+      "id": "mb-75c2bddf-1799-3eda-b6b3-a0cf5189d8ed",
+      "category": "music",
+      "title": "Let’s Dance — David Bowie",
+      "summary": "Album by David Bowie, first released 1983-03.",
+      "quality": "partial",
+      "date": "1983-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1983-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/75c2bddf-1799-3eda-b6b3-a0cf5189d8ed",
+      "sources": [
+        {
+          "title": "Let’s Dance – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/75c2bddf-1799-3eda-b6b3-a0cf5189d8ed",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q113189",
+          "url": "https://www.wikidata.org/wiki/Q113189",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6D6T3DYycIqTn6EPsrKd4z",
+      "spotifyAlbumId": "37KYBt1Lzn4eJ4KoCFZcnR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024b4cc5866bd793ab9caa8bb5"
+    },
+    {
+      "id": "mb-de7de788-0f31-338a-9d82-8a09108e429f",
+      "category": "music",
+      "title": "Born Again — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1983-08-07.",
+      "quality": "verified",
+      "date": "1983-08-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1983-08-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/de7de788-0f31-338a-9d82-8a09108e429f",
+      "sources": [
+        {
+          "title": "Born Again – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/de7de788-0f31-338a-9d82-8a09108e429f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q24314",
+          "url": "https://www.wikidata.org/wiki/Q24314",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "79jv4k08BBQOJN8m3VMbU7",
+      "spotifyAlbumId": "0yNDHG6rX4B17KhSqvy1o8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023b8f1d8be406a1da3cef493b"
+    },
+    {
+      "id": "mb-d77df681-b779-3d6d-b66a-3bfd15985e3e",
+      "category": "music",
+      "title": "Pyromania — Def Leppard",
+      "summary": "Album by Def Leppard, first released 1983-01-20.",
+      "quality": "verified",
+      "date": "1983-01-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Def Leppard"
+        },
+        {
+          "label": "Released",
+          "value": "1983-01-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d77df681-b779-3d6d-b66a-3bfd15985e3e",
+      "sources": [
+        {
+          "title": "Pyromania – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d77df681-b779-3d6d-b66a-3bfd15985e3e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:01:22.083Z"
+        },
+        {
+          "title": "Wikidata Q845281",
+          "url": "https://www.wikidata.org/wiki/Q845281",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3MJoDIkQxY0MTXE8fqzmPu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c56fbdf8c58463a4cced0d03"
+    }
+  ]
+}

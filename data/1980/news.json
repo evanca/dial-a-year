@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 1980,
+  "topic": "news",
+  "contentVersion": "fe8f3432ed1d",
+  "generatedAt": "2026-11-07T19:18:49.862Z",
+  "artifacts": [
+    {
+      "id": "hl-1980-5ab838ac59",
+      "category": "news",
+      "title": "U.S. President Jimmy Carter Proclaims a Grain Embargo Against the USSR",
+      "summary": "U.S. President Jimmy Carter proclaims a grain embargo against the USSR with the support of the European Commission.",
+      "quality": "verified",
+      "date": "1980-01-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-01-04"
+        },
+        {
+          "label": "Byline",
+          "value": "January 4, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "United States grain embargo against the Soviet Union"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States_grain_embargo_against_the_Soviet_Union",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        },
+        {
+          "title": "Wikidata Q4579489",
+          "url": "https://www.wikidata.org/wiki/Q4579489",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-69fbb7ed72",
+      "category": "news",
+      "title": "Abolhassan Banisadr Sworn in as the First President of Iran",
+      "summary": "Abolhassan Banisadr is sworn in as the first President of Iran after winning the January 25 presidential election.",
+      "quality": "single-source",
+      "date": "1980-02-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-02-04"
+        },
+        {
+          "label": "Byline",
+          "value": "February 4, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "President of Iran"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/President_of_Iran",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-1dc2cee165",
+      "category": "news",
+      "title": "The Voyager 1 Probe Confirms the Existence of Janus",
+      "summary": "The Voyager 1 probe confirms the existence of Janus, a moon of Saturn.",
+      "quality": "single-source",
+      "date": "1980-03-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-03-01"
+        },
+        {
+          "label": "Byline",
+          "value": "March 1, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "Saturn"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saturn",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-153fecd68a",
+      "category": "news",
+      "title": "Queen Juliana of the Netherlands Abdicates and Her Daughter Beatrix Accedes",
+      "summary": "Queen Juliana of the Netherlands abdicates and her daughter Beatrix accedes to the throne.",
+      "quality": "single-source",
+      "date": "1980-04-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-04-30"
+        },
+        {
+          "label": "Byline",
+          "value": "April 30, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "Beatrix of the Netherlands"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Beatrix_of_the_Netherlands",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-74342424e0",
+      "category": "news",
+      "title": "Referendum on System of Government Held in Nepal",
+      "summary": "Referendum on system of government held in Nepal.",
+      "quality": "verified",
+      "date": "1980-05-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-05-02"
+        },
+        {
+          "label": "Byline",
+          "value": "May 2, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "1980 Nepalese governmental system referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1980_Nepalese_governmental_system_referendum",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        },
+        {
+          "title": "Wikidata Q6994490",
+          "url": "https://www.wikidata.org/wiki/Q6994490",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-8215391f98",
+      "category": "news",
+      "title": "Tim Berners-Lee Begins Work on ENQUIRE",
+      "summary": "Tim Berners-Lee begins work on ENQUIRE, the system that will eventually lead to the creation of the World Wide Web in autumn 1990.",
+      "quality": "single-source",
+      "date": "1980-06-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-06-23"
+        },
+        {
+          "label": "Byline",
+          "value": "June 23, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "ENQUIRE"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/ENQUIRE",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-22c6b84dd0",
+      "category": "news",
+      "title": "Israel's Knesset Passes the Jerusalem Law",
+      "summary": "Israel's Knesset passes the Jerusalem Law.",
+      "quality": "single-source",
+      "date": "1980-07-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-07-30"
+        },
+        {
+          "label": "Byline",
+          "value": "July 30, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "Jerusalem Law"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jerusalem_Law",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-34bbb4a0a6",
+      "category": "news",
+      "title": "The 1980 Summer Olympics in Moscow Officially Ends",
+      "summary": "The 1980 Summer Olympics in Moscow officially ends.",
+      "quality": "verified",
+      "date": "1980-08-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-08-03"
+        },
+        {
+          "label": "Byline",
+          "value": "August 3, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "1980 Summer Olympics closing ceremony"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1980_Summer_Olympics_closing_ceremony",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        },
+        {
+          "title": "Wikidata Q4579416",
+          "url": "https://www.wikidata.org/wiki/Q4579416",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-c8034024a2",
+      "category": "news",
+      "title": "The Mariel Boatlift in Cuba Officially Ends",
+      "summary": "The Mariel boatlift in Cuba officially ends.",
+      "quality": "verified",
+      "date": "1980-09-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-09-26"
+        },
+        {
+          "label": "Byline",
+          "value": "September 26, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "Mariel boatlift"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mariel_boatlift",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        },
+        {
+          "title": "Wikidata Q1776480",
+          "url": "https://www.wikidata.org/wiki/Q1776480",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1980-6487f7d3b3",
+      "category": "news",
+      "title": "The 6th Congress of the Workers' Party Ends",
+      "summary": "The 6th Congress of the Workers' Party ends, having anointed North Korean President Kim Il Sung's son Kim Jong Il as his successor.",
+      "quality": "partial",
+      "date": "1980-10-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1980-10-14"
+        },
+        {
+          "label": "Byline",
+          "value": "October 14, 1980 · Wikipedia, events of 1980"
+        },
+        {
+          "label": "About",
+          "value": "6th Congress of the Workers' Party of Korea"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/6th_Congress_of_the_Workers'_Party_of_Korea",
+      "sources": [
+        {
+          "title": "1980 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1980",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:50.739Z"
+        },
+        {
+          "title": "Wikidata Q6786062",
+          "url": "https://www.wikidata.org/wiki/Q6786062",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

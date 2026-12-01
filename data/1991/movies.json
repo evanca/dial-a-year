@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1991,
+  "topic": "movies",
+  "contentVersion": "095cf75d3f22",
+  "generatedAt": "2026-11-07T19:22:24.622Z",
+  "artifacts": [
+    {
+      "id": "tmdb-11187",
+      "category": "movies",
+      "horror": true,
+      "title": "Child's Play 3",
+      "summary": "Eight years after seemingly destroying the killer doll, teen Andy Barclay is placed in a military school, and the spirit of Chucky returns to renew his quest and seek vengeance after being recreated from a mass of melted plastic.",
+      "quality": "single-source",
+      "date": "1991-08-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-08-30"
+        },
+        {
+          "label": "Director",
+          "value": "Jack Bender"
+        },
+        {
+          "label": "Starring",
+          "value": "Justin Whalin, Brad Dourif, Perrey Reeves"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6toMk9OCuDYEEf733Bzlq3yiw3z.jpg",
+          "alt": "Poster for Child's Play 3",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Child's Play 3 – TMDB",
+            "url": "https://www.themoviedb.org/movie/11187",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11187",
+      "sources": [
+        {
+          "title": "Child's Play 3 – TMDB",
+          "url": "https://www.themoviedb.org/movie/11187",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-274",
+      "category": "movies",
+      "title": "The Silence of the Lambs",
+      "summary": "Clarice Starling is a top student at the FBI's training academy.",
+      "quality": "single-source",
+      "date": "1991-02-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-02-14"
+        },
+        {
+          "label": "Director",
+          "value": "Jonathan Demme"
+        },
+        {
+          "label": "Starring",
+          "value": "Jodie Foster, Anthony Hopkins, Scott Glenn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+          "alt": "Poster for The Silence of the Lambs",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Silence of the Lambs – TMDB",
+            "url": "https://www.themoviedb.org/movie/274",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/274",
+      "sources": [
+        {
+          "title": "The Silence of the Lambs – TMDB",
+          "url": "https://www.themoviedb.org/movie/274",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-280",
+      "category": "movies",
+      "title": "Terminator 2: Judgment Day",
+      "summary": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000.",
+      "quality": "single-source",
+      "date": "1991-07-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-07-03"
+        },
+        {
+          "label": "Director",
+          "value": "James Cameron"
+        },
+        {
+          "label": "Starring",
+          "value": "Arnold Schwarzenegger, Linda Hamilton, Edward Furlong"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+          "alt": "Poster for Terminator 2: Judgment Day",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Terminator 2: Judgment Day – TMDB",
+            "url": "https://www.themoviedb.org/movie/280",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/280",
+      "sources": [
+        {
+          "title": "Terminator 2: Judgment Day – TMDB",
+          "url": "https://www.themoviedb.org/movie/280",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10020",
+      "category": "movies",
+      "title": "Beauty and the Beast",
+      "summary": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast.",
+      "quality": "single-source",
+      "date": "1991-10-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-10-22"
+        },
+        {
+          "label": "Director",
+          "value": "Gary Trousdale"
+        },
+        {
+          "label": "Starring",
+          "value": "Paige O'Hara, Robby Benson, Richard White"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+          "alt": "Poster for Beauty and the Beast",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Beauty and the Beast – TMDB",
+            "url": "https://www.themoviedb.org/movie/10020",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10020",
+      "sources": [
+        {
+          "title": "Beauty and the Beast – TMDB",
+          "url": "https://www.themoviedb.org/movie/10020",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-879",
+      "category": "movies",
+      "title": "Hook",
+      "summary": "The boy who wasn't supposed to grow up—Peter Pan—does just that, becoming a soulless corporate lawyer whose workaholism could cost him his wife and kids.",
+      "quality": "single-source",
+      "date": "1991-04-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-04-10"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Dustin Hoffman, Robin Williams, Julia Roberts"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/a6rB1lGXoGms7gWxRfJneQmAjNV.jpg",
+          "alt": "Poster for Hook",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Hook – TMDB",
+            "url": "https://www.themoviedb.org/movie/879",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/879",
+      "sources": [
+        {
+          "title": "Hook – TMDB",
+          "url": "https://www.themoviedb.org/movie/879",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2907",
+      "category": "movies",
+      "title": "The Addams Family",
+      "summary": "When a man claiming to be long-lost Uncle Fester reappears after 25 years lost, the family plans a celebration to wake the dead.",
+      "quality": "single-source",
+      "date": "1991-11-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-11-22"
+        },
+        {
+          "label": "Director",
+          "value": "Barry Sonnenfeld"
+        },
+        {
+          "label": "Starring",
+          "value": "Raúl Juliá, Anjelica Huston, Christopher Lloyd"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qFf8anju5f2epI0my8RdwwIXFIP.jpg",
+          "alt": "Poster for The Addams Family",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Addams Family – TMDB",
+            "url": "https://www.themoviedb.org/movie/2907",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2907",
+      "sources": [
+        {
+          "title": "The Addams Family – TMDB",
+          "url": "https://www.themoviedb.org/movie/2907",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1089",
+      "category": "movies",
+      "title": "Point Break",
+      "summary": "In Los Angeles, a gang of bank robbers who call themselves The Ex-Presidents commit their crimes while wearing masks of Reagan, Carter, Nixon and Johnson.",
+      "quality": "single-source",
+      "date": "1991-07-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-07-12"
+        },
+        {
+          "label": "Director",
+          "value": "Kathryn Bigelow"
+        },
+        {
+          "label": "Starring",
+          "value": "Patrick Swayze, Keanu Reeves, Lori Petty"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tlbERIghrQ4oofqlbF7H0K0EYnx.jpg",
+          "alt": "Poster for Point Break",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Point Break – TMDB",
+            "url": "https://www.themoviedb.org/movie/1089",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1089",
+      "sources": [
+        {
+          "title": "Point Break – TMDB",
+          "url": "https://www.themoviedb.org/movie/1089",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1541",
+      "category": "movies",
+      "title": "Thelma & Louise",
+      "summary": "Taking a break from their dreary lives, close friends Thelma and Louise embark on a short weekend trip that ends in unforeseen incriminating circumstances.",
+      "quality": "single-source",
+      "date": "1991-05-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-05-24"
+        },
+        {
+          "label": "Director",
+          "value": "Ridley Scott"
+        },
+        {
+          "label": "Starring",
+          "value": "Susan Sarandon, Geena Davis, Harvey Keitel"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vbRAGLzbC75QfiKD1lKjmnQGuph.jpg",
+          "alt": "Poster for Thelma & Louise",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Thelma & Louise – TMDB",
+            "url": "https://www.themoviedb.org/movie/1541",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1541",
+      "sources": [
+        {
+          "title": "Thelma & Louise – TMDB",
+          "url": "https://www.themoviedb.org/movie/1541",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8367",
+      "category": "movies",
+      "title": "Robin Hood: Prince of Thieves",
+      "summary": "Nobleman crusader Robin of Locksley breaks out of a Jerusalem prison with the help of Moorish fellow prisoner Azeem and travels back home to England.",
+      "quality": "single-source",
+      "date": "1991-06-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-06-14"
+        },
+        {
+          "label": "Director",
+          "value": "Kevin Reynolds"
+        },
+        {
+          "label": "Starring",
+          "value": "Kevin Costner, Morgan Freeman, Mary Elizabeth Mastrantonio"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hbRnWUNJkKKVN5mkcuC5ooqjE4e.jpg",
+          "alt": "Poster for Robin Hood: Prince of Thieves",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Robin Hood: Prince of Thieves – TMDB",
+            "url": "https://www.themoviedb.org/movie/8367",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8367",
+      "sources": [
+        {
+          "title": "Robin Hood: Prince of Thieves – TMDB",
+          "url": "https://www.themoviedb.org/movie/8367",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-37137",
+      "category": "movies",
+      "title": "The Naked Gun 2½: The Smell of Fear",
+      "summary": "Bumbling lieutenant Frank Drebin is out to foil the big boys in the energy industry, who intend to suppress technology that will put them out of business.",
+      "quality": "single-source",
+      "date": "1991-06-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1991-06-28"
+        },
+        {
+          "label": "Director",
+          "value": "David Zucker"
+        },
+        {
+          "label": "Starring",
+          "value": "Leslie Nielsen, Priscilla Presley, George Kennedy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/v9niLQWVzVPB1cP1ThNdEaLZG1Q.jpg",
+          "alt": "Poster for The Naked Gun 2½: The Smell of Fear",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Naked Gun 2½: The Smell of Fear – TMDB",
+            "url": "https://www.themoviedb.org/movie/37137",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:22:24.905Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/37137",
+      "sources": [
+        {
+          "title": "The Naked Gun 2½: The Smell of Fear – TMDB",
+          "url": "https://www.themoviedb.org/movie/37137",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:22:24.905Z"
+        }
+      ]
+    }
+  ]
+}

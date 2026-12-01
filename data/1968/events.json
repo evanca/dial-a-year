@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "year": 1968,
+  "topic": "events",
+  "contentVersion": "af13f10f9328",
+  "generatedAt": "2026-11-07T19:15:22.884Z",
+  "artifacts": [
+    {
+      "id": "wp-1968-fb001ec90d",
+      "category": "events",
+      "title": "Prague Spring: Alexander Dubček is chosen as leader of the Communist Party of Czechoslovakia.",
+      "summary": "Prague Spring: Alexander Dubček is chosen as leader of the Communist Party of Czechoslovakia.",
+      "quality": "verified",
+      "date": "1968-01-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-01-05"
+        },
+        {
+          "label": "About",
+          "value": "Prague Spring"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg/960px-10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Prague Spring",
+          "rights": "Public domain · The Central Intelligence Agency",
+          "source": {
+            "title": "File:10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Prague_Spring",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        },
+        {
+          "title": "Wikidata Q162401",
+          "url": "https://www.wikidata.org/wiki/Q162401",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-942d8aa219",
+      "category": "events",
+      "title": "Nauru president Hammer DeRoburt declares independence from Australia, Britain and New Zealand.",
+      "summary": "Nauru president Hammer DeRoburt declares independence from Australia, Britain and New Zealand.",
+      "quality": "single-source",
+      "date": "1968-01-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-01-31"
+        },
+        {
+          "label": "About",
+          "value": "Nauru"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nauru",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-c1952ca8b0",
+      "category": "events",
+      "title": "The 1968 Winter Olympics are held in Grenoble, France.",
+      "summary": "The 1968 Winter Olympics are held in Grenoble, France.",
+      "quality": "verified",
+      "date": "1968-02-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-02-06"
+        },
+        {
+          "label": "About",
+          "value": "1968 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1968_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        },
+        {
+          "title": "Wikidata Q9642",
+          "url": "https://www.wikidata.org/wiki/Q9642",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-5883b5c0ee",
+      "category": "events",
+      "title": "Mauritius achieves independence from British rule.",
+      "summary": "Mauritius achieves independence from British rule.",
+      "quality": "single-source",
+      "date": "1968-03-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-03-12"
+        },
+        {
+          "label": "About",
+          "value": "Mauritius"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/960px-Flag_of_Mauritius.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mauritius",
+          "rights": "Public domain · Zscout370",
+          "source": {
+            "title": "File:Flag_of_Mauritius.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Mauritius.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mauritius",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-c631766f49",
+      "category": "events",
+      "title": "13th Eurovision Song Contest is held in the Royal Albert Hall, London, UK.",
+      "summary": "13th Eurovision Song Contest is held in the Royal Albert Hall, London, UK. The winning song, Spain's \"La, la, la\" (music and lyrics by Manuel de la Calva and Ramón Arcusa) is sung in Spanish by Massiel after Spanish authorities refuse to allow Joan Manuel Serrat to perform it in Catalan. The United Kingdom finishes in second place, one point behind, with the song \"Congratulations\" sung by Cliff Richard, which goes on to outsell the winning Spanish entry throughout Europe.",
+      "quality": "verified",
+      "date": "1968-04-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-04-06"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1968"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/ESC_1968_Map_2.svg/960px-ESC_1968_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 1968",
+          "rights": "Public domain · ImStevan",
+          "source": {
+            "title": "File:ESC_1968_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_1968_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1968",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        },
+        {
+          "title": "Wikidata Q204010",
+          "url": "https://www.wikidata.org/wiki/Q204010",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-e66e366b86",
+      "category": "events",
+      "title": "The horror film Rosemary's Baby premieres in the U.S.",
+      "summary": "The horror film Rosemary's Baby premieres in the U.S.",
+      "quality": "single-source",
+      "date": "1968-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-06-12"
+        },
+        {
+          "label": "About",
+          "value": "Rosemary's Baby (film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rosemary's_Baby_(film)",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-332c2bf981",
+      "category": "events",
+      "title": "Swaziland (later known as Eswatini) becomes independent of the United Kingdom.",
+      "summary": "Swaziland (later known as Eswatini) becomes independent of the United Kingdom.",
+      "quality": "single-source",
+      "date": "1968-09-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-09-06"
+        },
+        {
+          "label": "About",
+          "value": "Eswatini"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flag_of_Eswatini.svg/960px-Flag_of_Eswatini.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eswatini",
+          "rights": "Public domain · Sobhuza II",
+          "source": {
+            "title": "File:Flag_of_Eswatini.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Eswatini.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eswatini",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-283555131b",
+      "category": "events",
+      "title": "Apollo program: NASA launches Apollo 7, the first crewed Apollo mission (Wally Schirra, Donn Eisele, Walter Cunningham).",
+      "summary": "Apollo program: NASA launches Apollo 7, the first crewed Apollo mission (Wally Schirra, Donn Eisele, Walter Cunningham). Mission goals include the first live television broadcast from orbit and simulating lunar module rendezvous and docking, using the S-IVB rocket stage as a test target.",
+      "quality": "single-source",
+      "date": "1968-10-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-10-11"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 7"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Apollo_7_during_the_first_live_television_transmission_from_space.jpg/960px-Apollo_7_during_the_first_live_television_transmission_from_space.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Apollo 7",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Apollo_7_during_the_first_live_television_transmission_from_space.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AApollo_7_during_the_first_live_television_transmission_from_space.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_7",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-3e84cae476",
+      "category": "events",
+      "title": "The 1968 Summer Olympics are held in Mexico City, Mexico.",
+      "summary": "The 1968 Summer Olympics are held in Mexico City, Mexico.",
+      "quality": "verified",
+      "date": "1968-10-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-10-12"
+        },
+        {
+          "label": "About",
+          "value": "1968 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1968_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        },
+        {
+          "title": "Wikidata Q8429",
+          "url": "https://www.wikidata.org/wiki/Q8429",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-8c0efe7b17",
+      "category": "events",
+      "title": "A second republic is declared in the Maldives.",
+      "summary": "A second republic is declared in the Maldives.",
+      "quality": "single-source",
+      "date": "1968-11-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-11-11"
+        },
+        {
+          "label": "About",
+          "value": "Maldives"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Maldives",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-3bf58b65c5",
+      "category": "events",
+      "title": "The film Oliver! based on the hit London and Broadway musical, opens in the U.S. after being released first in the UK.",
+      "summary": "The film Oliver! based on the hit London and Broadway musical, opens in the U.S. after being released first in the UK. It goes on to win the Academy Award for Best Picture.",
+      "quality": "single-source",
+      "date": "1968-12-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-12-11"
+        },
+        {
+          "label": "About",
+          "value": "Oliver! (film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Oliver!_(film)",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1968-a7668ea423",
+      "category": "events",
+      "title": "Apollo program: The crewed U.S. spacecraft Apollo 8 enters orbit around the Moon.",
+      "summary": "Apollo program: The crewed U.S. spacecraft Apollo 8 enters orbit around the Moon. Astronauts Frank Borman, Jim Lovell and William Anders become the first humans to see the far side of the Moon and planet Earth as a whole, as well as having traveled further away from Earth than any people in history. Anders photographs Earthrise. The crew also give a reading from the Book of Genesis.",
+      "quality": "single-source",
+      "date": "1968-12-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1968-12-24"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 8"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/960px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Apollo 8",
+          "rights": "Public domain · NASA/Bill Anders",
+          "source": {
+            "title": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANASA-Apollo8-Dec24-Earthrise.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_8",
+      "sources": [
+        {
+          "title": "1968 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1968",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:24.019Z"
+        }
+      ]
+    }
+  ]
+}

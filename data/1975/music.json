@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1975,
+  "topic": "music",
+  "contentVersion": "c877583f0f08",
+  "generatedAt": "2026-11-06T18:57:49.946Z",
+  "artifacts": [
+    {
+      "id": "mb-6b47c9a0-b9e1-3df9-a5e8-50a6ce0dbdbd",
+      "category": "music",
+      "title": "A Night at the Opera — Queen",
+      "summary": "Album by Queen, first released 1975-11-21.",
+      "quality": "verified",
+      "date": "1975-11-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1975-11-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6b47c9a0-b9e1-3df9-a5e8-50a6ce0dbdbd",
+      "sources": [
+        {
+          "title": "A Night at the Opera – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6b47c9a0-b9e1-3df9-a5e8-50a6ce0dbdbd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q193477",
+          "url": "https://www.wikidata.org/wiki/Q193477",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1GbtB4zTqAsyfZEsm1RZfx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e319baafd16e84f0408af2a0"
+    },
+    {
+      "id": "mb-1a272023-10d3-38ee-bab3-317b55fcc21d",
+      "category": "music",
+      "title": "Wish You Were Here — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1975-09-12.",
+      "quality": "verified",
+      "date": "1975-09-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1975-09-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1a272023-10d3-38ee-bab3-317b55fcc21d",
+      "sources": [
+        {
+          "title": "Wish You Were Here – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1a272023-10d3-38ee-bab3-317b55fcc21d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q200872",
+          "url": "https://www.wikidata.org/wiki/Q200872",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6uvBKDGlJAYLH5Vy6RQVsc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02df3aa3f27dfda3285ca7a2e5"
+    },
+    {
+      "id": "mb-116c9490-6af4-3827-8261-2d5b1f508fe7",
+      "category": "music",
+      "title": "Physical Graffiti — Led Zeppelin",
+      "summary": "Album by Led Zeppelin, first released 1975-02-24.",
+      "quality": "verified",
+      "date": "1975-02-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Led Zeppelin"
+        },
+        {
+          "label": "Released",
+          "value": "1975-02-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/116c9490-6af4-3827-8261-2d5b1f508fe7",
+      "sources": [
+        {
+          "title": "Physical Graffiti – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/116c9490-6af4-3827-8261-2d5b1f508fe7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q210809",
+          "url": "https://www.wikidata.org/wiki/Q210809",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0ovKDDAHiTwg4AEjKdgdWo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0256bab3d9f4eb3a3e5ed713f1"
+    },
+    {
+      "id": "mb-50b9d7de-9124-33c0-83a3-76722bf346e5",
+      "category": "music",
+      "title": "Forever, Michael — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 1975-01-16.",
+      "quality": "verified",
+      "date": "1975-01-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1975-01-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/50b9d7de-9124-33c0-83a3-76722bf346e5",
+      "sources": [
+        {
+          "title": "Forever, Michael – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/50b9d7de-9124-33c0-83a3-76722bf346e5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q44247",
+          "url": "https://www.wikidata.org/wiki/Q44247",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6leeBdAohG7zhybC3Cmu8W",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027a3f01d6f449f95c1622863f"
+    },
+    {
+      "id": "mb-b7541a5a-69a0-33a6-ada8-c69453f83454",
+      "category": "music",
+      "title": "Mamma Mia — ABBA",
+      "summary": "Single by ABBA, first released 1975.",
+      "quality": "verified",
+      "date": "1975",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "ABBA"
+        },
+        {
+          "label": "Released",
+          "value": "1975"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b7541a5a-69a0-33a6-ada8-c69453f83454",
+      "sources": [
+        {
+          "title": "Mamma Mia – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b7541a5a-69a0-33a6-ada8-c69453f83454",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q1131308",
+          "url": "https://www.wikidata.org/wiki/Q1131308",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6ZGR4XGx4tiVyPoWSGgiFq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f7ecaf9daf2c1d5ca89f7312"
+    },
+    {
+      "id": "mb-17ca8b4b-c72b-352a-8258-1d6670312fdb",
+      "category": "music",
+      "title": "Dressed to Kill — KISS",
+      "summary": "Album by KISS, first released 1975-03-19.",
+      "quality": "verified",
+      "date": "1975-03-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "KISS"
+        },
+        {
+          "label": "Released",
+          "value": "1975-03-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/17ca8b4b-c72b-352a-8258-1d6670312fdb",
+      "sources": [
+        {
+          "title": "Dressed to Kill – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/17ca8b4b-c72b-352a-8258-1d6670312fdb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q833657",
+          "url": "https://www.wikidata.org/wiki/Q833657",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "04aIkLhIZW1QDcDzd7F1nP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0226224408ac8f77deb22dcc7c"
+    },
+    {
+      "id": "mb-39b22944-7503-3937-8bba-09b17281cc6a",
+      "category": "music",
+      "title": "Born to Run — Bruce Springsteen",
+      "summary": "Album by Bruce Springsteen, first released 1975-08-25.",
+      "quality": "verified",
+      "date": "1975-08-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bruce Springsteen"
+        },
+        {
+          "label": "Released",
+          "value": "1975-08-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/39b22944-7503-3937-8bba-09b17281cc6a",
+      "sources": [
+        {
+          "title": "Born to Run – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/39b22944-7503-3937-8bba-09b17281cc6a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q752366",
+          "url": "https://www.wikidata.org/wiki/Q752366",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6hTcuIQa0sxrrByu9wTD7s",
+      "spotifyAlbumId": "2KwkK7CQpwprFOYh0t3aRw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0283d14c23eda568810851c3f2"
+    },
+    {
+      "id": "mb-8ef6fc58-d87a-46cf-ab9d-077291784ada",
+      "category": "music",
+      "title": "Sabotage — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1975-07-28.",
+      "quality": "verified",
+      "date": "1975-07-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1975-07-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8ef6fc58-d87a-46cf-ab9d-077291784ada",
+      "sources": [
+        {
+          "title": "Sabotage – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8ef6fc58-d87a-46cf-ab9d-077291784ada",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q692298",
+          "url": "https://www.wikidata.org/wiki/Q692298",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3WgVVwBZiZusDBahwN2L57",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029dee985dc92b9f2d56c4bc52"
+    },
+    {
+      "id": "mb-8c2a0eae-1359-3577-9127-e3d862acc2a2",
+      "category": "music",
+      "title": "Young Americans — David Bowie",
+      "summary": "Album by David Bowie, first released 1975-03-07.",
+      "quality": "verified",
+      "date": "1975-03-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1975-03-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8c2a0eae-1359-3577-9127-e3d862acc2a2",
+      "sources": [
+        {
+          "title": "Young Americans – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8c2a0eae-1359-3577-9127-e3d862acc2a2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q765031",
+          "url": "https://www.wikidata.org/wiki/Q765031",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0lITGovWgaQGi42EfqcE5P",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b3bd6493ad6e29dcd2ad5a37"
+    },
+    {
+      "id": "mb-d12f085d-7861-36cd-a2fb-55a18ddc6e56",
+      "category": "music",
+      "title": "Come Taste the Band — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1975-10-10.",
+      "quality": "verified",
+      "date": "1975-10-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1975-10-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d12f085d-7861-36cd-a2fb-55a18ddc6e56",
+      "sources": [
+        {
+          "title": "Come Taste the Band – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d12f085d-7861-36cd-a2fb-55a18ddc6e56",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q745834",
+          "url": "https://www.wikidata.org/wiki/Q745834",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6cShl77TjfWE5uC2Qv7ryb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021acd649e1bb5bbbdee7a08e2"
+    },
+    {
+      "id": "mb-0c6e24c8-3cc8-3b35-93c5-1fdf6c5641b6",
+      "category": "music",
+      "title": "Fly by Night — Rush",
+      "summary": "Album by Rush, first released 1975-02-15.",
+      "quality": "verified",
+      "date": "1975-02-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rush"
+        },
+        {
+          "label": "Released",
+          "value": "1975-02-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0c6e24c8-3cc8-3b35-93c5-1fdf6c5641b6",
+      "sources": [
+        {
+          "title": "Fly by Night – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0c6e24c8-3cc8-3b35-93c5-1fdf6c5641b6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q204364",
+          "url": "https://www.wikidata.org/wiki/Q204364",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "54TaGh2JKs1pO9daXNXI5q",
+      "spotifyAlbumId": "3ZtICWkqezf0bBTUwY1Khe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0211079bb97e1f95d1a917ce0b"
+    },
+    {
+      "id": "mb-104cc34f-b4f9-3fb1-b2a0-fce32b36ec1f",
+      "category": "music",
+      "title": "Radio‐Aktivität — Kraftwerk",
+      "summary": "Album by Kraftwerk, first released 1975-12.",
+      "quality": "verified",
+      "date": "1975-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kraftwerk"
+        },
+        {
+          "label": "Released",
+          "value": "1975-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/104cc34f-b4f9-3fb1-b2a0-fce32b36ec1f",
+      "sources": [
+        {
+          "title": "Radio‐Aktivität – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/104cc34f-b4f9-3fb1-b2a0-fce32b36ec1f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:47:18.814Z"
+        },
+        {
+          "title": "Wikidata Q1139716",
+          "url": "https://www.wikidata.org/wiki/Q1139716",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

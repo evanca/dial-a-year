@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1987,
+  "topic": "movies",
+  "contentVersion": "18cce41ef1af",
+  "generatedAt": "2026-11-07T19:20:40.487Z",
+  "artifacts": [
+    {
+      "id": "tmdb-765",
+      "category": "movies",
+      "horror": true,
+      "title": "Evil Dead II",
+      "summary": "Ash Williams and his girlfriend Linda find a log cabin in the woods with a voice recording from an archeologist who had recorded himself reciting ancient chants from \"The Book of the Dead.\"",
+      "quality": "single-source",
+      "date": "1987-03-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-03-13"
+        },
+        {
+          "label": "Director",
+          "value": "Sam Raimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Campbell, Sarah Berry, Dan Hicks"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4zqCKJVHUolGs6C5AZwAZqLWixW.jpg",
+          "alt": "Poster for Evil Dead II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Evil Dead II – TMDB",
+            "url": "https://www.themoviedb.org/movie/765",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/765",
+      "sources": [
+        {
+          "title": "Evil Dead II – TMDB",
+          "url": "https://www.themoviedb.org/movie/765",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-600",
+      "category": "movies",
+      "title": "Full Metal Jacket",
+      "summary": "A pragmatic U.S. Marine observes the dehumanizing effects the U.S.-Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+      "quality": "single-source",
+      "date": "1987-06-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-06-26"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Matthew Modine, Adam Baldwin, Vincent D'Onofrio"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+          "alt": "Poster for Full Metal Jacket",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Full Metal Jacket – TMDB",
+            "url": "https://www.themoviedb.org/movie/600",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/600",
+      "sources": [
+        {
+          "title": "Full Metal Jacket – TMDB",
+          "url": "https://www.themoviedb.org/movie/600",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-106",
+      "category": "movies",
+      "title": "Predator",
+      "summary": "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
+      "quality": "single-source",
+      "date": "1987-06-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-06-12"
+        },
+        {
+          "label": "Director",
+          "value": "John McTiernan"
+        },
+        {
+          "label": "Starring",
+          "value": "Arnold Schwarzenegger, Carl Weathers, Kevin Peter Hall"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg",
+          "alt": "Poster for Predator",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Predator – TMDB",
+            "url": "https://www.themoviedb.org/movie/106",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/106",
+      "sources": [
+        {
+          "title": "Predator – TMDB",
+          "url": "https://www.themoviedb.org/movie/106",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-88",
+      "category": "movies",
+      "title": "Dirty Dancing",
+      "summary": "Expecting the usual tedium that accompanies a summer in the Catskills with her family, 17-year-old Frances 'Baby' Houseman is surprised to find herself stepping into the shoes of a professional hoofer—and unexpectedly falling in love.",
+      "quality": "single-source",
+      "date": "1987-08-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-08-21"
+        },
+        {
+          "label": "Director",
+          "value": "Emile Ardolino"
+        },
+        {
+          "label": "Starring",
+          "value": "Jennifer Grey, Patrick Swayze, Jerry Orbach"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9Jw6jys7q9gjzVX5zm1z0gC8gY9.jpg",
+          "alt": "Poster for Dirty Dancing",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dirty Dancing – TMDB",
+            "url": "https://www.themoviedb.org/movie/88",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/88",
+      "sources": [
+        {
+          "title": "Dirty Dancing – TMDB",
+          "url": "https://www.themoviedb.org/movie/88",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-117",
+      "category": "movies",
+      "title": "The Untouchables",
+      "summary": "Elliot Ness, an ambitious prohibition agent, is determined to take down Al Capone.",
+      "quality": "single-source",
+      "date": "1987-06-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-06-03"
+        },
+        {
+          "label": "Director",
+          "value": "Brian De Palma"
+        },
+        {
+          "label": "Starring",
+          "value": "Kevin Costner, Sean Connery, Robert De Niro"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tPq0R4jTO4Ey8ZspFaWK9wGA4Ls.jpg",
+          "alt": "Poster for The Untouchables",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Untouchables – TMDB",
+            "url": "https://www.themoviedb.org/movie/117",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/117",
+      "sources": [
+        {
+          "title": "The Untouchables – TMDB",
+          "url": "https://www.themoviedb.org/movie/117",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5548",
+      "category": "movies",
+      "title": "RoboCop",
+      "summary": "In a violent, near-apocalyptic Detroit, evil corporation Omni Consumer Products wins a contract from the city government to privatize the police force.",
+      "quality": "single-source",
+      "date": "1987-07-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-07-17"
+        },
+        {
+          "label": "Director",
+          "value": "Paul Verhoeven"
+        },
+        {
+          "label": "Starring",
+          "value": "Peter Weller, Nancy Allen, Dan O'Herlihy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hHtOgGb3NihlyRATHlKPaFApbrd.jpg",
+          "alt": "Poster for RoboCop",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "RoboCop – TMDB",
+            "url": "https://www.themoviedb.org/movie/5548",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5548",
+      "sources": [
+        {
+          "title": "RoboCop – TMDB",
+          "url": "https://www.themoviedb.org/movie/5548",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2493",
+      "category": "movies",
+      "title": "The Princess Bride",
+      "summary": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size.",
+      "quality": "single-source",
+      "date": "1987-09-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-09-25"
+        },
+        {
+          "label": "Director",
+          "value": "Rob Reiner"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Elwes, Robin Wright, Mandy Patinkin"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
+          "alt": "Poster for The Princess Bride",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Princess Bride – TMDB",
+            "url": "https://www.themoviedb.org/movie/2493",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2493",
+      "sources": [
+        {
+          "title": "The Princess Bride – TMDB",
+          "url": "https://www.themoviedb.org/movie/2493",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-941",
+      "category": "movies",
+      "title": "Lethal Weapon",
+      "summary": "A veteran cop and an unstable detective become partners who must put their differences aside in order to bring down a heroin-smuggling ring run by ex-Special Forces.",
+      "quality": "single-source",
+      "date": "1987-03-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-03-06"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Donner"
+        },
+        {
+          "label": "Starring",
+          "value": "Mel Gibson, Danny Glover, Gary Busey"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6gt44oqb4nE8vflPElffeGwsHVl.jpg",
+          "alt": "Poster for Lethal Weapon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lethal Weapon – TMDB",
+            "url": "https://www.themoviedb.org/movie/941",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/941",
+      "sources": [
+        {
+          "title": "Lethal Weapon – TMDB",
+          "url": "https://www.themoviedb.org/movie/941",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-957",
+      "category": "movies",
+      "title": "Spaceballs",
+      "summary": "When the nefarious Dark Helmet hatches a plan to snatch Princess Vespa and steal her planet's air, space-bum-for-hire Lone Starr and his clueless sidekick fly to the rescue.",
+      "quality": "single-source",
+      "date": "1987-06-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-06-24"
+        },
+        {
+          "label": "Director",
+          "value": "Mel Brooks"
+        },
+        {
+          "label": "Starring",
+          "value": "Bill Pullman, Rick Moranis, Mel Brooks"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kNbaxEsnCyWBTfANVPHayujBsxp.jpg",
+          "alt": "Poster for Spaceballs",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spaceballs – TMDB",
+            "url": "https://www.themoviedb.org/movie/957",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/957",
+      "sources": [
+        {
+          "title": "Spaceballs – TMDB",
+          "url": "https://www.themoviedb.org/movie/957",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-801",
+      "category": "movies",
+      "title": "Good Morning, Vietnam",
+      "summary": "A disk jockey goes to Vietnam to work for the Armed Forces Radio Service.",
+      "quality": "single-source",
+      "date": "1987-12-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1987-12-23"
+        },
+        {
+          "label": "Director",
+          "value": "Barry Levinson"
+        },
+        {
+          "label": "Starring",
+          "value": "Robin Williams, Forest Whitaker, Tom T. Tran"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sreISlFUn5TyR41QNjlfAdX5SEW.jpg",
+          "alt": "Poster for Good Morning, Vietnam",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Good Morning, Vietnam – TMDB",
+            "url": "https://www.themoviedb.org/movie/801",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:40.797Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/801",
+      "sources": [
+        {
+          "title": "Good Morning, Vietnam – TMDB",
+          "url": "https://www.themoviedb.org/movie/801",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:40.797Z"
+        }
+      ]
+    }
+  ]
+}

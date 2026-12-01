@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1957,
+  "topic": "people",
+  "contentVersion": "0f9bff4918cf",
+  "generatedAt": "2026-11-07T19:13:01.131Z",
+  "artifacts": [
+    {
+      "id": "wd-q80871",
+      "category": "people",
+      "title": "Gabriela Mistral",
+      "summary": "Lucila Godoy Alcayaga (7 April 1889 – 10 January 1957), known by her pseudonym Gabriela Mistral, was a Chilean poet-diplomat, journalist and educator. She read widely in theosophy, became a member of the secular or Third Franciscan order in 1925, but rarely attended mass. She was the first Latin American author to receive a Nobel Prize in Literature in 1945, \"for her lyric poetry which, inspired by powerful emotions, has made her name a symbol of the idealistic aspirations of the entire Latin American world\".",
+      "quality": "verified",
+      "date": "1957-01-10",
+      "country": "CL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-01-10"
+        },
+        {
+          "label": "Born",
+          "value": "1889"
+        },
+        {
+          "label": "Known as",
+          "value": "Chilean poet, diplomat and educator (1889–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gabriela_Mistral_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Gabriela Mistral",
+          "rights": "Public domain · Anna Riwkin-Brick",
+          "source": {
+            "title": "File:Gabriela_Mistral_1945.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGabriela_Mistral_1945.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gabriela_Mistral",
+      "sources": [
+        {
+          "title": "Wikidata Q80871",
+          "url": "https://www.wikidata.org/wiki/Q80871",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Gabriela Mistral – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gabriela_Mistral",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q17455",
+      "category": "people",
+      "title": "John von Neumann",
+      "summary": "John von Neumann (von NOY-mən; December 28, 1903 – February 8, 1957) was a Hungarian and American mathematician, physicist, computer scientist and engineer. Von Neumann had perhaps the widest breadth of any mathematician of his time, integrating pure and applied sciences and making major contributions to many fields, including mathematics, physics, economics, computing, and statistics. He was a pioneer in building the mathematical framework of quantum physics, in the development of functional analysis, and in game theory, introducing or codifying concepts including cellular automata, the universal constructor and the digital computer.",
+      "quality": "verified",
+      "date": "1957-02-08",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-02-08"
+        },
+        {
+          "label": "Born",
+          "value": "1903"
+        },
+        {
+          "label": "Known as",
+          "value": "Hungarian and American mathematician and physicist (1903–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/JohnvonNeumann-LosAlamos.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "John von Neumann",
+          "rights": "Attribution · LANL",
+          "source": {
+            "title": "File:JohnvonNeumann-LosAlamos.gif",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohnvonNeumann-LosAlamos.gif",
+            "publisher": "Wikimedia",
+            "license": "Attribution"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_von_Neumann",
+      "sources": [
+        {
+          "title": "Wikidata Q17455",
+          "url": "https://www.wikidata.org/wiki/Q17455",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "John von Neumann – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_von_Neumann",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q16390",
+      "category": "people",
+      "title": "Humphrey Bogart",
+      "summary": "Humphrey DeForest Bogart ( BOH-gart; December 25, 1899 – January 14, 1957), nicknamed Bogie, was an American actor. Often known for his leading roles as both gangsters and detectives in film noirs, his performances in classic Hollywood cinema made him an American cultural icon. He won an Academy Award and was honored with a star on the Hollywood Walk of Fame in 1960.",
+      "quality": "verified",
+      "date": "1957-01-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-01-14"
+        },
+        {
+          "label": "Born",
+          "value": "1899"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1899–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Humphrey_Bogart_by_Elmer_Fryer_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Humphrey Bogart",
+          "rights": "Public domain · Elmer Fryer",
+          "source": {
+            "title": "File:Humphrey_Bogart_by_Elmer_Fryer_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHumphrey_Bogart_by_Elmer_Fryer_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Humphrey_Bogart",
+      "sources": [
+        {
+          "title": "Wikidata Q16390",
+          "url": "https://www.wikidata.org/wiki/Q16390",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Humphrey Bogart – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Humphrey_Bogart",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q45682",
+      "category": "people",
+      "title": "Jean Sibelius",
+      "summary": "Jean Sibelius (born Johan Christian Julius Sibelius; 8 December 1865 – 20 September 1957) was a Finnish composer of the late Romantic and early modern periods. He is widely regarded as his country's greatest composer, and his music is often credited with having helped Finland develop a stronger national identity when the country was struggling from several attempts at Russification in the late 19th century. The core of his oeuvre is his set of seven symphonies, which, like his other major works, are regularly performed and recorded in Finland and countries around the world.",
+      "quality": "verified",
+      "date": "1957-09-20",
+      "country": "FI",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-09-20"
+        },
+        {
+          "label": "Born",
+          "value": "1865"
+        },
+        {
+          "label": "Known as",
+          "value": "Finnish composer (1865–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Jean_Sibelius_circa_1898-1900_%283x4_cropped%29.jpg/960px-Jean_Sibelius_circa_1898-1900_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jean Sibelius",
+          "rights": "Public domain · Photographerː Daniel Nyblin",
+          "source": {
+            "title": "File:Jean_Sibelius_circa_1898-1900_(3x4_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJean_Sibelius_circa_1898-1900_(3x4_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jean_Sibelius",
+      "sources": [
+        {
+          "title": "Wikidata Q45682",
+          "url": "https://www.wikidata.org/wiki/Q45682",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Jean Sibelius – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean_Sibelius",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q204733",
+      "category": "people",
+      "title": "Gerty Cori",
+      "summary": "Gerty Theresa Cori (née Radnitz; August 15, 1896 – October 26, 1957) was a Czech and American biochemist who in 1947 was the third woman to win a Nobel Prize in science, and the first woman to be awarded the Nobel Prize in Physiology or Medicine, for her role in the \"discovery of the course of the catalytic conversion of glycogen\". Cori was born in Prague, the capital of Bohemia within the Austro-Hungarian Empire. Growing up at a time when women were marginalized and allowed few educational opportunities, she gained admittance to medical school, where she met her future husband Carl Ferdinand Cori in an anatomy class.",
+      "quality": "verified",
+      "date": "1957-10-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-10-26"
+        },
+        {
+          "label": "Born",
+          "value": "1896"
+        },
+        {
+          "label": "Known as",
+          "value": "Austro-Hungarian-American biochemist (1896–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gerty_Theresa_Cori.jpg/960px-Gerty_Theresa_Cori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gerty Cori",
+          "rights": "Public domain · National Library of Medicine, Images from the History of Medicine, B05353",
+          "source": {
+            "title": "File:Gerty_Theresa_Cori.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGerty_Theresa_Cori.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gerty_Cori",
+      "sources": [
+        {
+          "title": "Wikidata Q204733",
+          "url": "https://www.wikidata.org/wiki/Q204733",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Gerty Cori – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gerty_Cori",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q214622",
+      "category": "people",
+      "title": "Nikos Kazantzakis",
+      "summary": "Nikos Kazantzakis (2 March [OS 18 February] 1883 – 26 October 1957) was a Greek writer, journalist, politician, poet and philosopher. Widely considered a giant of modern Greek literature, he was nominated for the Nobel Prize in Literature in nine different years, and remains the most translated Greek author worldwide. Kazantzakis's novels include Zorba the Greek (published in 1946 as Life and Times of Alexis Zorbas), Christ Recrucified (1948), Captain Michalis (1950, translated as Freedom or Death), and The Last Temptation of Christ (1955).",
+      "quality": "verified",
+      "date": "1957-10-26",
+      "country": "GR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-10-26"
+        },
+        {
+          "label": "Born",
+          "value": "1883"
+        },
+        {
+          "label": "Known as",
+          "value": "Greek writer, poet and philosopher (1883-1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nikos_Kazantzakis_1904.jpg/960px-Nikos_Kazantzakis_1904.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Nikos Kazantzakis",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Nikos_Kazantzakis_1904.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANikos_Kazantzakis_1904.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nikos_Kazantzakis",
+      "sources": [
+        {
+          "title": "Wikidata Q214622",
+          "url": "https://www.wikidata.org/wiki/Q214622",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Nikos Kazantzakis – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikos_Kazantzakis",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57092",
+      "category": "people",
+      "title": "Johannes Stark",
+      "summary": "Johannes Stark (15 April 1874 – 21 June 1957) was a German physicist who received the Nobel Prize in Physics in 1919 for his discovery of the Stark effect. A supporter of Adolf Hitler from 1924, Stark was one of the main figures, along with fellow Nobel laureate Philipp Lenard, in the antisemitic Deutsche Physik movement, which sought to remove Jewish physicists from German institutions. In 1947, he was found guilty as a \"Major Offender\" by a denazification court, but this was reduced to \"Lesser Offender\" in 1949 after appeal.",
+      "quality": "verified",
+      "date": "1957-06-21",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-06-21"
+        },
+        {
+          "label": "Born",
+          "value": "1874"
+        },
+        {
+          "label": "Known as",
+          "value": "German physicist (1874-1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Johannes_Stark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Johannes Stark",
+          "rights": "Public domain · A. B. Lagrelius Westphal, Stockholm",
+          "source": {
+            "title": "File:Johannes_Stark.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohannes_Stark.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Johannes_Stark",
+      "sources": [
+        {
+          "title": "Wikidata Q57092",
+          "url": "https://www.wikidata.org/wiki/Q57092",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Johannes Stark – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johannes_Stark",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q171128",
+      "category": "people",
+      "title": "Diego Rivera",
+      "summary": "Diego María de la Concepción Juan Nepomuceno Estanislao de la Rivera y Barrientos Acosta y Rodríguez (December 8, 1886 – November 24, 1957) was a Mexican painter. His large frescoes helped establish the mural movement in Mexican and international art. Between 1922 and 1953, Rivera painted murals in, among other places, Mexico City, Chapingo, and Cuernavaca in Mexico, and San Francisco, Detroit, and New York City in the United States.",
+      "quality": "verified",
+      "date": "1957-11-24",
+      "country": "MX",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-11-24"
+        },
+        {
+          "label": "Born",
+          "value": "1886"
+        },
+        {
+          "label": "Known as",
+          "value": "Mexican muralist (1886–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Diego_Rivera_-_Google_Art_Project_%28cropped%29.jpg/960px-Diego_Rivera_-_Google_Art_Project_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Diego Rivera",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Diego_Rivera_-_Google_Art_Project_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADiego_Rivera_-_Google_Art_Project_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Diego_Rivera",
+      "sources": [
+        {
+          "title": "Wikidata Q171128",
+          "url": "https://www.wikidata.org/wiki/Q171128",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Diego Rivera – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Diego_Rivera",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76474",
+      "category": "people",
+      "title": "Walther Bothe",
+      "summary": "Walther Wilhelm Georg Bothe (8 January 1891 – 8 February 1957) was a German experimental physicist who shared the 1954 Nobel Prize in Physics with Max Born \"for the coincidence method and his discoveries made therewith\". Bothe served in the military during World War I from 1914 and was a prisoner of war of the Russians, returning to Germany in 1920. Upon his return to the laboratory, he developed and applied coincidence circuits to the study of nuclear reactions, such as the Compton effect, cosmic rays, and the wave–particle duality of radiation.",
+      "quality": "verified",
+      "date": "1957-02-08",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-02-08"
+        },
+        {
+          "label": "Born",
+          "value": "1891"
+        },
+        {
+          "label": "Known as",
+          "value": "German physicist, mathematician and chemist (1891–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bothe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Walther Bothe",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Bothe.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABothe.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Walther_Bothe",
+      "sources": [
+        {
+          "title": "Wikidata Q76474",
+          "url": "https://www.wikidata.org/wiki/Q76474",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Walther Bothe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Walther_Bothe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q159694",
+      "category": "people",
+      "title": "Christian Dior",
+      "summary": "Christian Ernest Dior (21 January 1905 – 24 October 1957) was a French fashion designer and founder of one of the world's top fashion houses, Christian Dior SE. He was one of the Big Four of 1950s haute couture, the others being Jacques Fath, Pierre Balmain and Jean Dessès. Dior believed that fashion was more than clothing; that it was an art form and a continuation of French cultural heritage.",
+      "quality": "verified",
+      "date": "1957-10-24",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-10-24"
+        },
+        {
+          "label": "Born",
+          "value": "1905"
+        },
+        {
+          "label": "Known as",
+          "value": "French fashion designer (1905–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg/960px-Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Christian Dior",
+          "rights": "CC0 · Paris-Match, editeur",
+          "source": {
+            "title": "File:Dior_révolutionne_la_haute-couture._Paris_Musées_20230526160357.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Christian_Dior",
+      "sources": [
+        {
+          "title": "Wikidata Q159694",
+          "url": "https://www.wikidata.org/wiki/Q159694",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Christian Dior – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christian_Dior",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q184286",
+      "category": "people",
+      "title": "Irving Langmuir",
+      "summary": "Irving Langmuir (January 31, 1881 – August 16, 1957) was an American chemist, physicist, and metallurgical engineer. He was awarded the Nobel Prize in Chemistry in 1932 for his work in surface chemistry. Langmuir's most famous publication is the 1919 article \"The Arrangement of Electrons in Atoms and Molecules\" in which, building on Gilbert N. Lewis's cubical atom theory and Walther Kossel's chemical bonding theory, he outlined his \"concentric theory of atomic structure\".",
+      "quality": "verified",
+      "date": "1957-08-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-08-16"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "American chemist and physicist (1881–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Irving_Langmuir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Irving Langmuir",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Irving_Langmuir.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIrving_Langmuir.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Irving_Langmuir",
+      "sources": [
+        {
+          "title": "Wikidata Q184286",
+          "url": "https://www.wikidata.org/wiki/Q184286",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Irving Langmuir – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Irving_Langmuir",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q154927",
+      "category": "people",
+      "title": "Haakon VII of Norway",
+      "summary": "Haakon VII (born Prince Carl of Denmark; 3 August 1872 – 21 September 1957) was King of Norway from 1905 until his death in 1957. Born in Copenhagen during the reign of his grandfather, King Christian IX of Denmark, he was named Carl at birth and was the second son of the Crown Prince and Crown Princess of Denmark (later King Frederick VIII and Queen Louise). Through his mother, Louise of Sweden, he was also a grandson of King Charles XV of Sweden, linking him lineally to both the Danish and Swedish royal houses.",
+      "quality": "verified",
+      "date": "1957-09-21",
+      "country": "NO",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1957-09-21"
+        },
+        {
+          "label": "Born",
+          "value": "1872"
+        },
+        {
+          "label": "Known as",
+          "value": "King of Norway from 1905 to 1957 (1872–1957)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Portrett_av_Kong_Haakon_VII_-_King_Haakon_VII%2C_1946_%286817780248%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Haakon VII",
+          "rights": "No restrictions · National Library of Norway",
+          "source": {
+            "title": "File:Portrett_av_Kong_Haakon_VII_-_King_Haakon_VII,_1946_(6817780248)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APortrett_av_Kong_Haakon_VII_-_King_Haakon_VII%2C_1946_(6817780248)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "No restrictions"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Haakon_VII",
+      "sources": [
+        {
+          "title": "Wikidata Q154927",
+          "url": "https://www.wikidata.org/wiki/Q154927",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:06.834Z"
+        },
+        {
+          "title": "Haakon VII – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Haakon_VII",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

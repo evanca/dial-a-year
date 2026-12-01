@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "year": 1999,
+  "topic": "events",
+  "contentVersion": "dc02ab8d8d60",
+  "generatedAt": "2026-11-07T19:06:02.434Z",
+  "artifacts": [
+    {
+      "id": "wp-1999-fc02fb2af0",
+      "category": "events",
+      "title": "The euro currency is established, and the European Central Bank assumes full powers.",
+      "summary": "The euro currency is established, and the European Central Bank assumes full powers.",
+      "quality": "single-source",
+      "date": "1999-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Euro"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Euro",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-743283916e",
+      "category": "events",
+      "title": "American crime drama series The Sopranos premieres on HBO, beginning what many commentators describe…",
+      "summary": "American crime drama series The Sopranos premieres on HBO, beginning what many commentators describe as the second “Golden Age of Television”.",
+      "quality": "verified",
+      "date": "1999-01-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-01-10"
+        },
+        {
+          "label": "About",
+          "value": "The Sopranos"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Sopranos",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q23628",
+          "url": "https://www.wikidata.org/wiki/Q23628",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-00b8d2256b",
+      "category": "events",
+      "title": "The 71st Academy Awards are held at the Dorothy Chandler Pavilion in Los Angeles with Shakespeare in Love winning Best Picture.",
+      "summary": "The 71st Academy Awards are held at the Dorothy Chandler Pavilion in Los Angeles with Shakespeare in Love winning Best Picture.",
+      "quality": "single-source",
+      "date": "1999-03-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-03-21"
+        },
+        {
+          "label": "About",
+          "value": "Shakespeare in Love"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Shakespeare_in_Love",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-8e18afa515",
+      "category": "events",
+      "title": "The adult animated sitcom Futurama premiered on Fox.",
+      "summary": "The adult animated sitcom Futurama premiered on Fox.",
+      "quality": "verified",
+      "date": "1999-03-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-03-28"
+        },
+        {
+          "label": "About",
+          "value": "Futurama"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Futurama",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q73622",
+          "url": "https://www.wikidata.org/wiki/Q73622",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-5e24cbfec9",
+      "category": "events",
+      "title": "Children's animated television series SpongeBob SquarePants premieres on Nickelodeon.",
+      "summary": "Children's animated television series SpongeBob SquarePants premieres on Nickelodeon.",
+      "quality": "verified",
+      "date": "1999-05-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-05-01"
+        },
+        {
+          "label": "About",
+          "value": "SpongeBob SquarePants"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q83279",
+          "url": "https://www.wikidata.org/wiki/Q83279",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-e5d2db9456",
+      "category": "events",
+      "title": "Kargil War: The Indian Air Force launches an attack on intruding Pakistan Army troops and mujahideen militants in Kashmir.",
+      "summary": "Kargil War: The Indian Air Force launches an attack on intruding Pakistan Army troops and mujahideen militants in Kashmir.",
+      "quality": "verified",
+      "date": "1999-05-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-05-26"
+        },
+        {
+          "label": "About",
+          "value": "Kargil War"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kargil_war.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Kargil War",
+          "rights": "GODL-India · Indian Army",
+          "source": {
+            "title": "File:Kargil_war.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKargil_war.jpg",
+            "publisher": "Wikimedia",
+            "license": "GODL-India"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kargil_War",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q404517",
+          "url": "https://www.wikidata.org/wiki/Q404517",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-5fa302382b",
+      "category": "events",
+      "title": "NASA's Chandra X-ray Observatory is launched.",
+      "summary": "NASA's Chandra X-ray Observatory is launched.",
+      "quality": "single-source",
+      "date": "1999-07-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-07-23"
+        },
+        {
+          "label": "About",
+          "value": "Chandra X-ray Observatory"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Chandra_artist_illustration.jpg/960px-Chandra_artist_illustration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Chandra X-ray Observatory",
+          "rights": "Public domain · NASA/CXC/NGST",
+          "source": {
+            "title": "File:Chandra_artist_illustration.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AChandra_artist_illustration.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Chandra_X-ray_Observatory",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-cfe9f3964f",
+      "category": "events",
+      "title": "WWE introduce their secondary program, SmackDown, which started its broadcast on UPN.",
+      "summary": "WWE introduce their secondary program, SmackDown, which started its broadcast on UPN.",
+      "quality": "partial",
+      "date": "1999-08-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-08-26"
+        },
+        {
+          "label": "About",
+          "value": "WWE SmackDown"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/WWE_SmackDown",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q35622",
+          "url": "https://www.wikidata.org/wiki/Q35622",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-800472923c",
+      "category": "events",
+      "title": "Sega releases the Dreamcast in North America, marking the launch of its final home video game console.",
+      "summary": "Sega releases the Dreamcast in North America, marking the launch of its final home video game console.",
+      "quality": "single-source",
+      "date": "1999-09-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-09-09"
+        },
+        {
+          "label": "About",
+          "value": "Video game console"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Video_game_console",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-c167e11f74",
+      "category": "events",
+      "title": "Telenovela Yo soy Betty, la fea debuts on RCN Televisión in Colombia.",
+      "summary": "Telenovela Yo soy Betty, la fea debuts on RCN Televisión in Colombia. It will give rise to Ugly Betty and at least a dozen other versions worldwide.",
+      "quality": "verified",
+      "date": "1999-10-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-10-25"
+        },
+        {
+          "label": "About",
+          "value": "Yo soy Betty, la fea"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yo_soy_Betty%2C_la_fea",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        },
+        {
+          "title": "Wikidata Q773202",
+          "url": "https://www.wikidata.org/wiki/Q773202",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-537152200e",
+      "category": "events",
+      "title": "Handover of Macau: the Portuguese Republic transfers administration of Macau to the People's Republic of China…",
+      "summary": "Handover of Macau: the Portuguese Republic transfers administration of Macau to the People's Republic of China after 442 years of Portuguese rule in the settlement.",
+      "quality": "single-source",
+      "date": "1999-12-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-12-20"
+        },
+        {
+          "label": "About",
+          "value": "Macau"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Macau",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1999-574eebbeb9",
+      "category": "events",
+      "title": "Millennium celebrations: A series of worldwide celebrations mark the end of 1999 and the beginning of the year 2000…",
+      "summary": "Millennium celebrations: A series of worldwide celebrations mark the end of 1999 and the beginning of the year 2000, popularly regarded as the start of the 21st century and the 3rd millennium, with fireworks displays, concerts, and public festivities held across the globe.",
+      "quality": "single-source",
+      "date": "1999-12-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1999-12-31"
+        },
+        {
+          "label": "About",
+          "value": "21st century"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Countdown_1999_noch_11_Stunden_bis_zum_Jahr_2000_am_Eiffelturm_in_Paris_Foto_1999_Wolfgang_Pehlemann_Wiesbaden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Millennium celebrations",
+          "rights": "CC BY-SA 3.0 de · Wolfgang Pehlemann Wiesbaden Germany",
+          "source": {
+            "title": "File:Countdown_1999_noch_11_Stunden_bis_zum_Jahr_2000_am_Eiffelturm_in_Paris_Foto_1999_Wolfgang_Pehlemann_Wiesbaden.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACountdown_1999_noch_11_Stunden_bis_zum_Jahr_2000_am_Eiffelturm_in_Paris_Foto_1999_Wolfgang_Pehlemann_Wiesbaden.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/21st_century",
+      "sources": [
+        {
+          "title": "1999 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1999",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:44.613Z"
+        }
+      ]
+    }
+  ]
+}

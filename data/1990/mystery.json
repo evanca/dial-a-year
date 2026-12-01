@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "year": 1990,
+  "topic": "mystery",
+  "contentVersion": "25cb20586049",
+  "generatedAt": "2026-11-06T07:17:08.815Z",
+  "artifacts": [
+    {
+      "id": "ufo-belgian-ufo-wave",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Belgian UFO wave",
+      "summary": "The Belgian UFO wave was a series of sightings of triangular UFOs in Belgium, which lasted from 29 November 1989 to April 1990.",
+      "quality": "partial",
+      "date": "1990",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1990"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Belgian_UFO_wave",
+      "sources": [
+        {
+          "title": "Belgian UFO wave – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Belgian_UFO_wave",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:49.160Z"
+        },
+        {
+          "title": "Wikidata Q815525",
+          "url": "https://www.wikidata.org/wiki/Q815525",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    },
+    {
+      "id": "mystery-flyby-anomaly",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Flyby anomaly",
+      "summary": "The flyby anomaly is a discrepancy between current scientific models and the actual increase in speed (i.e. increase in kinetic energy) observed during a planetary flyby (usually of Earth) by a spacecraft. In multiple cases, spacecraft have been observed to gain greater speed than scientists had predicted, but thus far no convincing explanation has been found.",
+      "quality": "partial",
+      "date": "1990",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1990"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Flyby_anomaly",
+      "sources": [
+        {
+          "title": "Flyby anomaly – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flyby_anomaly",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:35.781Z"
+        },
+        {
+          "title": "Wikidata Q1434486",
+          "url": "https://www.wikidata.org/wiki/Q1434486",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-calvine-ufo-photograph",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Calvine UFO",
+      "summary": "Sighting of an UFO near Calvine in Scotland in August 1990. The object was photographed.",
+      "quality": "single-source",
+      "date": "1990-08-04",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1990-08-04"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United Kingdom; Perthshire, Scotland"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Calvine_UFO_photograph",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Calvine UFO photograph – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Calvine_UFO_photograph",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

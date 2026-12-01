@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1985,
+  "topic": "movies",
+  "contentVersion": "166bd7554690",
+  "generatedAt": "2026-11-07T19:05:50.395Z",
+  "artifacts": [
+    {
+      "id": "tmdb-10014",
+      "category": "movies",
+      "horror": true,
+      "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+      "summary": "A teenage boy is haunted in his dreams by deceased child murderer Freddy Krueger, who is out to possess him in order to continue his reign of terror in the real world.",
+      "quality": "single-source",
+      "date": "1985-11-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-11-01"
+        },
+        {
+          "label": "Director",
+          "value": "Jack Sholder"
+        },
+        {
+          "label": "Starring",
+          "value": "Mark Patton, Robert Englund, Kim Myers"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/53kxYw0G3o55yJ23K7s7KMaOyAM.jpg",
+          "alt": "Poster for A Nightmare on Elm Street Part 2: Freddy's Revenge",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge – TMDB",
+            "url": "https://www.themoviedb.org/movie/10014",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10014",
+      "sources": [
+        {
+          "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge – TMDB",
+          "url": "https://www.themoviedb.org/movie/10014",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-105",
+      "category": "movies",
+      "title": "Back to the Future",
+      "summary": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest.",
+      "quality": "single-source",
+      "date": "1985-07-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-07-03"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Zemeckis"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael J. Fox, Christopher Lloyd, Crispin Glover"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+          "alt": "Poster for Back to the Future",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Back to the Future – TMDB",
+            "url": "https://www.themoviedb.org/movie/105",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/105",
+      "sources": [
+        {
+          "title": "Back to the Future – TMDB",
+          "url": "https://www.themoviedb.org/movie/105",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2108",
+      "category": "movies",
+      "title": "The Breakfast Club",
+      "summary": "Five high school students from different walks of life endure a Saturday detention under a power-hungry principal.",
+      "quality": "single-source",
+      "date": "1985-02-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-02-15"
+        },
+        {
+          "label": "Director",
+          "value": "John Hughes"
+        },
+        {
+          "label": "Starring",
+          "value": "Emilio Estevez, Judd Nelson, Molly Ringwald"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gp4zlj7wgbiofLMNsTPndMuO3PN.jpg",
+          "alt": "Poster for The Breakfast Club",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Breakfast Club – TMDB",
+            "url": "https://www.themoviedb.org/movie/2108",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2108",
+      "sources": [
+        {
+          "title": "The Breakfast Club – TMDB",
+          "url": "https://www.themoviedb.org/movie/2108",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9340",
+      "category": "movies",
+      "title": "The Goonies",
+      "summary": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition.",
+      "quality": "single-source",
+      "date": "1985-06-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-06-07"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Donner"
+        },
+        {
+          "label": "Starring",
+          "value": "Sean Astin, Josh Brolin, Jeff Cohen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eBU7gCjTCj9n2LTxvCSIXXOvHkD.jpg",
+          "alt": "Poster for The Goonies",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Goonies – TMDB",
+            "url": "https://www.themoviedb.org/movie/9340",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9340",
+      "sources": [
+        {
+          "title": "The Goonies – TMDB",
+          "url": "https://www.themoviedb.org/movie/9340",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1374",
+      "category": "movies",
+      "title": "Rocky IV",
+      "summary": "Rocky Balboa holds the world heavyweight championship, but a new challenger has stepped forward: Drago, a six-foot-four, 261-pound fighter who has the backing of the Soviet Union.",
+      "quality": "single-source",
+      "date": "1985-11-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-11-21"
+        },
+        {
+          "label": "Director",
+          "value": "Sylvester Stallone"
+        },
+        {
+          "label": "Starring",
+          "value": "Sylvester Stallone, Dolph Lundgren, Carl Weathers"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2MHUit4H6OK5adcOjnCN6suCKOl.jpg",
+          "alt": "Poster for Rocky IV",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rocky IV – TMDB",
+            "url": "https://www.themoviedb.org/movie/1374",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1374",
+      "sources": [
+        {
+          "title": "Rocky IV – TMDB",
+          "url": "https://www.themoviedb.org/movie/1374",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1369",
+      "category": "movies",
+      "title": "Rambo: First Blood Part II",
+      "summary": "John Rambo is released from prison by the government for a top-secret covert mission to the last place on Earth he'd want to return - the jungles of Vietnam.",
+      "quality": "single-source",
+      "date": "1985-05-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-05-22"
+        },
+        {
+          "label": "Director",
+          "value": "George P. Cosmatos"
+        },
+        {
+          "label": "Starring",
+          "value": "Sylvester Stallone, Richard Crenna, Charles Napier"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fVwRtWqEPdsCH21BVDGqgkAQcff.jpg",
+          "alt": "Poster for Rambo: First Blood Part II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rambo: First Blood Part II – TMDB",
+            "url": "https://www.themoviedb.org/movie/1369",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1369",
+      "sources": [
+        {
+          "title": "Rambo: First Blood Part II – TMDB",
+          "url": "https://www.themoviedb.org/movie/1369",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-68",
+      "category": "movies",
+      "title": "Brazil",
+      "summary": "Low-level bureaucrat Sam Lowry escapes the monotony of his day-to-day life through a recurring daydream of himself as a virtuous hero saving a beautiful damsel.",
+      "quality": "single-source",
+      "date": "1985-02-20",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-02-20"
+        },
+        {
+          "label": "Director",
+          "value": "Terry Gilliam"
+        },
+        {
+          "label": "Starring",
+          "value": "Jonathan Pryce, Robert De Niro, Katherine Helmond"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2w09J0KUnVtJvqPYu8N63XjAyCR.jpg",
+          "alt": "Poster for Brazil",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Brazil – TMDB",
+            "url": "https://www.themoviedb.org/movie/68",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/68",
+      "sources": [
+        {
+          "title": "Brazil – TMDB",
+          "url": "https://www.themoviedb.org/movie/68",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9355",
+      "category": "movies",
+      "title": "Mad Max Beyond Thunderdome",
+      "summary": "Mad Max becomes a pawn in a decadent oasis of a technological society, and when exiled, becomes the deliverer of a colony of children.",
+      "quality": "single-source",
+      "date": "1985-06-29",
+      "country": "AU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-06-29"
+        },
+        {
+          "label": "Director",
+          "value": "George Miller"
+        },
+        {
+          "label": "Starring",
+          "value": "Mel Gibson, Tina Turner, Helen Buday"
+        },
+        {
+          "label": "Country",
+          "value": "AU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jJlxcEVVUHnrUeEkQ0077VeHQpb.jpg",
+          "alt": "Poster for Mad Max Beyond Thunderdome",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mad Max Beyond Thunderdome – TMDB",
+            "url": "https://www.themoviedb.org/movie/9355",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9355",
+      "sources": [
+        {
+          "title": "Mad Max Beyond Thunderdome – TMDB",
+          "url": "https://www.themoviedb.org/movie/9355",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10999",
+      "category": "movies",
+      "title": "Commando",
+      "summary": "John Matrix, the former leader of a special commando strike force that always got the toughest jobs done, is forced back into action when his young daughter is kidnapped.",
+      "quality": "single-source",
+      "date": "1985-10-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-10-03"
+        },
+        {
+          "label": "Director",
+          "value": "Mark L. Lester"
+        },
+        {
+          "label": "Starring",
+          "value": "Arnold Schwarzenegger, Rae Dawn Chong, Dan Hedaya"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ollPAAAgZ7euU8VisfqU3cuXhZ6.jpg",
+          "alt": "Poster for Commando",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Commando – TMDB",
+            "url": "https://www.themoviedb.org/movie/10999",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10999",
+      "sources": [
+        {
+          "title": "Commando – TMDB",
+          "url": "https://www.themoviedb.org/movie/10999",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10925",
+      "category": "movies",
+      "title": "The Return of the Living Dead",
+      "summary": "Two employees at a medical supply warehouse accidentally release a toxic gas from a misplaced top-secret U.S. Army shipment, causing the dead to rise from a nearby cemetery with an insatiable hunger for human brains.",
+      "quality": "single-source",
+      "date": "1985-04-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1985-04-25"
+        },
+        {
+          "label": "Director",
+          "value": "Dan O'Bannon"
+        },
+        {
+          "label": "Starring",
+          "value": "Clu Gulager, James Karen, Don Calfa"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oNsV9BychAe4Sk6xFKp558Rlpyz.jpg",
+          "alt": "Poster for The Return of the Living Dead",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Return of the Living Dead – TMDB",
+            "url": "https://www.themoviedb.org/movie/10925",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:50.779Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10925",
+      "sources": [
+        {
+          "title": "The Return of the Living Dead – TMDB",
+          "url": "https://www.themoviedb.org/movie/10925",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:50.779Z"
+        }
+      ]
+    }
+  ]
+}

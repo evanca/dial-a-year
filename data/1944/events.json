@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "year": 1944,
+  "topic": "events",
+  "contentVersion": "69a297e3ad92",
+  "generatedAt": "2026-11-07T19:09:32.077Z",
+  "artifacts": [
+    {
+      "id": "wp-1944-a5f25c700a",
+      "category": "events",
+      "title": "The 16th Academy Awards Ceremony is held, the first Oscar ceremony held at a large public venue, Grauman's Chinese Theatre in Hollywood.",
+      "summary": "The 16th Academy Awards Ceremony is held, the first Oscar ceremony held at a large public venue, Grauman's Chinese Theatre in Hollywood. Casablanca, directed by Michael Curtiz, wins the Award for Best Picture.",
+      "quality": "verified",
+      "date": "1944-03-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-03-02"
+        },
+        {
+          "label": "About",
+          "value": "16th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/16th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        },
+        {
+          "title": "Wikidata Q148609",
+          "url": "https://www.wikidata.org/wiki/Q148609",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-9a65e2ab34",
+      "category": "events",
+      "title": "The Soviet Union introduces a new anthem, replacing The Internationale.",
+      "summary": "The Soviet Union introduces a new anthem, replacing The Internationale.",
+      "quality": "single-source",
+      "date": "1944-03-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-03-15"
+        },
+        {
+          "label": "About",
+          "value": "State Anthem of the Soviet Union"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/State_Anthem_of_the_Soviet_Union",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-d6316766d6",
+      "category": "events",
+      "title": "British Group Captain James Stagg correctly forecasts a brief improvement in weather conditions over the English Channel…",
+      "summary": "British Group Captain James Stagg correctly forecasts a brief improvement in weather conditions over the English Channel, which will permit the following day's Normandy landings to take place (having been deferred from today due to unfavourable weather).",
+      "quality": "partial",
+      "date": "1944-06-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-06-05"
+        },
+        {
+          "label": "About",
+          "value": "Normandy landings"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/960px-Into_the_Jaws_of_Death_23-0455M_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Normandy landings",
+          "rights": "Public domain · Chief Photographer's Mate (CPHoM) Robert F. Sargent",
+          "source": {
+            "title": "File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AInto_the_Jaws_of_Death_23-0455M_edit.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Normandy_landings",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        },
+        {
+          "title": "Wikidata Q16470",
+          "url": "https://www.wikidata.org/wiki/Q16470",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-9ebd3cd1d3",
+      "category": "events",
+      "title": "Iceland declares full independence from Denmark.",
+      "summary": "Iceland declares full independence from Denmark.",
+      "quality": "single-source",
+      "date": "1944-06-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-06-17"
+        },
+        {
+          "label": "About",
+          "value": "Iceland"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/960px-Flag_of_Iceland.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Iceland",
+          "rights": "Public domain · Original: Matthías Þórðarson Vector: Árni Dagur and Magasjukur2",
+          "source": {
+            "title": "File:Flag_of_Iceland.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Iceland.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Iceland",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-af8b08bc54",
+      "category": "events",
+      "title": "WWII: The Warsaw Uprising begins.",
+      "summary": "WWII: The Warsaw Uprising begins.",
+      "quality": "partial",
+      "date": "1944-08-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-08-01"
+        },
+        {
+          "label": "About",
+          "value": "Warsaw Uprising"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        },
+        {
+          "title": "Wikidata Q1402078",
+          "url": "https://www.wikidata.org/wiki/Q1402078",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-275aa814ac",
+      "category": "events",
+      "title": "German surrender of Paris:The Allies enter Paris in force and General Dietrich von Choltitz surrenders the city to them…",
+      "summary": "German surrender of Paris:The Allies enter Paris in force and General Dietrich von Choltitz surrenders the city to them, in defiance of Hitler's orders to destroy it. This successfully completes Operation Overlord.",
+      "quality": "partial",
+      "date": "1944-08-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-08-25"
+        },
+        {
+          "label": "About",
+          "value": "Operation Overlord"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/NormandySupply_edit.jpg/960px-NormandySupply_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Operation Overlord",
+          "rights": "Public domain · The original uploader was MIckStephenson at English Wikipedia .",
+          "source": {
+            "title": "File:NormandySupply_edit.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANormandySupply_edit.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Operation_Overlord",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        },
+        {
+          "title": "Wikidata Q8641370",
+          "url": "https://www.wikidata.org/wiki/Q8641370",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-123acb64bc",
+      "category": "events",
+      "title": "WWII: Japanese aircraft launch their first organized kamikaze attack on United States ships during the Battle of Leyte Gulf.",
+      "summary": "WWII: Japanese aircraft launch their first organized kamikaze attack on United States ships during the Battle of Leyte Gulf.",
+      "quality": "single-source",
+      "date": "1944-10-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-10-25"
+        },
+        {
+          "label": "About",
+          "value": "Kamikaze"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/USS_Princeton_%28CVL-23%29_burning_on_24_October_1944_%2880-G-287970%29.jpg/960px-USS_Princeton_%28CVL-23%29_burning_on_24_October_1944_%2880-G-287970%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Battle of Leyte Gulf",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:USS_Princeton_(CVL-23)_burning_on_24_October_1944_(80-G-287970).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUSS_Princeton_(CVL-23)_burning_on_24_October_1944_(80-G-287970).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kamikaze",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-f1eef080f1",
+      "category": "events",
+      "title": "Appalachian Spring, a ballet by Martha Graham with music by Aaron Copland, debuts at the Library of Congress in Washington, D.C.…",
+      "summary": "Appalachian Spring, a ballet by Martha Graham with music by Aaron Copland, debuts at the Library of Congress in Washington, D.C., with Graham in the lead role.",
+      "quality": "single-source",
+      "date": "1944-10-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-10-30"
+        },
+        {
+          "label": "About",
+          "value": "Appalachian Spring"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Appalachian_Spring",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-9dbbf54ee0",
+      "category": "events",
+      "title": "The Jussi Awards, the Finnish film award ceremony, is held for the first time at Restaurant Adlon in Helsinki.",
+      "summary": "The Jussi Awards, the Finnish film award ceremony, is held for the first time at Restaurant Adlon in Helsinki.",
+      "quality": "single-source",
+      "date": "1944-11-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-11-16"
+        },
+        {
+          "label": "About",
+          "value": "Jussi Awards"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Jussi_Award_1944_restaurant_Adlon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "1st Jussi Awards",
+          "rights": "Public domain · Suomi-Filmi",
+          "source": {
+            "title": "File:Jussi_Award_1944_restaurant_Adlon.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJussi_Award_1944_restaurant_Adlon.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jussi_Awards",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-cd8d7fbfda",
+      "category": "events",
+      "title": "Laurence Olivier's film Henry V, based on Shakespeare's play, opens in London.",
+      "summary": "Laurence Olivier's film Henry V, based on Shakespeare's play, opens in London. It is the most acclaimed and the most successful movie version of a Shakespeare play made up to this time, and the first in Technicolor. Olivier both stars and directs.",
+      "quality": "single-source",
+      "date": "1944-11-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-11-22"
+        },
+        {
+          "label": "About",
+          "value": "Henry V (1944 film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Henry_V_(1944_film)",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-a94d737701",
+      "category": "events",
+      "title": "Italian conductor Arturo Toscanini leads a concert performance of the first half of Beethoven's Fidelio (minus its spoken dialogue) on NBC…",
+      "summary": "Italian conductor Arturo Toscanini leads a concert performance of the first half of Beethoven's Fidelio (minus its spoken dialogue) on NBC Radio, starring Rose Bampton. He chooses this opera for its political message: a statement against tyranny and dictatorship. Presenting it in German, Toscanini intends it as a tribute to the German people who are being oppressed by Hitler. The second half is broadcast a week later. The performance is later released on LP and CD, the first of 7 operas that Toscanini conducts on radio.",
+      "quality": "single-source",
+      "date": "1944-12-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-12-10"
+        },
+        {
+          "label": "About",
+          "value": "Ludwig van Beethoven"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1944-8ee97ad198",
+      "category": "events",
+      "title": "The original stage version of The Glass Menagerie by Tennessee Williams premieres in Chicago.",
+      "summary": "The original stage version of The Glass Menagerie by Tennessee Williams premieres in Chicago.",
+      "quality": "single-source",
+      "date": "1944-12-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1944-12-26"
+        },
+        {
+          "label": "About",
+          "value": "The Glass Menagerie"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Glass_Menagerie",
+      "sources": [
+        {
+          "title": "1944 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:33.011Z"
+        }
+      ]
+    }
+  ]
+}

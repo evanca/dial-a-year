@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "year": 1956,
+  "topic": "events",
+  "contentVersion": "fffafa986548",
+  "generatedAt": "2026-11-07T19:12:51.810Z",
+  "artifacts": [
+    {
+      "id": "wp-1956-1605eb60d2",
+      "category": "events",
+      "title": "The Anglo-Egyptian Condominium ends in Sudan after 57 years.",
+      "summary": "The Anglo-Egyptian Condominium ends in Sudan after 57 years.",
+      "quality": "single-source",
+      "date": "1956-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Sudan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sudan",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-d91a08f3a9",
+      "category": "events",
+      "title": "The 1956 Winter Olympics open in Cortina d'Ampezzo, Italy.",
+      "summary": "The 1956 Winter Olympics open in Cortina d'Ampezzo, Italy.",
+      "quality": "verified",
+      "date": "1956-01-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-01-26"
+        },
+        {
+          "label": "About",
+          "value": "1956 Winter Olympics"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Cortina_1956_Olympic_Torch.jpg/960px-Cortina_1956_Olympic_Torch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1956 Winter Olympics",
+          "rights": "CC BY-SA 4.0 · Pistaun",
+          "source": {
+            "title": "File:Cortina_1956_Olympic_Torch.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACortina_1956_Olympic_Torch.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1956_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        },
+        {
+          "title": "Wikidata Q9632",
+          "url": "https://www.wikidata.org/wiki/Q9632",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-ea9458a8c2",
+      "category": "events",
+      "title": "The 20th Congress of the Communist Party of the Soviet Union is held in Moscow.",
+      "summary": "The 20th Congress of the Communist Party of the Soviet Union is held in Moscow.",
+      "quality": "verified",
+      "date": "1956-02-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-02-14"
+        },
+        {
+          "label": "About",
+          "value": "20th Congress of the Communist Party of the Soviet Union"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/USSR_1774-1775.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "20th Congress of the Communist Party of the Soviet Union",
+          "rights": "Public domain · Post of the Soviet Union",
+          "source": {
+            "title": "File:USSR_1774-1775.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUSSR_1774-1775.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/20th_Congress_of_the_Communist_Party_of_the_Soviet_Union",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        },
+        {
+          "title": "Wikidata Q1140920",
+          "url": "https://www.wikidata.org/wiki/Q1140920",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-7579c8603e",
+      "category": "events",
+      "title": "Nikita Khrushchev attacks the veneration of Joseph Stalin, in a speech \"On the Cult of Personality and Its Consequences\"…",
+      "summary": "Nikita Khrushchev attacks the veneration of Joseph Stalin, in a speech \"On the Cult of Personality and Its Consequences\", at a secret session concluding the 20th Congress of the Communist Party of the Soviet Union. This is not officially made public in the Soviet Union at this time but becomes known in the West in June.",
+      "quality": "single-source",
+      "date": "1956-02-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-02-25"
+        },
+        {
+          "label": "About",
+          "value": "On the Cult of Personality and Its Consequences"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_%28cropped%29.jpg/960px-1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Nikita Khrushchev",
+          "rights": "Public domain · TASS",
+          "source": {
+            "title": "File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/On_the_Cult_of_Personality_and_Its_Consequences",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-0a6de5ab19",
+      "category": "events",
+      "title": "Tunisia gains independence from France.",
+      "summary": "Tunisia gains independence from France.",
+      "quality": "single-source",
+      "date": "1956-03-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-03-20"
+        },
+        {
+          "label": "About",
+          "value": "Tunisia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tunisia",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-016f0b7f1c",
+      "category": "events",
+      "title": "The 28th Academy Awards Ceremony is held in Los Angeles. Marty is awarded Best Picture.",
+      "summary": "The 28th Academy Awards Ceremony is held in Los Angeles. Marty is awarded Best Picture.",
+      "quality": "verified",
+      "date": "1956-03-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-03-21"
+        },
+        {
+          "label": "About",
+          "value": "28th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/28th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        },
+        {
+          "title": "Wikidata Q279914",
+          "url": "https://www.wikidata.org/wiki/Q279914",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-71cb87f53a",
+      "category": "events",
+      "title": "The first Eurovision Song Contest is broadcast from Lugano, Switzerland.",
+      "summary": "The first Eurovision Song Contest is broadcast from Lugano, Switzerland. The winning song is the host country's Refrain by Lys Assia (music by Géo Voumard, lyrics by Émile Gardaz).",
+      "quality": "verified",
+      "date": "1956-05-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-05-24"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        },
+        {
+          "title": "Wikidata Q276",
+          "url": "https://www.wikidata.org/wiki/Q276",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-d0cd2f83ea",
+      "category": "events",
+      "title": "1956 Summer Olympics: Equestrian events open in Stockholm, Sweden (all other events are held in November in Melbourne, Australia).",
+      "summary": "1956 Summer Olympics: Equestrian events open in Stockholm, Sweden (all other events are held in November in Melbourne, Australia).",
+      "quality": "partial",
+      "date": "1956-06-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-06-10"
+        },
+        {
+          "label": "About",
+          "value": "1956 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1956_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        },
+        {
+          "title": "Wikidata Q8411",
+          "url": "https://www.wikidata.org/wiki/Q8411",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-1ecb0e4905",
+      "category": "events",
+      "title": "The film version of Rodgers and Hammerstein's The King and I, starring Deborah Kerr and Yul Brynner, is released only a few months…",
+      "summary": "The film version of Rodgers and Hammerstein's The King and I, starring Deborah Kerr and Yul Brynner, is released only a few months after the film version of R&H's Carousel. It becomes the most financially successful film version of a Rodgers and Hammerstein musical up to this time, and the only one to win an acting Oscar (Yul Brynner wins Best Actor for his performance as the King of Siam). It is also one of two Rodgers and Hammerstein films to be nominated for Best Picture (which it does not win).",
+      "quality": "single-source",
+      "date": "1956-06-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-06-28"
+        },
+        {
+          "label": "About",
+          "value": "Yul Brynner"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yul_Brynner",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-a3e836014b",
+      "category": "events",
+      "title": "Suez Crisis: Israel invades the Sinai Peninsula and pushes Egyptian forces back toward the Suez Canal.",
+      "summary": "Suez Crisis: Israel invades the Sinai Peninsula and pushes Egyptian forces back toward the Suez Canal.",
+      "quality": "verified",
+      "date": "1956-10-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-10-29"
+        },
+        {
+          "label": "About",
+          "value": "Suez Crisis"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Port_Said_from_air.jpg/960px-Port_Said_from_air.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Suez Crisis",
+          "rights": "Public domain · Fleet Air Arm official photographer",
+          "source": {
+            "title": "File:Port_Said_from_air.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APort_Said_from_air.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Suez_Crisis",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        },
+        {
+          "title": "Wikidata Q49101",
+          "url": "https://www.wikidata.org/wiki/Q49101",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-30f0f122d3",
+      "category": "events",
+      "title": "An eight-mile long stretch of highway is opened west of Topeka, Kansas…",
+      "summary": "An eight-mile long stretch of highway is opened west of Topeka, Kansas, creating the first portion of the Interstate Highway System in the United States and the first highway to be completed with funds from the Federal Aid Highway Act of 1956.",
+      "quality": "partial",
+      "date": "1956-11-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-11-14"
+        },
+        {
+          "label": "About",
+          "value": "Interstate Highway System"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Interstate_Highway_System",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        },
+        {
+          "title": "Wikidata Q94247",
+          "url": "https://www.wikidata.org/wiki/Q94247",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1956-0982c5d9d7",
+      "category": "events",
+      "title": "Roger Vadim's film And God Created Woman (Et Dieu... créa la femme), is released in France…",
+      "summary": "Roger Vadim's film And God Created Woman (Et Dieu... créa la femme), is released in France, making Brigitte Bardot an international sex symbol.",
+      "quality": "single-source",
+      "date": "1956-11-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1956-11-28"
+        },
+        {
+          "label": "About",
+          "value": "And God Created Woman (1956 film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/And_God_Created_Woman_(1956_film)",
+      "sources": [
+        {
+          "title": "1956 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1956",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:52.960Z"
+        }
+      ]
+    }
+  ]
+}

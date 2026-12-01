@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 1971,
+  "topic": "news",
+  "contentVersion": "a7b02335b25e",
+  "generatedAt": "2026-11-07T19:15:59.111Z",
+  "artifacts": [
+    {
+      "id": "hl-1971-e0c5f9b8ec",
+      "category": "news",
+      "title": "Apollo 14 Lifts off on the Third Successful Lunar Landing Mission",
+      "summary": "Apollo program: Apollo 14 (carrying astronauts Alan Shepard, Stuart Roosa, and Edgar Mitchell) lifts off on the third successful lunar landing mission.",
+      "quality": "single-source",
+      "date": "1971-01-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-01-31"
+        },
+        {
+          "label": "Byline",
+          "value": "January 31, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 14"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_14",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-54f9f82e56",
+      "category": "news",
+      "title": "Partial Solar Eclipse Is Visible from Europe, Africa and Asia",
+      "summary": "A partial solar eclipse is visible from Europe, Africa and Asia, and is the 18th solar eclipse of Solar Saros 149.",
+      "quality": "verified",
+      "date": "1971-02-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-02-25"
+        },
+        {
+          "label": "Byline",
+          "value": "February 25, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of February 25, 1971"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_February_25%2C_1971",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        },
+        {
+          "title": "Wikidata Q10858221",
+          "url": "https://www.wikidata.org/wiki/Q10858221",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-f9bf05c5be",
+      "category": "news",
+      "title": "Boxer Joe Frazier Defeats Muhammad Ali in a 15-round Unanimous Decision",
+      "summary": "\"Fight of the Century\": Boxer Joe Frazier defeats Muhammad Ali in a 15-round unanimous decision at Madison Square Garden.",
+      "quality": "verified",
+      "date": "1971-03-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-03-08"
+        },
+        {
+          "label": "Byline",
+          "value": "March 8, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Fight of the Century"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fight_of_the_Century",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        },
+        {
+          "title": "Wikidata Q3087660",
+          "url": "https://www.wikidata.org/wiki/Q3087660",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-e42f3ebb10",
+      "category": "news",
+      "title": "The Soviet Union Launches Salyut 1",
+      "summary": "The Soviet Union launches Salyut 1.",
+      "quality": "single-source",
+      "date": "1971-04-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-04-19"
+        },
+        {
+          "label": "Byline",
+          "value": "April 19, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Salyut 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Salyut_1",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-884d5403e5",
+      "category": "news",
+      "title": "Mariner 8 Fails to Launch",
+      "summary": "Mariner 8 fails to launch.",
+      "quality": "single-source",
+      "date": "1971-05-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-05-09"
+        },
+        {
+          "label": "Byline",
+          "value": "May 9, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Mariner 8"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mariner_8",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-be813ccebf",
+      "category": "news",
+      "title": "President Richard Nixon Declares the U.S. War on Drugs",
+      "summary": "President Richard Nixon declares the U.S. war on drugs.",
+      "quality": "partial",
+      "date": "1971-06-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-06-17"
+        },
+        {
+          "label": "Byline",
+          "value": "June 17, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "War on drugs"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/War_on_drugs",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        },
+        {
+          "title": "Wikidata Q185517",
+          "url": "https://www.wikidata.org/wiki/Q185517",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-57fac02202",
+      "category": "news",
+      "title": "Apollo 15 Returns to Earth",
+      "summary": "Apollo 15 returns to Earth.",
+      "quality": "single-source",
+      "date": "1971-08-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-08-07"
+        },
+        {
+          "label": "Byline",
+          "value": "August 7, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 15"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_15",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-0cd7c8a701",
+      "category": "news",
+      "title": "Walt Disney World Opens in Orlando, Florida",
+      "summary": "Walt Disney World opens in Orlando, Florida.",
+      "quality": "single-source",
+      "date": "1971-10-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-10-01"
+        },
+        {
+          "label": "Byline",
+          "value": "October 1, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Walt Disney World"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Walt_Disney_World",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-fb9043fd90",
+      "category": "news",
+      "title": "Mariner 9 Becomes the First Spacecraft to Enter Mars Orbit Successfully",
+      "summary": "Mariner program: Mariner 9 becomes the first spacecraft to enter Mars orbit successfully.",
+      "quality": "single-source",
+      "date": "1971-11-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-11-13"
+        },
+        {
+          "label": "Byline",
+          "value": "November 13, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Mariner 9"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mariner_9",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1971-1d530a5c01",
+      "category": "news",
+      "title": "The Soviet Mars 3 Lander Reaches the Surface of Mars",
+      "summary": "The Soviet Mars 3 lander reaches the surface of Mars, transmits for a few seconds and then goes silent. It is the first spacecraft to reach the planet.",
+      "quality": "single-source",
+      "date": "1971-12-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1971-12-02"
+        },
+        {
+          "label": "Byline",
+          "value": "December 2, 1971 · Wikipedia, events of 1971"
+        },
+        {
+          "label": "About",
+          "value": "Mars 3"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars_3",
+      "sources": [
+        {
+          "title": "1971 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1971",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:59.806Z"
+        }
+      ]
+    }
+  ]
+}

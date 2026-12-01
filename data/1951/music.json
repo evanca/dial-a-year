@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "year": 1951,
+  "topic": "music",
+  "contentVersion": "2763a316888c",
+  "generatedAt": "2026-11-06T18:36:38.220Z",
+  "artifacts": [
+    {
+      "id": "mb-660d9976-b28f-42fd-81ed-54ecea7927d9",
+      "category": "music",
+      "title": "Knockin’ Blues / The Train Kept A-Rollin’ — Tiny Bradshaw",
+      "summary": "Single by Tiny Bradshaw, first released 1951-12.",
+      "quality": "verified",
+      "date": "1951-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tiny Bradshaw"
+        },
+        {
+          "label": "Released",
+          "value": "1951-12"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/660d9976-b28f-42fd-81ed-54ecea7927d9",
+      "sources": [
+        {
+          "title": "Knockin’ Blues / The Train Kept A-Rollin’ – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/660d9976-b28f-42fd-81ed-54ecea7927d9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q1067233",
+          "url": "https://www.wikidata.org/wiki/Q1067233",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "553hB354kCu8zFmZKjZXNL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dce0dd233f30e0a39db2e4fe"
+    },
+    {
+      "id": "mb-34887975-3564-3094-831f-2476fe3b64e9",
+      "category": "music",
+      "title": "The Amazing Bud Powell — Bud Powell",
+      "summary": "Album by Bud Powell, first released 1951.",
+      "quality": "verified",
+      "date": "1951",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bud Powell"
+        },
+        {
+          "label": "Released",
+          "value": "1951"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/34887975-3564-3094-831f-2476fe3b64e9",
+      "sources": [
+        {
+          "title": "The Amazing Bud Powell – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/34887975-3564-3094-831f-2476fe3b64e9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q973221",
+          "url": "https://www.wikidata.org/wiki/Q973221",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-4ef4f9b3-f1e1-35fa-a117-ca9004b2a80c",
+      "category": "music",
+      "title": "Genius of Modern Music, Volume 1 — Thelonious Monk",
+      "summary": "Album by Thelonious Monk, first released 1951.",
+      "quality": "verified",
+      "date": "1951",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Thelonious Monk"
+        },
+        {
+          "label": "Released",
+          "value": "1951"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4ef4f9b3-f1e1-35fa-a117-ca9004b2a80c",
+      "sources": [
+        {
+          "title": "Genius of Modern Music, Volume 1 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4ef4f9b3-f1e1-35fa-a117-ca9004b2a80c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q1502265",
+          "url": "https://www.wikidata.org/wiki/Q1502265",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-ad946575-9a0c-3c1f-9a4a-42eb33079501",
+      "category": "music",
+      "title": "Masterpieces by Ellington — Duke Ellington and His Orchestra",
+      "summary": "Album by Duke Ellington and His Orchestra, first released 1951.",
+      "quality": "verified",
+      "date": "1951",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Duke Ellington and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1951"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ad946575-9a0c-3c1f-9a4a-42eb33079501",
+      "sources": [
+        {
+          "title": "Masterpieces by Ellington – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ad946575-9a0c-3c1f-9a4a-42eb33079501",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q6785409",
+          "url": "https://www.wikidata.org/wiki/Q6785409",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-c8d56072-a32d-43c4-b52f-82ff0b8311a4",
+      "category": "music",
+      "title": "The New Sounds — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1951-10-05.",
+      "quality": "verified",
+      "date": "1951-10-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1951-10-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c8d56072-a32d-43c4-b52f-82ff0b8311a4",
+      "sources": [
+        {
+          "title": "The New Sounds – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c8d56072-a32d-43c4-b52f-82ff0b8311a4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q3988482",
+          "url": "https://www.wikidata.org/wiki/Q3988482",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0xMT7pqmGugt9T6sgTRgkY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a89b96aa37d4d61a55913aa0"
+    },
+    {
+      "id": "mb-6fad11b1-e6fc-4d02-85ce-2f43611be9c7",
+      "category": "music",
+      "title": "Folk Song Favorites — Patti Page",
+      "summary": "Album by Patti Page, first released 1951.",
+      "quality": "verified",
+      "date": "1951",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Patti Page"
+        },
+        {
+          "label": "Released",
+          "value": "1951"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6fad11b1-e6fc-4d02-85ce-2f43611be9c7",
+      "sources": [
+        {
+          "title": "Folk Song Favorites – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6fad11b1-e6fc-4d02-85ce-2f43611be9c7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q2581581",
+          "url": "https://www.wikidata.org/wiki/Q2581581",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-fd3b9099-a573-4240-9e9e-149114cd7a5d",
+      "category": "music",
+      "title": "Satchmo at Pasadena — Louis Armstrong & His All‐Stars",
+      "summary": "Album by Louis Armstrong & His All‐Stars, first released 1951.",
+      "quality": "verified",
+      "date": "1951",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Louis Armstrong & His All‐Stars"
+        },
+        {
+          "label": "Released",
+          "value": "1951"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fd3b9099-a573-4240-9e9e-149114cd7a5d",
+      "sources": [
+        {
+          "title": "Satchmo at Pasadena – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fd3b9099-a573-4240-9e9e-149114cd7a5d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q7425983",
+          "url": "https://www.wikidata.org/wiki/Q7425983",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0ptjcCaTTlvcGOT6QWozdA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028ced7622262097e56ce3e94e"
+    },
+    {
+      "id": "mb-dcf076ec-80ff-3358-bda2-345332883176",
+      "category": "music",
+      "title": "Blue Velvet / Solitaire — Tony Bennett with Percy Faith and his Orchestra",
+      "summary": "Single by Tony Bennett with Percy Faith and his Orchestra, first released 1951-09-21.",
+      "quality": "verified",
+      "date": "1951-09-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tony Bennett with Percy Faith and his Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1951-09-21"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/dcf076ec-80ff-3358-bda2-345332883176",
+      "sources": [
+        {
+          "title": "Blue Velvet / Solitaire – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/dcf076ec-80ff-3358-bda2-345332883176",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q110448593",
+          "url": "https://www.wikidata.org/wiki/Q110448593",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6bjd70prjZHdOpR7qv1KQA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e5e57d8414e643410aa84b80"
+    },
+    {
+      "id": "mb-14df8b37-cd35-3374-a986-7d34627f7ede",
+      "category": "music",
+      "title": "The King and I — Rodgers & Hammerstein",
+      "summary": "Album by Rodgers & Hammerstein, first released 1951.",
+      "quality": "verified",
+      "date": "1951",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rodgers & Hammerstein"
+        },
+        {
+          "label": "Released",
+          "value": "1951"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/14df8b37-cd35-3374-a986-7d34627f7ede",
+      "sources": [
+        {
+          "title": "The King and I – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/14df8b37-cd35-3374-a986-7d34627f7ede",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q48849415",
+          "url": "https://www.wikidata.org/wiki/Q48849415",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-f3ab0f5e-6369-4e77-a132-71f7e0ffc093",
+      "category": "music",
+      "title": "Waltzing With Mantovani — Mantovani And His Orchestra",
+      "summary": "Album by Mantovani And His Orchestra, first released 1951-06.",
+      "quality": "verified",
+      "date": "1951-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mantovani And His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1951-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f3ab0f5e-6369-4e77-a132-71f7e0ffc093",
+      "sources": [
+        {
+          "title": "Waltzing With Mantovani – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f3ab0f5e-6369-4e77-a132-71f7e0ffc093",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q104829664",
+          "url": "https://www.wikidata.org/wiki/Q104829664",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-147acdb9-81f5-4b35-b1e3-324314e4bf3e",
+      "category": "music",
+      "title": "Oh! Susanna / Scalinatella — Renato Carosone",
+      "summary": "Single by Renato Carosone, first released 1951-01-11.",
+      "quality": "verified",
+      "date": "1951-01-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Renato Carosone"
+        },
+        {
+          "label": "Released",
+          "value": "1951-01-11"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/147acdb9-81f5-4b35-b1e3-324314e4bf3e",
+      "sources": [
+        {
+          "title": "Oh! Susanna / Scalinatella – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/147acdb9-81f5-4b35-b1e3-324314e4bf3e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q116872633",
+          "url": "https://www.wikidata.org/wiki/Q116872633",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-21a7b156-d1e7-4ee7-b6b5-9fe7a9884e14",
+      "category": "music",
+      "title": "Mario Lanza Sings Christmas Songs — Mario Lanza",
+      "summary": "Album by Mario Lanza, first released 1951.",
+      "quality": "verified",
+      "date": "1951",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mario Lanza"
+        },
+        {
+          "label": "Released",
+          "value": "1951"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/21a7b156-d1e7-4ee7-b6b5-9fe7a9884e14",
+      "sources": [
+        {
+          "title": "Mario Lanza Sings Christmas Songs – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/21a7b156-d1e7-4ee7-b6b5-9fe7a9884e14",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:39.289Z"
+        },
+        {
+          "title": "Wikidata Q134301104",
+          "url": "https://www.wikidata.org/wiki/Q134301104",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

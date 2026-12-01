@@ -1,0 +1,92 @@
+/* Object looks, part 2: postcard and telegram (events), receipt (prices),
+   clipping (news), and the hero's back. */
+
+/* Postcard: a real photo, a postmark with the date. */
+.obj-postcard .obj-front { position: relative; background: #efe6d0; padding: 9px 9px 12px; }
+.postcard-photo { aspect-ratio: 3 / 2; }
+/* Paper placeholder while image loads; matches the postcard paper. */
+.postcard-photo.is-loading { background: #efe6d0; }
+.obj-postcard .postmark {
+  position: absolute; top: 2px; right: 2px; z-index: 2; display: grid; place-items: center;
+  width: 92px; aspect-ratio: 1; border-radius: 50%; padding: 10px; text-align: center; line-height: 1.1;
+  color: #2b1745; background: rgba(239, 230, 208, 0.9); border: 3px double #4a2a7a; rotate: -14deg;
+}
+.obj-postcard:not(.obj-hero) .postmark { width: 64px; top: -8px; right: -8px; padding: 6px; border-width: 2px; }
+.postcard-caption {
+  margin-top: 9px !important; font: 15px/1.35 var(--font-read);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.obj-hero .postcard-caption { font-size: 19px; margin-top: 12px !important; -webkit-line-clamp: 4; }
+
+/* Telegram: pasted ticker tape. */
+.obj-telegram .obj-front { background: #e6d49c; padding: 12px 14px 16px; }
+.telegram-head { font: 700 15px/1 var(--font-ui); letter-spacing: 0.32em; color: #4a2310; padding-bottom: 7px; border-bottom: 2px solid #4a2310; }
+.telegram-date { margin: 8px 0 !important; color: #4a2310; }
+.telegram-body { font: 700 15px/1.75 var(--font-ui); text-transform: uppercase; }
+.tape { background: #f7f0da; padding: 2px 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.obj-hero .telegram-body { font-size: 19px; }
+.obj-telegram:not(.obj-hero) .telegram-body { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* Receipt: thermal paper with a torn edge. */
+.obj-receipt .obj-front {
+  position: relative; background: #f6f1e6; padding: 16px 16px 30px; font: 15px/1.4 var(--font-ui);
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 16px 100%;
+}
+.receipt-shop { font-weight: 700; letter-spacing: 0.22em; text-align: center; padding-bottom: 8px; border-bottom: 2px dashed #8a7660; }
+.obj-receipt .obj-date { font-family: var(--font-ui); font-weight: 400; margin: 8px 0 12px !important; text-align: center; }
+.receipt-row { display: flex; align-items: baseline; gap: 6px; }
+.receipt-item { font: inherit; font-weight: 700; }
+.receipt-dots { flex: 1; border-bottom: 2px dotted #8a7660; min-width: 12px; }
+.receipt-price { font-variant-numeric: tabular-nums; font-weight: 700; }
+.obj-hero.obj-receipt .obj-front { font-size: 19px; padding: 24px 22px 44px; }
+.obj-hero .receipt-row { flex-wrap: wrap; }
+.obj-hero .receipt-item { flex-basis: 100%; font-size: 22px; }
+.obj-hero .receipt-price { font-size: 40px; line-height: 1.1; }
+.obj-receipt .obj-line { text-align: center; margin-top: 18px !important; }
+.receipt-barcode {
+  height: 44px; margin-top: 20px;
+  background: repeating-linear-gradient(90deg, #2b1f17 0 2px, transparent 2px 4px, #2b1f17 4px 7px, transparent 7px 9px, #2b1f17 9px 10px, transparent 10px 14px);
+}
+.obj-hero.obj-receipt .obj-front::before {
+  content: ""; position: absolute; left: -46px; bottom: 16%; width: 140px; aspect-ratio: 1; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, transparent 58%, rgba(122, 41, 5, 0.28) 61%, rgba(122, 41, 5, 0.12) 66%, transparent 70%);
+}
+
+/* Newspaper clipping */
+.obj-clipping .obj-front {
+  background: #ddd3bd; padding: 14px 16px 18px;
+  clip-path: polygon(0 2%, 12% 0, 40% 1.5%, 70% 0, 100% 2%, 99% 50%, 100% 98%, 74% 100%, 45% 98.5%, 18% 100%, 1% 98%, 0 50%);
+}
+.clipping-date { font-family: var(--font-ui); font-weight: 400; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 1px solid #5c4838; padding-bottom: 4px; }
+.clipping-head { margin: 8px 0 10px !important; font: 800 19px/1.08 Georgia, "Times New Roman", serif; text-transform: uppercase; }
+.obj-hero .clipping-head { font-size: 34px; }
+.clipping-cols {
+  height: 64px;
+  background:
+    linear-gradient(90deg, transparent 48%, #ddd3bd 48% 52%, transparent 52%),
+    repeating-linear-gradient(#8f8574 0 3px, transparent 3px 8px);
+}
+.clipping-photo { aspect-ratio: 4 / 3; }
+/* Paper placeholder while image loads; matches the clipping paper. */
+.clipping-photo.is-loading { background: #ddd3bd; }
+.obj-hero .clipping-cols { height: 120px; }
+
+/* The hero's back: every detail the front leaves out. */
+.obj-back {
+  contain: size; overflow-y: auto; padding: 22px 22px 18px; background: var(--color-paper);
+  font: 16px/1.5 var(--font-read); display: grid; align-content: start; gap: 10px;
+}
+.obj-back p { margin: 0; }
+.back-meta { font: 600 18px/1.2 var(--font-date); color: var(--color-paper-muted); }
+.back-quality::before {
+  content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%;
+  background: #b4552a; vertical-align: 2px;
+}
+.back-quality, .back-credit, .back-age, .back-note { font-size: 15px; color: var(--color-paper-muted); }
+.back-facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: 0; }
+.back-facts dt { color: var(--color-paper-muted); font-size: 15px; }
+.back-facts dd { margin: 0; }
+.back-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.obj a { color: var(--color-paper-link); text-decoration: underline; text-underline-offset: 3px; }
+.obj-back .artifact-preview { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.obj-back .artifact-preview p { flex-basis: 100%; font-size: 15px; color: var(--color-paper-muted); }

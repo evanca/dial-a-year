@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1940,
+  "topic": "movies",
+  "contentVersion": "7fc51ffc4815",
+  "generatedAt": "2026-11-07T19:08:04.337Z",
+  "artifacts": [
+    {
+      "id": "tmdb-28421",
+      "category": "movies",
+      "horror": true,
+      "title": "The Invisible Man Returns",
+      "summary": "The owner of a coal mining operation, falsely imprisoned for fratricide, takes a drug to make him invisible, despite its side effect: gradual madness.",
+      "quality": "single-source",
+      "date": "1940-01-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-01-12"
+        },
+        {
+          "label": "Director",
+          "value": "Joe May"
+        },
+        {
+          "label": "Starring",
+          "value": "Cedric Hardwicke, Vincent Price, Nan Grey"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hJmmgKnY0NaJKVP7Glb4ciAzXWr.jpg",
+          "alt": "Poster for The Invisible Man Returns",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Invisible Man Returns – TMDB",
+            "url": "https://www.themoviedb.org/movie/28421",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/28421",
+      "sources": [
+        {
+          "title": "The Invisible Man Returns – TMDB",
+          "url": "https://www.themoviedb.org/movie/28421",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10895",
+      "category": "movies",
+      "title": "Pinocchio",
+      "summary": "When the gentle woodcarver Geppetto builds a marionette to be his substitute son, a benevolent fairy brings the toy to life.",
+      "quality": "single-source",
+      "date": "1940-02-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-02-23"
+        },
+        {
+          "label": "Director",
+          "value": "Hamilton Luske"
+        },
+        {
+          "label": "Starring",
+          "value": "Dickie Jones, Cliff Edwards, Christian Rub"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
+          "alt": "Poster for Pinocchio",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pinocchio – TMDB",
+            "url": "https://www.themoviedb.org/movie/10895",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10895",
+      "sources": [
+        {
+          "title": "Pinocchio – TMDB",
+          "url": "https://www.themoviedb.org/movie/10895",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-914",
+      "category": "movies",
+      "title": "The Great Dictator",
+      "summary": "Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime.",
+      "quality": "single-source",
+      "date": "1940-10-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-10-15"
+        },
+        {
+          "label": "Director",
+          "value": "Charlie Chaplin"
+        },
+        {
+          "label": "Starring",
+          "value": "Charlie Chaplin, Paulette Goddard, Jack Oakie"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nhMXB8GTdswYMCL9nepDZymJCOr.jpg",
+          "alt": "Poster for The Great Dictator",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Great Dictator – TMDB",
+            "url": "https://www.themoviedb.org/movie/914",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/914",
+      "sources": [
+        {
+          "title": "The Great Dictator – TMDB",
+          "url": "https://www.themoviedb.org/movie/914",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-756",
+      "category": "movies",
+      "title": "Fantasia",
+      "summary": "Walt Disney's timeless masterpiece is an extravaganza of sight and sound!",
+      "quality": "single-source",
+      "date": "1940-11-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-11-13"
+        },
+        {
+          "label": "Director",
+          "value": "Wilfred Jackson"
+        },
+        {
+          "label": "Starring",
+          "value": "Deems Taylor, Walt Disney, Julietta Novis"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5m9njnidjR0syG2gpVPVgcEMB2X.jpg",
+          "alt": "Poster for Fantasia",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fantasia – TMDB",
+            "url": "https://www.themoviedb.org/movie/756",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/756",
+      "sources": [
+        {
+          "title": "Fantasia – TMDB",
+          "url": "https://www.themoviedb.org/movie/756",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-223",
+      "category": "movies",
+      "title": "Rebecca",
+      "summary": "Story of a young woman who marries a fascinating widower only to find out that she must live in the shadow of his former wife, Rebecca, who died mysteriously several years earlier.",
+      "quality": "single-source",
+      "date": "1940-03-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-03-23"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Laurence Olivier, Joan Fontaine, George Sanders"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1qz3qUOHnVy7dL7M7G8jSErxE4b.jpg",
+          "alt": "Poster for Rebecca",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rebecca – TMDB",
+            "url": "https://www.themoviedb.org/movie/223",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/223",
+      "sources": [
+        {
+          "title": "Rebecca – TMDB",
+          "url": "https://www.themoviedb.org/movie/223",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-596",
+      "category": "movies",
+      "title": "The Grapes of Wrath",
+      "summary": "Tom Joad returns to his home after a jail sentence to find his family kicked out of their farm due to foreclosure.",
+      "quality": "single-source",
+      "date": "1940-03-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-03-15"
+        },
+        {
+          "label": "Director",
+          "value": "John Ford"
+        },
+        {
+          "label": "Starring",
+          "value": "Henry Fonda, Jane Darwell, John Carradine"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eUcxMVBIA0Jg8l1RGUqycrc3eIQ.jpg",
+          "alt": "Poster for The Grapes of Wrath",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Grapes of Wrath – TMDB",
+            "url": "https://www.themoviedb.org/movie/596",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/596",
+      "sources": [
+        {
+          "title": "The Grapes of Wrath – TMDB",
+          "url": "https://www.themoviedb.org/movie/596",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-981",
+      "category": "movies",
+      "title": "The Philadelphia Story",
+      "summary": "When a rich woman's ex-husband and a tabloid-type reporter turn up just before her planned remarriage, she begins to learn the truth about herself.",
+      "quality": "single-source",
+      "date": "1940-12-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-12-05"
+        },
+        {
+          "label": "Director",
+          "value": "George Cukor"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Grant, Katharine Hepburn, James Stewart"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dKUubjvxO78XDts6VP1Ggcp4R9O.jpg",
+          "alt": "Poster for The Philadelphia Story",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Philadelphia Story – TMDB",
+            "url": "https://www.themoviedb.org/movie/981",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/981",
+      "sources": [
+        {
+          "title": "The Philadelphia Story – TMDB",
+          "url": "https://www.themoviedb.org/movie/981",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3085",
+      "category": "movies",
+      "title": "His Girl Friday",
+      "summary": "Walter Burns is an irresistibly conniving newspaper publisher desperate to woo back his paper’s star reporter, who also happens to be his estranged wife.",
+      "quality": "single-source",
+      "date": "1940-01-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-01-18"
+        },
+        {
+          "label": "Director",
+          "value": "Howard Hawks"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Grant, Rosalind Russell, Ralph Bellamy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lu86Y9zTPH3neCiUzLzHCEFHf7f.jpg",
+          "alt": "Poster for His Girl Friday",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "His Girl Friday – TMDB",
+            "url": "https://www.themoviedb.org/movie/3085",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3085",
+      "sources": [
+        {
+          "title": "His Girl Friday – TMDB",
+          "url": "https://www.themoviedb.org/movie/3085",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-20334",
+      "category": "movies",
+      "title": "The Shop Around the Corner",
+      "summary": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
+      "quality": "single-source",
+      "date": "1940-01-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-01-12"
+        },
+        {
+          "label": "Director",
+          "value": "Ernst Lubitsch"
+        },
+        {
+          "label": "Starring",
+          "value": "Margaret Sullavan, James Stewart, Frank Morgan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
+          "alt": "Poster for The Shop Around the Corner",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Shop Around the Corner – TMDB",
+            "url": "https://www.themoviedb.org/movie/20334",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/20334",
+      "sources": [
+        {
+          "title": "The Shop Around the Corner – TMDB",
+          "url": "https://www.themoviedb.org/movie/20334",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-25670",
+      "category": "movies",
+      "title": "Foreign Correspondent",
+      "summary": "American crime reporter John Jones is reassigned to Europe as a foreign correspondent to cover the imminent war.",
+      "quality": "single-source",
+      "date": "1940-08-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1940-08-16"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Joel McCrea, Laraine Day, Herbert Marshall"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/n0WX6eIdIliKB66MI2MWZ3wHsoJ.jpg",
+          "alt": "Poster for Foreign Correspondent",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Foreign Correspondent – TMDB",
+            "url": "https://www.themoviedb.org/movie/25670",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:08:04.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/25670",
+      "sources": [
+        {
+          "title": "Foreign Correspondent – TMDB",
+          "url": "https://www.themoviedb.org/movie/25670",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:08:04.829Z"
+        }
+      ]
+    }
+  ]
+}

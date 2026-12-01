@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1966,
+  "topic": "movies",
+  "contentVersion": "df2827bf119a",
+  "generatedAt": "2026-11-07T19:14:51.329Z",
+  "artifacts": [
+    {
+      "id": "tmdb-22293",
+      "category": "movies",
+      "horror": true,
+      "title": "\"MANOS\" The Hands of Fate",
+      "summary": "A family gets lost on the road and stumbles upon a hidden, underground, devil-worshiping cult led by the fearsome Master and his servant Torgo.",
+      "quality": "single-source",
+      "date": "1966-11-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-11-15"
+        },
+        {
+          "label": "Director",
+          "value": "Harold P. Warren"
+        },
+        {
+          "label": "Starring",
+          "value": "Harold P. Warren, Tom Neyman, John Reynolds"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aJZsXdJWgtVCSE3SOcOkMPNpbkV.jpg",
+          "alt": "Poster for \"MANOS\" The Hands of Fate",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "\"MANOS\" The Hands of Fate – TMDB",
+            "url": "https://www.themoviedb.org/movie/22293",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/22293",
+      "sources": [
+        {
+          "title": "\"MANOS\" The Hands of Fate – TMDB",
+          "url": "https://www.themoviedb.org/movie/22293",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-429",
+      "category": "movies",
+      "title": "The Good, the Bad and the Ugly",
+      "summary": "While the Civil War rages on between the Union and the Confederacy, three men – a quiet loner, a ruthless hitman, and a Mexican bandit – comb the American Southwest in search of a strongbox containing $200,000 in stolen gold.",
+      "quality": "single-source",
+      "date": "1966-12-23",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-12-23"
+        },
+        {
+          "label": "Director",
+          "value": "Sergio Leone"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Eli Wallach, Lee Van Cleef"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+          "alt": "Poster for The Good, the Bad and the Ugly",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Good, the Bad and the Ugly – TMDB",
+            "url": "https://www.themoviedb.org/movie/429",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/429",
+      "sources": [
+        {
+          "title": "The Good, the Bad and the Ugly – TMDB",
+          "url": "https://www.themoviedb.org/movie/429",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-797",
+      "category": "movies",
+      "title": "Persona",
+      "summary": "A young nurse, Alma, is put in charge of Elisabeth Vogler: an actress who is seemingly healthy in all respects, but will not talk.",
+      "quality": "single-source",
+      "date": "1966-10-18",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-10-18"
+        },
+        {
+          "label": "Director",
+          "value": "Ingmar Bergman"
+        },
+        {
+          "label": "Starring",
+          "value": "Bibi Andersson, Liv Ullmann, Margaretha Krook"
+        },
+        {
+          "label": "Country",
+          "value": "SE"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/cl0HEZT8UfzLqaMrYTvGNHOfPYj.jpg",
+          "alt": "Poster for Persona",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Persona – TMDB",
+            "url": "https://www.themoviedb.org/movie/797",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/797",
+      "sources": [
+        {
+          "title": "Persona – TMDB",
+          "url": "https://www.themoviedb.org/movie/797",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8290",
+      "category": "movies",
+      "title": "Don't Look Now... We're Being Shot At!",
+      "summary": "During World War II, two French civilians and a downed British Bomber Crew set out from Paris to cross the demarcation line between Nazi-occupied Northern France and the South.",
+      "quality": "single-source",
+      "date": "1966-12-08",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-12-08"
+        },
+        {
+          "label": "Director",
+          "value": "Gérard Oury"
+        },
+        {
+          "label": "Starring",
+          "value": "Bourvil, Louis de Funès, Terry-Thomas"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/91l4Sf3WJwrb0tSVPsOqnBXG8E6.jpg",
+          "alt": "Poster for Don't Look Now... We're Being Shot At!",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Don't Look Now... We're Being Shot At! – TMDB",
+            "url": "https://www.themoviedb.org/movie/8290",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8290",
+      "sources": [
+        {
+          "title": "Don't Look Now... We're Being Shot At! – TMDB",
+          "url": "https://www.themoviedb.org/movie/8290",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13377",
+      "category": "movies",
+      "title": "How the Grinch Stole Christmas!",
+      "summary": "Bitter and hateful, the Grinch is irritated at the thought of a nearby village having a happy time celebrating Christmas.",
+      "quality": "single-source",
+      "date": "1966-12-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Chuck Jones"
+        },
+        {
+          "label": "Starring",
+          "value": "Boris Karloff, June Foray, Dal McKennon"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7ir0iRuPK9OEuH569cp0nF5CJce.jpg",
+          "alt": "Poster for How the Grinch Stole Christmas!",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "How the Grinch Stole Christmas! – TMDB",
+            "url": "https://www.themoviedb.org/movie/13377",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13377",
+      "sources": [
+        {
+          "title": "How the Grinch Stole Christmas! – TMDB",
+          "url": "https://www.themoviedb.org/movie/13377",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1714",
+      "category": "movies",
+      "title": "Fahrenheit 451",
+      "summary": "In the future, the government maintains control of public opinion by outlawing literature and maintaining a group of enforcers, known as “firemen,” to perform the necessary book burnings.",
+      "quality": "single-source",
+      "date": "1966-09-07",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-09-07"
+        },
+        {
+          "label": "Director",
+          "value": "François Truffaut"
+        },
+        {
+          "label": "Starring",
+          "value": "Julie Christie, Oskar Werner, Cyril Cusack"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/k2CTpexoS9MO9lKVFfnzwVdJuM.jpg",
+          "alt": "Poster for Fahrenheit 451",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fahrenheit 451 – TMDB",
+            "url": "https://www.themoviedb.org/movie/1714",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1714",
+      "sources": [
+        {
+          "title": "Fahrenheit 451 – TMDB",
+          "url": "https://www.themoviedb.org/movie/1714",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2661",
+      "category": "movies",
+      "title": "Batman",
+      "summary": "The Dynamic Duo faces four super-villains who plan to hold the world for ransom with the help of a secret invention that instantly dehydrates people.",
+      "quality": "single-source",
+      "date": "1966-07-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-07-30"
+        },
+        {
+          "label": "Director",
+          "value": "Leslie H. Martinson"
+        },
+        {
+          "label": "Starring",
+          "value": "Adam West, Burt Ward, Lee Meriwether"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zzoPxWHnPa0eyfkMLgwbNvdEcVF.jpg",
+          "alt": "Poster for Batman",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Batman – TMDB",
+            "url": "https://www.themoviedb.org/movie/2661",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2661",
+      "sources": [
+        {
+          "title": "Batman – TMDB",
+          "url": "https://www.themoviedb.org/movie/2661",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-895",
+      "category": "movies",
+      "title": "Andrei Rublev",
+      "summary": "An expansive Russian drama, this film focuses on the life of revered religious icon painter Andrei Rublev.",
+      "quality": "single-source",
+      "date": "1966-12-16",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "Andrei Tarkovsky"
+        },
+        {
+          "label": "Starring",
+          "value": "Anatoliy Solonitsyn, Ivan Lapikov, Mykola Hrynko"
+        },
+        {
+          "label": "Country",
+          "value": "SU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jUihkn16SwPPIjuOyo6orHWUep6.jpg",
+          "alt": "Poster for Andrei Rublev",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Andrei Rublev – TMDB",
+            "url": "https://www.themoviedb.org/movie/895",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/895",
+      "sources": [
+        {
+          "title": "Andrei Rublev – TMDB",
+          "url": "https://www.themoviedb.org/movie/895",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-396",
+      "category": "movies",
+      "title": "Who's Afraid of Virginia Woolf?",
+      "summary": "A history professor and his wife entertain a young couple who are new to the university's faculty.",
+      "quality": "single-source",
+      "date": "1966-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-06-22"
+        },
+        {
+          "label": "Director",
+          "value": "Mike Nichols"
+        },
+        {
+          "label": "Starring",
+          "value": "Elizabeth Taylor, Richard Burton, George Segal"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wF7ihB5V5gSm6zxjv3ZhHOpgREI.jpg",
+          "alt": "Poster for Who's Afraid of Virginia Woolf?",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Who's Afraid of Virginia Woolf? – TMDB",
+            "url": "https://www.themoviedb.org/movie/396",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/396",
+      "sources": [
+        {
+          "title": "Who's Afraid of Virginia Woolf? – TMDB",
+          "url": "https://www.themoviedb.org/movie/396",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-17295",
+      "category": "movies",
+      "title": "The Battle of Algiers",
+      "summary": "Former petty criminal Ali la Pointe becomes a commander of the Algerian Front de Liberation Nationale, directing a guerilla insurgency against the colonial French occupation.",
+      "quality": "single-source",
+      "date": "1966-09-08",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1966-09-08"
+        },
+        {
+          "label": "Director",
+          "value": "Gillo Pontecorvo"
+        },
+        {
+          "label": "Starring",
+          "value": "Brahim Hadjadj, Jean Martin, Yacef Saâdi"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2p3AFtOHFvP6OeVMqlnL1zLKOqL.jpg",
+          "alt": "Poster for The Battle of Algiers",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Battle of Algiers – TMDB",
+            "url": "https://www.themoviedb.org/movie/17295",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:51.655Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/17295",
+      "sources": [
+        {
+          "title": "The Battle of Algiers – TMDB",
+          "url": "https://www.themoviedb.org/movie/17295",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:51.655Z"
+        }
+      ]
+    }
+  ]
+}

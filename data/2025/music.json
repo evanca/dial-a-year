@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "year": 2025,
+  "topic": "music",
+  "contentVersion": "a2220fa8fd48",
+  "generatedAt": "2026-11-06T19:22:54.910Z",
+  "artifacts": [
+    {
+      "id": "mb-4174e53c-90e8-4630-993f-1f7466178398",
+      "category": "music",
+      "title": "MAYHEM — Lady Gaga",
+      "summary": "Album by Lady Gaga, first released 2025-03-07.",
+      "quality": "verified",
+      "date": "2025-03-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2025-03-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4174e53c-90e8-4630-993f-1f7466178398",
+      "sources": [
+        {
+          "title": "MAYHEM – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4174e53c-90e8-4630-993f-1f7466178398",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q131919251",
+          "url": "https://www.wikidata.org/wiki/Q131919251",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2MHUaRi9OCyTN02SoyRRBJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b0860cf0a98e09663c82290c"
+    },
+    {
+      "id": "mb-9ae7e7e9-ac40-4874-bd43-d77a9bb9b617",
+      "category": "music",
+      "title": "The Life of a Showgirl — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2025-10-03.",
+      "quality": "verified",
+      "date": "2025-10-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2025-10-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9ae7e7e9-ac40-4874-bd43-d77a9bb9b617",
+      "sources": [
+        {
+          "title": "The Life of a Showgirl – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9ae7e7e9-ac40-4874-bd43-d77a9bb9b617",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q135726298",
+          "url": "https://www.wikidata.org/wiki/Q135726298",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5eXgqtg3T8Av0m1FUaGHex",
+      "spotifyAlbumId": "4a6NzYL1YHRUgx9e3YZI6I",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d7812467811a7da6e6a44902"
+    },
+    {
+      "id": "mb-46a1237b-ade0-4178-8fba-76d01679113f",
+      "category": "music",
+      "title": "ICH KOMME — Erika Vikman",
+      "summary": "Single by Erika Vikman, first released 2025-01-16.",
+      "quality": "partial",
+      "date": "2025-01-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Erika Vikman"
+        },
+        {
+          "label": "Released",
+          "value": "2025-01-16"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/46a1237b-ade0-4178-8fba-76d01679113f",
+      "sources": [
+        {
+          "title": "ICH KOMME – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/46a1237b-ade0-4178-8fba-76d01679113f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q131806742",
+          "url": "https://www.wikidata.org/wiki/Q131806742",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "52NFoPnzxOKPIcJIQ9mb5Q",
+      "spotifyAlbumId": "37Jo8WGCWZTAv53vweYlYx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02383de3899722ddd7d6fc7457"
+    },
+    {
+      "id": "mb-14f83b04-2b9e-4974-9169-476f26475be3",
+      "category": "music",
+      "title": "Hurry Up Tomorrow — The Weeknd",
+      "summary": "Album by The Weeknd, first released 2025-01-31.",
+      "quality": "verified",
+      "date": "2025-01-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Weeknd"
+        },
+        {
+          "label": "Released",
+          "value": "2025-01-31"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/14f83b04-2b9e-4974-9169-476f26475be3",
+      "sources": [
+        {
+          "title": "Hurry Up Tomorrow – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/14f83b04-2b9e-4974-9169-476f26475be3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q130235933",
+          "url": "https://www.wikidata.org/wiki/Q130235933",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4TDPlp7OSOjuDU3l7PCM04",
+      "spotifyAlbumId": "3OxfaVgvTxUTy7276t7SPU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02de79f330bc297af3fae736da"
+    },
+    {
+      "id": "mb-b3073a10-2d7c-484c-b387-e49ae629da3d",
+      "category": "music",
+      "title": "DeBÍ TiRAR MáS FOToS — Bad Bunny",
+      "summary": "Album by Bad Bunny, first released 2025-01-05.",
+      "quality": "verified",
+      "date": "2025-01-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bad Bunny"
+        },
+        {
+          "label": "Released",
+          "value": "2025-01-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b3073a10-2d7c-484c-b387-e49ae629da3d",
+      "sources": [
+        {
+          "title": "DeBÍ TiRAR MáS FOToS – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b3073a10-2d7c-484c-b387-e49ae629da3d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q131564497",
+          "url": "https://www.wikidata.org/wiki/Q131564497",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5K79FLRUCSysQnVESLcTdb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bbd45c8d36e0e045ef640411"
+    },
+    {
+      "id": "mb-52345854-a026-4294-97b3-ab3a4c67acda",
+      "category": "music",
+      "title": "New Day Will Rise — Yuval Raphael",
+      "summary": "Single by Yuval Raphael, first released 2025-03-09.",
+      "quality": "partial",
+      "date": "2025-03-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Yuval Raphael"
+        },
+        {
+          "label": "Released",
+          "value": "2025-03-09"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/52345854-a026-4294-97b3-ab3a4c67acda",
+      "sources": [
+        {
+          "title": "New Day Will Rise – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/52345854-a026-4294-97b3-ab3a4c67acda",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q132891015",
+          "url": "https://www.wikidata.org/wiki/Q132891015",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "24y9OhOzeuod3kjeTjs9lJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02232c8a2a3d10eba4ca0e1623"
+    },
+    {
+      "id": "mb-ef7b75f7-d13d-4d2c-a7ab-5e95650e1dab",
+      "category": "music",
+      "title": "Shh — Theo Evan",
+      "summary": "Single by Theo Evan, first released 2025-03-12.",
+      "quality": "partial",
+      "date": "2025-03-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Theo Evan"
+        },
+        {
+          "label": "Released",
+          "value": "2025-03-12"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ef7b75f7-d13d-4d2c-a7ab-5e95650e1dab",
+      "sources": [
+        {
+          "title": "Shh – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ef7b75f7-d13d-4d2c-a7ab-5e95650e1dab",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q133260152",
+          "url": "https://www.wikidata.org/wiki/Q133260152",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3mwqwFYIrO8hE3YBN8gk14",
+      "spotifyAlbumId": "1WygObqWaky2zQhDJ5rUz8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f78f7c143cf19df54eac4c38"
+    },
+    {
+      "id": "mb-088b3adf-bbda-488d-8b8d-f873093548a9",
+      "category": "music",
+      "title": "Ruby — JENNIE",
+      "summary": "Album by JENNIE, first released 2025-03-07.",
+      "quality": "verified",
+      "date": "2025-03-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "JENNIE"
+        },
+        {
+          "label": "Released",
+          "value": "2025-03-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/088b3adf-bbda-488d-8b8d-f873093548a9",
+      "sources": [
+        {
+          "title": "Ruby – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/088b3adf-bbda-488d-8b8d-f873093548a9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q131909420",
+          "url": "https://www.wikidata.org/wiki/Q131909420",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1vWMw6pu3err6qqZzI3RhH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dcf27dec5e479b2e39c4c993"
+    },
+    {
+      "id": "mb-feeec760-bf9b-4f66-a183-f44f9152d3fd",
+      "category": "music",
+      "title": "Volevo essere un duro — Lucio Corsi",
+      "summary": "Single by Lucio Corsi, first released 2025-02-12.",
+      "quality": "verified",
+      "date": "2025-02-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lucio Corsi"
+        },
+        {
+          "label": "Released",
+          "value": "2025-02-12"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/feeec760-bf9b-4f66-a183-f44f9152d3fd",
+      "sources": [
+        {
+          "title": "Volevo essere un duro – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/feeec760-bf9b-4f66-a183-f44f9152d3fd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q132200510",
+          "url": "https://www.wikidata.org/wiki/Q132200510",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "34EclK5pWi2OqUz5cDm2X2",
+      "spotifyAlbumId": "3bq0Zk9IMKngHA7QnefTxT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026b1f7d7354646107b39b4b8d"
+    },
+    {
+      "id": "mb-e612f432-5e3b-4902-81e8-5827db76b59f",
+      "category": "music",
+      "title": "C'est la vie — Claude",
+      "summary": "Single by Claude, first released 2025-02-27.",
+      "quality": "verified",
+      "date": "2025-02-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Claude"
+        },
+        {
+          "label": "Released",
+          "value": "2025-02-27"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e612f432-5e3b-4902-81e8-5827db76b59f",
+      "sources": [
+        {
+          "title": "C'est la vie – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e612f432-5e3b-4902-81e8-5827db76b59f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q132853114",
+          "url": "https://www.wikidata.org/wiki/Q132853114",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0b9RNAzGtDRRMQS1cF9HXT",
+      "spotifyAlbumId": "1FGfkxrv2RIPNjQgXCt8p0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a7dba48a15646771075653f3"
+    },
+    {
+      "id": "mb-ae7896ce-c652-4221-822d-d7d35d19443c",
+      "category": "music",
+      "title": "Kiss Kiss Goodbye — ADONXS",
+      "summary": "Single by ADONXS, first released 2025-03-07.",
+      "quality": "verified",
+      "date": "2025-03-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "ADONXS"
+        },
+        {
+          "label": "Released",
+          "value": "2025-03-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ae7896ce-c652-4221-822d-d7d35d19443c",
+      "sources": [
+        {
+          "title": "Kiss Kiss Goodbye – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ae7896ce-c652-4221-822d-d7d35d19443c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q132471378",
+          "url": "https://www.wikidata.org/wiki/Q132471378",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2ceIi1kJxozE30OURIMkfN",
+      "spotifyAlbumId": "2YR32G3rgCmK8MmUsSUsXD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0286fd48ebe2783db4daa722ff"
+    },
+    {
+      "id": "mb-3607f069-61cb-4e4a-b450-863ad0cf7f95",
+      "category": "music",
+      "title": "So Close to What — Tate McRae",
+      "summary": "Album by Tate McRae, first released 2025-02-21.",
+      "quality": "verified",
+      "date": "2025-02-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tate McRae"
+        },
+        {
+          "label": "Released",
+          "value": "2025-02-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3607f069-61cb-4e4a-b450-863ad0cf7f95",
+      "sources": [
+        {
+          "title": "So Close to What – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3607f069-61cb-4e4a-b450-863ad0cf7f95",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:23:14.790Z"
+        },
+        {
+          "title": "Wikidata Q131181870",
+          "url": "https://www.wikidata.org/wiki/Q131181870",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3w32SV56JvtJXsrYtThwzP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0230420759f1a2cd4923c5c65b"
+    }
+  ]
+}

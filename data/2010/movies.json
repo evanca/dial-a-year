@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2010,
+  "topic": "movies",
+  "contentVersion": "5ec4b096eaa3",
+  "generatedAt": "2026-11-07T19:06:28.808Z",
+  "artifacts": [
+    {
+      "id": "tmdb-41439",
+      "category": "movies",
+      "horror": true,
+      "title": "Saw 3D",
+      "summary": "As a deadly battle rages over Jigsaw's brutal legacy, a group of Jigsaw survivors gathers to seek the support of self-help guru and fellow survivor Bobby Dagen, a man whose own dark secrets unleash a new wave of terror.",
+      "quality": "single-source",
+      "date": "2010-10-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-10-22"
+        },
+        {
+          "label": "Director",
+          "value": "Kevin Greutert"
+        },
+        {
+          "label": "Starring",
+          "value": "Tobin Bell, Costas Mandylor, Betsy Russell"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qHCZ6LjtmqWDfXXN28TlIC9OppK.jpg",
+          "alt": "Poster for Saw 3D",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Saw 3D – TMDB",
+            "url": "https://www.themoviedb.org/movie/41439",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/41439",
+      "sources": [
+        {
+          "title": "Saw 3D – TMDB",
+          "url": "https://www.themoviedb.org/movie/41439",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-27205",
+      "category": "movies",
+      "title": "Inception",
+      "summary": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+      "quality": "single-source",
+      "date": "2010-07-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-07-15"
+        },
+        {
+          "label": "Director",
+          "value": "Christopher Nolan"
+        },
+        {
+          "label": "Starring",
+          "value": "Leonardo DiCaprio, Joseph Gordon-Levitt, Ken Watanabe"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+          "alt": "Poster for Inception",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Inception – TMDB",
+            "url": "https://www.themoviedb.org/movie/27205",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/27205",
+      "sources": [
+        {
+          "title": "Inception – TMDB",
+          "url": "https://www.themoviedb.org/movie/27205",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11324",
+      "category": "movies",
+      "title": "Shutter Island",
+      "summary": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor.",
+      "quality": "single-source",
+      "date": "2010-02-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-02-14"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Scorsese"
+        },
+        {
+          "label": "Starring",
+          "value": "Leonardo DiCaprio, Mark Ruffalo, Ben Kingsley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
+          "alt": "Poster for Shutter Island",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Shutter Island – TMDB",
+            "url": "https://www.themoviedb.org/movie/11324",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11324",
+      "sources": [
+        {
+          "title": "Shutter Island – TMDB",
+          "url": "https://www.themoviedb.org/movie/11324",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10138",
+      "category": "movies",
+      "title": "Iron Man 2",
+      "summary": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military.",
+      "quality": "single-source",
+      "date": "2010-04-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-04-28"
+        },
+        {
+          "label": "Director",
+          "value": "Jon Favreau"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Downey Jr., Gwyneth Paltrow, Don Cheadle"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+          "alt": "Poster for Iron Man 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Iron Man 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/10138",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10138",
+      "sources": [
+        {
+          "title": "Iron Man 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/10138",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12444",
+      "category": "movies",
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "summary": "Harry, Ron and Hermione walk away from their last year at Hogwarts to find and destroy the remaining Horcruxes, putting an end to Voldemort's bid for immortality.",
+      "quality": "single-source",
+      "date": "2010-11-17",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-11-17"
+        },
+        {
+          "label": "Director",
+          "value": "David Yates"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Radcliffe, Emma Watson, Rupert Grint"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg",
+          "alt": "Poster for Harry Potter and the Deathly Hallows: Part 1",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harry Potter and the Deathly Hallows: Part 1 – TMDB",
+            "url": "https://www.themoviedb.org/movie/12444",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12444",
+      "sources": [
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 1 – TMDB",
+          "url": "https://www.themoviedb.org/movie/12444",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-20352",
+      "category": "movies",
+      "title": "Despicable Me",
+      "summary": "Determined to prove he's the world's greatest supervillain, Gru hatches an audacious plan to steal the Moon.",
+      "quality": "single-source",
+      "date": "2010-07-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-07-08"
+        },
+        {
+          "label": "Director",
+          "value": "Pierre Coffin"
+        },
+        {
+          "label": "Starring",
+          "value": "Steve Carell, Jason Segel, Russell Brand"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+          "alt": "Poster for Despicable Me",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Despicable Me – TMDB",
+            "url": "https://www.themoviedb.org/movie/20352",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/20352",
+      "sources": [
+        {
+          "title": "Despicable Me – TMDB",
+          "url": "https://www.themoviedb.org/movie/20352",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10193",
+      "category": "movies",
+      "title": "Toy Story 3",
+      "summary": "Woody, Buzz, and the rest of Andy's toys haven't been played with in years.",
+      "quality": "single-source",
+      "date": "2010-06-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-06-16"
+        },
+        {
+          "label": "Director",
+          "value": "Lee Unkrich"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hanks, Tim Allen, Joan Cusack"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+          "alt": "Poster for Toy Story 3",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Toy Story 3 – TMDB",
+            "url": "https://www.themoviedb.org/movie/10193",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10193",
+      "sources": [
+        {
+          "title": "Toy Story 3 – TMDB",
+          "url": "https://www.themoviedb.org/movie/10193",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-44214",
+      "category": "movies",
+      "title": "Black Swan",
+      "summary": "A committed dancer struggles to maintain her sanity after winning the lead role in a production of Tchaikovsky's \"Swan Lake.\"",
+      "quality": "single-source",
+      "date": "2010-12-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-12-03"
+        },
+        {
+          "label": "Director",
+          "value": "Darren Aronofsky"
+        },
+        {
+          "label": "Starring",
+          "value": "Natalie Portman, Mila Kunis, Vincent Cassel"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/viWheBd44bouiLCHgNMvahLThqx.jpg",
+          "alt": "Poster for Black Swan",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Black Swan – TMDB",
+            "url": "https://www.themoviedb.org/movie/44214",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/44214",
+      "sources": [
+        {
+          "title": "Black Swan – TMDB",
+          "url": "https://www.themoviedb.org/movie/44214",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12155",
+      "category": "movies",
+      "title": "Alice in Wonderland",
+      "summary": "Alice, now 19 years old, returns to the whimsical world she first entered as a child and embarks on a journey to discover her true destiny.",
+      "quality": "single-source",
+      "date": "2010-03-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-03-03"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Mia Wasikowska, Johnny Depp, Anne Hathaway"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/o0kre9wRCZz3jjSjaru7QU0UtFz.jpg",
+          "alt": "Poster for Alice in Wonderland",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Alice in Wonderland – TMDB",
+            "url": "https://www.themoviedb.org/movie/12155",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12155",
+      "sources": [
+        {
+          "title": "Alice in Wonderland – TMDB",
+          "url": "https://www.themoviedb.org/movie/12155",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10191",
+      "category": "movies",
+      "title": "How to Train Your Dragon",
+      "summary": "As the son of a Viking leader on the cusp of manhood, shy Hiccup Horrendous Haddock III faces a rite of passage: he must kill a dragon to prove his warrior mettle.",
+      "quality": "single-source",
+      "date": "2010-03-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2010-03-18"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Sanders"
+        },
+        {
+          "label": "Starring",
+          "value": "Jay Baruchel, Gerard Butler, Craig Ferguson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
+          "alt": "Poster for How to Train Your Dragon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "How to Train Your Dragon – TMDB",
+            "url": "https://www.themoviedb.org/movie/10191",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:29.166Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10191",
+      "sources": [
+        {
+          "title": "How to Train Your Dragon – TMDB",
+          "url": "https://www.themoviedb.org/movie/10191",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:29.166Z"
+        }
+      ]
+    }
+  ]
+}

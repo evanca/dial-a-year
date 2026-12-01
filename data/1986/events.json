@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "year": 1986,
+  "topic": "events",
+  "contentVersion": "ae533249a5ac",
+  "generatedAt": "2026-11-07T19:20:21.511Z",
+  "artifacts": [
+    {
+      "id": "wp-1986-8336adfe97",
+      "category": "events",
+      "title": "Aruba gains increased autonomy from the Netherlands by separating from the Netherlands Antilles.",
+      "summary": "Aruba gains increased autonomy from the Netherlands by separating from the Netherlands Antilles.",
+      "quality": "single-source",
+      "date": "1986-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Aruba"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Flag_of_the_Netherlands_Antilles_%281986%E2%80%932010%29.svg/960px-Flag_of_the_Netherlands_Antilles_%281986%E2%80%932010%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Netherlands Antilles",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Flag_of_the_Netherlands_Antilles_(1986–2010).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Netherlands_Antilles_(1986%E2%80%932010).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aruba",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-84fa964b19",
+      "category": "events",
+      "title": "The Single European Act is signed.",
+      "summary": "The Single European Act is signed.",
+      "quality": "verified",
+      "date": "1986-02-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-02-17"
+        },
+        {
+          "label": "About",
+          "value": "Single European Act"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/960px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Single European Act",
+          "rights": "Public domain · User:Verdy p , User:-xfi- , User:Paddu , User:Nightstallion , User:Funakoshi , User:Jeltz , User:Dbenbenn , User:Zscout370",
+          "source": {
+            "title": "File:Flag_of_Europe.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Europe.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Single_European_Act",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        },
+        {
+          "title": "Wikidata Q622649",
+          "url": "https://www.wikidata.org/wiki/Q622649",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-feb8c83874",
+      "category": "events",
+      "title": "The Soviet Union launches the Mir space station.",
+      "summary": "The Soviet Union launches the Mir space station.",
+      "quality": "single-source",
+      "date": "1986-02-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-02-19"
+        },
+        {
+          "label": "About",
+          "value": "Mir"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mir",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-0770c121b1",
+      "category": "events",
+      "title": "The 58th Academy Awards are held in Los Angeles, with Out of Africa winning Best Picture.",
+      "summary": "The 58th Academy Awards are held in Los Angeles, with Out of Africa winning Best Picture.",
+      "quality": "single-source",
+      "date": "1986-03-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-03-24"
+        },
+        {
+          "label": "About",
+          "value": "Out of Africa (film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Out_of_Africa_(film)",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-8c53a95bc1",
+      "category": "events",
+      "title": "Expo 86, the 1986 World Exposition on Transportation and Communication, a World's fair, opens in Vancouver, British Columbia, Canada.",
+      "summary": "Expo 86, the 1986 World Exposition on Transportation and Communication, a World's fair, opens in Vancouver, British Columbia, Canada.",
+      "quality": "verified",
+      "date": "1986-05-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-05-02"
+        },
+        {
+          "label": "About",
+          "value": "Expo 86"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Expo_86",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        },
+        {
+          "title": "Wikidata Q1384656",
+          "url": "https://www.wikidata.org/wiki/Q1384656",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-efaa0823e6",
+      "category": "events",
+      "title": "In one of the most famous FIFA World Cup matches, Argentinian football player Diego Maradona scores one handball goal…",
+      "summary": "In one of the most famous FIFA World Cup matches, Argentinian football player Diego Maradona scores one handball goal (nicknamed the \"Hand of God\") and then dribbles past the entire English football team to score a second goal (nicknamed \"The Goal of the Century\") with Argentina winning 2–1 against England.",
+      "quality": "verified",
+      "date": "1986-06-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-06-22"
+        },
+        {
+          "label": "About",
+          "value": "Argentina v England (1986 FIFA World Cup)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Maradona_vs_england.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Argentina v England (1986 FIFA World Cup)",
+          "rights": "Public domain · Dani Yako",
+          "source": {
+            "title": "File:Maradona_vs_england.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMaradona_vs_england.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        },
+        {
+          "title": "Wikidata Q4493724",
+          "url": "https://www.wikidata.org/wiki/Q4493724",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-03d61d0a0e",
+      "category": "events",
+      "title": "Argentina defeats West Germany 3–2 in the final to win the 1986 World Cup at the Estadio Azteca in Mexico City.",
+      "summary": "Argentina defeats West Germany 3–2 in the final to win the 1986 World Cup at the Estadio Azteca in Mexico City.",
+      "quality": "verified",
+      "date": "1986-06-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-06-29"
+        },
+        {
+          "label": "About",
+          "value": "1986 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        },
+        {
+          "title": "Wikidata Q46938",
+          "url": "https://www.wikidata.org/wiki/Q46938",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-9229b6eada",
+      "category": "events",
+      "title": "Walt Disney Pictures releases the company's 26th animated film, The Great Mouse Detective.",
+      "summary": "Walt Disney Pictures releases the company's 26th animated film, The Great Mouse Detective.",
+      "quality": "single-source",
+      "date": "1986-07-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-07-02"
+        },
+        {
+          "label": "About",
+          "value": "The Great Mouse Detective"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Great_Mouse_Detective",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-5aab5506a0",
+      "category": "events",
+      "title": "The inaugural Goodwill Games are held in Moscow…",
+      "summary": "The inaugural Goodwill Games are held in Moscow, marking the first international event in a decade for competition between the United States and the Soviet Union.",
+      "quality": "single-source",
+      "date": "1986-07-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-07-05"
+        },
+        {
+          "label": "About",
+          "value": "Goodwill Games"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/1986_Goodwill_Games_opening_ceremony_4.jpg/960px-1986_Goodwill_Games_opening_ceremony_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1986 Goodwill Games",
+          "rights": "CC BY-SA 3.0 · Yury Chernavsky",
+          "source": {
+            "title": "File:1986_Goodwill_Games_opening_ceremony_4.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1986_Goodwill_Games_opening_ceremony_4.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Goodwill_Games",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-4d1ce9d01d",
+      "category": "events",
+      "title": "Metroid is released by Nintendo for the Famicom Disk System.",
+      "summary": "Metroid is released by Nintendo for the Famicom Disk System.",
+      "quality": "single-source",
+      "date": "1986-08-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-08-06"
+        },
+        {
+          "label": "About",
+          "value": "Famicom Disk System"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-5c7715506a",
+      "category": "events",
+      "title": "The International Olympic Committee chooses Albertville, France to be the host city of the 1992 Winter Olympics and Barcelona…",
+      "summary": "The International Olympic Committee chooses Albertville, France to be the host city of the 1992 Winter Olympics and Barcelona, Spain to be the host city of the 1992 Summer Olympics. The IOC also announces that the summer and winter games will separate with the winter games on every even, common year; and the summer games on every leap year starting from 1992.",
+      "quality": "single-source",
+      "date": "1986-10-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-10-16"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1986-6193837963",
+      "category": "events",
+      "title": "The Marshall Islands became an associated state under the Compact of Free Association.",
+      "summary": "The Marshall Islands became an associated state under the Compact of Free Association.",
+      "quality": "single-source",
+      "date": "1986-10-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-10-21"
+        },
+        {
+          "label": "About",
+          "value": "Marshall Islands"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Marshall_Islands",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    }
+  ]
+}

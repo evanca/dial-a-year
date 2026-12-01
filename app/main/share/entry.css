@@ -1,0 +1,127 @@
+/* Shared-link entry: a black-edged invitation card half out of its envelope,
+   slid under the door. */
+.sd-obj--entry { width: min(410px, 100%); }
+
+.sd-envelope {
+  position: absolute; left: -54px; right: -40px; bottom: -34px; height: 52%;
+  background:
+    linear-gradient(160deg, rgba(255, 176, 102, 0.1), transparent 40%),
+    linear-gradient(#1d0f17, #0f070c);
+  border-radius: 3px; box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(255, 176, 102, 0.25), inset 1px 0 0 rgba(185, 156, 255, 0.18);
+  transform: rotate(5deg);
+}
+/* The torn-open flap, violet lining showing. */
+.sd-envelope::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 64%;
+  background: linear-gradient(#2b2356, #1b1640);
+  clip-path: polygon(0 0, 100% 0, 52% 92%, 47% 100%, 43% 88%);
+  opacity: 0.95;
+}
+/* A crimson wax crumb left from the seal. */
+.sd-envelope::after {
+  content: ""; position: absolute; left: 47%; top: 52%; width: 20px; height: 15px;
+  background: radial-gradient(circle at 35% 35%, #a3271c, var(--color-wax) 60%, #3d0605);
+  border-radius: 60% 40% 55% 45%; transform: rotate(-20deg);
+}
+
+.sd-invitation {
+  position: relative; padding: 30px 34px; text-align: center;
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 42%, transparent 55%, rgba(84, 46, 18, 0.32) 100%),
+    linear-gradient(176deg, #f1e8d3, #e4d4b2);
+  border-radius: 2px; box-shadow: var(--shadow-deep);
+  transform: rotate(-2deg);
+}
+/* Mourning-card edge: a black rule, then a hairline. */
+.sd-invitation::before, .sd-invitation::after {
+  content: ""; position: absolute; pointer-events: none; border-radius: 1px;
+}
+.sd-invitation::before { inset: 9px; border: 3px solid var(--color-paper-ink); }
+.sd-invitation::after { inset: 16px; border: 1px solid rgba(43, 31, 23, 0.45); }
+
+.sd-invitation h2 { margin: 0; font-weight: 400; }
+.sd-invitation .sd-hand {
+  display: block; font: 19px/1.25 var(--font-hand); color: var(--color-paper-ink);
+  text-wrap: balance; /* Rock Salt is wide: two even lines, never a lone "to" */
+}
+.sd-door {
+  display: block; width: 100%; height: auto; margin: 10px 0 0;
+  filter: drop-shadow(0 0 14px rgba(255, 176, 102, 0.35));
+}
+.sd-invitation .sd-year {
+  display: block; margin: -2px 0 2px;
+  font: 600 86px/0.95 var(--font-date); font-variant-numeric: lining-nums; letter-spacing: 0.03em;
+  color: var(--color-paper-ink);
+  /* a faint violet double, as if printed twice */
+  text-shadow: 3px 2px 0 rgba(74, 42, 122, 0.22);
+}
+.sd-ask { margin: 10px 0 16px; font: 25px/1.2 var(--font-super); letter-spacing: 0.03em; }
+
+/* The seal, then the pencil button under it. */
+.sd-entry-actions { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+
+/* Enter {year}: a wax seal. Cream on crimson 8.8:1, 4.8:1 at the highlight. */
+.sd-seal {
+  position: relative; width: 112px; height: 108px; padding: 0; border: 0; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: var(--color-chrome-ink);
+  background: radial-gradient(circle at 36% 30%, #b53526, var(--color-wax) 52%, #420807 100%);
+  border-radius: 52% 48% 50% 47% / 47% 53% 48% 52%;
+  box-shadow:
+    5px 4px 0 -3px #6c100c, -6px 3px 0 -4px #6c100c, 2px -6px 0 -4px #7a1410, -3px -5px 0 -3px #5e0c09,
+    inset 0 0 0 9px rgba(0, 0, 0, 0.08), inset 0 0 0 11px rgba(255, 196, 170, 0.22),
+    inset -4px -6px 10px rgba(30, 0, 0, 0.5), 0 8px 14px rgba(20, 4, 2, 0.55);
+  transform: rotate(-4deg);
+  transition: transform 160ms var(--ease-out);
+}
+.sd-seal:hover { transform: rotate(-4deg) scale(1.04); }
+.sd-seal:active { transform: rotate(-4deg) scale(0.97); }
+.sd-seal-word { font: 17px/1 var(--font-super); letter-spacing: 0.08em; }
+.sd-seal-year { font: 600 30px/1 var(--font-date); font-variant-numeric: lining-nums; }
+
+/* Sooty fingerprints: somebody held this before you. */
+.sd-smudge {
+  position: absolute; width: 74px; height: 96px; pointer-events: none;
+  background: repeating-radial-gradient(ellipse 46% 58% at 44% 62%, rgba(43, 31, 23, 0.2) 0 1.4px, transparent 1.9px 4.2px);
+  -webkit-mask-image: radial-gradient(ellipse 48% 50% at 46% 58%, #000 20%, transparent 68%);
+  mask-image: radial-gradient(ellipse 48% 50% at 46% 58%, #000 20%, transparent 68%);
+}
+.sd-smudge--a { right: 14px; top: 47%; transform: rotate(32deg); }
+.sd-smudge--b { left: 12px; bottom: 26px; transform: rotate(-160deg) scale(0.85); opacity: 0.75; }
+
+/* Motion: slid in from under the door, settling at -2°; the seal lands last. */
+.sd-invitation.sd-moves { animation: sd-slide-under 820ms var(--ease-out) both; }
+.sd-envelope.sd-moves { animation: sd-slide-under-env 820ms var(--ease-out) both; }
+.sd-seal.sd-moves { animation: sd-seal-press 380ms var(--ease-out) 640ms both; }
+.sd-door.sd-loops { animation: sd-door-breathe 5.2s ease-in-out 1s infinite; }
+@keyframes sd-slide-under {
+  0% { opacity: 0; transform: translate(-14px, 70vh) rotate(-9deg); }
+  15% { opacity: 1; }
+  72% { transform: translate(2px, -8px) rotate(-1.4deg); }
+  100% { transform: rotate(-2deg); }
+}
+@keyframes sd-slide-under-env {
+  0% { opacity: 0; transform: translate(-20px, 74vh) rotate(-2deg); }
+  15% { opacity: 1; }
+  100% { transform: rotate(5deg); }
+}
+@keyframes sd-seal-press {
+  0% { opacity: 0; transform: rotate(-12deg) scale(1.35); }
+  70% { opacity: 1; transform: rotate(-3deg) scale(0.96); }
+  100% { transform: rotate(-4deg) scale(1); }
+}
+@keyframes sd-door-breathe {
+  0%, 100% { filter: drop-shadow(0 0 14px rgba(255, 176, 102, 0.35)) brightness(1); }
+  50% { filter: drop-shadow(0 0 22px rgba(255, 176, 102, 0.55)) brightness(1.1); }
+}
+
+@media (max-width: 600px) {
+  .sd-obj--entry { width: min(340px, calc(100vw - 40px)); }
+  .sd-invitation { padding: 26px; }
+  .sd-invitation .sd-hand { font-size: 17px; }
+  .sd-invitation .sd-year { font-size: 72px; }
+  .sd-ask { font-size: 22px; margin: 8px 0 12px; }
+  .sd-seal { width: 100px; height: 96px; }
+  .sd-seal-year { font-size: 26px; }
+  .sd-envelope { left: -26px; right: -22px; }
+}

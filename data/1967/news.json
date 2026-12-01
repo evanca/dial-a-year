@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 1967,
+  "topic": "news",
+  "contentVersion": "6bd2ca0b1615",
+  "generatedAt": "2026-11-07T19:15:06.952Z",
+  "artifacts": [
+    {
+      "id": "hl-1967-a5f5daed6a",
+      "category": "news",
+      "title": "NASA Launches Lunar Orbiter 3",
+      "summary": "NASA launches Lunar Orbiter 3.",
+      "quality": "single-source",
+      "date": "1967-02-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-02-05"
+        },
+        {
+          "label": "Byline",
+          "value": "February 5, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "Lunar Orbiter 3"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lunar_Orbiter_3",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-3585e10d09",
+      "category": "news",
+      "title": "Pope Paul VI Issues the Encyclical Populorum Progressio",
+      "summary": "Pope Paul VI issues the encyclical Populorum progressio.",
+      "quality": "single-source",
+      "date": "1967-03-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-03-28"
+        },
+        {
+          "label": "Byline",
+          "value": "March 28, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "Populorum progressio"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Populorum_progressio",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-3addb9d516",
+      "category": "news",
+      "title": "The Surveyor 3 Probe Lands on the Moon",
+      "summary": "The Surveyor 3 probe lands on the Moon.",
+      "quality": "single-source",
+      "date": "1967-04-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-04-20"
+        },
+        {
+          "label": "Byline",
+          "value": "April 20, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "Surveyor 3"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Surveyor_3",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-e51d77d1da",
+      "category": "news",
+      "title": "Partial Solar Eclipse Took Place",
+      "summary": "A partial solar eclipse took place.",
+      "quality": "verified",
+      "date": "1967-05-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-05-09"
+        },
+        {
+          "label": "Byline",
+          "value": "May 9, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of May 9, 1967"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_May_9%2C_1967",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        },
+        {
+          "title": "Wikidata Q10858274",
+          "url": "https://www.wikidata.org/wiki/Q10858274",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-3d53c606c8",
+      "category": "news",
+      "title": "400 Million Viewers Watch Our World International, Satellite Television Production",
+      "summary": "400 million viewers watch Our World, the first live, international, satellite television production. It features the live debut of The Beatles' song \"All You Need Is Love\".",
+      "quality": "single-source",
+      "date": "1967-06-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-06-25"
+        },
+        {
+          "label": "Byline",
+          "value": "June 25, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "All You Need Is Love"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/All_You_Need_Is_Love",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-4e8edd2f38",
+      "category": "news",
+      "title": "Canada Celebrates Its First One Hundred Years of Confederation",
+      "summary": "Canada celebrates its first one hundred years of Confederation.",
+      "quality": "verified",
+      "date": "1967-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-07-01"
+        },
+        {
+          "label": "Byline",
+          "value": "July 1, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "Canadian Centennial"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Canadian_Centennial",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        },
+        {
+          "title": "Wikidata Q5029815",
+          "url": "https://www.wikidata.org/wiki/Q5029815",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-b46622141d",
+      "category": "news",
+      "title": "The United Kingdom Marine, &c., Broadcasting Act 1967 Declares Participation",
+      "summary": "The United Kingdom Marine, &c., Broadcasting (Offences) Act 1967 declares participation in offshore pirate radio illegal. Radio Caroline defies the act and continues broadcasting.",
+      "quality": "single-source",
+      "date": "1967-08-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-08-15"
+        },
+        {
+          "label": "Byline",
+          "value": "August 15, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "Marine, &c., Broadcasting (Offences) Act 1967"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Marine%2C_%26c.%2C_Broadcasting_(Offences)_Act_1967",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-e44377f978",
+      "category": "news",
+      "title": "BBC Radio Completely Restructures Its National Programming",
+      "summary": "In the United Kingdom, BBC Radio completely restructures its national programming: the Light Programme is split between new national pop station Radio 1 (modelled on the successful pirate station Radio London) and Radio 2; the cultural Third Programme is rebranded as Radio 3; and the primarily-talk Home Service becomes Radio 4.",
+      "quality": "single-source",
+      "date": "1967-09-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-09-30"
+        },
+        {
+          "label": "Byline",
+          "value": "September 30, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "BBC Radio 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/BBC_Radio_1",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-9307f3351a",
+      "category": "news",
+      "title": "The Venera 4 Probe Descends Through the Venusian Atmosphere",
+      "summary": "The Venera 4 probe descends through the Venusian atmosphere.",
+      "quality": "single-source",
+      "date": "1967-10-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-10-18"
+        },
+        {
+          "label": "Byline",
+          "value": "October 18, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "Venera 4"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Venera_4",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1967-fd3ee24806",
+      "category": "news",
+      "title": "Non-Central Total Solar Eclipse Took Place",
+      "summary": "A non-central total solar eclipse took place.",
+      "quality": "verified",
+      "date": "1967-11-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1967-11-02"
+        },
+        {
+          "label": "Byline",
+          "value": "November 2, 1967 · Wikipedia, events of 1967"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of November 2, 1967"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_November_2%2C_1967",
+      "sources": [
+        {
+          "title": "1967 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1967",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:08.128Z"
+        },
+        {
+          "title": "Wikidata Q7556573",
+          "url": "https://www.wikidata.org/wiki/Q7556573",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

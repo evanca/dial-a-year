@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "year": 1968,
+  "topic": "prices",
+  "contentVersion": "764bae3caaa5",
+  "generatedAt": "2026-11-02T14:44:44.400Z",
+  "reference": {
+    "year": 2026,
+    "through": "2026-09",
+    "months": 9,
+    "source": {
+      "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, Jan–Sep 2026 average",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "license": "Public domain (U.S. government work)"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "bls-cpi-1968",
+      "category": "prices",
+      "title": "$1 in 1968 = $9.55 in 2026",
+      "summary": "By the US consumer price index (CPI-U, US city average, all items), what cost $1 in 1968 cost $9.55 in 2026. This is inflation equivalence in US dollars, not the price of any one thing.",
+      "quality": "single-source",
+      "date": "1968",
+      "country": "US",
+      "facts": [
+        {
+          "label": "CPI-U 1968 average",
+          "value": "34.8"
+        },
+        {
+          "label": "CPI-U 2026 average",
+          "value": "332.2"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "CUUR0000SA0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, not seasonally adjusted",
+          "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:44.382Z"
+        }
+      ]
+    }
+  ]
+}

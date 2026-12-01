@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "year": 1972,
+  "topic": "music",
+  "contentVersion": "bbd7cc6b451a",
+  "generatedAt": "2026-11-06T18:45:34.349Z",
+  "artifacts": [
+    {
+      "id": "mb-97e0014d-a267-33a0-a868-bb4e2552918a",
+      "category": "music",
+      "title": "Got to Be There — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 1972-01-24.",
+      "quality": "verified",
+      "date": "1972-01-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1972-01-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/97e0014d-a267-33a0-a868-bb4e2552918a",
+      "sources": [
+        {
+          "title": "Got to Be There – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/97e0014d-a267-33a0-a868-bb4e2552918a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q19060",
+          "url": "https://www.wikidata.org/wiki/Q19060",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "08QvVJT8y6b0i2nH9mUeMj",
+      "spotifyAlbumId": "6pam66S3gqDo0Yy4cjlR9G",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fe4bb0e90e934da5761fdf3d"
+    },
+    {
+      "id": "mb-a6f0826e-9b27-3d75-b30c-e5d33235777a",
+      "category": "music",
+      "title": "Obscured by Clouds — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1972-06-03.",
+      "quality": "verified",
+      "date": "1972-06-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1972-06-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a6f0826e-9b27-3d75-b30c-e5d33235777a",
+      "sources": [
+        {
+          "title": "Obscured by Clouds – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a6f0826e-9b27-3d75-b30c-e5d33235777a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q210140",
+          "url": "https://www.wikidata.org/wiki/Q210140",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3HZKOTmpigZcWHxACjENyh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028cfc68977cb6988f5c3ad180"
+    },
+    {
+      "id": "mb-6c9ae3dd-32ad-472c-96be-69d0a3536261",
+      "category": "music",
+      "title": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars — David Bowie",
+      "summary": "Album by David Bowie, first released 1972-06-06.",
+      "quality": "verified",
+      "date": "1972-06-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1972-06-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6c9ae3dd-32ad-472c-96be-69d0a3536261",
+      "sources": [
+        {
+          "title": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6c9ae3dd-32ad-472c-96be-69d0a3536261",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q682846",
+          "url": "https://www.wikidata.org/wiki/Q682846",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "48D1hRORqJq52qsnUYZX56",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680"
+    },
+    {
+      "id": "mb-4838a3c9-fd2b-30a5-83eb-e32545b5d7fc",
+      "category": "music",
+      "title": "Exile on Main St. — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1972-05-12.",
+      "quality": "verified",
+      "date": "1972-05-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1972-05-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4838a3c9-fd2b-30a5-83eb-e32545b5d7fc",
+      "sources": [
+        {
+          "title": "Exile on Main St. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4838a3c9-fd2b-30a5-83eb-e32545b5d7fc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q217248",
+          "url": "https://www.wikidata.org/wiki/Q217248",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-de421f76-b558-3ebd-9d6b-57a6c9c2b2ff",
+      "category": "music",
+      "title": "Full Circle — The Doors",
+      "summary": "Album by The Doors, first released 1972-07.",
+      "quality": "partial",
+      "date": "1972-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Doors"
+        },
+        {
+          "label": "Released",
+          "value": "1972-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/de421f76-b558-3ebd-9d6b-57a6c9c2b2ff",
+      "sources": [
+        {
+          "title": "Full Circle – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/de421f76-b558-3ebd-9d6b-57a6c9c2b2ff",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q693627",
+          "url": "https://www.wikidata.org/wiki/Q693627",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "26Fac6kNgB6MLeoGVkmpKN",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a217433125ab8324ce5f7e09"
+    },
+    {
+      "id": "mb-d00243c5-adcf-3018-9aa7-1957d7a5a774",
+      "category": "music",
+      "title": "Machine Head — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1972-03-25.",
+      "quality": "verified",
+      "date": "1972-03-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1972-03-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d00243c5-adcf-3018-9aa7-1957d7a5a774",
+      "sources": [
+        {
+          "title": "Machine Head – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d00243c5-adcf-3018-9aa7-1957d7a5a774",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q211742",
+          "url": "https://www.wikidata.org/wiki/Q211742",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1EK3a0Yctg4d3nGQzE4Uty",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bc9b44e950d5440ff65ea926"
+    },
+    {
+      "id": "mb-5a59b948-1961-32ff-80d9-e970c7d4ebe9",
+      "category": "music",
+      "title": "Close to the Edge — Yes",
+      "summary": "Album by Yes, first released 1972-09-13.",
+      "quality": "verified",
+      "date": "1972-09-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Yes"
+        },
+        {
+          "label": "Released",
+          "value": "1972-09-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5a59b948-1961-32ff-80d9-e970c7d4ebe9",
+      "sources": [
+        {
+          "title": "Close to the Edge – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5a59b948-1961-32ff-80d9-e970c7d4ebe9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q686598",
+          "url": "https://www.wikidata.org/wiki/Q686598",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1uXol4dKqzMsUiqvHpwhZh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02593f4d2b1bcf28ac44459ddf"
+    },
+    {
+      "id": "mb-8c292627-3459-3852-8ebc-226c12db175d",
+      "category": "music",
+      "title": "Vol 4 — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1972-09-25.",
+      "quality": "verified",
+      "date": "1972-09-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1972-09-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8c292627-3459-3852-8ebc-226c12db175d",
+      "sources": [
+        {
+          "title": "Vol 4 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8c292627-3459-3852-8ebc-226c12db175d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q163950",
+          "url": "https://www.wikidata.org/wiki/Q163950",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4wWi3uFdpNLF8rxJ1dBYrq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0224fdb0eb9af29a5f34046362"
+    },
+    {
+      "id": "mb-13081627-5418-300c-af24-f65875ab61b7",
+      "category": "music",
+      "title": "Thick as a Brick — Jethro Tull",
+      "summary": "Album by Jethro Tull, first released 1972-02-18.",
+      "quality": "partial",
+      "date": "1972-02-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jethro Tull"
+        },
+        {
+          "label": "Released",
+          "value": "1972-02-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/13081627-5418-300c-af24-f65875ab61b7",
+      "sources": [
+        {
+          "title": "Thick as a Brick – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/13081627-5418-300c-af24-f65875ab61b7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q19076",
+          "url": "https://www.wikidata.org/wiki/Q19076",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1ZxChDw03SUFGUz0RC8A8M",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a9df5b3eff8dc6bdb6a7e550"
+    },
+    {
+      "id": "mb-0d2e284a-6e58-34a2-80bb-fee809a42755",
+      "category": "music",
+      "title": "Lonesome Crow — Scorpions",
+      "summary": "Album by Scorpions, first released 1972-02-09.",
+      "quality": "verified",
+      "date": "1972-02-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Scorpions"
+        },
+        {
+          "label": "Released",
+          "value": "1972-02-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0d2e284a-6e58-34a2-80bb-fee809a42755",
+      "sources": [
+        {
+          "title": "Lonesome Crow – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0d2e284a-6e58-34a2-80bb-fee809a42755",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q164515",
+          "url": "https://www.wikidata.org/wiki/Q164515",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1jckpiOg3vEQwJBcfA1Utu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02889a57efc732458a22aa67aa"
+    },
+    {
+      "id": "mb-6c8345df-f822-33af-b64a-eff2e46941b9",
+      "category": "music",
+      "title": "Transformer — Lou Reed",
+      "summary": "Album by Lou Reed, first released 1972-11-08.",
+      "quality": "verified",
+      "date": "1972-11-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lou Reed"
+        },
+        {
+          "label": "Released",
+          "value": "1972-11-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6c8345df-f822-33af-b64a-eff2e46941b9",
+      "sources": [
+        {
+          "title": "Transformer – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6c8345df-f822-33af-b64a-eff2e46941b9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q631153",
+          "url": "https://www.wikidata.org/wiki/Q631153",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3JKDzf9F11y9kjWnehKna1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c358c5153735d9da2d1f5f95"
+    },
+    {
+      "id": "mb-e17f2d6e-7849-37f9-a6d8-cda4d59cea28",
+      "category": "music",
+      "title": "Honky Château — Elton John",
+      "summary": "Album by Elton John, first released 1972-05-19.",
+      "quality": "verified",
+      "date": "1972-05-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elton John"
+        },
+        {
+          "label": "Released",
+          "value": "1972-05-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e17f2d6e-7849-37f9-a6d8-cda4d59cea28",
+      "sources": [
+        {
+          "title": "Honky Château – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e17f2d6e-7849-37f9-a6d8-cda4d59cea28",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:45:39.305Z"
+        },
+        {
+          "title": "Wikidata Q1753042",
+          "url": "https://www.wikidata.org/wiki/Q1753042",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2ei2X6ghPnw7YRwQtAH075",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023009007708ab5134936a58b3"
+    }
+  ]
+}

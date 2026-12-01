@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "year": 1955,
+  "topic": "news",
+  "contentVersion": "712d5ca61044",
+  "generatedAt": "2026-11-20T12:05:48.263Z",
+  "artifacts": [
+    {
+      "id": "loc-sn81002003-1955-01-03-1",
+      "category": "news",
+      "title": "The American Citizen, January 3, 1955",
+      "summary": "Front page of The American Citizen (Omaha, Neb.) for January 3, 1955, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1955-01-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The American Citizen"
+        },
+        {
+          "label": "Place",
+          "value": "Omaha, Neb."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn81002003/1955-01-03/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The American citizen, 1955-01-03",
+          "url": "https://www.loc.gov/resource/sn81002003/1955-01-03/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn83016844-1955-02-03-1",
+      "category": "news",
+      "title": "Twin City Observer, February 3, 1955",
+      "summary": "Front page of Twin City Observer (Minneapolis, Minn.) for February 3, 1955, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1955-02-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Twin City Observer"
+        },
+        {
+          "label": "Place",
+          "value": "Minneapolis, Minn."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn83016844/1955-02-03/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Twin City observer, 1955-02-03",
+          "url": "https://www.loc.gov/resource/sn83016844/1955-02-03/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn78003992-1955-03-04-1",
+      "category": "news",
+      "title": "Summit County Labor News, March 4, 1955",
+      "summary": "Front page of Summit County Labor News (Akron, Ohio) for March 4, 1955, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1955-03-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Summit County Labor News"
+        },
+        {
+          "label": "Place",
+          "value": "Akron, Ohio"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn78003992/1955-03-04/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Summit County labor news, 1955-03-04",
+          "url": "https://www.loc.gov/resource/sn78003992/1955-03-04/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn85034357-1955-04-01-1",
+      "category": "news",
+      "title": "Clinch Valley News, April 1, 1955",
+      "summary": "Front page of Clinch Valley News (Jeffersonville, Va.) for April 1, 1955, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1955-04-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Clinch Valley News"
+        },
+        {
+          "label": "Place",
+          "value": "Jeffersonville, Va."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn85034357/1955-04-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Clinch Valley news, 1955-04-01",
+          "url": "https://www.loc.gov/resource/sn85034357/1955-04-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn90060766-1955-05-05-1",
+      "category": "news",
+      "title": "The Prison Mirror, May 5, 1955",
+      "summary": "Front page of The Prison Mirror (Stillwater, Minn.) for May 5, 1955, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1955-05-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The Prison Mirror"
+        },
+        {
+          "label": "Place",
+          "value": "Stillwater, Minn."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn90060766/1955-05-05/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The prison mirror, 1955-05-05",
+          "url": "https://www.loc.gov/resource/sn90060766/1955-05-05/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn95047246-1955-08-04-1",
+      "category": "news",
+      "title": "The Brooksville Journal, August 4, 1955",
+      "summary": "Front page of The Brooksville Journal for August 4, 1955, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1955-08-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The Brooksville Journal"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn95047246/1955-08-04/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The Brooksville journal, 1955-08-04",
+          "url": "https://www.loc.gov/resource/sn95047246/1955-08-04/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn91050109-1955-09-01-1",
+      "category": "news",
+      "title": "Pick And Shovel, September 1, 1955",
+      "summary": "Front page of Pick And Shovel (Bauxite, Ark.) for September 1, 1955, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1955-09-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Pick And Shovel"
+        },
+        {
+          "label": "Place",
+          "value": "Bauxite, Ark."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn91050109/1955-09-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Pick and shovel, 1955-09-01",
+          "url": "https://www.loc.gov/resource/sn91050109/1955-09-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn83016244-1955-12-01-1",
+      "category": "news",
+      "title": "The Key West Citizen, December 1, 1955",
+      "summary": "Front page of The Key West Citizen (Key West, Fla.) for December 1, 1955, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1955-12-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The Key West Citizen"
+        },
+        {
+          "label": "Place",
+          "value": "Key West, Fla."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn83016244/1955-12-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The Key West citizen, 1955-12-01",
+          "url": "https://www.loc.gov/resource/sn83016244/1955-12-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

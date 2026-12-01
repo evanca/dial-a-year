@@ -1,0 +1,127 @@
+/* The 1960s–70s objects, from the mock's kodachrome.css:
+   an LP, a drive-in ticket, a postcard's message side, a clipped coupon,
+   an Instamatic print and a folded front page.
+   Objects are not skin-scoped: a skin only chooses which ones its faces
+   build (faces.js). Every one reads fully with no image. */
+.yb {
+  & .k-sticker {
+    position: absolute; z-index: 3; padding: 3px 10px; border-radius: 999px; rotate: -6deg;
+    background: #ffb066; color: #2b1f17; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+    font: 600 16px/1.2 var(--font-date); font-variant-numeric: lining-nums;
+  }
+
+  /* Music: rainbow arcs on the sleeve, the record slid out on the right. */
+  & .lp { aspect-ratio: 1; border-radius: 2px; background: #2b2356; isolation: isolate; }
+  & .lp__art {
+    position: absolute; inset: 0; border-radius: 2px;
+    background: radial-gradient(circle at 0 100%, #7a1410 0 24%, #ec5109 24% 38%, #ffb066 38% 52%, #efe3c6 52% 60%, #2b2356 60%);
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.3), inset -10px 0 18px rgba(0, 0, 0, 0.35);
+  }
+  & .lp__disc {
+    position: absolute; z-index: -1; top: 4%; right: -14%; width: 92%; aspect-ratio: 1; border-radius: 50%;
+    background: radial-gradient(circle, #efe3c6 0 2%, #ec5109 2.5% 17%, #111 17.5% 19%, #1a1517 19.5% 100%);
+    box-shadow: 0 10px 20px rgba(8, 3, 2, 0.6);
+  }
+  & .lp__label {
+    position: absolute; right: 7%; top: 8%; width: 58%; padding: 9px 12px 10px; border-radius: 6px;
+    background: #f4ead2; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+  }
+  & .lp__title { font: 700 16px/1.2 var(--font-read); color: #2b1f17; }
+  & .lp__artist { margin-top: 2px; font: 15px/1.25 var(--font-read); color: #5c4838; }
+  & .lp .k-sticker { right: 10%; bottom: 10%; }
+
+  /* Movies: an amber drive-in ticket. The title and date sit centred in
+     the body; the clamped title has no padding of its own, so no fourth
+     line shows. */
+  & .drivein {
+    /* No overflow clip: the aspect ratio is then a least height, and the
+       ticket grows when wider text spacing needs it (WCAG 1.4.12). The
+       head rounds its own corners instead. */
+    aspect-ratio: 0.7; display: flex; flex-direction: column; border-radius: 9px;
+    background: linear-gradient(#ffbd7d, #ffb066 60%, #f5a258); container-type: inline-size;
+  }
+  & .drivein__head {
+    flex: none; padding: 8px 6px 7px; text-align: center; background: #7a1410; color: #f4ead2; border-radius: 9px 9px 0 0;
+    font: 800 15px/1 var(--font-read); letter-spacing: 0.18em;
+  }
+  & .drivein__body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 8px 11px; }
+  & .drivein__title { flex: none; font: 700 16px/1.2 var(--font-read); color: #2b1f17; }
+  & .drivein .date { color: #2b1f17; }
+  /* One line with clear paper on both sides; a ticket too narrow for that
+     breaks it in two rather than let it touch the edge. */
+  & .drivein__admit {
+    flex: none; padding: 8px 12px; text-align: center; border-top: 2px dashed rgba(122, 20, 16, 0.55); white-space: nowrap;
+    font: 800 15px/1.1 var(--font-read); color: #7a1410;
+  }
+  @container (max-width: 148px) {
+    & .drivein__admit { white-space: normal; text-wrap: balance; }
+  }
+
+  /* Events: the message side of a picture postcard, stamped and franked. */
+  & .pcback {
+    aspect-ratio: 1.45; padding: 12px 12px 12px 14px; background: #f4ead2;
+    display: grid; grid-template-columns: 1fr 30%; grid-template-rows: auto 1fr; column-gap: 10px;
+  }
+  & .pcback .date { grid-column: 1; align-self: end; color: #5c4838; }
+  & .pcback__caption { grid-column: 1; grid-row: 2; align-self: start; margin-top: 6px; font: 15px/1.35 var(--font-read); color: #2b1f17; }
+  & .pcback__right {
+    grid-column: 2; grid-row: 1 / 3; position: relative; border-left: 1px solid rgba(92, 72, 56, 0.45); padding-left: 10px;
+    background: linear-gradient(transparent 62%, rgba(92, 72, 56, 0.45) 62% calc(62% + 1px), transparent 0),
+                linear-gradient(transparent 78%, rgba(92, 72, 56, 0.45) 78% calc(78% + 1px), transparent 0);
+    background-clip: content-box;
+  }
+  & .pcback__stamp {
+    display: block; width: 36px; height: 44px; margin-left: auto; padding: 4px;
+    background: #ec5109 content-box; outline: 4px solid #f4ead2; outline-offset: -4px;
+    box-shadow: 0 0 0 1px rgba(92, 72, 56, 0.35);
+  }
+  & .pcback__stamp::after { content: ""; display: block; width: 100%; height: 100%; background: radial-gradient(circle at 50% 70%, #ffb066 0 30%, #ec5109 31%); }
+  & .pcback__frank {
+    position: absolute; right: 22px; top: 8px; width: 46px; height: 30px; pointer-events: none;
+    background: repeating-linear-gradient(transparent 0 5px, rgba(43, 35, 86, 0.7) 5px 7px);
+    mask: radial-gradient(ellipse 50% 70% at 50% 50%, #000 60%, transparent 62%);
+  }
+  @media (max-width: 600px) {
+    & .pcback { grid-template-columns: 1fr; aspect-ratio: auto; }
+    & .pcback__right { display: none; }
+  }
+
+  /* Prices: a coupon clipped from the paper. The cut line is drawn inside,
+     so the focus ring (an outline) still shows. */
+  & .coupon { padding: 0 0 18px; text-align: center; background: #f4ead2; }
+  & .coupon::before { content: ""; position: absolute; inset: 8px; border: 3px dashed #ec5109; pointer-events: none; }
+  & .coupon__head { margin: 16px 16px 10px; padding: 4px 0; background: #7a1410; color: #f4ead2; font: 800 15px/1.2 var(--font-read); letter-spacing: 0.2em; }
+  & .coupon__big { padding: 0 16px; font: 600 21px/1.12 var(--font-date); font-variant-numeric: lining-nums; color: #2b1f17; }
+  & .coupon__small { margin-top: 6px; padding: 0 16px; font: 15px/1.35 var(--font-read); color: #5c4838; }
+  & .coupon .price-note { padding: 0 16px; }
+  & .coupon .teaser { padding: 0 16px; }
+
+  /* People: a square Instamatic print, a warm cast, a typed gummed label. */
+  & .k-print { padding: 7% 7% 46px; border-radius: 6px; background: #f6f0e2; }
+  & .k-print__photo { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 10px; background: #2a1820; }
+  & .k-print__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; filter: saturate(1.15) sepia(0.12); }
+  & .k-print__photo { container-type: inline-size; }
+  & .k-print__photo.no-photo { --np-hi: #f9e8c4; --np-bg: #e6b77a; --np-ink: #7a2410; }
+  & .k-print__photo:not(.fill)::after { content: ""; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(236, 81, 9, 0.22), transparent 55%, rgba(122, 20, 16, 0.3)); }
+  & .k-print__label {
+    position: absolute; left: 10%; right: 10%; bottom: 10px; padding: 5px 10px 6px; border-radius: 5px; rotate: 1.5deg;
+    background: #fbf6e8; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(122, 20, 16, 0.35);
+  }
+  & .k-print__name { font: 700 16px/1.2 var(--font-read); color: #2b1f17; }
+  & .k-print__label .date { font-size: 16px; }
+
+  /* News: a folded afternoon front page under a crimson masthead band. */
+  & .frontpage {
+    padding: 0 14px 14px;
+    background: linear-gradient(transparent 57%, rgba(92, 72, 56, 0.16) 58%, rgba(255, 255, 255, 0.3) 59%, transparent 61%), #ece5d3;
+  }
+  & .frontpage__mast { display: block; height: 22px; margin: 0 -14px; background: #7a1410; box-shadow: 0 4px 0 #ece5d3, 0 5px 0 #7a1410; }
+  & .frontpage__date { margin-top: 12px; padding-bottom: 4px; border-bottom: 1px solid #5c4838; font: 600 15px/1.2 var(--font-ui); color: #5c4838; }
+  & .frontpage__head { margin-top: 8px; font: 600 21px/1.1 var(--font-date); color: #2b1f17; }
+  & .frontpage__cols {
+    display: block; height: 28px; margin-top: 10px;
+    background: repeating-linear-gradient(90deg, transparent 0 4px, rgba(92, 72, 56, 0.22) 4px 30%, transparent 30% 34%);
+    mask: repeating-linear-gradient(transparent 0 3px, #000 3px 7px);
+  }
+  & .frontpage .teaser { margin-top: 12px; }
+}

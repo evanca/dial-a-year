@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "year": 1981,
+  "topic": "events",
+  "contentVersion": "d708920e0b71",
+  "generatedAt": "2026-11-07T19:19:04.594Z",
+  "artifacts": [
+    {
+      "id": "wp-1981-fba99af1cf",
+      "category": "events",
+      "title": "The first London Marathon starts, with 7,500 runners.",
+      "summary": "The first London Marathon starts, with 7,500 runners.",
+      "quality": "single-source",
+      "date": "1981-03-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-03-29"
+        },
+        {
+          "label": "About",
+          "value": "London Marathon"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/London_Marathon",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-56d9c8a379",
+      "category": "events",
+      "title": "UK pop group Bucks Fizz's song \"Making Your Mind Up\" wins the 1981 Eurovision Song Contest in Dublin, Ireland.",
+      "summary": "UK pop group Bucks Fizz's song \"Making Your Mind Up\" wins the 1981 Eurovision Song Contest in Dublin, Ireland.",
+      "quality": "verified",
+      "date": "1981-04-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-04-04"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1981"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ESC_1981_Map_2.svg/960px-ESC_1981_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 1981",
+          "rights": "CC BY-SA 4.0 · ImStevan",
+          "source": {
+            "title": "File:ESC_1981_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_1981_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1981",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        },
+        {
+          "title": "Wikidata Q211752",
+          "url": "https://www.wikidata.org/wiki/Q211752",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-714e34e93d",
+      "category": "events",
+      "title": "The first Coca-Cola bottling plant in China is opened.",
+      "summary": "The first Coca-Cola bottling plant in China is opened.",
+      "quality": "single-source",
+      "date": "1981-04-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-04-15"
+        },
+        {
+          "label": "About",
+          "value": "Coca-Cola"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Coca-Cola",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-3cc1ce7a50",
+      "category": "events",
+      "title": "The Jamaican reggae singer Bob Marley dies at age 36 from cancer.",
+      "summary": "The Jamaican reggae singer Bob Marley dies at age 36 from cancer.",
+      "quality": "single-source",
+      "date": "1981-05-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-05-11"
+        },
+        {
+          "label": "About",
+          "value": "Cancer"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Tumor_Mesothelioma2_legend.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Cancer",
+          "rights": "CC BY-SA 4.0 · Stevenfruitsmaak",
+          "source": {
+            "title": "File:Tumor_Mesothelioma2_legend.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATumor_Mesothelioma2_legend.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cancer",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-2889230e1a",
+      "category": "events",
+      "title": "Raiders of the Lost Ark, the first film of the Indiana Jones franchise is released in theaters in the United States.",
+      "summary": "Raiders of the Lost Ark, the first film of the Indiana Jones franchise is released in theaters in the United States.",
+      "quality": "single-source",
+      "date": "1981-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-06-12"
+        },
+        {
+          "label": "About",
+          "value": "Raiders of the Lost Ark"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-251ad807b0",
+      "category": "events",
+      "title": "The Lockheed F-117 Nighthawk Stealth Fighter makes its first flight at Groom Lake (Area 51), Nevada.",
+      "summary": "The Lockheed F-117 Nighthawk Stealth Fighter makes its first flight at Groom Lake (Area 51), Nevada.",
+      "quality": "single-source",
+      "date": "1981-06-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-06-18"
+        },
+        {
+          "label": "About",
+          "value": "Lockheed F-117 Nighthawk"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-3811994393",
+      "category": "events",
+      "title": "Donkey Kong is released in Japan by Nintendo, marking the first release in both the Donkey Kong and Mario series of games.",
+      "summary": "Donkey Kong is released in Japan by Nintendo, marking the first release in both the Donkey Kong and Mario series of games. The arcade game proves to be Nintendo's first major hit.",
+      "quality": "single-source",
+      "date": "1981-07-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-07-09"
+        },
+        {
+          "label": "About",
+          "value": "Mario"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mario",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-5428899dc1",
+      "category": "events",
+      "title": "A worldwide television audience of over 750 million people watch the Wedding of Prince Charles and Lady Diana Spencer at St Paul's…",
+      "summary": "A worldwide television audience of over 750 million people watch the Wedding of Prince Charles and Lady Diana Spencer at St Paul's Cathedral in London, UK.",
+      "quality": "verified",
+      "date": "1981-07-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-07-29"
+        },
+        {
+          "label": "About",
+          "value": "Wedding of Prince Charles and Lady Diana Spencer"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Wedding_of_Prince_Charles_and_Lady_Diana.jpg/960px-Wedding_of_Prince_Charles_and_Lady_Diana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Wedding of Prince Charles and Lady Diana Spencer",
+          "rights": "Public domain · United Press International",
+          "source": {
+            "title": "File:Wedding_of_Prince_Charles_and_Lady_Diana.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWedding_of_Prince_Charles_and_Lady_Diana.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wedding_of_Prince_Charles_and_Lady_Diana_Spencer",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        },
+        {
+          "title": "Wikidata Q1094155",
+          "url": "https://www.wikidata.org/wiki/Q1094155",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-f4077763dc",
+      "category": "events",
+      "title": "The original Model 5150 IBM PC (with a 4.77 MHz Intel 8088 processor) is released in the United States at a base price of $1,565.",
+      "summary": "The original Model 5150 IBM PC (with a 4.77 MHz Intel 8088 processor) is released in the United States at a base price of $1,565.",
+      "quality": "single-source",
+      "date": "1981-08-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-08-12"
+        },
+        {
+          "label": "About",
+          "value": "IBM Personal Computer"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/IBM_Personal_Computer_badge_recreation.svg/960px-IBM_Personal_Computer_badge_recreation.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "IBM Personal Computer",
+          "rights": "Public domain · Own work (based on graphics by International Business Machines Corporation)",
+          "source": {
+            "title": "File:IBM_Personal_Computer_badge_recreation.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIBM_Personal_Computer_badge_recreation.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-19de28a1e0",
+      "category": "events",
+      "title": "Belize, formerly British Honduras, gains its independence from the United Kingdom.",
+      "summary": "Belize, formerly British Honduras, gains its independence from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1981-09-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-09-21"
+        },
+        {
+          "label": "About",
+          "value": "Belize"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_British_Honduras_%281919%E2%80%931981%29.svg/960px-Flag_of_British_Honduras_%281919%E2%80%931981%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "British Honduras",
+          "rights": "CC BY-SA 3.0 · Heraldry",
+          "source": {
+            "title": "File:Flag_of_British_Honduras_(1919–1981).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_British_Honduras_(1919%E2%80%931981).svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Belize",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-11bd454bba",
+      "category": "events",
+      "title": "TGV high-speed rail service between Paris and Lyon, France, begins.",
+      "summary": "TGV high-speed rail service between Paris and Lyon, France, begins.",
+      "quality": "single-source",
+      "date": "1981-09-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-09-27"
+        },
+        {
+          "label": "About",
+          "value": "TGV"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/TGV",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1981-0e4c15b9f2",
+      "category": "events",
+      "title": "Antigua and Barbuda gains independence from the United Kingdom.",
+      "summary": "Antigua and Barbuda gains independence from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1981-11-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1981-11-01"
+        },
+        {
+          "label": "About",
+          "value": "Antigua and Barbuda"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+      "sources": [
+        {
+          "title": "1981 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:05.658Z"
+        }
+      ]
+    }
+  ]
+}

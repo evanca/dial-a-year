@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "year": 1974,
+  "topic": "prices",
+  "contentVersion": "f78c8ef3a28a",
+  "generatedAt": "2026-11-02T14:44:46.397Z",
+  "reference": {
+    "year": 2026,
+    "through": "2026-09",
+    "months": 9,
+    "source": {
+      "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, Jan–Sep 2026 average",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "license": "Public domain (U.S. government work)"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "bls-cpi-1974",
+      "category": "prices",
+      "title": "$1 in 1974 = $6.74 in 2026",
+      "summary": "By the US consumer price index (CPI-U, US city average, all items), what cost $1 in 1974 cost $6.74 in 2026. This is inflation equivalence in US dollars, not the price of any one thing.",
+      "quality": "single-source",
+      "date": "1974",
+      "country": "US",
+      "facts": [
+        {
+          "label": "CPI-U 1974 average",
+          "value": "49.3"
+        },
+        {
+          "label": "CPI-U 2026 average",
+          "value": "332.2"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "CUUR0000SA0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, not seasonally adjusted",
+          "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:46.387Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2012,
+  "topic": "movies",
+  "contentVersion": "d5fb1f685d3c",
+  "generatedAt": "2026-11-07T19:28:48.548Z",
+  "artifacts": [
+    {
+      "id": "tmdb-22970",
+      "category": "movies",
+      "horror": true,
+      "title": "The Cabin in the Woods",
+      "summary": "Five friends set out for a weekend at a remote cabin in the woods, expecting nothing more than fun and relaxation.",
+      "quality": "single-source",
+      "date": "2012-04-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-04-12"
+        },
+        {
+          "label": "Director",
+          "value": "Drew Goddard"
+        },
+        {
+          "label": "Starring",
+          "value": "Kristen Connolly, Fran Kranz, Chris Hemsworth"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zZZe5wn0udlhMtdlDjN4NB72R6e.jpg",
+          "alt": "Poster for The Cabin in the Woods",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Cabin in the Woods – TMDB",
+            "url": "https://www.themoviedb.org/movie/22970",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/22970",
+      "sources": [
+        {
+          "title": "The Cabin in the Woods – TMDB",
+          "url": "https://www.themoviedb.org/movie/22970",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-24428",
+      "category": "movies",
+      "title": "The Avengers",
+      "summary": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster.",
+      "quality": "single-source",
+      "date": "2012-04-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-04-25"
+        },
+        {
+          "label": "Director",
+          "value": "Joss Whedon"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Downey Jr., Chris Evans, Mark Ruffalo"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+          "alt": "Poster for The Avengers",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Avengers – TMDB",
+            "url": "https://www.themoviedb.org/movie/24428",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/24428",
+      "sources": [
+        {
+          "title": "The Avengers – TMDB",
+          "url": "https://www.themoviedb.org/movie/24428",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-68718",
+      "category": "movies",
+      "title": "Django Unchained",
+      "summary": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+      "quality": "single-source",
+      "date": "2012-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Quentin Tarantino"
+        },
+        {
+          "label": "Starring",
+          "value": "Jamie Foxx, Christoph Waltz, Leonardo DiCaprio"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+          "alt": "Poster for Django Unchained",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Django Unchained – TMDB",
+            "url": "https://www.themoviedb.org/movie/68718",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/68718",
+      "sources": [
+        {
+          "title": "Django Unchained – TMDB",
+          "url": "https://www.themoviedb.org/movie/68718",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-49026",
+      "category": "movies",
+      "title": "The Dark Knight Rises",
+      "summary": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department.",
+      "quality": "single-source",
+      "date": "2012-07-17",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-07-17"
+        },
+        {
+          "label": "Director",
+          "value": "Christopher Nolan"
+        },
+        {
+          "label": "Starring",
+          "value": "Christian Bale, Gary Oldman, Tom Hardy"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+          "alt": "Poster for The Dark Knight Rises",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Dark Knight Rises – TMDB",
+            "url": "https://www.themoviedb.org/movie/49026",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/49026",
+      "sources": [
+        {
+          "title": "The Dark Knight Rises – TMDB",
+          "url": "https://www.themoviedb.org/movie/49026",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-70160",
+      "category": "movies",
+      "title": "The Hunger Games",
+      "summary": "In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
+      "quality": "single-source",
+      "date": "2012-03-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-03-12"
+        },
+        {
+          "label": "Director",
+          "value": "Gary Ross"
+        },
+        {
+          "label": "Starring",
+          "value": "Jennifer Lawrence, Josh Hutcherson, Liam Hemsworth"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
+          "alt": "Poster for The Hunger Games",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Hunger Games – TMDB",
+            "url": "https://www.themoviedb.org/movie/70160",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/70160",
+      "sources": [
+        {
+          "title": "The Hunger Games – TMDB",
+          "url": "https://www.themoviedb.org/movie/70160",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-49051",
+      "category": "movies",
+      "title": "The Hobbit: An Unexpected Journey",
+      "summary": "Bilbo Baggins, a hobbit enjoying his quiet life, is swept into an epic quest by Gandalf the Grey and thirteen dwarves who seek to reclaim their mountain home from Smaug, the dragon.",
+      "quality": "single-source",
+      "date": "2012-12-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-12-12"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Jackson"
+        },
+        {
+          "label": "Starring",
+          "value": "Martin Freeman, Ian McKellen, Richard Armitage"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yHA9Fc37VmpUA5UncTxxo3rTGVA.jpg",
+          "alt": "Poster for The Hobbit: An Unexpected Journey",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Hobbit: An Unexpected Journey – TMDB",
+            "url": "https://www.themoviedb.org/movie/49051",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/49051",
+      "sources": [
+        {
+          "title": "The Hobbit: An Unexpected Journey – TMDB",
+          "url": "https://www.themoviedb.org/movie/49051",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1930",
+      "category": "movies",
+      "title": "The Amazing Spider-Man",
+      "summary": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
+      "quality": "single-source",
+      "date": "2012-06-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-06-23"
+        },
+        {
+          "label": "Director",
+          "value": "Marc Webb"
+        },
+        {
+          "label": "Starring",
+          "value": "Andrew Garfield, Emma Stone, Rhys Ifans"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jexoNYnPd6vVrmygwF6QZmWPFdu.jpg",
+          "alt": "Poster for The Amazing Spider-Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Amazing Spider-Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/1930",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1930",
+      "sources": [
+        {
+          "title": "The Amazing Spider-Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/1930",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-37724",
+      "category": "movies",
+      "title": "Skyfall",
+      "summary": "When Bond's latest assignment goes gravely wrong, agents around the world are exposed and MI6 headquarters is attacked.",
+      "quality": "single-source",
+      "date": "2012-10-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-10-24"
+        },
+        {
+          "label": "Director",
+          "value": "Sam Mendes"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Craig, Judi Dench, Javier Bardem"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/d0IVecFQvsGdSbnMAHqiYsNYaJT.jpg",
+          "alt": "Poster for Skyfall",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Skyfall – TMDB",
+            "url": "https://www.themoviedb.org/movie/37724",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/37724",
+      "sources": [
+        {
+          "title": "Skyfall – TMDB",
+          "url": "https://www.themoviedb.org/movie/37724",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-62177",
+      "category": "movies",
+      "title": "Brave",
+      "summary": "In the mystical Scottish Highlands, Merida is the princess of a kingdom ruled by King Fergus and Queen Elinor.",
+      "quality": "single-source",
+      "date": "2012-06-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-06-21"
+        },
+        {
+          "label": "Director",
+          "value": "Mark Andrews"
+        },
+        {
+          "label": "Starring",
+          "value": "Kelly Macdonald, Emma Thompson, Billy Connolly"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg",
+          "alt": "Poster for Brave",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Brave – TMDB",
+            "url": "https://www.themoviedb.org/movie/62177",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/62177",
+      "sources": [
+        {
+          "title": "Brave – TMDB",
+          "url": "https://www.themoviedb.org/movie/62177",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-87827",
+      "category": "movies",
+      "title": "Life of Pi",
+      "summary": "The story of an Indian boy named Pi, a zookeeper's son who finds himself in the company of a hyena, zebra, orangutan, and a Bengal tiger after a shipwreck sets them adrift in the Pacific Ocean.",
+      "quality": "single-source",
+      "date": "2012-11-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2012-11-20"
+        },
+        {
+          "label": "Director",
+          "value": "Ang Lee"
+        },
+        {
+          "label": "Starring",
+          "value": "Suraj Sharma, Irrfan Khan, Ayush Tandon"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iLgRu4hhSr6V1uManX6ukDriiSc.jpg",
+          "alt": "Poster for Life of Pi",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Life of Pi – TMDB",
+            "url": "https://www.themoviedb.org/movie/87827",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:28:48.829Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/87827",
+      "sources": [
+        {
+          "title": "Life of Pi – TMDB",
+          "url": "https://www.themoviedb.org/movie/87827",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:28:48.829Z"
+        }
+      ]
+    }
+  ]
+}

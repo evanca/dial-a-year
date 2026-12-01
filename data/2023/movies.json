@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2023,
+  "topic": "movies",
+  "contentVersion": "177f9556cc0a",
+  "generatedAt": "2026-11-07T19:34:18.938Z",
+  "artifacts": [
+    {
+      "id": "tmdb-507089",
+      "category": "movies",
+      "horror": true,
+      "title": "Five Nights at Freddy's",
+      "summary": "Recently fired and desperate for work, a troubled young man named Mike agrees to take a position as a night security guard at an abandoned theme restaurant: Freddy Fazbear's Pizzeria.",
+      "quality": "single-source",
+      "date": "2023-10-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-10-25"
+        },
+        {
+          "label": "Director",
+          "value": "Emma Tammi"
+        },
+        {
+          "label": "Starring",
+          "value": "Josh Hutcherson, Piper Rubio, Elizabeth Lail"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7BpNtNfxuocYEVREzVMO75hso1l.jpg",
+          "alt": "Poster for Five Nights at Freddy's",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Five Nights at Freddy's – TMDB",
+            "url": "https://www.themoviedb.org/movie/507089",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/507089",
+      "sources": [
+        {
+          "title": "Five Nights at Freddy's – TMDB",
+          "url": "https://www.themoviedb.org/movie/507089",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-872585",
+      "category": "movies",
+      "title": "Oppenheimer",
+      "summary": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+      "quality": "single-source",
+      "date": "2023-07-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-07-19"
+        },
+        {
+          "label": "Director",
+          "value": "Christopher Nolan"
+        },
+        {
+          "label": "Starring",
+          "value": "Cillian Murphy, Emily Blunt, Matt Damon"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+          "alt": "Poster for Oppenheimer",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Oppenheimer – TMDB",
+            "url": "https://www.themoviedb.org/movie/872585",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/872585",
+      "sources": [
+        {
+          "title": "Oppenheimer – TMDB",
+          "url": "https://www.themoviedb.org/movie/872585",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-346698",
+      "category": "movies",
+      "title": "Barbie",
+      "summary": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land.",
+      "quality": "single-source",
+      "date": "2023-07-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-07-19"
+        },
+        {
+          "label": "Director",
+          "value": "Greta Gerwig"
+        },
+        {
+          "label": "Starring",
+          "value": "Margot Robbie, Ryan Gosling, America Ferrera"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+          "alt": "Poster for Barbie",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Barbie – TMDB",
+            "url": "https://www.themoviedb.org/movie/346698",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/346698",
+      "sources": [
+        {
+          "title": "Barbie – TMDB",
+          "url": "https://www.themoviedb.org/movie/346698",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-502356",
+      "category": "movies",
+      "title": "The Super Mario Bros. Movie",
+      "summary": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world.",
+      "quality": "single-source",
+      "date": "2023-04-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-04-05"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Jelenic"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Pratt, Anya Taylor-Joy, Charlie Day"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg",
+          "alt": "Poster for The Super Mario Bros. Movie",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Super Mario Bros. Movie – TMDB",
+            "url": "https://www.themoviedb.org/movie/502356",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/502356",
+      "sources": [
+        {
+          "title": "The Super Mario Bros. Movie – TMDB",
+          "url": "https://www.themoviedb.org/movie/502356",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-569094",
+      "category": "movies",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "summary": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence.",
+      "quality": "single-source",
+      "date": "2023-05-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-05-31"
+        },
+        {
+          "label": "Director",
+          "value": "Kemp Powers"
+        },
+        {
+          "label": "Starring",
+          "value": "Shameik Moore, Hailee Steinfeld, Oscar Isaac"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+          "alt": "Poster for Spider-Man: Across the Spider-Verse",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spider-Man: Across the Spider-Verse – TMDB",
+            "url": "https://www.themoviedb.org/movie/569094",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/569094",
+      "sources": [
+        {
+          "title": "Spider-Man: Across the Spider-Verse – TMDB",
+          "url": "https://www.themoviedb.org/movie/569094",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-447365",
+      "category": "movies",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "summary": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own.",
+      "quality": "single-source",
+      "date": "2023-05-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-05-03"
+        },
+        {
+          "label": "Director",
+          "value": "James Gunn"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Pratt, Zoe Saldaña, Dave Bautista"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+          "alt": "Poster for Guardians of the Galaxy Vol. 3",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Guardians of the Galaxy Vol. 3 – TMDB",
+            "url": "https://www.themoviedb.org/movie/447365",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/447365",
+      "sources": [
+        {
+          "title": "Guardians of the Galaxy Vol. 3 – TMDB",
+          "url": "https://www.themoviedb.org/movie/447365",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-603692",
+      "category": "movies",
+      "title": "John Wick: Chapter 4",
+      "summary": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table.",
+      "quality": "single-source",
+      "date": "2023-03-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-03-21"
+        },
+        {
+          "label": "Director",
+          "value": "Chad Stahelski"
+        },
+        {
+          "label": "Starring",
+          "value": "Keanu Reeves, Donnie Yen, Bill Skarsgård"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
+          "alt": "Poster for John Wick: Chapter 4",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "John Wick: Chapter 4 – TMDB",
+            "url": "https://www.themoviedb.org/movie/603692",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/603692",
+      "sources": [
+        {
+          "title": "John Wick: Chapter 4 – TMDB",
+          "url": "https://www.themoviedb.org/movie/603692",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-385687",
+      "category": "movies",
+      "title": "Fast X",
+      "summary": "Over many missions and against impossible odds, Dom Toretto and his family have outsmarted, out-nerved and outdriven every foe in their path.",
+      "quality": "single-source",
+      "date": "2023-05-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-05-17"
+        },
+        {
+          "label": "Director",
+          "value": "Louis Leterrier"
+        },
+        {
+          "label": "Starring",
+          "value": "Vin Diesel, Michelle Rodriguez, Tyrese Gibson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fiVW06jE7z9YnO4trhaMEdclSiC.jpg",
+          "alt": "Poster for Fast X",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fast X – TMDB",
+            "url": "https://www.themoviedb.org/movie/385687",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/385687",
+      "sources": [
+        {
+          "title": "Fast X – TMDB",
+          "url": "https://www.themoviedb.org/movie/385687",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-640146",
+      "category": "movies",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "summary": "Super-Hero partners Scott Lang and Hope van Dyne, along with with Hope's parents Janet van Dyne and Hank Pym, and Scott's daughter Cassie Lang, find themselves exploring the Quantum Realm…",
+      "quality": "single-source",
+      "date": "2023-02-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-02-15"
+        },
+        {
+          "label": "Director",
+          "value": "Peyton Reed"
+        },
+        {
+          "label": "Starring",
+          "value": "Paul Rudd, Evangeline Lilly, Michael Douglas"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qnqGbB22YJ7dSs4o6M7exTpNxPz.jpg",
+          "alt": "Poster for Ant-Man and the Wasp: Quantumania",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ant-Man and the Wasp: Quantumania – TMDB",
+            "url": "https://www.themoviedb.org/movie/640146",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/640146",
+      "sources": [
+        {
+          "title": "Ant-Man and the Wasp: Quantumania – TMDB",
+          "url": "https://www.themoviedb.org/movie/640146",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-792307",
+      "category": "movies",
+      "title": "Poor Things",
+      "summary": "Brought back to life by an unorthodox scientist, a young woman runs off with a lawyer on a whirlwind adventure across the continents.",
+      "quality": "single-source",
+      "date": "2023-12-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2023-12-07"
+        },
+        {
+          "label": "Director",
+          "value": "Yorgos Lanthimos"
+        },
+        {
+          "label": "Starring",
+          "value": "Emma Stone, Mark Ruffalo, Willem Dafoe"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+          "alt": "Poster for Poor Things",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Poor Things – TMDB",
+            "url": "https://www.themoviedb.org/movie/792307",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:19.315Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/792307",
+      "sources": [
+        {
+          "title": "Poor Things – TMDB",
+          "url": "https://www.themoviedb.org/movie/792307",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:19.315Z"
+        }
+      ]
+    }
+  ]
+}

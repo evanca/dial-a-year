@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1958,
+  "topic": "people",
+  "contentVersion": "bbf64d14a269",
+  "generatedAt": "2026-11-07T19:13:10.172Z",
+  "artifacts": [
+    {
+      "id": "wd-q2604",
+      "category": "people",
+      "title": "Pius XII",
+      "summary": "Pope Pius XII (born Eugenio Maria Giuseppe Giovanni Pacelli; 2 March 1876 – 9 October 1958) was head of the Catholic Church and sovereign of the Vatican City from 2 March 1939 until his death in 1958. His pontificate spanned World War II, the Holocaust, and the first years of the Cold War. He is the most recent Pope to take the name Pius.",
+      "quality": "verified",
+      "date": "1958-10-09",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-10-09"
+        },
+        {
+          "label": "Born",
+          "value": "1876"
+        },
+        {
+          "label": "Known as",
+          "value": "pope of the Catholic Church from 1939 to 1958"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Pius_XII_with_tabard%2C_by_Michael_Pitcairn%2C_1951_%28retouched%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pope Pius XII",
+          "rights": "Public domain · Michael Pitcairn",
+          "source": {
+            "title": "File:Pius_XII_with_tabard,_by_Michael_Pitcairn,_1951_(retouched).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APius_XII_with_tabard%2C_by_Michael_Pitcairn%2C_1951_(retouched).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
+      "sources": [
+        {
+          "title": "Wikidata Q2604",
+          "url": "https://www.wikidata.org/wiki/Q2604",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Pope Pius XII – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q7474",
+      "category": "people",
+      "title": "Rosalind Franklin",
+      "summary": "Rosalind Elsie Franklin (25 July 1920 – 16 April 1958) was an English chemist and X-ray crystallographer. Her work was central to the understanding of the molecular structures of DNA (deoxyribonucleic acid), RNA (ribonucleic acid), viruses, coal, and graphite. Although her works on coal and viruses were appreciated in her lifetime, Franklin's contributions to the discovery of the structure of DNA were largely unrecognised during her life, for which Franklin has been variously referred to as the \"wronged heroine\", the \"dark lady of DNA\", the \"forgotten heroine\", a \"feminist icon\", and the \"Sylvia Plath of molecular biology\".",
+      "quality": "verified",
+      "date": "1958-04-16",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-04-16"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "British chemist, biophysicist, and X-ray crystallographer (1920–1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Rosalind_Franklin_%28retouched%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Rosalind Franklin",
+          "rights": "CC BY-SA 4.0 · MRC Laboratory of Molecular Biology",
+          "source": {
+            "title": "File:Rosalind_Franklin_(retouched).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARosalind_Franklin_(retouched).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+      "sources": [
+        {
+          "title": "Wikidata Q7474",
+          "url": "https://www.wikidata.org/wiki/Q7474",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Rosalind Franklin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q65989",
+      "category": "people",
+      "title": "Wolfgang Pauli",
+      "summary": "Wolfgang Ernst Pauli (25 April 1900 – 15 December 1958) was an Austrian theoretical physicist and a pioneer of quantum mechanics. In 1945, after having been nominated by Albert Einstein, Pauli received the Nobel Prize in Physics \"for the discovery of the Exclusion Principle, also called the Pauli Principle\". The discovery involved spin theory, which is the basis of a theory of the structure of matter.",
+      "quality": "verified",
+      "date": "1958-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-12-15"
+        },
+        {
+          "label": "Born",
+          "value": "1900"
+        },
+        {
+          "label": "Known as",
+          "value": "physicist, Nobel prize winner (1900–1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pauli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Wolfgang Pauli",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Pauli.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APauli.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wolfgang_Pauli",
+      "sources": [
+        {
+          "title": "Wikidata Q65989",
+          "url": "https://www.wikidata.org/wiki/Q65989",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Wolfgang Pauli – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wolfgang_Pauli",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q131318",
+      "category": "people",
+      "title": "Juan Ramón Jiménez",
+      "summary": "Juan Ramón Jiménez Mantecón (23 December 1881 – 29 May 1958) was a Spanish poet, a prolific writer who received the 1956 Nobel Prize in Literature \"for his lyrical poetry, which in the Spanish language constitutes an example of high spirit and artistic purity\". One of Jiménez's most important contributions to modern poetry was his advocacy of the concept of \"pure poetry\".",
+      "quality": "verified",
+      "date": "1958-05-29",
+      "country": "ES",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-05-29"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "poet"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/JRJimenez.JPG/960px-JRJimenez.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Juan Ramón Jiménez",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:JRJimenez.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJRJimenez.JPG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Juan_Ram%C3%B3n_Jim%C3%A9nez",
+      "sources": [
+        {
+          "title": "Wikidata Q131318",
+          "url": "https://www.wikidata.org/wiki/Q131318",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Juan Ramón Jiménez – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Juan_Ram%C3%B3n_Jim%C3%A9nez",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q129155",
+      "category": "people",
+      "title": "Roger Martin du Gard",
+      "summary": "Roger Martin du Gard (23 March 1881 – 22 August 1958) was a French novelist, winner of the 1937 Nobel Prize in Literature.",
+      "quality": "verified",
+      "date": "1958-08-22",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-08-22"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "French writer (1881–1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Roger_Martin_du_Gard_1937.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Roger Martin du Gard",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Roger_Martin_du_Gard_1937.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARoger_Martin_du_Gard_1937.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Roger_Martin_du_Gard",
+      "sources": [
+        {
+          "title": "Wikidata Q129155",
+          "url": "https://www.wikidata.org/wiki/Q129155",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Roger Martin du Gard – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roger_Martin_du_Gard",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q169577",
+      "category": "people",
+      "title": "Ernest Lawrence",
+      "summary": "Ernest Orlando Lawrence (August 8, 1901 – August 27, 1958) was an American physicist who received the Nobel Prize in Physics in 1939 for his invention of the cyclotron. He is known for his work on uranium-isotope separation for the Manhattan Project, as well as for founding the Lawrence Berkeley National Laboratory and the Lawrence Livermore National Laboratory. A graduate of the University of South Dakota and University of Minnesota, Lawrence obtained a PhD in physics at Yale in 1925.",
+      "quality": "verified",
+      "date": "1958-08-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-08-27"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "American nuclear physicist (1901–1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ernest_Lawrence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ernest Lawrence",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Ernest_Lawrence.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AErnest_Lawrence.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ernest_Lawrence",
+      "sources": [
+        {
+          "title": "Wikidata Q169577",
+          "url": "https://www.wikidata.org/wiki/Q169577",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Ernest Lawrence – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernest_Lawrence",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q133222",
+      "category": "people",
+      "title": "Clinton Davisson",
+      "summary": "Clinton Joseph Davisson (October 22, 1881 – February 1, 1958) was an American experimental physicist who shared the 1937 Nobel Prize in Physics with George Paget Thomson \"for their experimental discovery of the diffraction of electrons by crystals.\"",
+      "quality": "verified",
+      "date": "1958-02-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-02-01"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist (1881-1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Clinton_Davisson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Clinton Davisson",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Clinton_Davisson.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AClinton_Davisson.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Clinton_Davisson",
+      "sources": [
+        {
+          "title": "Wikidata Q133222",
+          "url": "https://www.wikidata.org/wiki/Q133222",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Clinton Davisson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Clinton_Davisson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q150989",
+      "category": "people",
+      "title": "Frédéric Joliot-Curie",
+      "summary": "Jean Frédéric Joliot-Curie (né Joliot; 19 March 1900 – 14 August 1958) was a French chemist and physicist who received the 1935 Nobel Prize in Chemistry with his wife, Irène Joliot-Curie, for their discovery of induced radioactivity. They were the second married couple, after his parents-in-law, to win the Nobel Prize, adding to the Curie family legacy of four Nobel Prizes. Joliot-Curie and his wife also founded the Orsay Faculty of Sciences, part of the Paris-Saclay University.",
+      "quality": "verified",
+      "date": "1958-08-14",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-08-14"
+        },
+        {
+          "label": "Born",
+          "value": "1900"
+        },
+        {
+          "label": "Known as",
+          "value": "French scientist (1900-1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Joliot-Curie_Harcourt_1948_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Frédéric Joliot-Curie",
+          "rights": "Public domain · Studio Harcourt",
+          "source": {
+            "title": "File:Joliot-Curie_Harcourt_1948_3.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJoliot-Curie_Harcourt_1948_3.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie",
+      "sources": [
+        {
+          "title": "Wikidata Q150989",
+          "url": "https://www.wikidata.org/wiki/Q150989",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Frédéric Joliot-Curie – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76595",
+      "category": "people",
+      "title": "Kurt Alder",
+      "summary": "Kurt Alder (10 July 1902 – 20 June 1958) was a German chemist and Nobel laureate.",
+      "quality": "verified",
+      "date": "1958-06-20",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-06-20"
+        },
+        {
+          "label": "Born",
+          "value": "1902"
+        },
+        {
+          "label": "Known as",
+          "value": "German chemist (1902–1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Kurt_Alder_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Kurt Alder",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Kurt_Alder_Nobel.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKurt_Alder_Nobel.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kurt_Alder",
+      "sources": [
+        {
+          "title": "Wikidata Q76595",
+          "url": "https://www.wikidata.org/wiki/Q76595",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Kurt Alder – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kurt_Alder",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q177917",
+      "category": "people",
+      "title": "Imre Nagy",
+      "summary": "Imre Nagy (7 June 1896 – 16 June 1958) was a Hungarian communist politician who served as Chairman of the Council of Ministers (Prime Minister) of the Hungarian People's Republic from 1953 to 1955. In 1956 Nagy became leader of the Hungarian Revolution of 1956 against the Soviet-backed government, for which he was sentenced to death and executed two years later. Born to a peasant family, Nagy was apprenticed as a locksmith before being drafted in World War I. Nagy was a committed communist from soon after the Russian Revolution, and through the 1920s he engaged in underground party activity in Hungary.",
+      "quality": "verified",
+      "date": "1958-06-16",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-06-16"
+        },
+        {
+          "label": "Born",
+          "value": "1896"
+        },
+        {
+          "label": "Known as",
+          "value": "Hungarian politician (1896-1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Imre_Nagy_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Imre Nagy",
+          "rights": "Public domain · ismeretlen szerző (Nagy Imre Emlékház tulajdona)",
+          "source": {
+            "title": "File:Imre_Nagy_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AImre_Nagy_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Imre_Nagy",
+      "sources": [
+        {
+          "title": "Wikidata Q177917",
+          "url": "https://www.wikidata.org/wiki/Q177917",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Imre Nagy – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Imre_Nagy",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q217477",
+      "category": "people",
+      "title": "John B. Watson",
+      "summary": "John Broadus Watson (January 9, 1878 – September 25, 1958) was an American psychologist who popularized the scientific theory of behaviorism, establishing it as a psychological school. Watson advanced this change in the psychological discipline through his 1913 address at Columbia University, titled Psychology as the Behaviorist Views It. Through his behaviorist approach, Watson conducted research on animal behavior, child rearing, and advertising, as well as conducting the controversial \"Little Albert\" experiment and the Kerplunk experiment.",
+      "quality": "verified",
+      "date": "1958-09-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-09-25"
+        },
+        {
+          "label": "Born",
+          "value": "1878"
+        },
+        {
+          "label": "Known as",
+          "value": "American psychologist (1878"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/John_Broadus_Watson.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "John B. Watson",
+          "rights": "Public domain · Unknown (pre-1923 photo) Watson, per the link in the source, left Johns Hopkins in 1921 (on bad terms). This is a photo of him there.",
+          "source": {
+            "title": "File:John_Broadus_Watson.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Broadus_Watson.JPG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_B._Watson",
+      "sources": [
+        {
+          "title": "Wikidata Q217477",
+          "url": "https://www.wikidata.org/wiki/Q217477",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "John B. Watson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_B._Watson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q77024",
+      "category": "people",
+      "title": "Lion Feuchtwanger",
+      "summary": "Lion Feuchtwanger (7 July 1884 – 21 December 1958) was a German Jewish novelist and playwright. A prominent figure in the literary world of Weimar Germany, he influenced contemporaries including playwright Bertolt Brecht. Feuchtwanger's Judaism and fierce criticism of the Nazi Party, years before it assumed power, ensured that he would be a target of government-sponsored persecution after Adolf Hitler's appointment as chancellor of Germany in January 1933.",
+      "quality": "verified",
+      "date": "1958-12-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1958-12-21"
+        },
+        {
+          "label": "Born",
+          "value": "1884"
+        },
+        {
+          "label": "Known as",
+          "value": "German writer (1884-1958)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lion_Feuchtwanger.jpg/960px-Lion_Feuchtwanger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Lion Feuchtwanger",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Lion_Feuchtwanger.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALion_Feuchtwanger.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lion_Feuchtwanger",
+      "sources": [
+        {
+          "title": "Wikidata Q77024",
+          "url": "https://www.wikidata.org/wiki/Q77024",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:11.262Z"
+        },
+        {
+          "title": "Lion Feuchtwanger – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lion_Feuchtwanger",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

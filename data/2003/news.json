@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 2003,
+  "topic": "news",
+  "contentVersion": "dca1eaccf957",
+  "generatedAt": "2026-11-07T19:25:59.995Z",
+  "artifacts": [
+    {
+      "id": "hl-2003-7a200c67cb",
+      "category": "news",
+      "title": "Last Signal from NASA's Pioneer 10 Spacecraft Received",
+      "summary": "The last signal from NASA's Pioneer 10 spacecraft is received, some 12.2 billion kilometers (7.6 billion mi) from Earth.",
+      "quality": "single-source",
+      "date": "2003-01-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-01-22"
+        },
+        {
+          "label": "Byline",
+          "value": "January 22, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "Earth"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Earth",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-fee7caad43",
+      "category": "news",
+      "title": "Malta Approves Joining the European Union in a Referendum",
+      "summary": "Malta approves joining the European Union in a referendum.",
+      "quality": "verified",
+      "date": "2003-03-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-03-08"
+        },
+        {
+          "label": "Byline",
+          "value": "March 8, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "2003 Maltese European Union membership referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2003_Maltese_European_Union_membership_referendum",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q6744789",
+          "url": "https://www.wikidata.org/wiki/Q6744789",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-8721b5362a",
+      "category": "news",
+      "title": "U.S. Forces Seize Control of Baghdad, Ending the Rule of Saddam Hussein",
+      "summary": "U.S. forces seize control of Baghdad, ending the rule of Saddam Hussein.",
+      "quality": "verified",
+      "date": "2003-04-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-04-09"
+        },
+        {
+          "label": "Byline",
+          "value": "April 9, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "Battle of Baghdad (2003)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Battle_of_Baghdad_(2003)",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q1804983",
+          "url": "https://www.wikidata.org/wiki/Q1804983",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-7bdacfb068",
+      "category": "news",
+      "title": "Slovakia Approves Joining the European Union in a Referendum",
+      "summary": "Slovakia approves joining the European Union in a referendum.",
+      "quality": "verified",
+      "date": "2003-05-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-05-17"
+        },
+        {
+          "label": "Byline",
+          "value": "May 17, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "2003 Slovak European Union membership referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2003_Slovak_European_Union_membership_referendum",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q3491184",
+          "url": "https://www.wikidata.org/wiki/Q3491184",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-b6df149788",
+      "category": "news",
+      "title": "NASA Launches the Spirit Rover",
+      "summary": "NASA launches the Spirit rover.",
+      "quality": "single-source",
+      "date": "2003-06-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-06-10"
+        },
+        {
+          "label": "Byline",
+          "value": "June 10, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "Spirit (rover)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Spirit_(rover)",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-7f3965870a",
+      "category": "news",
+      "title": "Europe Experiences Its Hottest Summer in over Five Centuries",
+      "summary": "August – 2003 European heat wave: Europe experiences its hottest summer in over five centuries.",
+      "quality": "verified",
+      "date": "2003-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-07"
+        },
+        {
+          "label": "Byline",
+          "value": "July 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "2003 European heatwave"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2003_European_heatwave",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q1136557",
+          "url": "https://www.wikidata.org/wiki/Q1136557",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-88c5b80994",
+      "category": "news",
+      "title": "Mars Makes Its Closest Approach to Earth in over 60,000 Years",
+      "summary": "Mars makes its closest approach to Earth in over 60,000 years.",
+      "quality": "single-source",
+      "date": "2003-08-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-08-27"
+        },
+        {
+          "label": "Byline",
+          "value": "August 27, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "Mars"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-746e55eff0",
+      "category": "news",
+      "title": "SMART-1 Launched from Kourou, French Guiana",
+      "summary": "SMART-1, an ESA spaceprobe and ESA's first mission to the moon, is launched from Kourou, French Guiana.",
+      "quality": "single-source",
+      "date": "2003-09-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-09-27"
+        },
+        {
+          "label": "Byline",
+          "value": "September 27, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "SMART-1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/SMART-1",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-959755cb42",
+      "category": "news",
+      "title": "China Launches Shenzhou 5, the Country's First Human Spaceflight",
+      "summary": "China launches Shenzhou 5, the country's first human spaceflight.",
+      "quality": "single-source",
+      "date": "2003-10-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-10-15"
+        },
+        {
+          "label": "Byline",
+          "value": "October 15, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "Shenzhou 5"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Shenzhou_5",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2003-d237b96257",
+      "category": "news",
+      "title": "Saddam Hussein Captured in the Small Town of Ad-Dawr",
+      "summary": "Saddam Hussein, the former president of Iraq, is captured in the small town of Ad-Dawr by the U.S. Army.",
+      "quality": "verified",
+      "date": "2003-12-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2003-12-13"
+        },
+        {
+          "label": "Byline",
+          "value": "December 13, 2003 · Wikipedia, events of 2003"
+        },
+        {
+          "label": "About",
+          "value": "Capture of Saddam Hussein"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Capture_of_Saddam_Hussein",
+      "sources": [
+        {
+          "title": "2003 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2003",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:00.795Z"
+        },
+        {
+          "title": "Wikidata Q3780506",
+          "url": "https://www.wikidata.org/wiki/Q3780506",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

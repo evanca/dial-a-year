@@ -1,0 +1,66 @@
+/* The birthday card in each decade skin: the
+   card is that skin's paper and the words wear that skin's title tape, so
+   the card looks pinned by the same hand as the rest of the board. The
+   cake stays black in every skin; only its plate, icing and flames take
+   the decade's colours. */
+.yb {
+  /* Instant (1980s): a ruled index card, the words on embossed Dymo tape. */
+  & [data-skin="instant"] .bday {
+    background:
+      linear-gradient(transparent 14px, rgba(200, 48, 30, 0.45) 14px 16px, transparent 16px),
+      repeating-linear-gradient(transparent 0 21px, rgba(85, 124, 186, 0.3) 21px 22px) 0 4px,
+      #f6f1e4;
+  }
+  & [data-skin="instant"] .bday__text {
+    justify-self: start; padding: 4px 8px 3px; border-radius: 2px; rotate: -2deg;
+    background: linear-gradient(#262028, #0f0b10 55%, #19141a); color: #f4efe6;
+    letter-spacing: 0.1em; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.55);
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.8), 0 -1px 0 rgba(255, 255, 255, 0.18);
+  }
+  & [data-skin="instant"] .bday-flame { fill: #ec5109; }
+
+  /* Faded (1940s–50s): a manila card, the words typed on a strip under
+     yellowed tape; the cake in sepia. */
+  & [data-skin="faded"] .bday { background: linear-gradient(170deg, #e8d6a6, #d7c08a); }
+  & [data-skin="faded"] .bday__text { padding: 4px 6px; background: #efe4c4; font-weight: 400; color: #2b1f17; rotate: -1.5deg; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.3); }
+  & [data-skin="faded"] .bday-cake { filter: sepia(0.6) contrast(0.95); }
+  & [data-skin="faded"] .bday-flame { fill: #e2c478; }
+
+  /* Kodachrome (1960s–70s): a rounded greeting card under the three-band
+     stripe, the words in felt-tip on masking tape. */
+  & [data-skin="kodachrome"] .bday {
+    padding-top: 18px; border-radius: 10px; overflow: hidden;
+    background: linear-gradient(#7a1410 0 3px, #ec5109 3px 6px, #ffb066 6px 9px, transparent 9px), #f4ead2;
+  }
+  & [data-skin="kodachrome"] .bday__text {
+    padding: 5px 8px 4px; background-color: #e8d6a0; rotate: -2deg;
+    font: 700 15px/1.2 var(--font-read); letter-spacing: 0.02em; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  }
+  & [data-skin="kodachrome"] .bday-flame { fill: #ec5109; }
+  & [data-skin="kodachrome"] .bday-icing { fill: #ffb066; }
+
+  /* Mixtape (1990s): a label-paper sticker with the floppy's colour strip,
+     the words on loud yellow label tape; the flames go magenta. */
+  & [data-skin="mixtape"] .bday {
+    padding-top: 18px; border-radius: 4px;
+    background: linear-gradient(90deg, #557cba 0 70%, #eb38d3 70% 85%, #ffb066 85%) 6px 6px / calc(100% - 12px) 6px no-repeat, #f4f2ec;
+  }
+  & [data-skin="mixtape"] .bday__text {
+    padding: 4px 8px; border-radius: 3px; rotate: -1.5deg; background-color: #f8dc66; color: #1d1a1f;
+    font: 700 15px/1.2 var(--font-read); letter-spacing: 0.02em; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.45);
+  }
+  & [data-skin="mixtape"] .bday-flame { fill: #eb38d3; }
+  & [data-skin="mixtape"] .bday-icing { fill: #f6c6ee; }
+
+  /* Printout (2000s–2020s): printer paper under two strips of clear tape,
+     a grey clip-art cake and printed words. */
+  & [data-skin="printout"] .bday { position: relative; background: #fbfaf6; }
+  & [data-skin="printout"] .bday::before, & [data-skin="printout"] .bday::after {
+    content: ""; position: absolute; top: -6px; width: 34px; height: 14px; pointer-events: none;
+    background: rgba(240, 244, 248, 0.42); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+  }
+  & [data-skin="printout"] .bday::before { left: -8px; rotate: -32deg; }
+  & [data-skin="printout"] .bday::after { right: -8px; rotate: 30deg; }
+  & [data-skin="printout"] .bday__text { font: 600 15px/1.25 var(--font-read); letter-spacing: 0.02em; color: #1f1c22; }
+  & [data-skin="printout"] .bday-cake { filter: grayscale(1) contrast(1.1); }
+}

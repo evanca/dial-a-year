@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "year": 1955,
+  "topic": "mystery",
+  "contentVersion": "bda9459711d1",
+  "generatedAt": "2026-11-06T07:16:54.882Z",
+  "artifacts": [
+    {
+      "id": "ufo-kelly-hopkinsville-encounter",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Kelly–Hopkinsville encounter",
+      "summary": "The Kelly–Hopkinsville encounter (also known as the Hopkinsville Goblins Case or Kelly Green Men Case) is a claimed close encounter with extraterrestrial beings that occurred near the communities of Kelly and Hopkinsville in Christian County, Kentucky, United States during the night and early morning of August 21–22, 1955. Ufologists regard it as one of the most significant and well-documented cases in the history of UFO incidents, while skeptics maintain there was no actual physical evidence that the encounter ever took place and the reports were due to \"the effects of excitement\" and misidentification of natural phenomena such as meteors and owls.",
+      "quality": "single-source",
+      "date": "1955-08-21",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1955-08-21"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kelly%E2%80%93Hopkinsville_encounter",
+      "sources": [
+        {
+          "title": "Kelly–Hopkinsville encounter – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kelly%E2%80%93Hopkinsville_encounter",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:58.163Z"
+        },
+        {
+          "title": "Wikidata Q1970057",
+          "url": "https://www.wikidata.org/wiki/Q1970057",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    },
+    {
+      "id": "mystery-mv-joyita",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "MV Joyita",
+      "summary": "MV Joyita was an American merchant vessel from which 25 passengers and crew mysteriously disappeared in the South Pacific in October 1955. She was found adrift with no one aboard.",
+      "quality": "partial",
+      "date": "1955",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1955"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/MV_Joyita_1955.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "MV Joyita",
+          "rights": "Public domain · Unknown photographer",
+          "source": {
+            "title": "File:MV_Joyita_1955.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMV_Joyita_1955.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/MV_Joyita",
+      "sources": [
+        {
+          "title": "MV Joyita – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/MV_Joyita",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:44.077Z"
+        }
+      ]
+    }
+  ]
+}

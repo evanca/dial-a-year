@@ -1,0 +1,126 @@
+/* The mystery pin's objects and the horror pick's
+   stamp on the movies pin. Two objects, the same tree in every skin
+   (faces-mystery.js): the sighting (a grainy night photo over a crimson
+   "Reported sighting" stamp) and the case file (stamped "Unexplained").
+   Each skin gives them its own material below. Text sits on its object's
+   own fill: ink #2b1f17 on cream #f4ead2 14.9, on manila #dcc48e 9.1; the
+   stamps crimson #7a1410 on cream 9.0 and cream on crimson 9.0; the case
+   file's date #4a3a2c on manila 6.0; the horror stamp cream on #9e1b14 6.9. */
+.yb {
+  & :is(.sighting, .casefile) {
+    display: flex; flex-direction: column; gap: 5px; aspect-ratio: 0.8; padding: 9px 9px 11px;
+    color: #2b1f17;
+  }
+  & .sighting { background: #f4ead2; }
+  & .casefile {
+    padding-top: 16px; border-radius: 2px 12px 2px 2px;
+    background: linear-gradient(170deg, #e4cf9c, #dcc48e 55%, #d6bc84);
+  }
+  & .casefile::before {
+    content: ""; position: absolute; top: -9px; right: 10px; width: 42%; height: 12px; border-radius: 5px 5px 0 0;
+    background: #e4cf9c; box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.25);
+  }
+
+  & :is(.sighting__label, .casefile__label) { font: 700 15px/1.2 var(--font-ui); letter-spacing: 0.06em; color: #5c4838; }
+  & .sighting__photo { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #120a1c; }
+  & .sighting__photo::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: overlay; opacity: 0.6;
+    background:
+      repeating-radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.4) 0 0.6px, transparent 0.6px 2.4px),
+      radial-gradient(ellipse at 50% 45%, transparent 38%, rgba(0, 0, 0, 0.75));
+  }
+  & .sighting__photo :is(svg, img) { display: block; width: 100%; height: 100%; object-fit: cover; }
+  & .ufo-art__sky { fill: #120a1c; }
+  & .ufo-art__star { fill: #efe3c6; }
+  & .ufo-art__beam { fill: rgba(255, 214, 140, 0.24); }
+  & .ufo-art__glow { fill: rgba(255, 176, 102, 0.3); }
+  & .ufo-art__dome { fill: #b9c7d9; }
+  & .ufo-art__hull { fill: #6d737d; }
+  & .ufo-art__light { fill: #ffb066; }
+  & .ufo-art__hills { fill: #07030a; }
+
+  & .casefile__glyph { width: 38%; align-self: flex-end; margin: -4px -2px -6px 0; }
+  & .case-art { display: block; width: 100%; overflow: visible; }
+  & .case-art__mark { fill: none; stroke: #7a1410; stroke-width: 5; stroke-linecap: round; }
+  & .case-art__dot { fill: #7a1410; }
+  & .case-art__lens { fill: rgba(246, 239, 223, 0.35); stroke: #2b1f17; stroke-width: 3.5; }
+  & .case-art__handle { stroke: #2b1f17; stroke-width: 5; stroke-linecap: round; }
+
+  /* The stamp: crimson ink, or cream on crimson over a sighting's photo. */
+  & .mystery-stamp {
+    align-self: flex-start; padding: 1px 7px; rotate: -4deg; border: 2px solid #7a1410; border-radius: 3px;
+    font: 700 15px/1.25 var(--font-read); letter-spacing: 0.03em; text-transform: uppercase; color: #7a1410;
+  }
+  & .mystery-stamp--ufo { position: relative; z-index: 1; margin-top: -16px; margin-left: -4px; background: #7a1410; color: #f6efdf; }
+  & :is(.sighting__title, .casefile__title) { font: 700 16px/1.2 var(--font-read); }
+  & .casefile .date { color: #4a3a2c; }
+  & .is-loading .casefile__glyph { aspect-ratio: 1; border-radius: 50%; }
+
+  /* ---------- Per skin ---------- */
+  /* Faded: a sepia press photo with a typed caption; a typed manila file. */
+  & .sighting--faded { background: #efe4c4; }
+  & .sighting--faded .sighting__photo { filter: grayscale(1) sepia(0.55) contrast(1.15); border: 5px solid #f6efdf; }
+  & .sighting--faded :is(.sighting__title, .date), & .casefile--faded .casefile__title { font-family: var(--font-ui); }
+
+  /* Kodachrome: a 35 mm slide in its cream mount; a true-story magazine page. */
+  & .sighting--kodachrome { padding: 14px; border-radius: 10px; }
+  & .sighting--kodachrome .sighting__photo { border-radius: 6px; box-shadow: inset 0 0 0 2px rgba(43, 31, 23, 0.4); }
+  & .sighting--kodachrome .ufo-art__sky { fill: #2b2356; }
+  & .sighting--kodachrome .ufo-art__light { fill: #ec5109; }
+  & .sighting--kodachrome .sighting__label { color: #7a1410; }
+  & .casefile--kodachrome { padding-top: 0; border-radius: 4px; background: #f4ead2; }
+  & .casefile--kodachrome::before { display: none; }
+  & .casefile--kodachrome .casefile__label { margin: 0 -9px 2px; padding: 5px 9px; background: #7a1410; color: #f6efdf; }
+  & .casefile--kodachrome .date { color: #5c4838; }
+
+  /* Instant: a night shot on an instant print; an index card under Dymo tape. */
+  & .sighting--instant { padding: 9px 9px 18px; background: #f6f1e4; }
+  & .sighting--instant .sighting__photo { aspect-ratio: 1; }
+  & .sighting--instant .sighting__label, & .casefile--instant .casefile__label {
+    align-self: flex-start; padding: 2px 8px; background: #0f0b10; color: #f4efe6; letter-spacing: 0.13em;
+  }
+  & .casefile--instant { border-radius: 2px; background: #f6f1e4; }
+  & .casefile--instant::before { display: none; }
+  & .casefile--instant .date { color: #5c4838; }
+
+  /* Mixtape: a camcorder still (REC in the corner); a folder with a sticky note. */
+  & .sighting--mixtape { position: relative; padding: 8px; background: #23202b; }
+  & .sighting--mixtape .sighting__label {
+    position: absolute; z-index: 2; top: 14px; left: 14px; padding-left: 14px; color: #ff6b5e;
+    background: radial-gradient(circle 4px at 4px 50%, #ff6b5e 96%, transparent) no-repeat;
+  }
+  & .sighting--mixtape .ufo-art__sky { fill: #172b52; }
+  & .sighting--mixtape .mystery-stamp--ufo { margin-top: -14px; }
+  & .sighting--mixtape :is(.sighting__title, .date) { margin: 0 -8px; padding: 0 9px; background: #fbfaf6; color: #1d1a1f; }
+  & .sighting--mixtape .sighting__title { padding-top: 6px; }
+  & .sighting--mixtape .date { padding-bottom: 6px; margin-bottom: -8px; color: #4a4250; }
+  & .casefile--mixtape .casefile__label { align-self: flex-start; padding: 4px 8px; rotate: 3deg; background: #f6c6ee; color: #1d1a1f; }
+
+  /* Printout: a printed sighting report form; a printed page of case notes. */
+  & :is(.sighting--printout, .casefile--printout) { border-radius: 0; background: #fbfaf7; }
+  & .casefile--printout::before { display: none; }
+  & :is(.sighting--printout, .casefile--printout) :is(.sighting__label, .casefile__label) {
+    padding-bottom: 4px; border-bottom: 2px solid #1f1c22; font-family: var(--font-read); letter-spacing: 0; color: #1f1c22;
+  }
+  & .sighting--printout .sighting__photo { filter: grayscale(1) contrast(1.2); }
+  & :is(.sighting--printout, .casefile--printout) :is(.sighting__title, .casefile__title) { color: #1f1c22; }
+  & :is(.sighting--printout, .casefile--printout) .date { color: #4f4a55; }
+
+  /* ---------- The horror pick on the movies pin ---------- */
+  /* A spine label down the paper's left edge, mostly on the cork: below
+     every skin's header band (DRIVE-IN, PICTURE HOUSE) and clear of the
+     tack above and the title tape below. It sits outside the paper, so a
+     paper's mask, rounded corners or overflow never clip it. */
+  & .horror { position: relative; }
+  & .horror-stamp {
+    position: absolute; z-index: 6; top: 36px; left: -17px; padding: 8px 2px; rotate: -2deg; border-radius: 2px;
+    writing-mode: vertical-rl; white-space: nowrap;
+    font: 700 15px/1.25 var(--font-read); letter-spacing: 0.06em; text-transform: uppercase;
+    color: #f6efdf; background: #9e1b14; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.55);
+  }
+  /* Red-lit: the poster glows red at its edges, inside the paper. */
+  & .horror > .paper { outline: 2px solid #9e1b14; outline-offset: -2px; }
+  & .horror > .paper :is(.vhs__art, .clamshell__cover) { box-shadow: inset 0 0 40px 6px rgba(158, 27, 20, 0.7); }
+  & .horror > .paper .clamshell__cover::after { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18), inset 0 0 40px 6px rgba(158, 27, 20, 0.7); }
+  & .card:has(.open:focus-visible) .horror > .paper { outline: 3px solid var(--color-focus); outline-offset: 6px; }
+}

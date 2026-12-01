@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "year": 1942,
+  "topic": "events",
+  "contentVersion": "1e868ddb3a19",
+  "generatedAt": "2026-11-07T19:08:43.990Z",
+  "artifacts": [
+    {
+      "id": "wp-1942-5d8fe85341",
+      "category": "events",
+      "title": "The Sikorsky R-4 first flies in the United States; it will become the first mass-produced helicopter.",
+      "summary": "The Sikorsky R-4 first flies in the United States; it will become the first mass-produced helicopter.",
+      "quality": "single-source",
+      "date": "1942-01-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-01-14"
+        },
+        {
+          "label": "About",
+          "value": "Sikorsky R-4"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sikorsky_R-4",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-39ff43b333",
+      "category": "events",
+      "title": "Propaganda: The Voice of America begins broadcasting.",
+      "summary": "Propaganda: The Voice of America begins broadcasting.",
+      "quality": "single-source",
+      "date": "1942-02-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-02-24"
+        },
+        {
+          "label": "About",
+          "value": "Voice of America"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Voice_of_America",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-85f420717a",
+      "category": "events",
+      "title": "The 14th Academy Awards ceremony is held in Los Angeles; How Green Was My Valley wins Best Picture.",
+      "summary": "The 14th Academy Awards ceremony is held in Los Angeles; How Green Was My Valley wins Best Picture.",
+      "quality": "verified",
+      "date": "1942-02-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-02-26"
+        },
+        {
+          "label": "About",
+          "value": "14th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/14th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        },
+        {
+          "title": "Wikidata Q508406",
+          "url": "https://www.wikidata.org/wiki/Q508406",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-fae0e55a30",
+      "category": "events",
+      "title": "St Nazaire Raid (Operation Chariot) – British Commandos raid Saint-Nazaire on the coast of Western France, to put its dockyard facilities…",
+      "summary": "St Nazaire Raid (Operation Chariot) – British Commandos raid Saint-Nazaire on the coast of Western France, to put its dockyard facilities out of action.",
+      "quality": "verified",
+      "date": "1942-03-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-03-28"
+        },
+        {
+          "label": "About",
+          "value": "St Nazaire Raid"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/St_Nazaire_Raid",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        },
+        {
+          "title": "Wikidata Q572676",
+          "url": "https://www.wikidata.org/wiki/Q572676",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-974b2ee812",
+      "category": "events",
+      "title": "WWII: The Germans test fly the Messerschmitt Me 262 (using only its jet engines) for the first time.",
+      "summary": "WWII: The Germans test fly the Messerschmitt Me 262 (using only its jet engines) for the first time.",
+      "quality": "single-source",
+      "date": "1942-07-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-07-18"
+        },
+        {
+          "label": "About",
+          "value": "Messerschmitt Me 262"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Messerschmitt_Me_262",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-af7d5dfb4a",
+      "category": "events",
+      "title": "The Presidium of the Supreme Soviet of the Soviet Union institutes the Order of Suvorov and Order of Kutuzov…",
+      "summary": "The Presidium of the Supreme Soviet of the Soviet Union institutes the Order of Suvorov and Order of Kutuzov and reinstates the Order of Alexander Nevsky.",
+      "quality": "single-source",
+      "date": "1942-07-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-07-29"
+        },
+        {
+          "label": "About",
+          "value": "Order of Suvorov"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Order_of_Suvorov",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-16084431eb",
+      "category": "events",
+      "title": "A Quit India resolution is passed by the Bombay session of the All India Congress Committee (AICC)…",
+      "summary": "A Quit India resolution is passed by the Bombay session of the All India Congress Committee (AICC), which leads to the start of a historical civil disobedience movement across India.",
+      "quality": "partial",
+      "date": "1942-08-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-08-13"
+        },
+        {
+          "label": "About",
+          "value": "Quit India Movement"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Quit_India_Movement",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        },
+        {
+          "title": "Wikidata Q1992677",
+          "url": "https://www.wikidata.org/wiki/Q1992677",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-ac9978c52e",
+      "category": "events",
+      "title": "WWII: Battle of Stalingrad: German forces of the 16th Panzer Division reach the suburbs of Stalingrad.",
+      "summary": "WWII: Battle of Stalingrad: German forces of the 16th Panzer Division reach the suburbs of Stalingrad. The German 6th Army under General Friedrich Paulus stabilishes the frontier and takes up positions at the Volga River.",
+      "quality": "verified",
+      "date": "1942-08-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-08-23"
+        },
+        {
+          "label": "About",
+          "value": "Battle of Stalingrad"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9_76%2C2-%D0%BC%D0%BC_%D0%BF%D1%83%D1%88%D0%BA%D0%B8_%D0%97%D0%B8%D0%A1-3_%D0%B2%D0%B5%D0%B4%D0%B5%D1%82_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_1942_%D0%B3.jpg/960px-%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9_76%2C2-%D0%BC%D0%BC_%D0%BF%D1%83%D1%88%D0%BA%D0%B8_%D0%97%D0%B8%D0%A1-3_%D0%B2%D0%B5%D0%B4%D0%B5%D1%82_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_1942_%D0%B3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Battle of Stalingrad",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Расчет_советской_76,2-мм_пушки_ЗиС-3_ведет_огонь_в_Сталинграде._Ноябрь_1942_г.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9_76%2C2-%D0%BC%D0%BC_%D0%BF%D1%83%D1%88%D0%BA%D0%B8_%D0%97%D0%B8%D0%A1-3_%D0%B2%D0%B5%D0%B4%D0%B5%D1%82_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_1942_%D0%B3.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        },
+        {
+          "title": "Wikidata Q38789",
+          "url": "https://www.wikidata.org/wiki/Q38789",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-bc44ce859d",
+      "category": "events",
+      "title": "The first American-built turbojet aircraft, the Bell P-59 Airacomet fighter prototype, makes its first official flight.",
+      "summary": "The first American-built turbojet aircraft, the Bell P-59 Airacomet fighter prototype, makes its first official flight.",
+      "quality": "single-source",
+      "date": "1942-10-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-10-02"
+        },
+        {
+          "label": "About",
+          "value": "Bell P-59 Airacomet"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bell_P-59B_Airacomet_at_the_National_Museum_of_the_United_States_Air_Force.jpg/960px-Bell_P-59B_Airacomet_at_the_National_Museum_of_the_United_States_Air_Force.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Bell P-59 Airacomet",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Bell_P-59B_Airacomet_at_the_National_Museum_of_the_United_States_Air_Force.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABell_P-59B_Airacomet_at_the_National_Museum_of_the_United_States_Air_Force.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bell_P-59_Airacomet",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-764d118a27",
+      "category": "events",
+      "title": "Animated short film The Mouse of Tomorrow, featuring the debut of Mighty Mouse (as \"Super Mouse\"), is released in the United States.",
+      "summary": "Animated short film The Mouse of Tomorrow, featuring the debut of Mighty Mouse (as \"Super Mouse\"), is released in the United States.",
+      "quality": "single-source",
+      "date": "1942-10-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-10-16"
+        },
+        {
+          "label": "About",
+          "value": "Mighty Mouse"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mighty_Mouse",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-09d104f987",
+      "category": "events",
+      "title": "Operation Torch: Elements of the Allied expeditionary force (some 105,000 men) under Lieutenant General Dwight D. Eisenhower lands…",
+      "summary": "Operation Torch: Elements of the Allied expeditionary force (some 105,000 men) under Lieutenant General Dwight D. Eisenhower lands simultaneously along the coastline of Morocco and Algeria in French North Africa.",
+      "quality": "partial",
+      "date": "1942-11-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-11-08"
+        },
+        {
+          "label": "About",
+          "value": "Operation Torch"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Operation_Torch_-_map.jpg/960px-Operation_Torch_-_map.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Operation Torch",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Operation_Torch_-_map.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOperation_Torch_-_map.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Operation_Torch",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        },
+        {
+          "title": "Wikidata Q194132",
+          "url": "https://www.wikidata.org/wiki/Q194132",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1942-9334e706e7",
+      "category": "events",
+      "title": "The movie Casablanca premières at the Hollywood Theater in New York City.",
+      "summary": "The movie Casablanca premières at the Hollywood Theater in New York City.",
+      "quality": "single-source",
+      "date": "1942-11-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1942-11-26"
+        },
+        {
+          "label": "About",
+          "value": "Casablanca (film)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/CasablancaPoster-Gold.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Casablanca (film)",
+          "rights": "Public domain · Bill Gold",
+          "source": {
+            "title": "File:CasablancaPoster-Gold.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACasablancaPoster-Gold.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+      "sources": [
+        {
+          "title": "1942 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1942",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:45.136Z"
+        }
+      ]
+    }
+  ]
+}

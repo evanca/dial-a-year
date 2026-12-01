@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "year": 2001,
+  "topic": "music",
+  "contentVersion": "3479f5e0a629",
+  "generatedAt": "2026-11-06T19:09:40.197Z",
+  "artifacts": [
+    {
+      "id": "mb-c24c5313-da47-3155-8277-a6a1a4237966",
+      "category": "music",
+      "title": "Invincible — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 2001-10-29.",
+      "quality": "partial",
+      "date": "2001-10-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "2001-10-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c24c5313-da47-3155-8277-a6a1a4237966",
+      "sources": [
+        {
+          "title": "Invincible – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c24c5313-da47-3155-8277-a6a1a4237966",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q44376",
+          "url": "https://www.wikidata.org/wiki/Q44376",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4HK6hmgMwGXHo3lUUNkiem",
+      "spotifyAlbumId": "1dApQomnuUyeG8H5DTjIkV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021afcc83e09252e1fd63bfe85"
+    },
+    {
+      "id": "mb-f50fbcb4-bfcd-3784-b4c9-44f4793e66b2",
+      "category": "music",
+      "title": "Toxicity — System of a Down",
+      "summary": "Album by System of a Down, first released 2001-08-27.",
+      "quality": "partial",
+      "date": "2001-08-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "System of a Down"
+        },
+        {
+          "label": "Released",
+          "value": "2001-08-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f50fbcb4-bfcd-3784-b4c9-44f4793e66b2",
+      "sources": [
+        {
+          "title": "Toxicity – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f50fbcb4-bfcd-3784-b4c9-44f4793e66b2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q218971",
+          "url": "https://www.wikidata.org/wiki/Q218971",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0snQkGI5qnAmohLE7jTsTn",
+      "spotifyAlbumId": "4DR0GWo7w2GJyQnFVa4jAB",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022c8ceb2f9b28109b36d07bc4"
+    },
+    {
+      "id": "mb-d691b0b0-33c2-393a-bc63-dbb681ee662c",
+      "category": "music",
+      "title": "Fever — Kylie",
+      "summary": "Album by Kylie, first released 2001-10-01.",
+      "quality": "verified",
+      "date": "2001-10-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie"
+        },
+        {
+          "label": "Released",
+          "value": "2001-10-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d691b0b0-33c2-393a-bc63-dbb681ee662c",
+      "sources": [
+        {
+          "title": "Fever – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d691b0b0-33c2-393a-bc63-dbb681ee662c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q156710",
+          "url": "https://www.wikidata.org/wiki/Q156710",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-f850adcc-4f9f-365c-bc44-fdc0d5eaa565",
+      "category": "music",
+      "title": "Britney — Britney Spears",
+      "summary": "Album by Britney Spears, first released 2001-10-31.",
+      "quality": "verified",
+      "date": "2001-10-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "2001-10-31"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f850adcc-4f9f-365c-bc44-fdc0d5eaa565",
+      "sources": [
+        {
+          "title": "Britney – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f850adcc-4f9f-365c-bc44-fdc0d5eaa565",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q208207",
+          "url": "https://www.wikidata.org/wiki/Q208207",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5ax3GTsfX5uCUaNgnJsSG5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02801ce9753a4f30a71fedb0fd"
+    },
+    {
+      "id": "mb-833a9e1a-62c0-32f6-ab47-7797c4d83b07",
+      "category": "music",
+      "title": "Mutter — Rammstein",
+      "summary": "Album by Rammstein, first released 2001-04-02.",
+      "quality": "verified",
+      "date": "2001-04-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "2001-04-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/833a9e1a-62c0-32f6-ab47-7797c4d83b07",
+      "sources": [
+        {
+          "title": "Mutter – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/833a9e1a-62c0-32f6-ab47-7797c4d83b07",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q154601",
+          "url": "https://www.wikidata.org/wiki/Q154601",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1CtTTpKbHU8KbHRB4LmBbv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028b2c42026277efc3e058855b"
+    },
+    {
+      "id": "mb-f38ae9f7-30a2-37e0-9046-f69b39f64c55",
+      "category": "music",
+      "title": "In the End — Linkin Park",
+      "summary": "Single by Linkin Park, first released 2001-09.",
+      "quality": "partial",
+      "date": "2001-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2001-09"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f38ae9f7-30a2-37e0-9046-f69b39f64c55",
+      "sources": [
+        {
+          "title": "In the End – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f38ae9f7-30a2-37e0-9046-f69b39f64c55",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q20003",
+          "url": "https://www.wikidata.org/wiki/Q20003",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5DXGHZ3QDh0FcLXPMWTv9U",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0219f3d7d9a8bae5b3751c11a8"
+    },
+    {
+      "id": "mb-bca9280e-28b4-327f-8fe0-fd918579e486",
+      "category": "music",
+      "title": "Amnesiac — Radiohead",
+      "summary": "Album by Radiohead, first released 2001-05-30.",
+      "quality": "verified",
+      "date": "2001-05-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Radiohead"
+        },
+        {
+          "label": "Released",
+          "value": "2001-05-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bca9280e-28b4-327f-8fe0-fd918579e486",
+      "sources": [
+        {
+          "title": "Amnesiac – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bca9280e-28b4-327f-8fe0-fd918579e486",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q223650",
+          "url": "https://www.wikidata.org/wiki/Q223650",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6eIhOXRKIOXa71UBX7WIv5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e14846a465906f09e4fee655"
+    },
+    {
+      "id": "mb-ef03fe86-b54c-3667-8768-029833e7e1cd",
+      "category": "music",
+      "title": "Origin of Symmetry — Muse",
+      "summary": "Album by Muse, first released 2001-06-13.",
+      "quality": "partial",
+      "date": "2001-06-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muse"
+        },
+        {
+          "label": "Released",
+          "value": "2001-06-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ef03fe86-b54c-3667-8768-029833e7e1cd",
+      "sources": [
+        {
+          "title": "Origin of Symmetry – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ef03fe86-b54c-3667-8768-029833e7e1cd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q210910",
+          "url": "https://www.wikidata.org/wiki/Q210910",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1Dh27pjT3IEdiRG9Se5uQn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025225e9931a558f6d2f541a7d"
+    },
+    {
+      "id": "mb-97822855-3e00-30a9-8d7a-bd0802c961e7",
+      "category": "music",
+      "title": "Exciter — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 2001-05-10.",
+      "quality": "partial",
+      "date": "2001-05-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "2001-05-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/97822855-3e00-30a9-8d7a-bd0802c961e7",
+      "sources": [
+        {
+          "title": "Exciter – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/97822855-3e00-30a9-8d7a-bd0802c961e7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q753497",
+          "url": "https://www.wikidata.org/wiki/Q753497",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4RkkMLFBX7DSklOQpt2vMf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028efae5344325ea25e0c4fb6f"
+    },
+    {
+      "id": "mb-082c68eb-d993-36cf-9b32-6663cba2d052",
+      "category": "music",
+      "title": "Iowa — Slipknot",
+      "summary": "Album by Slipknot, first released 2001-08-21.",
+      "quality": "partial",
+      "date": "2001-08-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Slipknot"
+        },
+        {
+          "label": "Released",
+          "value": "2001-08-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/082c68eb-d993-36cf-9b32-6663cba2d052",
+      "sources": [
+        {
+          "title": "Iowa – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/082c68eb-d993-36cf-9b32-6663cba2d052",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q828268",
+          "url": "https://www.wikidata.org/wiki/Q828268",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5Zs0mNCTs73CqPKbZPWFX9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a62eefef8ee83d5e09aa8331"
+    },
+    {
+      "id": "mb-2dbd0eff-17ce-34da-83f1-c707a199bc1e",
+      "category": "music",
+      "title": "Laundry Service — Shakira",
+      "summary": "Album by Shakira, first released 2001-11-13.",
+      "quality": "verified",
+      "date": "2001-11-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Shakira"
+        },
+        {
+          "label": "Released",
+          "value": "2001-11-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2dbd0eff-17ce-34da-83f1-c707a199bc1e",
+      "sources": [
+        {
+          "title": "Laundry Service – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2dbd0eff-17ce-34da-83f1-c707a199bc1e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q158329",
+          "url": "https://www.wikidata.org/wiki/Q158329",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3yRlpg6Egeg6jcKFSwYSaB",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e874fd1666edac1afa728e06"
+    },
+    {
+      "id": "mb-a0aa8b0a-5e10-3627-afde-7235b86042f6",
+      "category": "music",
+      "title": "GHV2: Greatest Hits, Volume 2 — Madonna",
+      "summary": "Album by Madonna, first released 2001-11-09.",
+      "quality": "partial",
+      "date": "2001-11-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "2001-11-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a0aa8b0a-5e10-3627-afde-7235b86042f6",
+      "sources": [
+        {
+          "title": "GHV2: Greatest Hits, Volume 2 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a0aa8b0a-5e10-3627-afde-7235b86042f6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:09:52.704Z"
+        },
+        {
+          "title": "Wikidata Q1122620",
+          "url": "https://www.wikidata.org/wiki/Q1122620",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

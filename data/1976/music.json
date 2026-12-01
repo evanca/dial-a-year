@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 1976,
+  "topic": "music",
+  "contentVersion": "8e7b501c0fd8",
+  "generatedAt": "2026-11-06T18:58:04.039Z",
+  "artifacts": [
+    {
+      "id": "mb-a106e33b-e440-3ff3-9250-c6408ed73e60",
+      "category": "music",
+      "title": "A Day at the Races — Queen",
+      "summary": "Album by Queen, first released 1976-12-10.",
+      "quality": "partial",
+      "date": "1976-12-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1976-12-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a106e33b-e440-3ff3-9250-c6408ed73e60",
+      "sources": [
+        {
+          "title": "A Day at the Races – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a106e33b-e440-3ff3-9250-c6408ed73e60",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q220756",
+          "url": "https://www.wikidata.org/wiki/Q220756",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4KZGe18wZJbXL6JLW4KyLc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0267bc29c251c777361b17a190"
+    },
+    {
+      "id": "mb-42f8acce-90fc-3471-a4cd-ace1ab816276",
+      "category": "music",
+      "title": "Presence — Led Zeppelin",
+      "summary": "Album by Led Zeppelin, first released 1976-03-31.",
+      "quality": "verified",
+      "date": "1976-03-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Led Zeppelin"
+        },
+        {
+          "label": "Released",
+          "value": "1976-03-31"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/42f8acce-90fc-3471-a4cd-ace1ab816276",
+      "sources": [
+        {
+          "title": "Presence – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/42f8acce-90fc-3471-a4cd-ace1ab816276",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q215408",
+          "url": "https://www.wikidata.org/wiki/Q215408",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3uhD8hNpb0m3iIZ18RHH5u",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e"
+    },
+    {
+      "id": "mb-836f349a-0434-3e8b-a0bc-261f77a9f99c",
+      "category": "music",
+      "title": "Hotel California — Eagles",
+      "summary": "Album by Eagles, first released 1976-12-08.",
+      "quality": "verified",
+      "date": "1976-12-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eagles"
+        },
+        {
+          "label": "Released",
+          "value": "1976-12-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/836f349a-0434-3e8b-a0bc-261f77a9f99c",
+      "sources": [
+        {
+          "title": "Hotel California – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/836f349a-0434-3e8b-a0bc-261f77a9f99c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q752172",
+          "url": "https://www.wikidata.org/wiki/Q752172",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "40riOy7x9W7GXjyGp4pjAv",
+      "spotifyAlbumId": "2widuo17g5CEC66IbzveRu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778"
+    },
+    {
+      "id": "mb-541eb339-d0c6-3740-b665-8ad6c09da331",
+      "category": "music",
+      "title": "Destroyer — KISS",
+      "summary": "Album by KISS, first released 1976-03-15.",
+      "quality": "verified",
+      "date": "1976-03-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "KISS"
+        },
+        {
+          "label": "Released",
+          "value": "1976-03-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/541eb339-d0c6-3740-b665-8ad6c09da331",
+      "sources": [
+        {
+          "title": "Destroyer – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/541eb339-d0c6-3740-b665-8ad6c09da331",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q833616",
+          "url": "https://www.wikidata.org/wiki/Q833616",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2oPeCzPDtjkm2Ux5r7edAb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025c8e89746b2f92820dfe0462"
+    },
+    {
+      "id": "mb-686cdbd1-b400-32d8-8cb8-9317a2e41a58",
+      "category": "music",
+      "title": "Station to Station — David Bowie",
+      "summary": "Album by David Bowie, first released 1976-01-23.",
+      "quality": "verified",
+      "date": "1976-01-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1976-01-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/686cdbd1-b400-32d8-8cb8-9317a2e41a58",
+      "sources": [
+        {
+          "title": "Station to Station – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/686cdbd1-b400-32d8-8cb8-9317a2e41a58",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q831890",
+          "url": "https://www.wikidata.org/wiki/Q831890",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7cehkXeGO0t8HosgO42tHl",
+      "spotifyAlbumId": "0MWrKayUshRuT8maG4ZAOU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028f3cdfeac0678371b16f601d"
+    },
+    {
+      "id": "mb-04b8ba32-4b02-3f06-a533-f9938b70b925",
+      "category": "music",
+      "title": "Sad Wings of Destiny — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1976-03-23.",
+      "quality": "verified",
+      "date": "1976-03-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1976-03-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/04b8ba32-4b02-3f06-a533-f9938b70b925",
+      "sources": [
+        {
+          "title": "Sad Wings of Destiny – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/04b8ba32-4b02-3f06-a533-f9938b70b925",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q830952",
+          "url": "https://www.wikidata.org/wiki/Q830952",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3cMTwZIk74swzrWUSPVzcI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a314bc4877f65deb016b5886"
+    },
+    {
+      "id": "mb-3055cd07-9b9d-34ed-b227-942ba6977174",
+      "category": "music",
+      "title": "Oxygène — Jean Michel Jarre",
+      "summary": "Album by Jean Michel Jarre, first released 1976-12-05.",
+      "quality": "verified",
+      "date": "1976-12-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jean Michel Jarre"
+        },
+        {
+          "label": "Released",
+          "value": "1976-12-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3055cd07-9b9d-34ed-b227-942ba6977174",
+      "sources": [
+        {
+          "title": "Oxygène – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3055cd07-9b9d-34ed-b227-942ba6977174",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q15661",
+          "url": "https://www.wikidata.org/wiki/Q15661",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2fUrnjG4BPBH52aEAv1XyA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023e34460bd03bc7b3a5f4ba98"
+    },
+    {
+      "id": "mb-ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f",
+      "category": "music",
+      "title": "Songs in the Key of Life — Stevie Wonder",
+      "summary": "Album by Stevie Wonder, first released 1976-09-28.",
+      "quality": "verified",
+      "date": "1976-09-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Stevie Wonder"
+        },
+        {
+          "label": "Released",
+          "value": "1976-09-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f",
+      "sources": [
+        {
+          "title": "Songs in the Key of Life – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q845040",
+          "url": "https://www.wikidata.org/wiki/Q845040",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0BBWJ3L9fhkmNLdt4zs4fu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b152cf640e96d1d6cf4e17a7"
+    },
+    {
+      "id": "mb-9243ac59-9390-37e1-abee-fcf31fb8035f",
+      "category": "music",
+      "title": "2112 — Rush",
+      "summary": "Album by Rush, first released 1976-03.",
+      "quality": "partial",
+      "date": "1976-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rush"
+        },
+        {
+          "label": "Released",
+          "value": "1976-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9243ac59-9390-37e1-abee-fcf31fb8035f",
+      "sources": [
+        {
+          "title": "2112 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9243ac59-9390-37e1-abee-fcf31fb8035f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q204404",
+          "url": "https://www.wikidata.org/wiki/Q204404",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0LzL08PRNOWln32hLZdgz5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ebbf44aa1f9f500cec161ffa"
+    },
+    {
+      "id": "mb-7de1e321-4a53-3feb-b83e-f1dab88bf952",
+      "category": "music",
+      "title": "Ramones — Ramones",
+      "summary": "Album by Ramones, first released 1976-04-23.",
+      "quality": "verified",
+      "date": "1976-04-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ramones"
+        },
+        {
+          "label": "Released",
+          "value": "1976-04-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7de1e321-4a53-3feb-b83e-f1dab88bf952",
+      "sources": [
+        {
+          "title": "Ramones – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7de1e321-4a53-3feb-b83e-f1dab88bf952",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q176284",
+          "url": "https://www.wikidata.org/wiki/Q176284",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4X44NrhroDDaWXheAhcvYY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026e80e712cdfb6c12855c6241"
+    },
+    {
+      "id": "mb-e464e167-83ab-3b59-88bd-262cf552056e",
+      "category": "music",
+      "title": "Arrival — ABBA",
+      "summary": "Album by ABBA, first released 1976-10-11.",
+      "quality": "verified",
+      "date": "1976-10-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "ABBA"
+        },
+        {
+          "label": "Released",
+          "value": "1976-10-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e464e167-83ab-3b59-88bd-262cf552056e",
+      "sources": [
+        {
+          "title": "Arrival – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e464e167-83ab-3b59-88bd-262cf552056e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q162392",
+          "url": "https://www.wikidata.org/wiki/Q162392",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3jX1p2EoSE3jpSlpapMcaJ",
+      "spotifyAlbumId": "1V6a99EbTTIegOhWoPxYI9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0"
+    },
+    {
+      "id": "mb-775d9a2d-effc-35c8-b80a-f9a4e4206d27",
+      "category": "music",
+      "title": "Rocks — Aerosmith",
+      "summary": "Album by Aerosmith, first released 1976-05-03.",
+      "quality": "verified",
+      "date": "1976-05-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Aerosmith"
+        },
+        {
+          "label": "Released",
+          "value": "1976-05-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/775d9a2d-effc-35c8-b80a-f9a4e4206d27",
+      "sources": [
+        {
+          "title": "Rocks – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/775d9a2d-effc-35c8-b80a-f9a4e4206d27",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:58:25.860Z"
+        },
+        {
+          "title": "Wikidata Q830738",
+          "url": "https://www.wikidata.org/wiki/Q830738",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5Uv5LmSKTT9okGkr3l9MjR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0287d4e1a562b395b647ff8c6a"
+    }
+  ]
+}

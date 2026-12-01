@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <!-- Postcard picture: the house on the hill, rain, a low moon, one lit window
+       with somebody in it. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1747"/>
+      <stop offset=".45" stop-color="#343a83"/>
+      <stop offset=".8" stop-color="#6b2a6a"/>
+      <stop offset="1" stop-color="#ec5109"/>
+    </linearGradient>
+    <radialGradient id="moonglow" cx=".5" cy=".5" r=".5">
+      <stop offset=".3" stop-color="#f2d9b5" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f2d9b5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="240" fill="url(#sky)"/>
+  <circle cx="262" cy="78" r="78" fill="url(#moonglow)"/>
+  <circle cx="262" cy="78" r="40" fill="#f2d9b5"/>
+  <circle cx="250" cy="70" r="7" fill="#e2c79c"/>
+  <circle cx="276" cy="92" r="5" fill="#e2c79c"/>
+  <!-- rain -->
+  <g stroke="#b8c3ff" stroke-opacity=".28" stroke-width="1">
+    <path d="M20 10l-6 26M58 40l-6 26M96 6l-6 26M140 30l-6 26M188 12l-6 26M312 20l-6 26M340 60l-6 26M70 110l-6 26M330 130l-6 26M120 90l-6 26M22 150l-6 26M300 160l-6 26"/>
+  </g>
+  <!-- bats -->
+  <g fill="#0b0406">
+    <path d="M196 52 q6 -6 10 0 q4 -5 10 0 q-6 1 -10 5 q-4 -4 -10 -5z"/>
+    <path d="M222 36 q4 -4 7 0 q3 -4 7 0 q-4 1 -7 3.5 q-3 -2.5 -7 -3.5z"/>
+    <path d="M300 128 q5 -5 8 0 q3 -4 8 0 q-5 1 -8 4 q-3 -3 -8 -4z"/>
+  </g>
+  <!-- the hill and the house -->
+  <path d="M0 196 Q90 150 180 168 Q270 186 360 160 V240 H0 Z" fill="#0b0406"/>
+  <g fill="#0b0406">
+    <path d="M84 170 V122 L96 106 L108 122 V112 L116 84 L124 112 V120 L140 104 L156 120 V138 L170 126 L184 138 V172 Z"/>
+    <rect x="113" y="70" width="6" height="16"/>
+    <path d="M110 74 L116 60 L122 74 Z"/>
+  </g>
+  <g fill="#ffb066">
+    <rect x="92" y="128" width="7" height="10"/>
+    <rect x="113" y="120" width="6" height="9"/>
+    <rect x="132" y="128" width="8" height="11"/>
+    <rect x="160" y="146" width="6" height="8"/>
+    <rect x="144" y="146" width="6" height="8" fill="#eb38d3" opacity=".8"/>
+  </g>
+  <path d="M135.4 139 v-5.6 a2 2 0 0 1 2 -2.2 a2 2 0 0 1 2 2.2 v5.6 z" fill="#0b0406"/>
+  <!-- bare tree -->
+  <g stroke="#0b0406" stroke-linecap="round" fill="none">
+    <path d="M318 176 C314 140 322 118 300 92" stroke-width="6"/>
+    <path d="M314 140 C330 124 340 120 352 104" stroke-width="3.5"/>
+    <path d="M306 104 C292 96 286 82 290 66" stroke-width="2.5"/>
+    <path d="M302 98 C312 84 326 80 330 66" stroke-width="2"/>
+    <path d="M340 114 C346 104 344 96 350 88" stroke-width="1.6"/>
+  </g>
+  <!-- on the hill, the same too-tall someone from the invitation, waiting -->
+  <g fill="#0b0406" transform="translate(-6 -30)">
+    <ellipse cx="74" cy="168" rx="3.2" ry="3.8"/>
+    <path d="M70.6 173 Q74 170.6 77.4 173 L78.8 194 L76.6 194.4 L76 206 H74.6 L74 196 L73.4 206 H72 L71.4 194.4 L69.2 194 Z"/>
+    <path d="M70.8 174 Q68 185 67.8 199 L68.8 199 Q69.8 186 71.8 177 Z M77.2 174 Q80 185 80.2 199 L79.2 199 Q78.2 186 76.2 177 Z"/>
+  </g>
+  <!-- a jack-o'-lantern on the path -->
+  <ellipse cx="44" cy="206" rx="13" ry="10.5" fill="#ec5109"/>
+  <path d="M38 202 l3 -3 l3 3z M47 202 l3 -3 l3 3z M37 209 q7 5 15 0 q-7 2 -15 0z" fill="#ffd59a"/>
+</svg>

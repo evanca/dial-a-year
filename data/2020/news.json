@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "year": 2020,
+  "topic": "news",
+  "contentVersion": "3569a60a1128",
+  "generatedAt": "2026-11-07T19:32:35.686Z",
+  "artifacts": [
+    {
+      "id": "hl-2020-91d1906f7f",
+      "category": "news",
+      "title": "Presidential and Legislative Elections Held in Taiwan",
+      "summary": "Presidential and legislative elections are held in Taiwan. Incumbent president Tsai Ing-wen is reelected, and the Democratic Progressive Party wins a majority of 67 out of 113 seats in the Legislative Yuan.",
+      "quality": "verified",
+      "date": "2020-01-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-01-11"
+        },
+        {
+          "label": "Byline",
+          "value": "January 11, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "2020 Taiwanese presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2020_Taiwanese_presidential_election",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q39056239",
+          "url": "https://www.wikidata.org/wiki/Q39056239",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-ee4e967c13",
+      "category": "news",
+      "title": "The 2020 Irish General Election Held",
+      "summary": "The 2020 Irish general election is held to elect 160 members of the 33rd Dáil, the lower house of the Oireachtas.",
+      "quality": "verified",
+      "date": "2020-02-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-02-08"
+        },
+        {
+          "label": "Byline",
+          "value": "February 8, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "2020 Irish general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2020_Irish_general_election",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q23000966",
+          "url": "https://www.wikidata.org/wiki/Q23000966",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-d3299b9934",
+      "category": "news",
+      "title": "Price of Brent Crude Falls 9% to $23 per Barrel",
+      "summary": "2020 Russia–Saudi Arabia oil price war: The price of Brent Crude falls 9% to $23 per barrel, the lowest level since November 2002.",
+      "quality": "partial",
+      "date": "2020-03-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-03-30"
+        },
+        {
+          "label": "Byline",
+          "value": "March 30, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "2020 Russia–Saudi Arabia oil price war"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2020_Russia%E2%80%93Saudi_Arabia_oil_price_war",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q87496123",
+          "url": "https://www.wikidata.org/wiki/Q87496123",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-08993b85e5",
+      "category": "news",
+      "title": "The International Monetary Fund Says It Expects the World Economy",
+      "summary": "The International Monetary Fund (IMF) says it expects the world economy to shrink 3%, the worst contraction since the Great Depression of the 1930s.",
+      "quality": "partial",
+      "date": "2020-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-04"
+        },
+        {
+          "label": "Byline",
+          "value": "April 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "COVID-19 recession"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/COVID-19_recession",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q88599208",
+          "url": "https://www.wikidata.org/wiki/Q88599208",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-bdc97b3a51",
+      "category": "news",
+      "title": "China Passes the Controversial Hong Kong National Security Law",
+      "summary": "China passes the controversial Hong Kong national security law, allowing China to crack down on opposition to Beijing at home or abroad.",
+      "quality": "single-source",
+      "date": "2020-06-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-06-30"
+        },
+        {
+          "label": "Byline",
+          "value": "June 30, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "2020 Hong Kong national security law"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2020_Hong_Kong_national_security_law",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-5e0445f551",
+      "category": "news",
+      "title": "The Twitter Accounts of Prominent Political Figures, CEOs, and Celebrities Hacked",
+      "summary": "The Twitter accounts of prominent political figures, CEOs, and celebrities are hacked to promote a bitcoin scam.",
+      "quality": "verified",
+      "date": "2020-07-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-07-15"
+        },
+        {
+          "label": "Byline",
+          "value": "July 15, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "2020 Twitter account hijacking"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2020_Twitter_account_hijacking",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q97400200",
+          "url": "https://www.wikidata.org/wiki/Q97400200",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-9c56f9dbf0",
+      "category": "news",
+      "title": "Number of Confirmed Cases of COVID-19 Passes 25 Million Worldwide",
+      "summary": "COVID-19 pandemic: The number of confirmed cases of COVID-19 passes 25 million worldwide. India continues to record the highest daily increase of cases.",
+      "quality": "partial",
+      "date": "2020-08-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-08-30"
+        },
+        {
+          "label": "Byline",
+          "value": "August 30, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "COVID-19 pandemic in India"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q84055514",
+          "url": "https://www.wikidata.org/wiki/Q84055514",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-17a00057ce",
+      "category": "news",
+      "title": "President of Kyrgyzstan Sooronbay Jeenbekov Resigns from Office",
+      "summary": "President of Kyrgyzstan Sooronbay Jeenbekov resigns from office after weeks of massive protests in the wake of the October 2020 parliamentary election; opposition leader Sadyr Japarov assumes office as both the acting president and Prime Minister of Kyrgyzstan.",
+      "quality": "partial",
+      "date": "2020-10-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-10-15"
+        },
+        {
+          "label": "Byline",
+          "value": "October 15, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "2020 Kyrgyz Revolution"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2020_Kyrgyz_Revolution",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q99979519",
+          "url": "https://www.wikidata.org/wiki/Q99979519",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-0b99ead6fb",
+      "category": "news",
+      "title": "The Regional Comprehensive Economic Partnership Signed by 15 Asia-Pacific Countries",
+      "summary": "The Regional Comprehensive Economic Partnership (RCEP) is signed by 15 Asia-Pacific countries to form the world's largest free-trade bloc, covering a third of the world's population.",
+      "quality": "verified",
+      "date": "2020-11-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-11-15"
+        },
+        {
+          "label": "Byline",
+          "value": "November 15, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "Regional Comprehensive Economic Partnership"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Regional_Comprehensive_Economic_Partnership",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q11523819",
+          "url": "https://www.wikidata.org/wiki/Q11523819",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2020-01e947b5ac",
+      "category": "news",
+      "title": "Total Solar Eclipse Is Visible from Parts of the South Pacific Ocean",
+      "summary": "A total solar eclipse is visible from parts of the South Pacific Ocean, southern South America, and the South Atlantic Ocean.",
+      "quality": "verified",
+      "date": "2020-12-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2020-12-14"
+        },
+        {
+          "label": "Byline",
+          "value": "December 14, 2020 · Wikipedia, events of 2020"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of December 14, 2020"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_December_14%2C_2020",
+      "sources": [
+        {
+          "title": "2020 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2020",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:36.444Z"
+        },
+        {
+          "title": "Wikidata Q63210",
+          "url": "https://www.wikidata.org/wiki/Q63210",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

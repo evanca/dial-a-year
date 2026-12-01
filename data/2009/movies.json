@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2009,
+  "topic": "movies",
+  "contentVersion": "5a11bf6e9e58",
+  "generatedAt": "2026-11-07T19:27:51.315Z",
+  "artifacts": [
+    {
+      "id": "tmdb-21208",
+      "category": "movies",
+      "horror": true,
+      "title": "Orphan",
+      "summary": "After losing their baby, a married couple adopt 9-year old Esther, who may not be as innocent as she seems.",
+      "quality": "single-source",
+      "date": "2009-07-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-07-24"
+        },
+        {
+          "label": "Director",
+          "value": "Jaume Collet-Serra"
+        },
+        {
+          "label": "Starring",
+          "value": "Vera Farmiga, Peter Sarsgaard, Isabelle Fuhrman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lCGpOgoTOGLtZnBiGY9HRg5Xnjd.jpg",
+          "alt": "Poster for Orphan",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Orphan – TMDB",
+            "url": "https://www.themoviedb.org/movie/21208",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/21208",
+      "sources": [
+        {
+          "title": "Orphan – TMDB",
+          "url": "https://www.themoviedb.org/movie/21208",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-19995",
+      "category": "movies",
+      "title": "Avatar",
+      "summary": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization.",
+      "quality": "single-source",
+      "date": "2009-12-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "James Cameron"
+        },
+        {
+          "label": "Starring",
+          "value": "Sam Worthington, Zoe Saldaña, Sigourney Weaver"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg",
+          "alt": "Poster for Avatar",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Avatar – TMDB",
+            "url": "https://www.themoviedb.org/movie/19995",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/19995",
+      "sources": [
+        {
+          "title": "Avatar – TMDB",
+          "url": "https://www.themoviedb.org/movie/19995",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16869",
+      "category": "movies",
+      "title": "Inglourious Basterds",
+      "summary": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis.",
+      "quality": "single-source",
+      "date": "2009-08-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-08-02"
+        },
+        {
+          "label": "Director",
+          "value": "Quentin Tarantino"
+        },
+        {
+          "label": "Starring",
+          "value": "Brad Pitt, Mélanie Laurent, Christoph Waltz"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
+          "alt": "Poster for Inglourious Basterds",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Inglourious Basterds – TMDB",
+            "url": "https://www.themoviedb.org/movie/16869",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16869",
+      "sources": [
+        {
+          "title": "Inglourious Basterds – TMDB",
+          "url": "https://www.themoviedb.org/movie/16869",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-14160",
+      "category": "movies",
+      "title": "Up",
+      "summary": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest.",
+      "quality": "single-source",
+      "date": "2009-05-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-05-28"
+        },
+        {
+          "label": "Director",
+          "value": "Pete Docter"
+        },
+        {
+          "label": "Starring",
+          "value": "Ed Asner, Christopher Plummer, Jordan Nagai"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+          "alt": "Poster for Up",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Up – TMDB",
+            "url": "https://www.themoviedb.org/movie/14160",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/14160",
+      "sources": [
+        {
+          "title": "Up – TMDB",
+          "url": "https://www.themoviedb.org/movie/14160",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-767",
+      "category": "movies",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "summary": "As Lord Voldemort tightens his grip on both the Muggle and wizarding worlds, Hogwarts is no longer a safe haven.",
+      "quality": "single-source",
+      "date": "2009-07-15",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-07-15"
+        },
+        {
+          "label": "Director",
+          "value": "David Yates"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Radcliffe, Rupert Grint, Emma Watson"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg",
+          "alt": "Poster for Harry Potter and the Half-Blood Prince",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harry Potter and the Half-Blood Prince – TMDB",
+            "url": "https://www.themoviedb.org/movie/767",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/767",
+      "sources": [
+        {
+          "title": "Harry Potter and the Half-Blood Prince – TMDB",
+          "url": "https://www.themoviedb.org/movie/767",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-18785",
+      "category": "movies",
+      "title": "The Hangover",
+      "summary": "When three friends finally come to after a raucous night of bachelor-party revelry, they find a baby in the closet and a tiger in the bathroom.",
+      "quality": "single-source",
+      "date": "2009-06-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-06-02"
+        },
+        {
+          "label": "Director",
+          "value": "Todd Phillips"
+        },
+        {
+          "label": "Starring",
+          "value": "Bradley Cooper, Ed Helms, Zach Galifianakis"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/A0uS9rHR56FeBtpjVki16M5xxSW.jpg",
+          "alt": "Poster for The Hangover",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Hangover – TMDB",
+            "url": "https://www.themoviedb.org/movie/18785",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/18785",
+      "sources": [
+        {
+          "title": "The Hangover – TMDB",
+          "url": "https://www.themoviedb.org/movie/18785",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10528",
+      "category": "movies",
+      "title": "Sherlock Holmes",
+      "summary": "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
+      "quality": "single-source",
+      "date": "2009-12-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-12-23"
+        },
+        {
+          "label": "Director",
+          "value": "Guy Ritchie"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Downey Jr., Jude Law, Rachel McAdams"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
+          "alt": "Poster for Sherlock Holmes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Sherlock Holmes – TMDB",
+            "url": "https://www.themoviedb.org/movie/10528",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10528",
+      "sources": [
+        {
+          "title": "Sherlock Holmes – TMDB",
+          "url": "https://www.themoviedb.org/movie/10528",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-19908",
+      "category": "movies",
+      "title": "Zombieland",
+      "summary": "Columbus has made a habit of running from what scares him. Tallahassee doesn't have fears.",
+      "quality": "single-source",
+      "date": "2009-10-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-10-02"
+        },
+        {
+          "label": "Director",
+          "value": "Ruben Fleischer"
+        },
+        {
+          "label": "Starring",
+          "value": "Jesse Eisenberg, Woody Harrelson, Emma Stone"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dUkAmAyPVqubSBNRjRqCgHggZcK.jpg",
+          "alt": "Poster for Zombieland",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Zombieland – TMDB",
+            "url": "https://www.themoviedb.org/movie/19908",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/19908",
+      "sources": [
+        {
+          "title": "Zombieland – TMDB",
+          "url": "https://www.themoviedb.org/movie/19908",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-14161",
+      "category": "movies",
+      "title": "2012",
+      "summary": "Dr. Adrian Helmsley, part of a worldwide geophysical team investigating the effect on the earth of radiation from unprecedented solar storms, learns that the earth's core is heating up.",
+      "quality": "single-source",
+      "date": "2009-10-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-10-10"
+        },
+        {
+          "label": "Director",
+          "value": "Roland Emmerich"
+        },
+        {
+          "label": "Starring",
+          "value": "John Cusack, Amanda Peet, Chiwetel Ejiofor"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/c2PkTPT5D9zB8SIm5wNlDAANEqM.jpg",
+          "alt": "Poster for 2012",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "2012 – TMDB",
+            "url": "https://www.themoviedb.org/movie/14161",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/14161",
+      "sources": [
+        {
+          "title": "2012 – TMDB",
+          "url": "https://www.themoviedb.org/movie/14161",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-19913",
+      "category": "movies",
+      "title": "(500) Days of Summer",
+      "summary": "Tom, greeting-card writer and hopeless romantic, is caught completely off-guard when his girlfriend, Summer, suddenly dumps him.",
+      "quality": "single-source",
+      "date": "2009-07-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2009-07-17"
+        },
+        {
+          "label": "Director",
+          "value": "Marc Webb"
+        },
+        {
+          "label": "Starring",
+          "value": "Joseph Gordon-Levitt, Zooey Deschanel, Geoffrey Arend"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qXAuQ9hF30sQRsXf40OfRVl0MJZ.jpg",
+          "alt": "Poster for (500) Days of Summer",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "(500) Days of Summer – TMDB",
+            "url": "https://www.themoviedb.org/movie/19913",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:51.653Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/19913",
+      "sources": [
+        {
+          "title": "(500) Days of Summer – TMDB",
+          "url": "https://www.themoviedb.org/movie/19913",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:51.653Z"
+        }
+      ]
+    }
+  ]
+}

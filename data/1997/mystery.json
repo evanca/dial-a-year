@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "year": 1997,
+  "topic": "mystery",
+  "contentVersion": "74e1820ac03d",
+  "generatedAt": "2026-11-06T07:17:09.831Z",
+  "artifacts": [
+    {
+      "id": "mystery-bloop",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Bloop",
+      "summary": "Bloop was an ultra-low-frequency, high-amplitude underwater sound detected by the U.S. National Oceanic and Atmospheric Administration (NOAA) in 1997. By 2012, earlier speculation that the sound originated from a marine animal was replaced by NOAA's description of the sound as being consistent with noises generated via non-tectonic cryoseisms originating from glacial movements such as ice calving, or through seabed gouging by ice.",
+      "quality": "partial",
+      "date": "1997",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1997"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bloop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Bloop",
+          "rights": "Public domain · National Oceanic and Atmospheric Administration",
+          "source": {
+            "title": "File:Bloop.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABloop.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bloop",
+      "sources": [
+        {
+          "title": "Bloop – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bloop",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:37.897Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-phoenix-lights",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Phoenix Lights",
+      "summary": "Many residents photographed lights in a \"V\" pattern moving through Arizona, during a night that the Air National Guard stationed in Tucson, Arizona, were conducting training exercises.",
+      "quality": "single-source",
+      "date": "1997-03-13",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1997-03-13"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Phoenix, Arizona"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Phoenix_Lights",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Phoenix Lights – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Phoenix_Lights",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "year": 1967,
+  "topic": "mystery",
+  "contentVersion": "d9c142c1b113",
+  "generatedAt": "2026-11-06T07:16:57.846Z",
+  "artifacts": [
+    {
+      "id": "mystery-mothman",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Mothman",
+      "summary": "Mothman is the name given to a humanoid creature that was purportedly seen around Point Pleasant, West Virginia, from November 15, 1966, to December 15, 1967. Despite its name, the original sightings of the creature described avian, not lepidopteran, features.",
+      "quality": "partial",
+      "date": "1967",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1967"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mothman",
+      "sources": [
+        {
+          "title": "Mothman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mothman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:41.838Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-falcon-lake-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Falcon Lake Incident",
+      "summary": "The Falcon Lake Incident was an alleged UFO encounter on 20 May 1967, at Falcon Lake, within Whiteshell Provincial Park in the Canadian province of Manitoba. Unlike typical UFO reports, the lone witness, Steve Michalak, claimed to hear human voices, said the craft was man-made, and claimed burns on his abdomen were caused by its exhaust.",
+      "quality": "single-source",
+      "date": "1967-05-20",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1967-05-20"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Falcon_Lake_Incident",
+      "sources": [
+        {
+          "title": "Falcon Lake Incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Falcon_Lake_Incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:55.585Z"
+        },
+        {
+          "title": "Wikidata Q3149880",
+          "url": "https://www.wikidata.org/wiki/Q3149880",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-shag-harbour-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Shag Harbour UFO incident",
+      "summary": "Royal Canadian Mounted Police and six civilians reported that a large illuminated object crashed into Shag Harbour. A Department of National Defence underwater search followed, but located no physical evidence.",
+      "quality": "single-source",
+      "date": "1967-10-04",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1967-10-04"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Canada; Gulf of Maine near Shag Harbour, Nova Scotia"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Shag_Harbour_Nova_Scotia.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Shag Harbour UFO incident",
+          "rights": "CC BY 2.5 · Planiglobe",
+          "source": {
+            "title": "File:Shag_Harbour_Nova_Scotia.gif",
+            "url": "https://commons.wikimedia.org/wiki/File%3AShag_Harbour_Nova_Scotia.gif",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.5"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Shag_Harbour_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Shag Harbour UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shag_Harbour_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mystery-rosenheim-poltergeist-claim",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Rosenheim poltergeist claim",
+      "summary": "The Rosenheim poltergeist claim is the name given to claims of a poltergeist in Rosenheim in southern Bavaria in the late 1960s by German parapsychologist Hans Bender. Bender alleged that electrical and physical disturbances in the office of the lawyer Sigmund Adam were caused by the telekinetic powers of 19-year-old secretary Annemarie Schaberl.",
+      "quality": "partial",
+      "date": "1967",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1967"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Annemarie_Schaberl_in_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Rosenheim poltergeist claim",
+          "rights": "Public domain · Anonymous Unknown author",
+          "source": {
+            "title": "File:Annemarie_Schaberl_in_1967.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnnemarie_Schaberl_in_1967.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rosenheim_poltergeist_claim",
+      "sources": [
+        {
+          "title": "Rosenheim poltergeist claim – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rosenheim_poltergeist_claim",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:46.172Z"
+        },
+        {
+          "title": "Wikidata Q480142",
+          "url": "https://www.wikidata.org/wiki/Q480142",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    }
+  ]
+}

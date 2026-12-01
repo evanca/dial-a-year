@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 1979,
+  "topic": "music",
+  "contentVersion": "2ebe9ab26a69",
+  "generatedAt": "2026-11-06T18:59:31.421Z",
+  "artifacts": [
+    {
+      "id": "mb-f2026101-945b-3d05-9ef4-aa718fc3feef",
+      "category": "music",
+      "title": "The Wall — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1979-11-30.",
+      "quality": "verified",
+      "date": "1979-11-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1979-11-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f2026101-945b-3d05-9ef4-aa718fc3feef",
+      "sources": [
+        {
+          "title": "The Wall – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f2026101-945b-3d05-9ef4-aa718fc3feef",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q151114",
+          "url": "https://www.wikidata.org/wiki/Q151114",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6WaIQHxEHtZL0RZ62AuY0g",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f34e8811de255b34c56301d8"
+    },
+    {
+      "id": "mb-ee749c63-5699-38e0-b565-7e84414648d9",
+      "category": "music",
+      "title": "Off the Wall — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 1979-08-10.",
+      "quality": "verified",
+      "date": "1979-08-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1979-08-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ee749c63-5699-38e0-b565-7e84414648d9",
+      "sources": [
+        {
+          "title": "Off the Wall – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ee749c63-5699-38e0-b565-7e84414648d9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q44289",
+          "url": "https://www.wikidata.org/wiki/Q44289",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3zYpRGnnoegSpt3SguSo3W",
+      "spotifyAlbumId": "2ZytN2cY4Zjrr9ukb2rqTP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949"
+    },
+    {
+      "id": "mb-8d73e45e-7ca1-3cb4-ae28-6da76196c17c",
+      "category": "music",
+      "title": "London Calling — The Clash",
+      "summary": "Album by The Clash, first released 1979-12-14.",
+      "quality": "verified",
+      "date": "1979-12-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Clash"
+        },
+        {
+          "label": "Released",
+          "value": "1979-12-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8d73e45e-7ca1-3cb4-ae28-6da76196c17c",
+      "sources": [
+        {
+          "title": "London Calling – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8d73e45e-7ca1-3cb4-ae28-6da76196c17c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q19003",
+          "url": "https://www.wikidata.org/wiki/Q19003",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5sToefz0yoJSOK9jxxUcgY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021290664d9018098b1b625696"
+    },
+    {
+      "id": "mb-2fbf4c3e-09e5-38f0-ae59-fbdc9ea16b87",
+      "category": "music",
+      "title": "In Through the Out Door — Led Zeppelin",
+      "summary": "Album by Led Zeppelin, first released 1979-08-15.",
+      "quality": "verified",
+      "date": "1979-08-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Led Zeppelin"
+        },
+        {
+          "label": "Released",
+          "value": "1979-08-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2fbf4c3e-09e5-38f0-ae59-fbdc9ea16b87",
+      "sources": [
+        {
+          "title": "In Through the Out Door – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2fbf4c3e-09e5-38f0-ae59-fbdc9ea16b87",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q432609",
+          "url": "https://www.wikidata.org/wiki/Q432609",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1W5CtQ7Ng0kP3lXyz7PIT2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0215aa25b0b3b972a7be623605"
+    },
+    {
+      "id": "mb-f85647ec-a69b-3b0a-ad04-bb6076c4dcf1",
+      "category": "music",
+      "title": "Highway to Hell — AC/DC",
+      "summary": "Album by AC/DC, first released 1979-07-27.",
+      "quality": "verified",
+      "date": "1979-07-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "AC/DC"
+        },
+        {
+          "label": "Released",
+          "value": "1979-07-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f85647ec-a69b-3b0a-ad04-bb6076c4dcf1",
+      "sources": [
+        {
+          "title": "Highway to Hell – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f85647ec-a69b-3b0a-ad04-bb6076c4dcf1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q285929",
+          "url": "https://www.wikidata.org/wiki/Q285929",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2zYzyRzz6pRmhPzyfMEC8s",
+      "spotifyAlbumId": "2a4WCF5N6W1rm2Fm3L0eEm",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02731376b64a378e930bbecbd2"
+    },
+    {
+      "id": "mb-42352def-1aab-3000-b548-895ebd869cb6",
+      "category": "music",
+      "title": "Unknown Pleasures — Joy Division",
+      "summary": "Album by Joy Division, first released 1979-06-15.",
+      "quality": "partial",
+      "date": "1979-06-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Joy Division"
+        },
+        {
+          "label": "Released",
+          "value": "1979-06-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/42352def-1aab-3000-b548-895ebd869cb6",
+      "sources": [
+        {
+          "title": "Unknown Pleasures – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/42352def-1aab-3000-b548-895ebd869cb6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q735573",
+          "url": "https://www.wikidata.org/wiki/Q735573",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5Dgqy4bBg09Rdw7CQM545s",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0227cc8b0ed297111f53009772"
+    },
+    {
+      "id": "mb-c8425a2f-c6fd-3656-aeda-162bf996b622",
+      "category": "music",
+      "title": "Live Killers — Queen",
+      "summary": "Album by Queen, first released 1979-06-22.",
+      "quality": "verified",
+      "date": "1979-06-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1979-06-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c8425a2f-c6fd-3656-aeda-162bf996b622",
+      "sources": [
+        {
+          "title": "Live Killers – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c8425a2f-c6fd-3656-aeda-162bf996b622",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q724694",
+          "url": "https://www.wikidata.org/wiki/Q724694",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4i5lh5phaCZaM35CytCbvc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02655f330280ab2b4913c33a81"
+    },
+    {
+      "id": "mb-46f879d8-d3a6-375b-814d-0c548cbedbc0",
+      "category": "music",
+      "title": "Dynasty — KISS",
+      "summary": "Album by KISS, first released 1979-05-23.",
+      "quality": "verified",
+      "date": "1979-05-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "KISS"
+        },
+        {
+          "label": "Released",
+          "value": "1979-05-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/46f879d8-d3a6-375b-814d-0c548cbedbc0",
+      "sources": [
+        {
+          "title": "Dynasty – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/46f879d8-d3a6-375b-814d-0c548cbedbc0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q588529",
+          "url": "https://www.wikidata.org/wiki/Q588529",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3vasiwx11ruCgyn54MBJYL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027e58fa06ad6bd01e6cafb515"
+    },
+    {
+      "id": "mb-7401fb97-46e6-32cd-bd59-6c49debaa3ae",
+      "category": "music",
+      "title": "Voulez‐vous — ABBA",
+      "summary": "Album by ABBA, first released 1979-04-23.",
+      "quality": "verified",
+      "date": "1979-04-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "ABBA"
+        },
+        {
+          "label": "Released",
+          "value": "1979-04-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7401fb97-46e6-32cd-bd59-6c49debaa3ae",
+      "sources": [
+        {
+          "title": "Voulez‐vous – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7401fb97-46e6-32cd-bd59-6c49debaa3ae",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q755085",
+          "url": "https://www.wikidata.org/wiki/Q755085",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "17OqI90oTFZ3J8PVu6j07V",
+      "spotifyAlbumId": "366R23DbfxqjZo6AUBrQjv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021da6e1da33a17f14599641d5"
+    },
+    {
+      "id": "mb-c99d9663-dd14-3ba2-9d8c-10c8f8fa569b",
+      "category": "music",
+      "title": "Overkill — Motörhead",
+      "summary": "Album by Motörhead, first released 1979-03-24.",
+      "quality": "verified",
+      "date": "1979-03-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Motörhead"
+        },
+        {
+          "label": "Released",
+          "value": "1979-03-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c99d9663-dd14-3ba2-9d8c-10c8f8fa569b",
+      "sources": [
+        {
+          "title": "Overkill – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c99d9663-dd14-3ba2-9d8c-10c8f8fa569b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q1066827",
+          "url": "https://www.wikidata.org/wiki/Q1066827",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6VrRHqSw4DHWR673lpHCMK",
+      "spotifyAlbumId": "3qmaIRsXPfllrSj1kA3wqv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02963dbda8328334e88553eefb"
+    },
+    {
+      "id": "mb-d6dd84a2-1a62-378c-b6c9-86a8b2211634",
+      "category": "music",
+      "title": "Lodger — David Bowie",
+      "summary": "Album by David Bowie, first released 1979-05-18.",
+      "quality": "verified",
+      "date": "1979-05-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1979-05-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d6dd84a2-1a62-378c-b6c9-86a8b2211634",
+      "sources": [
+        {
+          "title": "Lodger – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d6dd84a2-1a62-378c-b6c9-86a8b2211634",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q1342720",
+          "url": "https://www.wikidata.org/wiki/Q1342720",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0S5nxDIEprOH23QeDoMeFK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a2ccdace3ef687bb25303798"
+    },
+    {
+      "id": "mb-04fdc341-2253-3e8c-96a8-d83ed76ebe1b",
+      "category": "music",
+      "title": "Lovedrive — Scorpions",
+      "summary": "Album by Scorpions, first released 1979-01-15.",
+      "quality": "partial",
+      "date": "1979-01-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Scorpions"
+        },
+        {
+          "label": "Released",
+          "value": "1979-01-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/04fdc341-2253-3e8c-96a8-d83ed76ebe1b",
+      "sources": [
+        {
+          "title": "Lovedrive – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/04fdc341-2253-3e8c-96a8-d83ed76ebe1b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:35.929Z"
+        },
+        {
+          "title": "Wikidata Q170200",
+          "url": "https://www.wikidata.org/wiki/Q170200",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7aIgGWlHdcPXOfONtXVliK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c9703979ebcc156cebd0e2c4"
+    }
+  ]
+}

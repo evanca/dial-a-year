@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "year": 1966,
+  "topic": "events",
+  "contentVersion": "05df07a14215",
+  "generatedAt": "2026-11-07T19:14:51.329Z",
+  "artifacts": [
+    {
+      "id": "wp-1966-384f340d8b",
+      "category": "events",
+      "title": "The Australian dollar is introduced at a rate of 2 dollars per pound, or 10 shillings per dollar.",
+      "summary": "The Australian dollar is introduced at a rate of 2 dollars per pound, or 10 shillings per dollar.",
+      "quality": "verified",
+      "date": "1966-02-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-02-14"
+        },
+        {
+          "label": "About",
+          "value": "Australian dollar"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Australian_dollar",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        },
+        {
+          "title": "Wikidata Q259502",
+          "url": "https://www.wikidata.org/wiki/Q259502",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-e0723b2632",
+      "category": "events",
+      "title": "In an interview with London Evening Standard reporter Maureen Cleave, John Lennon of the Beatles states:…",
+      "summary": "In an interview with London Evening Standard reporter Maureen Cleave, John Lennon of the Beatles states: \"We're more popular than Jesus now.\"",
+      "quality": "single-source",
+      "date": "1966-03-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-03-04"
+        },
+        {
+          "label": "About",
+          "value": "The Beatles"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Beatles",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-a2d8bb13f3",
+      "category": "events",
+      "title": "Merci, Chérie by Udo Jürgens (music by Udo Jürgens, lyrics by Jürgens and Thomas Hörbiger) wins the Eurovision Song Contest 1966…",
+      "summary": "Merci, Chérie by Udo Jürgens (music by Udo Jürgens, lyrics by Jürgens and Thomas Hörbiger) wins the Eurovision Song Contest 1966 (staged in Luxembourg) for Austria.",
+      "quality": "verified",
+      "date": "1966-03-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-03-05"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1966"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1966",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        },
+        {
+          "title": "Wikidata Q207889",
+          "url": "https://www.wikidata.org/wiki/Q207889",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-adc6c7f9ff",
+      "category": "events",
+      "title": "The 38th Academy Awards ceremony is held in Santa Monica, California: The Sound of Music wins Best Picture.",
+      "summary": "The 38th Academy Awards ceremony is held in Santa Monica, California: The Sound of Music wins Best Picture.",
+      "quality": "verified",
+      "date": "1966-04-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-04-18"
+        },
+        {
+          "label": "About",
+          "value": "38th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/38th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        },
+        {
+          "title": "Wikidata Q917067",
+          "url": "https://www.wikidata.org/wiki/Q917067",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-a658ffea0f",
+      "category": "events",
+      "title": "British Guiana achieves independence from the United Kingdom, becoming Guyana.",
+      "summary": "British Guiana achieves independence from the United Kingdom, becoming Guyana.",
+      "quality": "single-source",
+      "date": "1966-05-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-05-26"
+        },
+        {
+          "label": "About",
+          "value": "Guyana"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_Guyana.svg/960px-Flag_of_Guyana.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Guyana",
+          "rights": "Public domain · Whitney Smith",
+          "source": {
+            "title": "File:Flag_of_Guyana.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Guyana.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Guyana",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-50d1cb34de",
+      "category": "events",
+      "title": "Sports stadium Estadio Azteca officially opens in Mexico City in advance of the 1968 Summer Olympics.",
+      "summary": "Sports stadium Estadio Azteca officially opens in Mexico City in advance of the 1968 Summer Olympics.",
+      "quality": "single-source",
+      "date": "1966-05-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-05-29"
+        },
+        {
+          "label": "About",
+          "value": "Estadio Azteca"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Estadio_Azteca",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-aa57e9fc10",
+      "category": "events",
+      "title": "The 1966 FIFA World Cup begins in England.",
+      "summary": "The 1966 FIFA World Cup begins in England.",
+      "quality": "verified",
+      "date": "1966-07-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-07-11"
+        },
+        {
+          "label": "About",
+          "value": "1966 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        },
+        {
+          "title": "Wikidata Q134202",
+          "url": "https://www.wikidata.org/wiki/Q134202",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-67f83db64a",
+      "category": "events",
+      "title": "the Beatles hold a press conference in Chicago, during which John Lennon apologizes for his \"more popular than Jesus\" remark, saying…",
+      "summary": "the Beatles hold a press conference in Chicago, during which John Lennon apologizes for his \"more popular than Jesus\" remark, saying, \"I didn't mean it as a lousy anti-religious thing.\"",
+      "quality": "single-source",
+      "date": "1966-08-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-08-11"
+        },
+        {
+          "label": "About",
+          "value": "More popular than Jesus"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/More_popular_than_Jesus",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-8f845cd381",
+      "category": "events",
+      "title": "Cultural Revolution in China: Clashes between the Chinese Communist Party and the Red Guards are reported by TASS in the Soviet Union.",
+      "summary": "Cultural Revolution in China: Clashes between the Chinese Communist Party and the Red Guards are reported by TASS in the Soviet Union.",
+      "quality": "partial",
+      "date": "1966-09-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-09-13"
+        },
+        {
+          "label": "About",
+          "value": "Cultural Revolution"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        },
+        {
+          "title": "Wikidata Q8690",
+          "url": "https://www.wikidata.org/wiki/Q8690",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-eef8eeaa0e",
+      "category": "events",
+      "title": "The Bechuanaland Protectorate in Africa achieves independence from the United Kingdom as Botswana…",
+      "summary": "The Bechuanaland Protectorate in Africa achieves independence from the United Kingdom as Botswana, with Seretse Khama as its first President.",
+      "quality": "single-source",
+      "date": "1966-09-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-09-30"
+        },
+        {
+          "label": "About",
+          "value": "Botswana"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/960px-Flag_of_Botswana.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Botswana",
+          "rights": "Public domain · SKopp , Gabbe , Madden",
+          "source": {
+            "title": "File:Flag_of_Botswana.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Botswana.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Botswana",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-a33dafb2f2",
+      "category": "events",
+      "title": "Basutoland becomes independent of the United Kingdom and takes the name Lesotho.",
+      "summary": "Basutoland becomes independent of the United Kingdom and takes the name Lesotho.",
+      "quality": "single-source",
+      "date": "1966-10-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-10-04"
+        },
+        {
+          "label": "About",
+          "value": "Lesotho"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lesotho",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1966-f4335238bb",
+      "category": "events",
+      "title": "The Asian Development Bank begins operations.",
+      "summary": "The Asian Development Bank begins operations.",
+      "quality": "single-source",
+      "date": "1966-12-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1966-12-19"
+        },
+        {
+          "label": "About",
+          "value": "Asian Development Bank"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Asian_Development_Bank",
+      "sources": [
+        {
+          "title": "1966 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:52.023Z"
+        }
+      ]
+    }
+  ]
+}

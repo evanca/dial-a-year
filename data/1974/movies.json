@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1974,
+  "topic": "movies",
+  "contentVersion": "84c0d678c784",
+  "generatedAt": "2026-11-07T19:16:57.000Z",
+  "artifacts": [
+    {
+      "id": "tmdb-30497",
+      "category": "movies",
+      "horror": true,
+      "title": "The Texas Chain Saw Massacre",
+      "summary": "Five friends head out to rural Texas to visit the grave of a grandfather.",
+      "quality": "single-source",
+      "date": "1974-10-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-10-11"
+        },
+        {
+          "label": "Director",
+          "value": "Tobe Hooper"
+        },
+        {
+          "label": "Starring",
+          "value": "Marilyn Burns, Allen Danziger, Paul A. Partain"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/mpgkRPH1GNkMCgdPk2OMyHzAks7.jpg",
+          "alt": "Poster for The Texas Chain Saw Massacre",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Texas Chain Saw Massacre – TMDB",
+            "url": "https://www.themoviedb.org/movie/30497",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/30497",
+      "sources": [
+        {
+          "title": "The Texas Chain Saw Massacre – TMDB",
+          "url": "https://www.themoviedb.org/movie/30497",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-240",
+      "category": "movies",
+      "title": "The Godfather Part II",
+      "summary": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York.",
+      "quality": "single-source",
+      "date": "1974-12-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-12-20"
+        },
+        {
+          "label": "Director",
+          "value": "Francis Ford Coppola"
+        },
+        {
+          "label": "Starring",
+          "value": "Al Pacino, Robert Duvall, Diane Keaton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+          "alt": "Poster for The Godfather Part II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Godfather Part II – TMDB",
+            "url": "https://www.themoviedb.org/movie/240",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/240",
+      "sources": [
+        {
+          "title": "The Godfather Part II – TMDB",
+          "url": "https://www.themoviedb.org/movie/240",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-829",
+      "category": "movies",
+      "title": "Chinatown",
+      "summary": "Private eye Jake Gittes lives off of the murky moral climate of sunbaked, pre-World War II Southern California.",
+      "quality": "single-source",
+      "date": "1974-06-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-06-20"
+        },
+        {
+          "label": "Director",
+          "value": "Roman Polanski"
+        },
+        {
+          "label": "Starring",
+          "value": "Jack Nicholson, Faye Dunaway, John Huston"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
+          "alt": "Poster for Chinatown",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Chinatown – TMDB",
+            "url": "https://www.themoviedb.org/movie/829",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/829",
+      "sources": [
+        {
+          "title": "Chinatown – TMDB",
+          "url": "https://www.themoviedb.org/movie/829",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3034",
+      "category": "movies",
+      "title": "Young Frankenstein",
+      "summary": "A young neurosurgeon inherits the castle of his grandfather, the famous Dr. Victor von Frankenstein.",
+      "quality": "single-source",
+      "date": "1974-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-12-15"
+        },
+        {
+          "label": "Director",
+          "value": "Mel Brooks"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Wilder, Peter Boyle, Marty Feldman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3BvvVKPg9yucChlSvQtJxAbLmj9.jpg",
+          "alt": "Poster for Young Frankenstein",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Young Frankenstein – TMDB",
+            "url": "https://www.themoviedb.org/movie/3034",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3034",
+      "sources": [
+        {
+          "title": "Young Frankenstein – TMDB",
+          "url": "https://www.themoviedb.org/movie/3034",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-682",
+      "category": "movies",
+      "title": "The Man with the Golden Gun",
+      "summary": "Cool government operative James Bond searches for a stolen invention that can turn the sun's heat into a destructive weapon.",
+      "quality": "single-source",
+      "date": "1974-12-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-12-04"
+        },
+        {
+          "label": "Director",
+          "value": "Guy Hamilton"
+        },
+        {
+          "label": "Starring",
+          "value": "Roger Moore, Christopher Lee, Britt Ekland"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xVkbKwGnBVNQ122GN5bCTMyPbWz.jpg",
+          "alt": "Poster for The Man with the Golden Gun",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Man with the Golden Gun – TMDB",
+            "url": "https://www.themoviedb.org/movie/682",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/682",
+      "sources": [
+        {
+          "title": "The Man with the Golden Gun – TMDB",
+          "url": "https://www.themoviedb.org/movie/682",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11072",
+      "category": "movies",
+      "title": "Blazing Saddles",
+      "summary": "Crafty railroad worker Bart becomes the first Black sheriff of Rock Ridge, a frontier town about to be destroyed in order to make way for a new railroad.",
+      "quality": "single-source",
+      "date": "1974-02-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-02-07"
+        },
+        {
+          "label": "Director",
+          "value": "Mel Brooks"
+        },
+        {
+          "label": "Starring",
+          "value": "Cleavon Little, Gene Wilder, Slim Pickens"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vNw1gOEDdYTDeNMuuq8OmiEHrfH.jpg",
+          "alt": "Poster for Blazing Saddles",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Blazing Saddles – TMDB",
+            "url": "https://www.themoviedb.org/movie/11072",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11072",
+      "sources": [
+        {
+          "title": "Blazing Saddles – TMDB",
+          "url": "https://www.themoviedb.org/movie/11072",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-592",
+      "category": "movies",
+      "title": "The Conversation",
+      "summary": "A paranoid, secretive surveillance expert has a crisis of conscience when he suspects that the couple he is spying on will be murdered.",
+      "quality": "single-source",
+      "date": "1974-04-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-04-12"
+        },
+        {
+          "label": "Director",
+          "value": "Francis Ford Coppola"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Hackman, John Cazale, Allen Garfield"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dHqVBwcv1SGymOpUueRoKzcmdes.jpg",
+          "alt": "Poster for The Conversation",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Conversation – TMDB",
+            "url": "https://www.themoviedb.org/movie/592",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/592",
+      "sources": [
+        {
+          "title": "The Conversation – TMDB",
+          "url": "https://www.themoviedb.org/movie/592",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4176",
+      "category": "movies",
+      "title": "Murder on the Orient Express",
+      "summary": "In 1935, when his train is stopped by deep snow, detective Hercule Poirot is called on to solve a murder that occurred in his car the night before.",
+      "quality": "single-source",
+      "date": "1974-11-22",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-11-22"
+        },
+        {
+          "label": "Director",
+          "value": "Sidney Lumet"
+        },
+        {
+          "label": "Starring",
+          "value": "Albert Finney, Lauren Bacall, Martin Balsam"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oJjKcuoH7SuiqZaEpHt2Nd5ZxNY.jpg",
+          "alt": "Poster for Murder on the Orient Express",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Murder on the Orient Express – TMDB",
+            "url": "https://www.themoviedb.org/movie/4176",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4176",
+      "sources": [
+        {
+          "title": "Murder on the Orient Express – TMDB",
+          "url": "https://www.themoviedb.org/movie/4176",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5919",
+      "category": "movies",
+      "title": "The Towering Inferno",
+      "summary": "At the opening party of a colossal—but poorly constructed—skyscraper, a massive fire breaks out, threatening to destroy the tower and everyone in it.",
+      "quality": "single-source",
+      "date": "1974-12-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-12-14"
+        },
+        {
+          "label": "Director",
+          "value": "John Guillermin"
+        },
+        {
+          "label": "Starring",
+          "value": "Steve McQueen, Paul Newman, William Holden"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/mFM1GbrRrT3DWUFFo8koSITFnYe.jpg",
+          "alt": "Poster for The Towering Inferno",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Towering Inferno – TMDB",
+            "url": "https://www.themoviedb.org/movie/5919",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5919",
+      "sources": [
+        {
+          "title": "The Towering Inferno – TMDB",
+          "url": "https://www.themoviedb.org/movie/5919",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16938",
+      "category": "movies",
+      "title": "Black Christmas",
+      "summary": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
+      "quality": "single-source",
+      "date": "1974-10-11",
+      "country": "CA",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1974-10-11"
+        },
+        {
+          "label": "Director",
+          "value": "Bob Clark"
+        },
+        {
+          "label": "Starring",
+          "value": "Olivia Hussey, Keir Dullea, Margot Kidder"
+        },
+        {
+          "label": "Country",
+          "value": "CA"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
+          "alt": "Poster for Black Christmas",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Black Christmas – TMDB",
+            "url": "https://www.themoviedb.org/movie/16938",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:57.359Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16938",
+      "sources": [
+        {
+          "title": "Black Christmas – TMDB",
+          "url": "https://www.themoviedb.org/movie/16938",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:57.359Z"
+        }
+      ]
+    }
+  ]
+}

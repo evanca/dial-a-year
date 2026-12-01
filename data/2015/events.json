@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "year": 2015,
+  "topic": "events",
+  "contentVersion": "bbb16631b195",
+  "generatedAt": "2026-11-07T19:29:43.572Z",
+  "artifacts": [
+    {
+      "id": "wp-2015-4d4cefa786",
+      "category": "events",
+      "title": "Legislative elections are held in Greece to elect all 300 members of the Hellenic Parliament and the SYRIZA party, led by Alexis Tsipras…",
+      "summary": "Legislative elections are held in Greece to elect all 300 members of the Hellenic Parliament and the SYRIZA party, led by Alexis Tsipras, comes out as the largest party winning 149 out of 300 seats.",
+      "quality": "verified",
+      "date": "2015-01-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-01-25"
+        },
+        {
+          "label": "About",
+          "value": "January 2015 Greek parliamentary election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/January_2015_Greek_Legislative_Election_Map.svg/960px-January_2015_Greek_Legislative_Election_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "January 2015 Greek parliamentary election",
+          "rights": "CC BY-SA 4.0 · Argybz",
+          "source": {
+            "title": "File:January_2015_Greek_Legislative_Election_Map.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJanuary_2015_Greek_Legislative_Election_Map.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/January_2015_Greek_parliamentary_election",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q17091742",
+          "url": "https://www.wikidata.org/wiki/Q17091742",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-65534e056d",
+      "category": "events",
+      "title": "The 2015 Cricket World Cup is held in Australia and New Zealand with Australia defeating New Zealand in the final.",
+      "summary": "The 2015 Cricket World Cup is held in Australia and New Zealand with Australia defeating New Zealand in the final.",
+      "quality": "verified",
+      "date": "2015-02-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-02-14"
+        },
+        {
+          "label": "About",
+          "value": "2015 Cricket World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2015_Cricket_World_Cup",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q1139964",
+          "url": "https://www.wikidata.org/wiki/Q1139964",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-a38df52e0a",
+      "category": "events",
+      "title": "A total solar eclipse is visible in the north Atlantic, Faroe Islands, and Svalbard. It is the 61st eclipse of the 120th saros cycle.",
+      "summary": "A total solar eclipse is visible in the north Atlantic, Faroe Islands, and Svalbard. It is the 61st eclipse of the 120th saros cycle.",
+      "quality": "verified",
+      "date": "2015-03-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-03-20"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of March 20, 2015"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Total_solar_eclipse_of_March_20%2C_2015_by_Damien_Deltenre_%28licensed_for_free_use%29._%2832844461616%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Solar eclipse of March 20, 2015",
+          "rights": "CC BY 2.0 · Penn State",
+          "source": {
+            "title": "File:Total_solar_eclipse_of_March_20,_2015_by_Damien_Deltenre_(licensed_for_free_use)._(32844461616).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATotal_solar_eclipse_of_March_20%2C_2015_by_Damien_Deltenre_(licensed_for_free_use)._(32844461616).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_March_20%2C_2015",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q60372",
+          "url": "https://www.wikidata.org/wiki/Q60372",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-1e633ad3b8",
+      "category": "events",
+      "title": "The 2015 UK General Election results in the first Conservative majority government in 18 years.",
+      "summary": "The 2015 UK General Election results in the first Conservative majority government in 18 years.",
+      "quality": "verified",
+      "date": "2015-05-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-05-07"
+        },
+        {
+          "label": "About",
+          "value": "2015 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q3586935",
+          "url": "https://www.wikidata.org/wiki/Q3586935",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-5bf0964a58",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2015 is held in Vienna, Austria, and is won by Swedish entrant Måns Zelmerlöw with the song \"Heroes\".",
+      "summary": "The Eurovision Song Contest 2015 is held in Vienna, Austria, and is won by Swedish entrant Måns Zelmerlöw with the song \"Heroes\".",
+      "quality": "partial",
+      "date": "2015-05-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-05-19"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2015"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/ESC_2015_Map_2.svg/960px-ESC_2015_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2015",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2015_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2015_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2015",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q15215081",
+          "url": "https://www.wikidata.org/wiki/Q15215081",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-fbe2215671",
+      "category": "events",
+      "title": "The inaugural European Games are held in Baku, Azerbaijan.",
+      "summary": "The inaugural European Games are held in Baku, Azerbaijan.",
+      "quality": "verified",
+      "date": "2015-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-06-12"
+        },
+        {
+          "label": "About",
+          "value": "2015 European Games"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2015_European_Games",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q763213",
+          "url": "https://www.wikidata.org/wiki/Q763213",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-3d675c030e",
+      "category": "events",
+      "title": "Pope Francis releases the encyclical letter Laudato si, dated May 24, 2015.",
+      "summary": "Pope Francis releases the encyclical letter Laudato si, dated May 24, 2015.",
+      "quality": "single-source",
+      "date": "2015-06-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-06-18"
+        },
+        {
+          "label": "About",
+          "value": "Laudato si'"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Laudato_si'",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-c26ff0874d",
+      "category": "events",
+      "title": "Nintendo's president and CEO Satoru Iwata dies.",
+      "summary": "Nintendo's president and CEO Satoru Iwata dies.",
+      "quality": "single-source",
+      "date": "2015-07-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-07-11"
+        },
+        {
+          "label": "About",
+          "value": "Nintendo"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nintendo",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-152cc70840",
+      "category": "events",
+      "title": "The International Olympic Committee awards Beijing the right to host the 2022 Winter Olympics.",
+      "summary": "The International Olympic Committee awards Beijing the right to host the 2022 Winter Olympics.",
+      "quality": "single-source",
+      "date": "2015-07-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-07-31"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-641fa4537a",
+      "category": "events",
+      "title": "The 2015 Rugby World Cup is held in England and is won by New Zealand who beat Australia in the final.",
+      "summary": "The 2015 Rugby World Cup is held in England and is won by New Zealand who beat Australia in the final.",
+      "quality": "verified",
+      "date": "2015-09-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-09-18"
+        },
+        {
+          "label": "About",
+          "value": "2015 Rugby World Cup"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2015_Rugby_World_Cup%2C_Australia_vs._Wales_%2821485242524%29_%28cropped%29.jpg/960px-2015_Rugby_World_Cup%2C_Australia_vs._Wales_%2821485242524%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2015 Rugby World Cup final",
+          "rights": "CC BY 2.0 · David Roberts from London, United Kingdom",
+          "source": {
+            "title": "File:2015_Rugby_World_Cup,_Australia_vs._Wales_(21485242524)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2015_Rugby_World_Cup%2C_Australia_vs._Wales_(21485242524)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2015_Rugby_World_Cup",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q393491",
+          "url": "https://www.wikidata.org/wiki/Q393491",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-11ffb34c11",
+      "category": "events",
+      "title": "Russia begins air strikes against ISIL and anti-government forces in Syria, in support of the Syrian government.",
+      "summary": "Russia begins air strikes against ISIL and anti-government forces in Syria, in support of the Syrian government.",
+      "quality": "verified",
+      "date": "2015-09-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-09-30"
+        },
+        {
+          "label": "About",
+          "value": "Russian intervention in the Syrian civil war"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Russian_intervention_in_the_Syrian_civil_war",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q21032720",
+          "url": "https://www.wikidata.org/wiki/Q21032720",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2015-8a733a74bb",
+      "category": "events",
+      "title": "Hurricane Patricia becomes the most intense hurricane ever recorded in the Western Hemisphere and the second strongest worldwide…",
+      "summary": "Hurricane Patricia becomes the most intense hurricane ever recorded in the Western Hemisphere and the second strongest worldwide, with winds of 215 mph and a pressure of 872 mbar.",
+      "quality": "partial",
+      "date": "2015-10-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2015-10-23"
+        },
+        {
+          "label": "About",
+          "value": "Hurricane Patricia"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Patricia_2015-10-23_1730Z.jpg/960px-Patricia_2015-10-23_1730Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Hurricane Patricia",
+          "rights": "Public domain · MODIS image captured by NASA’s Terra satellite",
+          "source": {
+            "title": "File:Patricia_2015-10-23_1730Z.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APatricia_2015-10-23_1730Z.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hurricane_Patricia",
+      "sources": [
+        {
+          "title": "2015 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:44.344Z"
+        },
+        {
+          "title": "Wikidata Q21175521",
+          "url": "https://www.wikidata.org/wiki/Q21175521",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

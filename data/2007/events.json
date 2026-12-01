@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "year": 2007,
+  "topic": "events",
+  "contentVersion": "9062f0130cc1",
+  "generatedAt": "2026-11-07T19:27:11.727Z",
+  "artifacts": [
+    {
+      "id": "wp-2007-e2ff1a4a26",
+      "category": "events",
+      "title": "Apple CEO Steve Jobs introduces the original iPhone at a Macworld keynote in San Francisco, California…",
+      "summary": "Apple CEO Steve Jobs introduces the original iPhone at a Macworld keynote in San Francisco, California; starting the new era of smartphones with this invention. The phone would be released in June.",
+      "quality": "single-source",
+      "date": "2007-01-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-01-09"
+        },
+        {
+          "label": "About",
+          "value": "IPhone (1st generation)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-431a167ada",
+      "category": "events",
+      "title": "Windows Vista is released to consumers by Microsoft.",
+      "summary": "Windows Vista is released to consumers by Microsoft.",
+      "quality": "single-source",
+      "date": "2007-01-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-01-30"
+        },
+        {
+          "label": "About",
+          "value": "Windows Vista"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_Vista",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-d42aeba711",
+      "category": "events",
+      "title": "Microblogging social network Tumblr is launched to the public.",
+      "summary": "Microblogging social network Tumblr is launched to the public.",
+      "quality": "single-source",
+      "date": "2007-02-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-02-19"
+        },
+        {
+          "label": "About",
+          "value": "Tumblr"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tumblr",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-ddb48aa1c2",
+      "category": "events",
+      "title": "2007 French presidential election: Nicolas Sarkozy is elected President of France in the second round.",
+      "summary": "2007 French presidential election: Nicolas Sarkozy is elected President of France in the second round.",
+      "quality": "partial",
+      "date": "2007-05-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-05-06"
+        },
+        {
+          "label": "About",
+          "value": "2007 French presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nicolas_Sarkozy%2C_2007.jpg/960px-Nicolas_Sarkozy%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2007 French presidential election",
+          "rights": "CC BY-SA 2.0 · Jean-Louis Aubert",
+          "source": {
+            "title": "File:Nicolas_Sarkozy,_2007.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANicolas_Sarkozy%2C_2007.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2007_French_presidential_election",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q245238",
+          "url": "https://www.wikidata.org/wiki/Q245238",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-112bbb4496",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2007 takes place in Helsinki, Finland, and is won by Serbian entrant Marija Šerifović with the song \"Molitva\".",
+      "summary": "The Eurovision Song Contest 2007 takes place in Helsinki, Finland, and is won by Serbian entrant Marija Šerifović with the song \"Molitva\".",
+      "quality": "verified",
+      "date": "2007-05-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-05-10"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2007"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/ESC_2007_Map_2.svg/960px-ESC_2007_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2007",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2007_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2007_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2007",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q10153",
+          "url": "https://www.wikidata.org/wiki/Q10153",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-8091b497cf",
+      "category": "events",
+      "title": "American rapper T.I was involved in a physical altercation with Chaka Zulu, the manager of Ludacris…",
+      "summary": "American rapper T.I was involved in a physical altercation with Chaka Zulu, the manager of Ludacris, at the Sunset Tower Hotel in West Hollywood, California.",
+      "quality": "single-source",
+      "date": "2007-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-06-24"
+        },
+        {
+          "label": "About",
+          "value": "Ludacris"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ludacris",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-7fa44e7422",
+      "category": "events",
+      "title": "The International Olympic Committee awards Sochi the right to host the 2014 Winter Olympics.",
+      "summary": "The International Olympic Committee awards Sochi the right to host the 2014 Winter Olympics.",
+      "quality": "single-source",
+      "date": "2007-07-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-07-04"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-d51b667166",
+      "category": "events",
+      "title": "Live Earth Concerts are held in nine major cities around the world to raise environmental awareness.",
+      "summary": "Live Earth Concerts are held in nine major cities around the world to raise environmental awareness.",
+      "quality": "single-source",
+      "date": "2007-07-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-07-07"
+        },
+        {
+          "label": "About",
+          "value": "Live Earth"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Live_Earth",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-1f9a55550f",
+      "category": "events",
+      "title": "The Phoenix spacecraft is launched toward Mars to study its north pole.",
+      "summary": "The Phoenix spacecraft is launched toward Mars to study its north pole.",
+      "quality": "single-source",
+      "date": "2007-08-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-08-04"
+        },
+        {
+          "label": "About",
+          "value": "Phoenix (spacecraft)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Phoenix_landing.jpg/960px-Phoenix_landing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Phoenix (spacecraft)",
+          "rights": "Public domain · NASA/JPL/Corby Waste",
+          "source": {
+            "title": "File:Phoenix_landing.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APhoenix_landing.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-e1b4ead440",
+      "category": "events",
+      "title": "The 2007 Rugby World Cup takes place in France. South Africa beat defending champions England in the final.",
+      "summary": "The 2007 Rugby World Cup takes place in France. South Africa beat defending champions England in the final.",
+      "quality": "verified",
+      "date": "2007-09-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-09-07"
+        },
+        {
+          "label": "About",
+          "value": "2007 Rugby World Cup"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/DSCN0177.JPG/960px-DSCN0177.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2007 Rugby World Cup",
+          "rights": "CC BY-SA 3.0 · Bernard Cros",
+          "source": {
+            "title": "File:DSCN0177.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADSCN0177.JPG",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2007_Rugby_World_Cup",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q124753",
+          "url": "https://www.wikidata.org/wiki/Q124753",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-495f44949c",
+      "category": "events",
+      "title": "The SELENE spacecraft launches, with its objective being to study the Moon.",
+      "summary": "The SELENE spacecraft launches, with its objective being to study the Moon.",
+      "quality": "single-source",
+      "date": "2007-09-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-09-14"
+        },
+        {
+          "label": "About",
+          "value": "SELENE"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Selene.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "SELENE",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Selene.gif",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASelene.gif",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/SELENE",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2007-27bd524e5f",
+      "category": "events",
+      "title": "Former Pakistani prime minister Benazir Bhutto is assassinated, along with 20 other people, at an election rally in Rawalpindi.",
+      "summary": "Former Pakistani prime minister Benazir Bhutto is assassinated, along with 20 other people, at an election rally in Rawalpindi.",
+      "quality": "verified",
+      "date": "2007-12-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-12-27"
+        },
+        {
+          "label": "About",
+          "value": "Assassination of Benazir Bhutto"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Assassination_of_Benazir_Bhutto",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q1784968",
+          "url": "https://www.wikidata.org/wiki/Q1784968",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

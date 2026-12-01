@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 2006,
+  "topic": "people",
+  "contentVersion": "66b06b6a5ec8",
+  "generatedAt": "2026-11-07T19:26:46.202Z",
+  "artifacts": [
+    {
+      "id": "wd-q9582",
+      "category": "people",
+      "title": "Gerald Ford",
+      "summary": "Gerald Rudolph Ford Jr. (born Leslie Lynch King Jr.; July 14, 1913 – December 26, 2006) was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice president from 1973 to 1974 after the resignation of Spiro Agnew.",
+      "quality": "verified",
+      "date": "2006-12-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-12-26"
+        },
+        {
+          "label": "Born",
+          "value": "1913"
+        },
+        {
+          "label": "Known as",
+          "value": "president of the United States from 1974 to 1977 (1913–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gerald_Ford_presidential_portrait_%28cropped%29.jpg/960px-Gerald_Ford_presidential_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gerald Ford",
+          "rights": "Public domain · David Hume Kennerly",
+          "source": {
+            "title": "File:Gerald_Ford_presidential_portrait_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGerald_Ford_presidential_portrait_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gerald_Ford",
+      "sources": [
+        {
+          "title": "Wikidata Q9582",
+          "url": "https://www.wikidata.org/wiki/Q9582",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Gerald Ford – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gerald_Ford",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q7176",
+      "category": "people",
+      "title": "Naguib Mahfouz",
+      "summary": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha (11 December 1911 – 30 August 2006) was an Egyptian writer who won the 1988 Nobel Prize in Literature. In awarding the prize, the Swedish Academy described him as a writer \"who, through works rich in nuance – now clear-sightedly realistic, now evocatively ambiguous – has formed an Egyptian narrative art that applies to all mankind\". Mahfouz is regarded as one of the first contemporary writers in Egyptian literature, along with Taha Hussein, to explore themes of existentialism.",
+      "quality": "verified",
+      "date": "2006-08-30",
+      "country": "EG",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-08-30"
+        },
+        {
+          "label": "Born",
+          "value": "1911"
+        },
+        {
+          "label": "Known as",
+          "value": "Egyptian writer (1911–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Naguib_Mahfouz_HR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Naguib Mahfouz",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Naguib_Mahfouz_HR.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANaguib_Mahfouz_HR.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+      "sources": [
+        {
+          "title": "Wikidata Q7176",
+          "url": "https://www.wikidata.org/wiki/Q7176",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Naguib Mahfouz – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1316",
+      "category": "people",
+      "title": "Saddam Hussein",
+      "summary": "Saddam Hussein Abd al-Majid al-Tikriti (28 April 1937 – 30 December 2006) was an Iraqi politician and revolutionary who served as the fifth president of Iraq from 1979 until his overthrow in 2003. He also served as prime minister of Iraq from 1979 to 1991 and later from 1994 to 2003. He was a leading member of the revolutionary Arab Socialist Ba'ath Party, and later, the Baghdad-based Ba'ath Party and its regional organization, the Iraqi Ba'ath Party.",
+      "quality": "verified",
+      "date": "2006-12-30",
+      "country": "IQ",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-12-30"
+        },
+        {
+          "label": "Born",
+          "value": "1937"
+        },
+        {
+          "label": "Known as",
+          "value": "Iraqi politician and revolutionary, president of Iraq from 1979 to 2003"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Saddam_Hussein_in_1998.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Saddam Hussein",
+          "rights": "Public domain · Iraqi News Agency",
+          "source": {
+            "title": "File:Saddam_Hussein_in_1998.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASaddam_Hussein_in_1998.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saddam_Hussein",
+      "sources": [
+        {
+          "title": "Wikidata Q1316",
+          "url": "https://www.wikidata.org/wiki/Q1316",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Saddam Hussein – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saddam_Hussein",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47426",
+      "category": "people",
+      "title": "Milton Friedman",
+      "summary": "Milton Friedman (July 31, 1912 – November 16, 2006) was an American economist and statistician who received the 1976 Nobel Memorial Prize in Economic Sciences for his research on consumption analysis, monetary history and theory and the complexity of stabilization policy. With George Stigler, Friedman was among the intellectual leaders of the Chicago school of economics, a neoclassical school of economic thought associated with the faculty at the University of Chicago that rejected Keynesianism in favor of monetarism before shifting their focus to new classical macroeconomics in the mid-1970s. Several students, young professors and academics who were recruited or mentored by Friedman at Chicago went on to become leading economists, including Nobel laureates Gary Becker (1992), Robert Fogel (1993), and Robert Lucas Jr.",
+      "quality": "verified",
+      "date": "2006-11-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-11-16"
+        },
+        {
+          "label": "Born",
+          "value": "1912"
+        },
+        {
+          "label": "Known as",
+          "value": "American economist and statistician (1912–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Portrait_of_Milton_Friedman_%284x5_cropped%29.jpg/960px-Portrait_of_Milton_Friedman_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Milton Friedman",
+          "rights": "Public domain · Bachrach Studios",
+          "source": {
+            "title": "File:Portrait_of_Milton_Friedman_(4x5_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Milton_Friedman_(4x5_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Milton_Friedman",
+      "sources": [
+        {
+          "title": "Wikidata Q47426",
+          "url": "https://www.wikidata.org/wiki/Q47426",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Milton Friedman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Milton_Friedman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q368",
+      "category": "people",
+      "title": "Augusto Pinochet",
+      "summary": "Augusto José Ramón Pinochet Ugarte (25 November 1915 – 10 December 2006) was a Chilean army officer and military dictator who ruled Chile from 1973 to 1990. He led the Chilean Army in the overthrow of President Salvador Allende in 1973 and established a military junta. He was proclaimed President of Chile by the junta in 1974 and served until 1990, when he stepped down to pave the way for democratic elections.",
+      "quality": "verified",
+      "date": "2006-12-10",
+      "country": "CL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-12-10"
+        },
+        {
+          "label": "Born",
+          "value": "1915"
+        },
+        {
+          "label": "Known as",
+          "value": "Chilean military officer and politician (1915–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Augusto_Pinochet_foto_oficial%28b%29.jpg/960px-Augusto_Pinochet_foto_oficial%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Augusto Pinochet",
+          "rights": "CC BY 2.0 cl · Ministerio de Relaciones Exteriores de Chile",
+          "source": {
+            "title": "File:Augusto_Pinochet_foto_oficial(b).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAugusto_Pinochet_foto_oficial(b).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0 cl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Augusto_Pinochet",
+      "sources": [
+        {
+          "title": "Wikidata Q368",
+          "url": "https://www.wikidata.org/wiki/Q368",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Augusto Pinochet – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Augusto_Pinochet",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47139",
+      "category": "people",
+      "title": "Slobodan Milošević",
+      "summary": "Slobodan Milošević was a Yugoslav and Serbian politician who was the president of Serbia between 1989 and 1997 and president of the Federal Republic of Yugoslavia from 1997 until his overthrow in 2000. Milošević played a major role in the Yugoslav Wars and became the first sitting head of state charged with war crimes, as well as the first former head of state charged with crimes against humanity and genocide. Born in Požarevac, he studied law at the University of Belgrade Faculty of Law during which he joined the League of Socialist Youth of Yugoslavia.",
+      "quality": "single-source",
+      "date": "2006-03-11",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-03-11"
+        },
+        {
+          "label": "Born",
+          "value": "1941"
+        },
+        {
+          "label": "Known as",
+          "value": "Yugoslav–Serbian politician (1941–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Stevan_Kragujevi%C4%87%2C_Slobodan_Milo%C5%A1evi%C4%87%2C_portret.jpg/960px-Stevan_Kragujevi%C4%87%2C_Slobodan_Milo%C5%A1evi%C4%87%2C_portret.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Slobodan Milošević",
+          "rights": "CC BY-SA 3.0 · Stevan Kragujević",
+          "source": {
+            "title": "File:Stevan_Kragujević,_Slobodan_Milošević,_portret.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStevan_Kragujevi%C4%87%2C_Slobodan_Milo%C5%A1evi%C4%87%2C_portret.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Slobodan_Milo%C5%A1evi%C4%87",
+      "sources": [
+        {
+          "title": "Wikidata Q47139",
+          "url": "https://www.wikidata.org/wiki/Q47139",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Slobodan Milošević – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Slobodan_Milo%C5%A1evi%C4%87",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q6530",
+      "category": "people",
+      "title": "Stanisław Lem",
+      "summary": "Stanisław Herman Lem (12 September 1921 – 27 March 2006) was a Polish writer. He was the author of many novels, short stories, and essays on various subjects, including philosophy, futurology, and literary criticism. Many of his science fiction stories are of satirical and humorous character.",
+      "quality": "verified",
+      "date": "2006-03-27",
+      "country": "PL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-03-27"
+        },
+        {
+          "label": "Born",
+          "value": "1921"
+        },
+        {
+          "label": "Known as",
+          "value": "Polish science fiction author, philosopher and futurologist, studied medical doctor (1921–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Stanislaw_Lem_2_manually_dusted.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Stanisław Lem",
+          "rights": "GFDL · Courtesy of Lem's secretary, Wojciech Zemek. Resize and digital processing by Masur.",
+          "source": {
+            "title": "File:Stanislaw_Lem_2_manually_dusted.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStanislaw_Lem_2_manually_dusted.jpg",
+            "publisher": "Wikimedia",
+            "license": "GFDL"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Stanis%C5%82aw_Lem",
+      "sources": [
+        {
+          "title": "Wikidata Q6530",
+          "url": "https://www.wikidata.org/wiki/Q6530",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Stanisław Lem – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stanis%C5%82aw_Lem",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q5950",
+      "category": "people",
+      "title": "James Brown",
+      "summary": "James Masnae Joseph Brown (May 3, 1933 – December 25, 2006) was an American singer, songwriter, dancer, musician, and record producer. The central progenitor of funk music and a major figure of 20th-century music, he is referred to by various nicknames, among them \"Mr. Dynamite\", \"the Hardest-Working Man in Show Business\", \"Minister of New Super Heavy Funk\", \"Godfather of Soul\", \"King of Soul\", and \"Soul Brother No.",
+      "quality": "verified",
+      "date": "2006-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-12-25"
+        },
+        {
+          "label": "Born",
+          "value": "1933"
+        },
+        {
+          "label": "Known as",
+          "value": "American musician (1933–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/James_Brown_1996_%28HQ%29.jpg/960px-James_Brown_1996_%28HQ%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "James Brown",
+          "rights": "CC BY-SA 2.0 · John Mathew Smith www.celebrity-photos.com from Laurel Maryland, USA",
+          "source": {
+            "title": "File:James_Brown_1996_(HQ).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJames_Brown_1996_(HQ).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/James_Brown",
+      "sources": [
+        {
+          "title": "Wikidata Q5950",
+          "url": "https://www.wikidata.org/wiki/Q5950",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "James Brown – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Brown",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q131240",
+      "category": "people",
+      "title": "Anna Politkovskaya",
+      "summary": "Anna Stepanovna Politkovskaya (née Mazepa; 30 August 1958 – 7 October 2006) was a Russian investigative journalist who reported on political and social events in Russia, in particular, the Second Chechen War (1999–2005). She was found murdered in the elevator of her apartment block in Moscow on 7 October 2006, President Putin's birthday. It was her reporting from Chechnya that made her national and international reputation.",
+      "quality": "verified",
+      "date": "2006-10-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-10-07"
+        },
+        {
+          "label": "Born",
+          "value": "1958"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian journalist (1958–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Anna_Politkovskaja_im_Gespr%C3%A4ch_mit_Christhard_L%C3%A4pple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Anna Politkovskaya",
+          "rights": "CC BY 2.0 · Blaues Sofa",
+          "source": {
+            "title": "File:Anna_Politkovskaja_im_Gespräch_mit_Christhard_Läpple.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnna_Politkovskaja_im_Gespr%C3%A4ch_mit_Christhard_L%C3%A4pple.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anna_Politkovskaya",
+      "sources": [
+        {
+          "title": "Wikidata Q131240",
+          "url": "https://www.wikidata.org/wiki/Q131240",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Anna Politkovskaya – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anna_Politkovskaya",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q482931",
+      "category": "people",
+      "title": "Ferenc Puskás",
+      "summary": "Ferenc Puskás (né Purczeld; 1 April 1927 – 17 November 2006) was a Hungarian professional footballer and manager. Nicknamed the \"Galloping Major\", Puskás is widely regarded as one of the greatest players of all time, the greatest Hungarian footballer of all time, and the sport's first international superstar. A forward and an attacking midfielder, he scored 84 goals in 85 international matches for Hungary and later played four international matches for Spain as well.",
+      "quality": "verified",
+      "date": "2006-11-17",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-11-17"
+        },
+        {
+          "label": "Born",
+          "value": "1927"
+        },
+        {
+          "label": "Known as",
+          "value": "Hungarian association football player (1927–2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ferenc_Puskas_en_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ferenc Puskás",
+          "rights": "Public domain · Panini",
+          "source": {
+            "title": "File:Ferenc_Puskas_en_1965.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFerenc_Puskas_en_1965.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s",
+      "sources": [
+        {
+          "title": "Wikidata Q482931",
+          "url": "https://www.wikidata.org/wiki/Q482931",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Ferenc Puskás – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q82918",
+      "category": "people",
+      "title": "Saparmyrat Nyýazow",
+      "summary": "Saparmurat Atayevich Niyazov (19 February 1940 – 21 December 2006) was a Turkmen politician and dictator who led Turkmenistan from 1985 until his death in 2006. He was the first secretary of the Communist Party of Turkmenistan from 1985 until 1991 and supported the 1991 Soviet coup attempt. He continued to rule Turkmenistan as the first president for 15 years after independence from the Soviet Union in 1991.",
+      "quality": "verified",
+      "date": "2006-12-21",
+      "country": "TM",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-12-21"
+        },
+        {
+          "label": "Born",
+          "value": "1940"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Turkmenistan from 1990 to 2006"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Saparmurat_Niyazov_Official_Portrait.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Saparmurat Niyazov",
+          "rights": "CC0 · Unknown author Unknown author",
+          "source": {
+            "title": "File:Saparmurat_Niyazov_Official_Portrait.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASaparmurat_Niyazov_Official_Portrait.png",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+      "sources": [
+        {
+          "title": "Wikidata Q82918",
+          "url": "https://www.wikidata.org/wiki/Q82918",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Saparmurat Niyazov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q126513",
+      "category": "people",
+      "title": "Steve Irwin",
+      "summary": "Stephen Robert Irwin (22 February 1962 – 4 September 2006) was an Australian conservationist, environmentalist, zookeeper, television personality, and wildlife educator. Nicknamed the \"Crocodile Hunter\", he is regarded as an Australian cultural icon, and as one of the greatest conservationists. Irwin grew up around crocodiles and other reptiles and was taught about them by his father, Bob.",
+      "quality": "verified",
+      "date": "2006-09-04",
+      "country": "AU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2006-09-04"
+        },
+        {
+          "label": "Born",
+          "value": "1962"
+        },
+        {
+          "label": "Known as",
+          "value": "Australian zookeeper, conservationist and TV personality (1962-2006)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Steve_Irwin_December_2005_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Steve Irwin",
+          "rights": "CC BY 2.0 · Richard Giles aka rich 115",
+          "source": {
+            "title": "File:Steve_Irwin_December_2005_(4x5_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASteve_Irwin_December_2005_(4x5_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Steve_Irwin",
+      "sources": [
+        {
+          "title": "Wikidata Q126513",
+          "url": "https://www.wikidata.org/wiki/Q126513",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:27:09.290Z"
+        },
+        {
+          "title": "Steve Irwin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Steve_Irwin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

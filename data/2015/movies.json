@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2015,
+  "topic": "movies",
+  "contentVersion": "857ece615808",
+  "generatedAt": "2026-11-07T19:29:43.572Z",
+  "artifacts": [
+    {
+      "id": "tmdb-201085",
+      "category": "movies",
+      "horror": true,
+      "title": "Crimson Peak",
+      "summary": "In the aftermath of a family tragedy, an aspiring author is torn between love for her childhood friend and the temptation of a mysterious outsider.",
+      "quality": "single-source",
+      "date": "2015-10-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-10-13"
+        },
+        {
+          "label": "Director",
+          "value": "Guillermo del Toro"
+        },
+        {
+          "label": "Starring",
+          "value": "Mia Wasikowska, Jessica Chastain, Tom Hiddleston"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/g6lDR5EQuOwNwl9Ni5ROEVNXYbw.jpg",
+          "alt": "Poster for Crimson Peak",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Crimson Peak – TMDB",
+            "url": "https://www.themoviedb.org/movie/201085",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/201085",
+      "sources": [
+        {
+          "title": "Crimson Peak – TMDB",
+          "url": "https://www.themoviedb.org/movie/201085",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-99861",
+      "category": "movies",
+      "title": "Avengers: Age of Ultron",
+      "summary": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance.",
+      "quality": "single-source",
+      "date": "2015-04-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-04-22"
+        },
+        {
+          "label": "Director",
+          "value": "Joss Whedon"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Downey Jr., Chris Hemsworth, Mark Ruffalo"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+          "alt": "Poster for Avengers: Age of Ultron",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Avengers: Age of Ultron – TMDB",
+            "url": "https://www.themoviedb.org/movie/99861",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/99861",
+      "sources": [
+        {
+          "title": "Avengers: Age of Ultron – TMDB",
+          "url": "https://www.themoviedb.org/movie/99861",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-76341",
+      "category": "movies",
+      "title": "Mad Max: Fury Road",
+      "summary": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life.",
+      "quality": "single-source",
+      "date": "2015-05-13",
+      "country": "AU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-05-13"
+        },
+        {
+          "label": "Director",
+          "value": "George Miller"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hardy, Charlize Theron, Nicholas Hoult"
+        },
+        {
+          "label": "Country",
+          "value": "AU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+          "alt": "Poster for Mad Max: Fury Road",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mad Max: Fury Road – TMDB",
+            "url": "https://www.themoviedb.org/movie/76341",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/76341",
+      "sources": [
+        {
+          "title": "Mad Max: Fury Road – TMDB",
+          "url": "https://www.themoviedb.org/movie/76341",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-150540",
+      "category": "movies",
+      "title": "Inside Out",
+      "summary": "When 11-year-old Riley moves to a new city, her Emotions team up to help her through the transition.",
+      "quality": "single-source",
+      "date": "2015-06-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-06-17"
+        },
+        {
+          "label": "Director",
+          "value": "Pete Docter"
+        },
+        {
+          "label": "Starring",
+          "value": "Amy Poehler, Phyllis Smith, Richard Kind"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+          "alt": "Poster for Inside Out",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Inside Out – TMDB",
+            "url": "https://www.themoviedb.org/movie/150540",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/150540",
+      "sources": [
+        {
+          "title": "Inside Out – TMDB",
+          "url": "https://www.themoviedb.org/movie/150540",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-135397",
+      "category": "movies",
+      "title": "Jurassic World",
+      "summary": "Twenty-two years after the events of Jurassic Park, Isla Nublar now features a fully functioning dinosaur theme park, Jurassic World, as originally envisioned by John Hammond.",
+      "quality": "single-source",
+      "date": "2015-06-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-06-06"
+        },
+        {
+          "label": "Director",
+          "value": "Colin Trevorrow"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Pratt, Bryce Dallas Howard, Irrfan Khan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rhr4y79GpxQF9IsfJItRXVaoGs4.jpg",
+          "alt": "Poster for Jurassic World",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Jurassic World – TMDB",
+            "url": "https://www.themoviedb.org/movie/135397",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/135397",
+      "sources": [
+        {
+          "title": "Jurassic World – TMDB",
+          "url": "https://www.themoviedb.org/movie/135397",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-286217",
+      "category": "movies",
+      "title": "The Martian",
+      "summary": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew.",
+      "quality": "single-source",
+      "date": "2015-09-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-09-30"
+        },
+        {
+          "label": "Director",
+          "value": "Ridley Scott"
+        },
+        {
+          "label": "Starring",
+          "value": "Matt Damon, Jessica Chastain, Kristen Wiig"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
+          "alt": "Poster for The Martian",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Martian – TMDB",
+            "url": "https://www.themoviedb.org/movie/286217",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/286217",
+      "sources": [
+        {
+          "title": "The Martian – TMDB",
+          "url": "https://www.themoviedb.org/movie/286217",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-102899",
+      "category": "movies",
+      "title": "Ant-Man",
+      "summary": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats.",
+      "quality": "single-source",
+      "date": "2015-07-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-07-14"
+        },
+        {
+          "label": "Director",
+          "value": "Peyton Reed"
+        },
+        {
+          "label": "Starring",
+          "value": "Paul Rudd, Michael Douglas, Evangeline Lilly"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+          "alt": "Poster for Ant-Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ant-Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/102899",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/102899",
+      "sources": [
+        {
+          "title": "Ant-Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/102899",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-140607",
+      "category": "movies",
+      "title": "Star Wars: The Force Awakens",
+      "summary": "Thirty years after defeating the Galactic Empire, Han Solo and his allies face a new threat from the evil Kylo Ren and his army of Stormtroopers.",
+      "quality": "single-source",
+      "date": "2015-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-12-15"
+        },
+        {
+          "label": "Director",
+          "value": "J.J. Abrams"
+        },
+        {
+          "label": "Starring",
+          "value": "Daisy Ridley, John Boyega, Oscar Isaac"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg",
+          "alt": "Poster for Star Wars: The Force Awakens",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Star Wars: The Force Awakens – TMDB",
+            "url": "https://www.themoviedb.org/movie/140607",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/140607",
+      "sources": [
+        {
+          "title": "Star Wars: The Force Awakens – TMDB",
+          "url": "https://www.themoviedb.org/movie/140607",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-281957",
+      "category": "movies",
+      "title": "The Revenant",
+      "summary": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
+      "quality": "single-source",
+      "date": "2015-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Alejandro G. Iñárritu"
+        },
+        {
+          "label": "Starring",
+          "value": "Leonardo DiCaprio, Tom Hardy, Domhnall Gleeson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+          "alt": "Poster for The Revenant",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Revenant – TMDB",
+            "url": "https://www.themoviedb.org/movie/281957",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/281957",
+      "sources": [
+        {
+          "title": "The Revenant – TMDB",
+          "url": "https://www.themoviedb.org/movie/281957",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-207703",
+      "category": "movies",
+      "title": "Kingsman: The Secret Service",
+      "summary": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius.",
+      "quality": "single-source",
+      "date": "2015-01-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2015-01-24"
+        },
+        {
+          "label": "Director",
+          "value": "Matthew Vaughn"
+        },
+        {
+          "label": "Starring",
+          "value": "Taron Egerton, Colin Firth, Samuel L. Jackson"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/r6q9wZK5a2K51KFj4LWVID6Ja1r.jpg",
+          "alt": "Poster for Kingsman: The Secret Service",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Kingsman: The Secret Service – TMDB",
+            "url": "https://www.themoviedb.org/movie/207703",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:43.843Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/207703",
+      "sources": [
+        {
+          "title": "Kingsman: The Secret Service – TMDB",
+          "url": "https://www.themoviedb.org/movie/207703",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:43.843Z"
+        }
+      ]
+    }
+  ]
+}

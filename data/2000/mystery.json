@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 2000,
+  "topic": "mystery",
+  "contentVersion": "4ba6ef6969f7",
+  "generatedAt": "2026-11-06T07:17:10.915Z",
+  "artifacts": [
+    {
+      "id": "ufo-black-triangle-ufo",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "St. Clair Triangle",
+      "summary": "The \"St. Clair Triangle\", \"UFO Over Illinois\", \"Southern Illinois UFO\", or \"Highland, Illinois UFO\" sighting occurred on January 5, 2000, over the towns of Highland, Dupo, Lebanon, Summerfield, Millstadt, and O'Fallon, Illinois, beginning shortly after 4:00 am. Five on-duty Illinois police officers in separate locales, along with various other witnesses, sighted and reported a massive, silent, triangular aircraft at treetop altitudes.",
+      "quality": "single-source",
+      "date": "2000-01-05",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2000-01-05"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Highland, Illinois"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Black_triangle_(UFO)",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings in the United States – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings_in_the_United_States",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.447Z"
+        },
+        {
+          "title": "Black triangle (UFO) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Black_triangle_(UFO)",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

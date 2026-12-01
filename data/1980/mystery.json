@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "year": 1980,
+  "topic": "mystery",
+  "contentVersion": "b6cff2b87116",
+  "generatedAt": "2026-11-06T07:17:04.833Z",
+  "artifacts": [
+    {
+      "id": "ufo-rendlesham-forest-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Rendlesham Forest incident",
+      "summary": "United States Air Force personnel reported various unusual observations at RAF Woodbridge and RAF Bentwaters, two American air bases located in England. Their reports included lights in the sky, a metallic triangular object in the forest, multi-colored lights moving through the forest, and higher levels of radiation.",
+      "quality": "single-source",
+      "date": "1980-12-26",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1980-12-26"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United Kingdom; Rendlesham Forest, Suffolk, England"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Rendlesham Forest incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-cash-landrum-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Cash–Landrum incident",
+      "summary": "Betty Cash and Victoria Landrum unsuccessfully sued the United States government in 1981. The two women attributed various symptoms to a diamond-shaped UFO they claimed to have seen pursued by air force helicopters the previous year.",
+      "quality": "single-source",
+      "date": "1980-12-29",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1980-12-29"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; near Dayton, Texas"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cash%E2%80%93Landrum_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Cash–Landrum incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cash%E2%80%93Landrum_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "year": 1960,
+  "topic": "music",
+  "contentVersion": "287fe9fa70ee",
+  "generatedAt": "2026-11-06T18:41:08.818Z",
+  "artifacts": [
+    {
+      "id": "mb-4524e346-681e-364d-b975-bad70d71f2d7",
+      "category": "music",
+      "title": "Elvis Is Back! — Elvis Presley",
+      "summary": "Album by Elvis Presley, first released 1960-04-08.",
+      "quality": "verified",
+      "date": "1960-04-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elvis Presley"
+        },
+        {
+          "label": "Released",
+          "value": "1960-04-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4524e346-681e-364d-b975-bad70d71f2d7",
+      "sources": [
+        {
+          "title": "Elvis Is Back! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4524e346-681e-364d-b975-bad70d71f2d7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q259868",
+          "url": "https://www.wikidata.org/wiki/Q259868",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2SBAAtgdyjgfTO1UMHnza1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e33bf70631080c9e41d07b3b"
+    },
+    {
+      "id": "mb-2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6",
+      "category": "music",
+      "title": "Giant Steps — John Coltrane",
+      "summary": "Album by John Coltrane, first released 1960-01-27.",
+      "quality": "partial",
+      "date": "1960-01-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Coltrane"
+        },
+        {
+          "label": "Released",
+          "value": "1960-01-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6",
+      "sources": [
+        {
+          "title": "Giant Steps – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q1516218",
+          "url": "https://www.wikidata.org/wiki/Q1516218",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1ZXu0ib26kWfQQngREMcU2",
+      "spotifyAlbumId": "4jTDjHLMFCHWrjuP1qmCf4",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02258985b854b3dd27129aeed1"
+    },
+    {
+      "id": "mb-966fede2-31b2-3b6a-ab50-4a650d3bb97d",
+      "category": "music",
+      "title": "Sketches of Spain — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1960-08.",
+      "quality": "partial",
+      "date": "1960-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1960-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/966fede2-31b2-3b6a-ab50-4a650d3bb97d",
+      "sources": [
+        {
+          "title": "Sketches of Spain – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/966fede2-31b2-3b6a-ab50-4a650d3bb97d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q926812",
+          "url": "https://www.wikidata.org/wiki/Q926812",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "56WqCnM5giX57Jr3aAN2aK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023a0e0a3d544bf93801a55a5d"
+    },
+    {
+      "id": "mb-b657899c-2f8e-3411-b794-6056a7bd44e0",
+      "category": "music",
+      "title": "Ride This Train — Johnny Cash",
+      "summary": "Album by Johnny Cash, first released 1960-08-01.",
+      "quality": "verified",
+      "date": "1960-08-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Johnny Cash"
+        },
+        {
+          "label": "Released",
+          "value": "1960-08-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b657899c-2f8e-3411-b794-6056a7bd44e0",
+      "sources": [
+        {
+          "title": "Ride This Train – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b657899c-2f8e-3411-b794-6056a7bd44e0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q672127",
+          "url": "https://www.wikidata.org/wiki/Q672127",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "48xnHOSfQyilVydxvTWrY6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022653c8e585f3ecbb417db23f"
+    },
+    {
+      "id": "mb-21cf4a07-223b-34af-920b-a79c28a1f74e",
+      "category": "music",
+      "title": "Rockin’ at the Hops — Chuck Berry",
+      "summary": "Album by Chuck Berry, first released 1960.",
+      "quality": "verified",
+      "date": "1960",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chuck Berry"
+        },
+        {
+          "label": "Released",
+          "value": "1960"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/21cf4a07-223b-34af-920b-a79c28a1f74e",
+      "sources": [
+        {
+          "title": "Rockin’ at the Hops – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/21cf4a07-223b-34af-920b-a79c28a1f74e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q1408273",
+          "url": "https://www.wikidata.org/wiki/Q1408273",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "48jzxU4WCz6726keexOGoe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023bdd8edcfec19746832be3e4"
+    },
+    {
+      "id": "mb-e4fc7420-26ab-36eb-868c-c626656a6fdf",
+      "category": "music",
+      "title": "Cathy’s Clown — The Everly Brothers",
+      "summary": "Single by The Everly Brothers, first released 1960-04-01.",
+      "quality": "verified",
+      "date": "1960-04-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Everly Brothers"
+        },
+        {
+          "label": "Released",
+          "value": "1960-04-01"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e4fc7420-26ab-36eb-868c-c626656a6fdf",
+      "sources": [
+        {
+          "title": "Cathy’s Clown – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e4fc7420-26ab-36eb-868c-c626656a6fdf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q1051161",
+          "url": "https://www.wikidata.org/wiki/Q1051161",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5MXC8rQGewvaRHgGheJfhV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026d587685a84d02a7bd3f5748"
+    },
+    {
+      "id": "mb-56933d06-34a0-3a49-8e42-7c39f8c356dd",
+      "category": "music",
+      "title": "At Last! — Etta James",
+      "summary": "Album by Etta James, first released 1960-11-15.",
+      "quality": "verified",
+      "date": "1960-11-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Etta James"
+        },
+        {
+          "label": "Released",
+          "value": "1960-11-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/56933d06-34a0-3a49-8e42-7c39f8c356dd",
+      "sources": [
+        {
+          "title": "At Last! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/56933d06-34a0-3a49-8e42-7c39f8c356dd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q3280688",
+          "url": "https://www.wikidata.org/wiki/Q3280688",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7rd4PorIOPjPTy7qdUeeCt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b2229a8fdf377abaf3652624"
+    },
+    {
+      "id": "mb-8041b389-521b-4a0b-abe1-70312538e504",
+      "category": "music",
+      "title": "Paper Roses — Anita Bryant",
+      "summary": "Single by Anita Bryant, first released 1960.",
+      "quality": "verified",
+      "date": "1960",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Anita Bryant"
+        },
+        {
+          "label": "Released",
+          "value": "1960"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8041b389-521b-4a0b-abe1-70312538e504",
+      "sources": [
+        {
+          "title": "Paper Roses – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8041b389-521b-4a0b-abe1-70312538e504",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q2006766",
+          "url": "https://www.wikidata.org/wiki/Q2006766",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "24B08jOsbAn8ZYVodZRnRC",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d1605c8996eb9147b4ecfa11"
+    },
+    {
+      "id": "mb-edd8e0ce-ee98-39ee-ae9e-d1bb1048109f",
+      "category": "music",
+      "title": "O amor, o sorriso e a flor — João Gilberto",
+      "summary": "Album by João Gilberto, first released 1960.",
+      "quality": "verified",
+      "date": "1960",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "João Gilberto"
+        },
+        {
+          "label": "Released",
+          "value": "1960"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/edd8e0ce-ee98-39ee-ae9e-d1bb1048109f",
+      "sources": [
+        {
+          "title": "O amor, o sorriso e a flor – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/edd8e0ce-ee98-39ee-ae9e-d1bb1048109f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q3880324",
+          "url": "https://www.wikidata.org/wiki/Q3880324",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "150yIBrVwldVGyOxVnQTdT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a65b9ab10934d89532f8fa7d"
+    },
+    {
+      "id": "mb-637441f0-6ca3-3557-96f7-68f6701893fb",
+      "category": "music",
+      "title": "Joan Baez — Joan Baez",
+      "summary": "Album by Joan Baez, first released 1960-10.",
+      "quality": "verified",
+      "date": "1960-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Joan Baez"
+        },
+        {
+          "label": "Released",
+          "value": "1960-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/637441f0-6ca3-3557-96f7-68f6701893fb",
+      "sources": [
+        {
+          "title": "Joan Baez – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/637441f0-6ca3-3557-96f7-68f6701893fb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q845927",
+          "url": "https://www.wikidata.org/wiki/Q845927",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "734AFYo34Q1zRpg9N8E2Ho",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ba6b36bfd63afd21d01fde3e"
+    },
+    {
+      "id": "mb-2c1288fa-19c4-34d3-97a7-ff2fe9c96b57",
+      "category": "music",
+      "title": "Muddy Waters at Newport 1960 — Muddy Waters",
+      "summary": "Album by Muddy Waters, first released 1960.",
+      "quality": "verified",
+      "date": "1960",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muddy Waters"
+        },
+        {
+          "label": "Released",
+          "value": "1960"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2c1288fa-19c4-34d3-97a7-ff2fe9c96b57",
+      "sources": [
+        {
+          "title": "Muddy Waters at Newport 1960 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2c1288fa-19c4-34d3-97a7-ff2fe9c96b57",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q779941",
+          "url": "https://www.wikidata.org/wiki/Q779941",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7gTcPv1bE0THbjuvDbK1gq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028cc943f21a76f8dcc034f320"
+    },
+    {
+      "id": "mb-9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e",
+      "category": "music",
+      "title": "Soul Station — Hank Mobley",
+      "summary": "Album by Hank Mobley, first released 1960-02-07.",
+      "quality": "verified",
+      "date": "1960-02-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Hank Mobley"
+        },
+        {
+          "label": "Released",
+          "value": "1960-02-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e",
+      "sources": [
+        {
+          "title": "Soul Station – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:41:11.106Z"
+        },
+        {
+          "title": "Wikidata Q7564323",
+          "url": "https://www.wikidata.org/wiki/Q7564323",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "731OW49heGHCMrMOREHYlY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028d277396016ea9ea46d55ce0"
+    }
+  ]
+}

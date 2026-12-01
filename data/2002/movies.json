@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2002,
+  "topic": "movies",
+  "contentVersion": "0ca386044d79",
+  "generatedAt": "2026-11-07T19:25:33.190Z",
+  "artifacts": [
+    {
+      "id": "tmdb-1576",
+      "category": "movies",
+      "horror": true,
+      "title": "Resident Evil",
+      "summary": "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
+      "quality": "single-source",
+      "date": "2002-03-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-03-15"
+        },
+        {
+          "label": "Director",
+          "value": "Paul W. S. Anderson"
+        },
+        {
+          "label": "Starring",
+          "value": "Milla Jovovich, Michelle Rodriguez, Eric Mabius"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1UKNef590A0ZaMnxsscIcWuK1Em.jpg",
+          "alt": "Poster for Resident Evil",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Resident Evil – TMDB",
+            "url": "https://www.themoviedb.org/movie/1576",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1576",
+      "sources": [
+        {
+          "title": "Resident Evil – TMDB",
+          "url": "https://www.themoviedb.org/movie/1576",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-121",
+      "category": "movies",
+      "title": "The Lord of the Rings: The Two Towers",
+      "summary": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths.",
+      "quality": "single-source",
+      "date": "2002-12-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Jackson"
+        },
+        {
+          "label": "Starring",
+          "value": "Elijah Wood, Ian McKellen, Viggo Mortensen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+          "alt": "Poster for The Lord of the Rings: The Two Towers",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Lord of the Rings: The Two Towers – TMDB",
+            "url": "https://www.themoviedb.org/movie/121",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/121",
+      "sources": [
+        {
+          "title": "The Lord of the Rings: The Two Towers – TMDB",
+          "url": "https://www.themoviedb.org/movie/121",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-672",
+      "category": "movies",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "summary": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts.",
+      "quality": "single-source",
+      "date": "2002-11-13",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-11-13"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Columbus"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Radcliffe, Rupert Grint, Emma Watson"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+          "alt": "Poster for Harry Potter and the Chamber of Secrets",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harry Potter and the Chamber of Secrets – TMDB",
+            "url": "https://www.themoviedb.org/movie/672",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/672",
+      "sources": [
+        {
+          "title": "Harry Potter and the Chamber of Secrets – TMDB",
+          "url": "https://www.themoviedb.org/movie/672",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-557",
+      "category": "movies",
+      "title": "Spider-Man",
+      "summary": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+      "quality": "single-source",
+      "date": "2002-05-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-05-01"
+        },
+        {
+          "label": "Director",
+          "value": "Sam Raimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Tobey Maguire, Willem Dafoe, Kirsten Dunst"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+          "alt": "Poster for Spider-Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spider-Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/557",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/557",
+      "sources": [
+        {
+          "title": "Spider-Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/557",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-640",
+      "category": "movies",
+      "title": "Catch Me If You Can",
+      "summary": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor.",
+      "quality": "single-source",
+      "date": "2002-12-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Leonardo DiCaprio, Tom Hanks, Christopher Walken"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
+          "alt": "Poster for Catch Me If You Can",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Catch Me If You Can – TMDB",
+            "url": "https://www.themoviedb.org/movie/640",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/640",
+      "sources": [
+        {
+          "title": "Catch Me If You Can – TMDB",
+          "url": "https://www.themoviedb.org/movie/640",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1894",
+      "category": "movies",
+      "title": "Star Wars: Episode II - Attack of the Clones",
+      "summary": "Following an assassination attempt on Senator Padmé Amidala, Jedi Knights Anakin Skywalker and Obi-Wan Kenobi investigate a mysterious plot into the heart of the Separatist movement and the beginning of the Clone Wars.",
+      "quality": "single-source",
+      "date": "2002-05-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-05-15"
+        },
+        {
+          "label": "Director",
+          "value": "George Lucas"
+        },
+        {
+          "label": "Starring",
+          "value": "Hayden Christensen, Ewan McGregor, Natalie Portman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oZNPzxqM2s5DyVWab09NTQScDQt.jpg",
+          "alt": "Poster for Star Wars: Episode II - Attack of the Clones",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Star Wars: Episode II - Attack of the Clones – TMDB",
+            "url": "https://www.themoviedb.org/movie/1894",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1894",
+      "sources": [
+        {
+          "title": "Star Wars: Episode II - Attack of the Clones – TMDB",
+          "url": "https://www.themoviedb.org/movie/1894",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-425",
+      "category": "movies",
+      "title": "Ice Age",
+      "summary": "Manny the mammoth, Sid the loquacious sloth, and Diego the sabre-toothed tiger go on a comical quest to return a human baby back to his father, across a world on the brink of an ice age.",
+      "quality": "single-source",
+      "date": "2002-03-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-03-14"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Wedge"
+        },
+        {
+          "label": "Starring",
+          "value": "Ray Romano, John Leguizamo, Denis Leary"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
+          "alt": "Poster for Ice Age",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ice Age – TMDB",
+            "url": "https://www.themoviedb.org/movie/425",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/425",
+      "sources": [
+        {
+          "title": "Ice Age – TMDB",
+          "url": "https://www.themoviedb.org/movie/425",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-608",
+      "category": "movies",
+      "title": "Men in Black II",
+      "summary": "Kay and Jay reunite to provide our best, last and only line of defense against a sinister seductress who levels the toughest challenge yet to the MIB's untarnished mission statement – protecting Earth from the scum of the universe.",
+      "quality": "single-source",
+      "date": "2002-07-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-07-03"
+        },
+        {
+          "label": "Director",
+          "value": "Barry Sonnenfeld"
+        },
+        {
+          "label": "Starring",
+          "value": "Tommy Lee Jones, Will Smith, Rip Torn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/enA22EPyzc2WQ1VVyY7zxresQQr.jpg",
+          "alt": "Poster for Men in Black II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Men in Black II – TMDB",
+            "url": "https://www.themoviedb.org/movie/608",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/608",
+      "sources": [
+        {
+          "title": "Men in Black II – TMDB",
+          "url": "https://www.themoviedb.org/movie/608",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-423",
+      "category": "movies",
+      "title": "The Pianist",
+      "summary": "The true story of pianist Władysław Szpilman's experiences in Warsaw during the Nazi occupation.",
+      "quality": "single-source",
+      "date": "2002-09-17",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-09-17"
+        },
+        {
+          "label": "Director",
+          "value": "Roman Polanski"
+        },
+        {
+          "label": "Starring",
+          "value": "Adrien Brody, Thomas Kretschmann, Frank Finlay"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
+          "alt": "Poster for The Pianist",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Pianist – TMDB",
+            "url": "https://www.themoviedb.org/movie/423",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/423",
+      "sources": [
+        {
+          "title": "The Pianist – TMDB",
+          "url": "https://www.themoviedb.org/movie/423",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2501",
+      "category": "movies",
+      "title": "The Bourne Identity",
+      "summary": "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman.",
+      "quality": "single-source",
+      "date": "2002-06-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2002-06-14"
+        },
+        {
+          "label": "Director",
+          "value": "Doug Liman"
+        },
+        {
+          "label": "Starring",
+          "value": "Matt Damon, Franka Potente, Chris Cooper"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aP8swke3gmowbkfZ6lmNidu0y9p.jpg",
+          "alt": "Poster for The Bourne Identity",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Bourne Identity – TMDB",
+            "url": "https://www.themoviedb.org/movie/2501",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:33.567Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2501",
+      "sources": [
+        {
+          "title": "The Bourne Identity – TMDB",
+          "url": "https://www.themoviedb.org/movie/2501",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:33.567Z"
+        }
+      ]
+    }
+  ]
+}

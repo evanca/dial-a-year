@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "year": 2005,
+  "topic": "music",
+  "contentVersion": "ab438e2b2dc8",
+  "generatedAt": "2026-11-06T19:11:41.014Z",
+  "artifacts": [
+    {
+      "id": "mb-aefe7de5-11df-38c3-97f5-13df615870fd",
+      "category": "music",
+      "title": "Music of the Sun — Rihanna",
+      "summary": "Album by Rihanna, first released 2005-08-29.",
+      "quality": "partial",
+      "date": "2005-08-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rihanna"
+        },
+        {
+          "label": "Released",
+          "value": "2005-08-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/aefe7de5-11df-38c3-97f5-13df615870fd",
+      "sources": [
+        {
+          "title": "Music of the Sun – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/aefe7de5-11df-38c3-97f5-13df615870fd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q208676",
+          "url": "https://www.wikidata.org/wiki/Q208676",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "19UbDbyaYRW1U7lBMYO9F2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028a73599d216f203d119f0451"
+    },
+    {
+      "id": "mb-122677be-e664-362d-95eb-be3ae126ec03",
+      "category": "music",
+      "title": "Confessions on a Dance Floor — Madonna",
+      "summary": "Album by Madonna, first released 2005-11-11.",
+      "quality": "partial",
+      "date": "2005-11-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "2005-11-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/122677be-e664-362d-95eb-be3ae126ec03",
+      "sources": [
+        {
+          "title": "Confessions on a Dance Floor – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/122677be-e664-362d-95eb-be3ae126ec03",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q151880",
+          "url": "https://www.wikidata.org/wiki/Q151880",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1hg0pQJLE9dzfT1kgZtDPr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02aaa9d84415623c1e790cd07b"
+    },
+    {
+      "id": "mb-c50b180a-12c9-3153-8ba5-eac6a6537d6f",
+      "category": "music",
+      "title": "X&Y — Coldplay",
+      "summary": "Album by Coldplay, first released 2005-06-01.",
+      "quality": "partial",
+      "date": "2005-06-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2005-06-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c50b180a-12c9-3153-8ba5-eac6a6537d6f",
+      "sources": [
+        {
+          "title": "X&Y – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c50b180a-12c9-3153-8ba5-eac6a6537d6f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q158738",
+          "url": "https://www.wikidata.org/wiki/Q158738",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2rxp56vVQp1zzumJ0eHLmw",
+      "spotifyAlbumId": "4E7bV0pzG0LciBSWTszra6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024e0362c225863f6ae2432651"
+    },
+    {
+      "id": "mb-15e65e08-85d1-3145-85b2-e18b9fbd4cba",
+      "category": "music",
+      "title": "Rosenrot — Rammstein",
+      "summary": "Album by Rammstein, first released 2005-10-14.",
+      "quality": "partial",
+      "date": "2005-10-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "2005-10-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/15e65e08-85d1-3145-85b2-e18b9fbd4cba",
+      "sources": [
+        {
+          "title": "Rosenrot – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/15e65e08-85d1-3145-85b2-e18b9fbd4cba",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q213591",
+          "url": "https://www.wikidata.org/wiki/Q213591",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3PrS5X3QNdDUlBIE4bz6J2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024ea617c398a01a5228069744"
+    },
+    {
+      "id": "mb-8d18c070-adea-353f-a089-cbd2543342dd",
+      "category": "music",
+      "title": "Mezmerize — System of a Down",
+      "summary": "Album by System of a Down, first released 2005-05-16.",
+      "quality": "partial",
+      "date": "2005-05-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "System of a Down"
+        },
+        {
+          "label": "Released",
+          "value": "2005-05-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8d18c070-adea-353f-a089-cbd2543342dd",
+      "sources": [
+        {
+          "title": "Mezmerize – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8d18c070-adea-353f-a089-cbd2543342dd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q462427",
+          "url": "https://www.wikidata.org/wiki/Q462427",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0cn6MHyx4YuZauaB7Pb66o",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c65f8d04502eeddbdd61fa71"
+    },
+    {
+      "id": "mb-27727210-39da-369c-b717-53dac0597946",
+      "category": "music",
+      "title": "Playing the Angel — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 2005-10-11.",
+      "quality": "partial",
+      "date": "2005-10-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "2005-10-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/27727210-39da-369c-b717-53dac0597946",
+      "sources": [
+        {
+          "title": "Playing the Angel – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/27727210-39da-369c-b717-53dac0597946",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q155747",
+          "url": "https://www.wikidata.org/wiki/Q155747",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5YGnygLN1mVSJQkvP04OJi",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02049b08fa1984289fcd95523b"
+    },
+    {
+      "id": "mb-ee7f4e87-de9d-357a-ae1f-f3ba11e5d390",
+      "category": "music",
+      "title": "The Essential Michael Jackson — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 2005-07-18.",
+      "quality": "partial",
+      "date": "2005-07-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "2005-07-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ee7f4e87-de9d-357a-ae1f-f3ba11e5d390",
+      "sources": [
+        {
+          "title": "The Essential Michael Jackson – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ee7f4e87-de9d-357a-ae1f-f3ba11e5d390",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q782406",
+          "url": "https://www.wikidata.org/wiki/Q782406",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3ubQZz8WgIfvjSoekS5daO",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022e01bd3a6ebc8c9bcc0b4e4c"
+    },
+    {
+      "id": "mb-daa154b8-34e9-350d-9e1a-e8626f946804",
+      "category": "music",
+      "title": "Oral Fixation, Vol. 2 — Shakira",
+      "summary": "Album by Shakira, first released 2005-11-28.",
+      "quality": "verified",
+      "date": "2005-11-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Shakira"
+        },
+        {
+          "label": "Released",
+          "value": "2005-11-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/daa154b8-34e9-350d-9e1a-e8626f946804",
+      "sources": [
+        {
+          "title": "Oral Fixation, Vol. 2 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/daa154b8-34e9-350d-9e1a-e8626f946804",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q732900",
+          "url": "https://www.wikidata.org/wiki/Q732900",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5ppnlEoj4HdRRdRihnY3jU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0227ddd747545c0d0cfe7595fa"
+    },
+    {
+      "id": "mb-14801eea-668c-3f50-bd59-b7c0bcbf3145",
+      "category": "music",
+      "title": "Angel of Retribution — Judas Priest",
+      "summary": "Album by Judas Priest, first released 2005-01-27.",
+      "quality": "partial",
+      "date": "2005-01-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "2005-01-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/14801eea-668c-3f50-bd59-b7c0bcbf3145",
+      "sources": [
+        {
+          "title": "Angel of Retribution – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/14801eea-668c-3f50-bd59-b7c0bcbf3145",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q532061",
+          "url": "https://www.wikidata.org/wiki/Q532061",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "12rTdEhRhwPpV0XJvZW9u1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02367fe3409cb2741c0bfcdf66"
+    },
+    {
+      "id": "mb-f959a46a-a136-3134-9412-6572b23fad95",
+      "category": "music",
+      "title": "Demon Days — Gorillaz",
+      "summary": "Album by Gorillaz, first released 2005-05-11.",
+      "quality": "verified",
+      "date": "2005-05-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Gorillaz"
+        },
+        {
+          "label": "Released",
+          "value": "2005-05-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f959a46a-a136-3134-9412-6572b23fad95",
+      "sources": [
+        {
+          "title": "Demon Days – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f959a46a-a136-3134-9412-6572b23fad95",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q834418",
+          "url": "https://www.wikidata.org/wiki/Q834418",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2k6hpKTyubRVOmQR11ViY3",
+      "spotifyAlbumId": "0bUTHlWbkSQysoM3VsWldT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358"
+    },
+    {
+      "id": "mb-c2111194-63aa-3b05-96e4-58be4fe8c34b",
+      "category": "music",
+      "title": "Wake Me Up When September Ends — Green Day",
+      "summary": "Single by Green Day, first released 2005-06-13.",
+      "quality": "partial",
+      "date": "2005-06-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Green Day"
+        },
+        {
+          "label": "Released",
+          "value": "2005-06-13"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c2111194-63aa-3b05-96e4-58be4fe8c34b",
+      "sources": [
+        {
+          "title": "Wake Me Up When September Ends – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c2111194-63aa-3b05-96e4-58be4fe8c34b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q1751842",
+          "url": "https://www.wikidata.org/wiki/Q1751842",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3ZffCQKLFLUvYM59XKLbVm",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0208a1b1e0674086d3f1995e1b"
+    },
+    {
+      "id": "mb-db2f644e-daf7-3e70-b9ff-b7205e1bcfce",
+      "category": "music",
+      "title": "All We Know Is Falling — Paramore",
+      "summary": "Album by Paramore, first released 2005-07-26.",
+      "quality": "verified",
+      "date": "2005-07-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Paramore"
+        },
+        {
+          "label": "Released",
+          "value": "2005-07-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/db2f644e-daf7-3e70-b9ff-b7205e1bcfce",
+      "sources": [
+        {
+          "title": "All We Know Is Falling – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/db2f644e-daf7-3e70-b9ff-b7205e1bcfce",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:11:44.178Z"
+        },
+        {
+          "title": "Wikidata Q615323",
+          "url": "https://www.wikidata.org/wiki/Q615323",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "67f6SSb8yKduNCK15DsafC",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025cab62839794c2cc3d6a135b"
+    }
+  ]
+}

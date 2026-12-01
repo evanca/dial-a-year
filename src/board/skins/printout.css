@@ -1,0 +1,39 @@
+/* Skin "printout" (2000s–2020s): a flatter, cooler
+   cork, steel map pins, strips cut from printer paper under clear tape and
+   a printed calendar cover. Only rules under [data-skin="printout"]; its
+   objects are in objects-printout.css. */
+.yb [data-skin="printout"] {
+  /* Dark: an office after hours, the tube light off. */
+  --cork-lamp: 0.2;
+  --cork-vignette: rgba(6, 6, 12, 0.66);
+  --lamp-light: 0.28;
+  & .cork::before {
+    content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background: #8d7f78; mix-blend-mode: color; opacity: 0.28;
+  }
+
+  & .slot > .tack {
+    width: 15px; height: 15px; top: -7px; left: calc(50% - 7.5px);
+    background: radial-gradient(circle at 35% 30%, #ffffff 0 12%, #c9ced6 34%, #6d737d 100%);
+    box-shadow: 2px 4px 3px rgba(0, 0, 0, 0.55);
+  }
+
+  & .tag {
+    padding: 5px 14px 4px; rotate: -1deg; background: #fbfaf6;
+    font: 600 15px/1.25 var(--font-read); color: #1f1c22; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  }
+  & .tag::before, & .tag::after {
+    content: ""; position: absolute; top: -3px; bottom: -3px; width: 18px; pointer-events: none;
+    background: rgba(240, 244, 248, 0.38); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+  }
+  & .tag::before { left: -6px; rotate: -4deg; }
+  & .tag::after { right: -6px; rotate: 3deg; }
+
+  & .year { padding-top: 32px; background: #fbfaf7; }
+  & .year h1 { color: #1f1c22; }
+  & .year .age { color: #4f4a55; }
+  & .year::after {
+    content: ""; position: absolute; left: 20px; top: 14px; width: 44px; height: 6px;
+    background: linear-gradient(90deg, #557cba 0 25%, #eb38d3 25% 50%, #ffb066 50% 75%, #1f1c22 75%);
+  }
+}

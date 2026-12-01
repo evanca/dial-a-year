@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1965,
+  "topic": "people",
+  "contentVersion": "17ecdc8c9060",
+  "generatedAt": "2026-11-07T19:14:39.471Z",
+  "artifacts": [
+    {
+      "id": "wd-q8016",
+      "category": "people",
+      "title": "Winston Churchill",
+      "summary": "Sir Winston Leonard Spencer Churchill (30 November 1874 – 24 January 1965) was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from 1951 to 1955. For some 62 of the years between 1900 and 1964, he was a member of Parliament (MP) and represented a total of five constituencies over that time. Ideologically an adherent to economic liberalism and imperialism, he was for most of his career a member of the Conservative Party, which he led from 1940 to 1955.",
+      "quality": "verified",
+      "date": "1965-01-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-01-24"
+        },
+        {
+          "label": "Born",
+          "value": "1874"
+        },
+        {
+          "label": "Known as",
+          "value": "British statesman, soldier and writer (1874–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/960px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Winston Churchill",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASir_Winston_Churchill_-_19086236948_(restored).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Winston_Churchill",
+      "sources": [
+        {
+          "title": "Wikidata Q8016",
+          "url": "https://www.wikidata.org/wiki/Q8016",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Winston Churchill – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q4724",
+      "category": "people",
+      "title": "Le Corbusier",
+      "summary": "Charles-Édouard Jeanneret (6 October 1887 – 27 August 1965), known as Le Corbusier, was a French-Swiss architectural designer, painter, urban planner and writer who is described as one of the pioneers of what is now regarded as modern architecture. He was born in Switzerland to French-speaking Swiss parents and acquired French nationality in 1930. He designed buildings in Europe, Japan, India, and the Americas during a five-decade career.",
+      "quality": "verified",
+      "date": "1965-08-27",
+      "country": "CH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-08-27"
+        },
+        {
+          "label": "Born",
+          "value": "1887"
+        },
+        {
+          "label": "Known as",
+          "value": "Swiss-French architect, designer, urbanist, and writer (1886–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Le_Corbusier_%281964%29.jpg/960px-Le_Corbusier_%281964%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Le Corbusier",
+          "rights": "CC0 · Joop van Bilsen for Anefo",
+          "source": {
+            "title": "File:Le_Corbusier_(1964).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALe_Corbusier_(1964).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Le_Corbusier",
+      "sources": [
+        {
+          "title": "Wikidata Q4724",
+          "url": "https://www.wikidata.org/wiki/Q4724",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Le Corbusier – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Le_Corbusier",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q37767",
+      "category": "people",
+      "title": "T. S. Eliot",
+      "summary": "Thomas Stearns Eliot (26 September 1888 – 4 January 1965) was a poet, essayist and playwright. He was a leading figure of modernist poetry in the English language where he altered the art through his writing style, verse structure and use of pessimistic language. Awarded the 1948 Nobel Prize in Literature, he is considered one of the greatest poets of the English language.",
+      "quality": "verified",
+      "date": "1965-01-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-01-04"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "US-British poet (1888–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Thomas_Stearns_Eliot_by_Lady_Ottoline_Morrell_%281934%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "T. S. Eliot",
+          "rights": "Public domain · Thomas Stearns Eliot with his sister and his cousin by Lady Ottoline Morrell.jpg : Lady Ottoline Morrell (1873–1938) derivative work: Octave.H",
+          "source": {
+            "title": "File:Thomas_Stearns_Eliot_by_Lady_Ottoline_Morrell_(1934).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThomas_Stearns_Eliot_by_Lady_Ottoline_Morrell_(1934).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/T._S._Eliot",
+      "sources": [
+        {
+          "title": "Wikidata Q37767",
+          "url": "https://www.wikidata.org/wiki/Q37767",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "T. S. Eliot – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/T._S._Eliot",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q43303",
+      "category": "people",
+      "title": "Malcolm X",
+      "summary": "Malcolm X (born Malcolm Little, later el-Hajj Malik el-Shabazz; May 19, 1925 – February 21, 1965) was an African American revolutionary, civil rights leader, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965. He discovered the new religious movement the Nation of Islam while in prison and served as a spokesperson from 1952 until he transitioned to Sunni Islam in 1964. He is often regarded as one of the most significant Muslim figures in the history of the United States.",
+      "quality": "verified",
+      "date": "1965-02-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-02-21"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "American Black rights activist (1925–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Malcolm_X_1964_press_photo_%28cropped%29_%28lighting_diff%29.jpg/960px-Malcolm_X_1964_press_photo_%28cropped%29_%28lighting_diff%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Malcolm X",
+          "rights": "Public domain · Eddie Adams",
+          "source": {
+            "title": "File:Malcolm_X_1964_press_photo_(cropped)_(lighting_diff).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMalcolm_X_1964_press_photo_(cropped)_(lighting_diff).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Malcolm_X",
+      "sources": [
+        {
+          "title": "Wikidata Q43303",
+          "url": "https://www.wikidata.org/wiki/Q43303",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Malcolm X – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malcolm_X",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q49325",
+      "category": "people",
+      "title": "Albert Schweitzer",
+      "summary": "Ludwig Philipp Albert Schweitzer (14 January 1875 – 4 September 1965) was a German polymath from Alsace. He was a theologian, organist, musicologist, writer, humanitarian, philosopher, and physician. As a Lutheran minister, Schweitzer challenged both the secular view of the historical Jesus as depicted by the historical-critical method current at this time, as well as the traditional Christian view.",
+      "quality": "verified",
+      "date": "1965-09-04",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-09-04"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "French-German physician, theologian, musician, and philosopher (1875-1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bundesarchiv_Bild_183-D0116-0041-019%2C_Albert_Schweitzer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Albert Schweitzer",
+          "rights": "CC BY-SA 3.0 de · Unknown Unknown",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_183-D0116-0041-019,_Albert_Schweitzer.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-D0116-0041-019%2C_Albert_Schweitzer.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Albert_Schweitzer",
+      "sources": [
+        {
+          "title": "Wikidata Q49325",
+          "url": "https://www.wikidata.org/wiki/Q49325",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Albert Schweitzer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Albert_Schweitzer",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q134942",
+      "category": "people",
+      "title": "William Somerset Maugham",
+      "summary": "William Somerset Maugham ( MAWM; 25 January 1874 – 16 December 1965) was an English writer, known for his plays, novels and short stories. Born in Paris, where he spent his first ten years, Maugham was schooled in England and went to a German university. He became a medical student in London and qualified as a physician in 1897.",
+      "quality": "verified",
+      "date": "1965-12-16",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-12-16"
+        },
+        {
+          "label": "Born",
+          "value": "1874"
+        },
+        {
+          "label": "Known as",
+          "value": "English playwright and author (1874–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Maugham_retouched.jpg/960px-Maugham_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "W. Somerset Maugham",
+          "rights": "Public domain · Carl Van Vechten (1880 - 1964)",
+          "source": {
+            "title": "File:Maugham_retouched.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMaugham_retouched.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/W._Somerset_Maugham",
+      "sources": [
+        {
+          "title": "Wikidata Q134942",
+          "url": "https://www.wikidata.org/wiki/Q134942",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "W. Somerset Maugham – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/W._Somerset_Maugham",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q171684",
+      "category": "people",
+      "title": "Syngman Rhee",
+      "summary": "Syngman Rhee (born Rhee Syngryong; 26 March 1875 – 19 July 1965), also known by his art name Unam, was a South Korean politician who served as the first President of South Korea from 1948 until his resignation in 1960. His administration was characterised by authoritarianism, limited economic development, and in the late 1950s growing political instability and public opposition to his rule. Rhee previously was the first president of the Provisional Government of the Republic of Korea from 1919 until his impeachment in 1925 and again as the last president from 1947 to 1948.",
+      "quality": "verified",
+      "date": "1965-07-19",
+      "country": "KR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-07-19"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "President of South Korea from 1948 to 1960"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rhee_Syng-Man_in_1948.jpg/960px-Rhee_Syng-Man_in_1948.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Syngman Rhee",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Rhee_Syng-Man_in_1948.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARhee_Syng-Man_in_1948.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Syngman_Rhee",
+      "sources": [
+        {
+          "title": "Wikidata Q171684",
+          "url": "https://www.wikidata.org/wiki/Q171684",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Syngman Rhee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Syngman_Rhee",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q153194",
+      "category": "people",
+      "title": "Edward Victor Appleton",
+      "summary": "Sir Edward Victor Appleton (6 September 1892 – 21 April 1965) was a British physicist who received the Nobel Prize in Physics in 1947 for his contributions to the knowledge of the ionosphere, which led to the development of radar and shortwave radio. A graduate of the University of Cambridge, Appleton was commissioned as a second lieutenant for the Royal Engineers in 1915. During the First World War, he was an instructor at the Royal Engineers Signals Depot in Fenny Stratford, and served briefly on the Western Front.",
+      "quality": "verified",
+      "date": "1965-04-21",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-04-21"
+        },
+        {
+          "label": "Born",
+          "value": "1892"
+        },
+        {
+          "label": "Known as",
+          "value": "English physicist (1892–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Appleton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Edward Victor Appleton",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Appleton.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAppleton.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Edward_Victor_Appleton",
+      "sources": [
+        {
+          "title": "Wikidata Q153194",
+          "url": "https://www.wikidata.org/wiki/Q153194",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Edward Victor Appleton – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edward_Victor_Appleton",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q84423",
+      "category": "people",
+      "title": "Martin Buber",
+      "summary": "Martin Buber (8 February 1878 – 13 June 1965) was an Austrian-Israeli philosopher best known for his philosophy of dialogue, a form of existentialism centered on the distinction between the I–Thou relationship and the I–It relationship. Born in Vienna, Buber came from a family of observant Jews, but broke with Jewish custom to pursue secular studies in philosophy. He produced writings about Zionism and worked with various bodies within the Zionist movement extensively over a nearly 50-year period spanning his time in Europe and the Near East.",
+      "quality": "verified",
+      "date": "1965-06-13",
+      "country": "AT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-06-13"
+        },
+        {
+          "label": "Born",
+          "value": "1878"
+        },
+        {
+          "label": "Known as",
+          "value": "German Jewish Existentialist philosopher and theologian (1878–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Martin_Buber_portrait.jpg/960px-Martin_Buber_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Martin Buber",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Martin_Buber_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMartin_Buber_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Martin_Buber",
+      "sources": [
+        {
+          "title": "Wikidata Q84423",
+          "url": "https://www.wikidata.org/wiki/Q84423",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Martin Buber – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Buber",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q137042",
+      "category": "people",
+      "title": "Nat King Cole",
+      "summary": "Nathaniel Adams Coles (March 17, 1919 – February 15, 1965), known professionally as Nat King Cole, was an American singer, jazz pianist, and actor. Cole's career as a jazz and pop vocalist started in the late 1930s and spanned almost three decades, during which he found success and recorded over 100 songs that became hits on the pop charts. Cole began his career as a jazz pianist in the late 1930s, when he formed the King Cole Trio, which became the top-selling group (and the only black act) on Capitol Records in the 1940s.",
+      "quality": "verified",
+      "date": "1965-02-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-02-15"
+        },
+        {
+          "label": "Born",
+          "value": "1919"
+        },
+        {
+          "label": "Known as",
+          "value": "American singer and jazz pianist (1919–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nat_King_Cole_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Nat King Cole",
+          "rights": "Public domain · General Artists Corporation (management)",
+          "source": {
+            "title": "File:Nat_King_Cole_1947.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANat_King_Cole_1947.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nat_King_Cole",
+      "sources": [
+        {
+          "title": "Wikidata Q137042",
+          "url": "https://www.wikidata.org/wiki/Q137042",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Nat King Cole – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nat_King_Cole",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q251666",
+      "category": "people",
+      "title": "Henry A. Wallace",
+      "summary": "Henry Agard Wallace (October 7, 1888 – November 18, 1965) was the 33rd vice president of the United States, serving from 1941 to 1945, under President Franklin D. Roosevelt. He served as the 11th U.S. secretary of agriculture and the 10th U.S. secretary of commerce. He was the nominee of the new Progressive Party in the 1948 presidential election.",
+      "quality": "verified",
+      "date": "1965-11-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-11-18"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "American politician (1888–1965); Vice President of the United States from 1941 to 1945"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Henry-A.-Wallace-Townsend_%28cropped%29.jpeg/960px-Henry-A.-Wallace-Townsend_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Henry A. Wallace",
+          "rights": "Public domain · Photo copyrighted by D.N. Townsend; no renewal in the U.S. Copyright Office",
+          "source": {
+            "title": "File:Henry-A.-Wallace-Townsend_(cropped).jpeg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHenry-A.-Wallace-Townsend_(cropped).jpeg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Henry_A._Wallace",
+      "sources": [
+        {
+          "title": "Wikidata Q251666",
+          "url": "https://www.wikidata.org/wiki/Q251666",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Henry A. Wallace – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Henry_A._Wallace",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q48956",
+      "category": "people",
+      "title": "Hermann Staudinger",
+      "summary": "Hermann Staudinger (23 March 1881 – 8 September 1965) was a German organic chemist who demonstrated the existence of macromolecules, which he characterized as polymers. For this work he received the 1953 Nobel Prize in Chemistry. He is also known for his discovery of ketenes and of the Staudinger reaction.",
+      "quality": "verified",
+      "date": "1965-09-08",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1965-09-08"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "German chemist, winner of the 1953 Nobel Prize in Chemistry (1881–1965)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hermann_Staudinger.jpg/960px-Hermann_Staudinger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Hermann Staudinger",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Hermann_Staudinger.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHermann_Staudinger.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hermann_Staudinger",
+      "sources": [
+        {
+          "title": "Wikidata Q48956",
+          "url": "https://www.wikidata.org/wiki/Q48956",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:14:47.393Z"
+        },
+        {
+          "title": "Hermann Staudinger – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hermann_Staudinger",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

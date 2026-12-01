@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 1969,
+  "topic": "news",
+  "contentVersion": "e5a762785096",
+  "generatedAt": "2026-11-07T19:05:38.806Z",
+  "artifacts": [
+    {
+      "id": "hl-1969-beed46c726",
+      "category": "news",
+      "title": "First Successful Docking of Two Crewed Spacecraft",
+      "summary": "First successful docking of two crewed spacecraft in orbit and the first transfer of crew from one space vehicle to another (by a space walk) between Soviet craft Soyuz 5 and Soyuz 4.",
+      "quality": "single-source",
+      "date": "1969-01-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-01-16"
+        },
+        {
+          "label": "Byline",
+          "value": "January 16, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz 5"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_5",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-6884984fde",
+      "category": "news",
+      "title": "NASA Launches Apollo 9 to Test the Lunar Module",
+      "summary": "Apollo program: NASA launches Apollo 9 (James McDivitt, Rusty Schweickart, David Scott) to test the lunar module.",
+      "quality": "single-source",
+      "date": "1969-03-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-03-03"
+        },
+        {
+          "label": "Byline",
+          "value": "March 3, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 9"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_9",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-195ef106f5",
+      "category": "news",
+      "title": "The Mass of Paul VI Promulgated in the Catholic Church",
+      "summary": "The Mass of Paul VI is promulgated in the Catholic Church by the Pope.",
+      "quality": "single-source",
+      "date": "1969-04-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-04-03"
+        },
+        {
+          "label": "Byline",
+          "value": "April 3, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Mass of Paul VI"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mass_of_Paul_VI",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-4776222725",
+      "category": "news",
+      "title": "Apollo 10's Lunar Module Flies to Within 15,400 M of the Moon's Surface",
+      "summary": "Apollo program: Apollo 10's lunar module flies to within 15,400 m of the Moon's surface.",
+      "quality": "single-source",
+      "date": "1969-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-05-22"
+        },
+        {
+          "label": "Byline",
+          "value": "May 22, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 10"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_10",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-66440de0cf",
+      "category": "news",
+      "title": "Pope Paul VI Arrives in Entebbe",
+      "summary": "Pope Paul VI arrives in Entebbe, Uganda for the first visit by a reigning Pope to Africa.",
+      "quality": "single-source",
+      "date": "1969-07-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-07-31"
+        },
+        {
+          "label": "Byline",
+          "value": "July 31, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Pope"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pope",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-2119a9d368",
+      "category": "news",
+      "title": "Serious Border Clashes Occur Between the Soviet Union and the People's Republic of China",
+      "summary": "Serious border clashes occur between the Soviet Union and the People's Republic of China.",
+      "quality": "partial",
+      "date": "1969-08-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-08-13"
+        },
+        {
+          "label": "Byline",
+          "value": "August 13, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Sino-Soviet border conflict"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sino-Soviet_border_conflict",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        },
+        {
+          "title": "Wikidata Q244932",
+          "url": "https://www.wikidata.org/wiki/Q244932",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-101b64c184",
+      "category": "news",
+      "title": "The Social Democrats and the Free Democrats Led by Walter Scheel",
+      "summary": "1969 West German federal election: The Social Democrats, led by Vice Chancellor Willy Brandt, and the Free Democrats led by Walter Scheel, formed a coalition government with Brandt as Chancellor, after the Social Democrats severed their relationship with Chancellor Kurt Georg Kiesinger's Christian Democratic Union.",
+      "quality": "verified",
+      "date": "1969-09-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-09-28"
+        },
+        {
+          "label": "Byline",
+          "value": "September 28, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "1969 West German federal election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1969_West_German_federal_election",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        },
+        {
+          "title": "Wikidata Q699580",
+          "url": "https://www.wikidata.org/wiki/Q699580",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-5e58bc5008",
+      "category": "news",
+      "title": "Hundreds of Thousands of People Take Part in Moratorium",
+      "summary": "Vietnam War: Hundreds of thousands of people take part in Moratorium to End the War in Vietnam demonstrations across the United States.",
+      "quality": "verified",
+      "date": "1969-10-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-10-15"
+        },
+        {
+          "label": "Byline",
+          "value": "October 15, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Moratorium to End the War in Vietnam"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Moratorium_to_End_the_War_in_Vietnam",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        },
+        {
+          "title": "Wikidata Q6909299",
+          "url": "https://www.wikidata.org/wiki/Q6909299",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-bab408ddc2",
+      "category": "news",
+      "title": "Professional Footballer Pelé Scores His 1,000th Goal",
+      "summary": "Professional footballer Pelé scores his 1,000th goal.",
+      "quality": "single-source",
+      "date": "1969-11-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-11-19"
+        },
+        {
+          "label": "Byline",
+          "value": "November 19, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Pelé"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1969-cd74334247",
+      "category": "news",
+      "title": "First Draft Lottery in the United States Since World War II Held",
+      "summary": "Vietnam War: The first draft lottery in the United States since World War II is held. September 14 is the first of the 366 days of the year selected, meaning that anyone born on September 14 in the years from 1944 to 1951 would be the first to be summoned. On January 4, 1970, The New York Times will run a long article, \"Statisticians Charge Draft Lottery Was Not Random\".",
+      "quality": "single-source",
+      "date": "1969-12-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1969-12-01"
+        },
+        {
+          "label": "Byline",
+          "value": "December 1, 1969 · Wikipedia, events of 1969"
+        },
+        {
+          "label": "About",
+          "value": "Vietnam War draft"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vietnam_War_draft",
+      "sources": [
+        {
+          "title": "1969 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:45:20.040Z"
+        }
+      ]
+    }
+  ]
+}

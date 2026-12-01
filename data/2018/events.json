@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "year": 2018,
+  "topic": "events",
+  "contentVersion": "6dc7b4aece48",
+  "generatedAt": "2026-11-07T19:31:46.678Z",
+  "artifacts": [
+    {
+      "id": "wp-2018-0b9e3051eb",
+      "category": "events",
+      "title": "SpaceX successfully conducts its maiden flight of its most powerful rocket to date, the Falcon Heavy…",
+      "summary": "SpaceX successfully conducts its maiden flight of its most powerful rocket to date, the Falcon Heavy, from LC39A at John F. Kennedy Space Center in Florida.",
+      "quality": "single-source",
+      "date": "2018-02-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-02-06"
+        },
+        {
+          "label": "About",
+          "value": "Falcon Heavy"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Falcon_Heavy",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-5381fd1895",
+      "category": "events",
+      "title": "The 2018 Winter Olympics are held in Pyeongchang, South Korea.",
+      "summary": "The 2018 Winter Olympics are held in Pyeongchang, South Korea.",
+      "quality": "verified",
+      "date": "2018-02-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-02-09"
+        },
+        {
+          "label": "About",
+          "value": "2018 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2018_Winter_Olympics",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q9680",
+          "url": "https://www.wikidata.org/wiki/Q9680",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-c59f0226b7",
+      "category": "events",
+      "title": "Cinemas open in Saudi Arabia for the first time since 1983 with the American film Black Panther chosen as the first to be screened.",
+      "summary": "Cinemas open in Saudi Arabia for the first time since 1983 with the American film Black Panther chosen as the first to be screened.",
+      "quality": "single-source",
+      "date": "2018-04-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-04-18"
+        },
+        {
+          "label": "About",
+          "value": "Black Panther (film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-84be8e0118",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2018 is held in Lisbon, Portugal, and is won by Israeli entrant Netta Barzilai with the song \"Toy\".",
+      "summary": "The Eurovision Song Contest 2018 is held in Lisbon, Portugal, and is won by Israeli entrant Netta Barzilai with the song \"Toy\".",
+      "quality": "verified",
+      "date": "2018-05-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-05-08"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2018"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/ESC_2018_Map_2.svg/960px-ESC_2018_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2018",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2018_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2018_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2018",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q25408640",
+          "url": "https://www.wikidata.org/wiki/Q25408640",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-c5a89bc933",
+      "category": "events",
+      "title": "Real Madrid wins the 2017-18 Champions League held in Kyiv, Ukraine by beating Liverpool in the final 3–1.",
+      "summary": "Real Madrid wins the 2017-18 Champions League held in Kyiv, Ukraine by beating Liverpool in the final 3–1.",
+      "quality": "single-source",
+      "date": "2018-05-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-05-26"
+        },
+        {
+          "label": "About",
+          "value": "Real Madrid CF"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-9c151c822e",
+      "category": "events",
+      "title": "FIFA awards hosting rights for the 2026 World Cup to a joint bid from Canada, Mexico and the United States.",
+      "summary": "FIFA awards hosting rights for the 2026 World Cup to a joint bid from Canada, Mexico and the United States.",
+      "quality": "single-source",
+      "date": "2018-06-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-06-13"
+        },
+        {
+          "label": "About",
+          "value": "FIFA"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/FIFA",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-081a4cd52d",
+      "category": "events",
+      "title": "The 2018 FIFA World Cup is held in Russia and is won by France.",
+      "summary": "The 2018 FIFA World Cup is held in Russia and is won by France.",
+      "quality": "verified",
+      "date": "2018-06-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-06-14"
+        },
+        {
+          "label": "About",
+          "value": "2018 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q170645",
+          "url": "https://www.wikidata.org/wiki/Q170645",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-173afdeb12",
+      "category": "events",
+      "title": "The share price of Facebook drops by almost 20 percent after the company warns investors that user growth has slowed…",
+      "summary": "The share price of Facebook drops by almost 20 percent after the company warns investors that user growth has slowed following the data leak scandal. Over $109 billion is wiped from its market value, the largest single day loss in corporate history at the time.",
+      "quality": "single-source",
+      "date": "2018-07-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-07-26"
+        },
+        {
+          "label": "About",
+          "value": "Facebook"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Facebook",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-1daaa42ba7",
+      "category": "events",
+      "title": "NASA launches the uncrewed Parker Solar Probe to study the Sun at close range and the solar wind.",
+      "summary": "NASA launches the uncrewed Parker Solar Probe to study the Sun at close range and the solar wind.",
+      "quality": "single-source",
+      "date": "2018-08-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-08-12"
+        },
+        {
+          "label": "About",
+          "value": "Parker Solar Probe"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-0a4cf34fb3",
+      "category": "events",
+      "title": "15 year old Swedish pupil Greta Thunberg starts to stay out of school in an attempt to give attention to the climate change issue.",
+      "summary": "15 year old Swedish pupil Greta Thunberg starts to stay out of school in an attempt to give attention to the climate change issue.",
+      "quality": "single-source",
+      "date": "2018-08-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-08-20"
+        },
+        {
+          "label": "About",
+          "value": "Fridays for Future"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fridays_for_Future",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-3957a019f3",
+      "category": "events",
+      "title": "NASA's InSight probe successfully lands on the surface of Mars.",
+      "summary": "NASA's InSight probe successfully lands on the surface of Mars.",
+      "quality": "single-source",
+      "date": "2018-11-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-11-26"
+        },
+        {
+          "label": "About",
+          "value": "InSight"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/InSight",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2018-7cfbfbf4fb",
+      "category": "events",
+      "title": "France experiences its worst civil unrest since the protests of 1968 due to the yellow vests movement.",
+      "summary": "France experiences its worst civil unrest since the protests of 1968 due to the yellow vests movement. Protests in Paris morph into riots, with hundreds of people injured and thousands arrested; over 100 cars are burned, the Arc de Triomphe is vandalized and numerous other tourist sites are closed, both in the capital and elsewhere in the country.",
+      "quality": "partial",
+      "date": "2018-12-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2018-12-01"
+        },
+        {
+          "label": "About",
+          "value": "Yellow vests protests"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2018-12-29_14-58-30_manif-GJ-Belfort.jpg/960px-2018-12-29_14-58-30_manif-GJ-Belfort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Yellow vests protests",
+          "rights": "CC BY 4.0 · Thomas Bresson",
+          "source": {
+            "title": "File:2018-12-29_14-58-30_manif-GJ-Belfort.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2018-12-29_14-58-30_manif-GJ-Belfort.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yellow_vests_protests",
+      "sources": [
+        {
+          "title": "2018 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:31:47.444Z"
+        },
+        {
+          "title": "Wikidata Q58805164",
+          "url": "https://www.wikidata.org/wiki/Q58805164",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

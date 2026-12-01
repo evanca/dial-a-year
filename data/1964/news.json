@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 1964,
+  "topic": "news",
+  "contentVersion": "cd6eb1c2a8ca",
+  "generatedAt": "2026-11-07T19:14:26.074Z",
+  "artifacts": [
+    {
+      "id": "hl-1964-ad2a7848bc",
+      "category": "news",
+      "title": "The Soviet Union Launches Two Scientific Satellites, Elektron I and II",
+      "summary": "The Soviet Union launches two scientific satellites, Elektron I and II, from a single rocket.",
+      "quality": "single-source",
+      "date": "1964-01-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-01-29"
+        },
+        {
+          "label": "Byline",
+          "value": "January 29, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "Elektron (satellite program)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Elektron_(satellite_program)",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-b2dd83f807",
+      "category": "news",
+      "title": "Cassius Clay Beats Sonny Liston in Miami Beach, Florida",
+      "summary": "Cassius Clay (later Muhammad Ali) beats Sonny Liston in Miami Beach, Florida, and is crowned the heavyweight champion of the world.",
+      "quality": "single-source",
+      "date": "1964-02-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-02-25"
+        },
+        {
+          "label": "Byline",
+          "value": "February 25, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "Muhammad Ali"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-a04129cf48",
+      "category": "news",
+      "title": "Military Overthrows Brazilian President João Goulart in a Coup",
+      "summary": "The military overthrows Brazilian President João Goulart in a coup, starting 21 years of dictatorship in Brazil, lasting until 1985.",
+      "quality": "partial",
+      "date": "1964-03-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-03-31"
+        },
+        {
+          "label": "Byline",
+          "value": "March 31, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "Military dictatorship in Brazil"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Military_dictatorship_in_Brazil",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        },
+        {
+          "title": "Wikidata Q1370527",
+          "url": "https://www.wikidata.org/wiki/Q1370527",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-365b15d1dc",
+      "category": "news",
+      "title": "Sidney Poitier Becomes the First African-American to Win an Academy Award",
+      "summary": "At the 36th Academy Awards ceremony, Sidney Poitier becomes the first African-American to win an Academy Award in the category Best Actor in a Leading Role in Lilies of the Field.",
+      "quality": "verified",
+      "date": "1964-04-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-04-13"
+        },
+        {
+          "label": "Byline",
+          "value": "April 13, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "36th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/36th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        },
+        {
+          "title": "Wikidata Q917143",
+          "url": "https://www.wikidata.org/wiki/Q917143",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-4efd9bb7c0",
+      "category": "news",
+      "title": "Ranger 7 Sends Back the First Close-Up Photographs of the Moon",
+      "summary": "Ranger program: Ranger 7 sends back the first close-up photographs of the Moon (images are 1,000 times clearer than anything ever seen from Earth-bound telescopes).",
+      "quality": "single-source",
+      "date": "1964-07-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-07-31"
+        },
+        {
+          "label": "Byline",
+          "value": "July 31, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "Ranger 7"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ranger_7",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-4b7090e926",
+      "category": "news",
+      "title": "The International Telecommunications Satellite Consortium Began to Work",
+      "summary": "The International Telecommunications Satellite Consortium (Intelsat) began to work.",
+      "quality": "single-source",
+      "date": "1964-08-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-08-20"
+        },
+        {
+          "label": "Byline",
+          "value": "August 20, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "Intelsat"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Intelsat",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-9c55205948",
+      "category": "news",
+      "title": "The London Daily Herald Ceases Publication, Replaced by The Sun",
+      "summary": "The London Daily Herald ceases publication, replaced by The Sun.",
+      "quality": "verified",
+      "date": "1964-09-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-09-14"
+        },
+        {
+          "label": "Byline",
+          "value": "September 14, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "The Sun (United Kingdom)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Sun_(United_Kingdom)",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        },
+        {
+          "title": "Wikidata Q208875",
+          "url": "https://www.wikidata.org/wiki/Q208875",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-16965d0d4f",
+      "category": "news",
+      "title": "The Soviet Union Launches Voskhod 1 into Earth Orbit",
+      "summary": "The Soviet Union launches Voskhod 1 into Earth orbit as the first spacecraft with a multi-person crew and the first flight without space suits. The flight is cut short and lands again on October 13 after 16 orbits.",
+      "quality": "single-source",
+      "date": "1964-10-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-10-12"
+        },
+        {
+          "label": "Byline",
+          "value": "October 12, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "Voskhod 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Voskhod_1",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-d19a49688e",
+      "category": "news",
+      "title": "The Verrazano–Narrows Bridge Across New York Bay Opens to Traffic",
+      "summary": "The Verrazano–Narrows Bridge across New York Bay opens to traffic (the world's longest suspension bridge at this time).",
+      "quality": "single-source",
+      "date": "1964-11-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-11-21"
+        },
+        {
+          "label": "Byline",
+          "value": "November 21, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "Verrazzano–Narrows Bridge"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Verrazzano%E2%80%93Narrows_Bridge",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1964-4ac17d6233",
+      "category": "news",
+      "title": "The Lockheed SR-71 Blackbird Makes Its First Flight at Palmdale, California",
+      "summary": "The Lockheed SR-71 Blackbird makes its first flight at Palmdale, California.",
+      "quality": "single-source",
+      "date": "1964-12-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-12-22"
+        },
+        {
+          "label": "Byline",
+          "value": "December 22, 1964 · Wikipedia, events of 1964"
+        },
+        {
+          "label": "About",
+          "value": "Lockheed SR-71 Blackbird"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    }
+  ]
+}

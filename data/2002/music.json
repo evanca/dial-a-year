@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "year": 2002,
+  "topic": "music",
+  "contentVersion": "973ca081ea8e",
+  "generatedAt": "2026-11-06T19:10:10.171Z",
+  "artifacts": [
+    {
+      "id": "mb-f999e69f-da74-3d23-b4de-1015851de1ee",
+      "category": "music",
+      "title": "Get Heavy — Lordi",
+      "summary": "Album by Lordi, first released 2002-11-01.",
+      "quality": "partial",
+      "date": "2002-11-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lordi"
+        },
+        {
+          "label": "Released",
+          "value": "2002-11-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f999e69f-da74-3d23-b4de-1015851de1ee",
+      "sources": [
+        {
+          "title": "Get Heavy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f999e69f-da74-3d23-b4de-1015851de1ee",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q486113",
+          "url": "https://www.wikidata.org/wiki/Q486113",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "70Pn4oyRGbAcRxMlTTvsG9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f23bfcfd39143273945f4b95"
+    },
+    {
+      "id": "mb-0837aca2-319e-3f2f-a2d3-c525802068d6",
+      "category": "music",
+      "title": "Let Go — Avril Lavigne",
+      "summary": "Album by Avril Lavigne, first released 2002-06-04.",
+      "quality": "verified",
+      "date": "2002-06-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Avril Lavigne"
+        },
+        {
+          "label": "Released",
+          "value": "2002-06-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0837aca2-319e-3f2f-a2d3-c525802068d6",
+      "sources": [
+        {
+          "title": "Let Go – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0837aca2-319e-3f2f-a2d3-c525802068d6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q213039",
+          "url": "https://www.wikidata.org/wiki/Q213039",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3zXjR3y2dUWklKmmp6lEhy",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f7ec724fbf97a30869d06240"
+    },
+    {
+      "id": "mb-e9585ed4-d148-3711-bbee-55a97b58325a",
+      "category": "music",
+      "title": "The Eminem Show — Eminem",
+      "summary": "Album by Eminem, first released 2002-05-27.",
+      "quality": "partial",
+      "date": "2002-05-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eminem"
+        },
+        {
+          "label": "Released",
+          "value": "2002-05-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e9585ed4-d148-3711-bbee-55a97b58325a",
+      "sources": [
+        {
+          "title": "The Eminem Show – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e9585ed4-d148-3711-bbee-55a97b58325a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q155339",
+          "url": "https://www.wikidata.org/wiki/Q155339",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1ftvBBcu7jYIvXyt3JWB8S",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ccdb1982626f299b3b1d3efd"
+    },
+    {
+      "id": "mb-bd0fa028-36ce-3e0e-81f2-e7d2b3e058c1",
+      "category": "music",
+      "title": "Reanimation — Linkin Park",
+      "summary": "Album by Linkin Park, first released 2002-07-29.",
+      "quality": "partial",
+      "date": "2002-07-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2002-07-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bd0fa028-36ce-3e0e-81f2-e7d2b3e058c1",
+      "sources": [
+        {
+          "title": "Reanimation – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bd0fa028-36ce-3e0e-81f2-e7d2b3e058c1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q19866",
+          "url": "https://www.wikidata.org/wiki/Q19866",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1MhedvSCTqGphXQz3oucpj",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0291e2fd0e284ca923b8743b6a"
+    },
+    {
+      "id": "mb-cc4fe8bd-3996-3fe9-9860-fe23189a22a4",
+      "category": "music",
+      "title": "Century Child — Nightwish",
+      "summary": "Album by Nightwish, first released 2002-06-24.",
+      "quality": "verified",
+      "date": "2002-06-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nightwish"
+        },
+        {
+          "label": "Released",
+          "value": "2002-06-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cc4fe8bd-3996-3fe9-9860-fe23189a22a4",
+      "sources": [
+        {
+          "title": "Century Child – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cc4fe8bd-3996-3fe9-9860-fe23189a22a4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q512423",
+          "url": "https://www.wikidata.org/wiki/Q512423",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2fmfAN3tCHMIU8WZuG35ZK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027dc7ccc9efe21a79a25b0bc9"
+    },
+    {
+      "id": "mb-120c786d-a3b2-3c19-b4ff-2b7b3b4435bf",
+      "category": "music",
+      "title": "A Rush of Blood to the Head — Coldplay",
+      "summary": "Album by Coldplay, first released 2002-08-12.",
+      "quality": "partial",
+      "date": "2002-08-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2002-08-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/120c786d-a3b2-3c19-b4ff-2b7b3b4435bf",
+      "sources": [
+        {
+          "title": "A Rush of Blood to the Head – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/120c786d-a3b2-3c19-b4ff-2b7b3b4435bf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q207970",
+          "url": "https://www.wikidata.org/wiki/Q207970",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4JJ5zGKnb1IpERyBrfmb1y",
+      "spotifyAlbumId": "0RHX9XECH8IVI3LNgWDpmQ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02de09e02aa7febf30b7c02d82"
+    },
+    {
+      "id": "mb-bbf6eaa8-1340-35c8-9599-34056896ebab",
+      "category": "music",
+      "title": "By the Way — Red Hot Chili Peppers",
+      "summary": "Album by Red Hot Chili Peppers, first released 2002-07-09.",
+      "quality": "verified",
+      "date": "2002-07-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "2002-07-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bbf6eaa8-1340-35c8-9599-34056896ebab",
+      "sources": [
+        {
+          "title": "By the Way – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bbf6eaa8-1340-35c8-9599-34056896ebab",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q153475",
+          "url": "https://www.wikidata.org/wiki/Q153475",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1f2V8U1BiWaC9aJWmpOARe",
+      "spotifyAlbumId": "6deiaArbeoqp1xPEGdEKp1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02de1af2785a83cc660155a0c4"
+    },
+    {
+      "id": "mb-3351730c-7853-38f3-8d56-1bf627de4523",
+      "category": "music",
+      "title": "Steal This Album! — System of a Down",
+      "summary": "Album by System of a Down, first released 2002-10-26.",
+      "quality": "partial",
+      "date": "2002-10-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "System of a Down"
+        },
+        {
+          "label": "Released",
+          "value": "2002-10-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3351730c-7853-38f3-8d56-1bf627de4523",
+      "sources": [
+        {
+          "title": "Steal This Album! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3351730c-7853-38f3-8d56-1bf627de4523",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q332526",
+          "url": "https://www.wikidata.org/wiki/Q332526",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4UL3EyG3UCpQYs7ZEUNX46",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02610c84d3f7d3b12ca9030ce6"
+    },
+    {
+      "id": "mb-93d5a1d1-73c0-34d3-b7f1-49473c48face",
+      "category": "music",
+      "title": "Songs About Jane — Maroon 5",
+      "summary": "Album by Maroon 5, first released 2002-06-25.",
+      "quality": "verified",
+      "date": "2002-06-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Maroon 5"
+        },
+        {
+          "label": "Released",
+          "value": "2002-06-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/93d5a1d1-73c0-34d3-b7f1-49473c48face",
+      "sources": [
+        {
+          "title": "Songs About Jane – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/93d5a1d1-73c0-34d3-b7f1-49473c48face",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q217268",
+          "url": "https://www.wikidata.org/wiki/Q217268",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7gGcnUEEQgIMV2JRwVQbrF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fb869ab46e93e7069c67134f"
+    },
+    {
+      "id": "mb-46feff2b-8218-3432-8a01-a6082b4c93d4",
+      "category": "music",
+      "title": "Stripped — Christina Aguilera",
+      "summary": "Album by Christina Aguilera, first released 2002-10-25.",
+      "quality": "partial",
+      "date": "2002-10-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Christina Aguilera"
+        },
+        {
+          "label": "Released",
+          "value": "2002-10-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/46feff2b-8218-3432-8a01-a6082b4c93d4",
+      "sources": [
+        {
+          "title": "Stripped – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/46feff2b-8218-3432-8a01-a6082b4c93d4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q331202",
+          "url": "https://www.wikidata.org/wiki/Q331202",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2USigX9DhGuAini71XZEEK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027cd872c7701c4737b2f81d87"
+    },
+    {
+      "id": "mb-e8923ffe-6ea0-3a65-b6e4-90bca0a6d3a8",
+      "category": "music",
+      "title": "I Brought You My Bullets, You Brought Me Your Love — My Chemical Romance",
+      "summary": "Album by My Chemical Romance, first released 2002-07-23.",
+      "quality": "verified",
+      "date": "2002-07-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "My Chemical Romance"
+        },
+        {
+          "label": "Released",
+          "value": "2002-07-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e8923ffe-6ea0-3a65-b6e4-90bca0a6d3a8",
+      "sources": [
+        {
+          "title": "I Brought You My Bullets, You Brought Me Your Love – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e8923ffe-6ea0-3a65-b6e4-90bca0a6d3a8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q863925",
+          "url": "https://www.wikidata.org/wiki/Q863925",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1AEe1vmsY6fovTC9dB8fVw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fb621d5b06b2ff5985ff6c27"
+    },
+    {
+      "id": "mb-424620c6-e416-3ce8-bfcc-d5c59952456d",
+      "category": "music",
+      "title": "Justified — Justin Timberlake",
+      "summary": "Album by Justin Timberlake, first released 2002-11-04.",
+      "quality": "partial",
+      "date": "2002-11-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Justin Timberlake"
+        },
+        {
+          "label": "Released",
+          "value": "2002-11-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/424620c6-e416-3ce8-bfcc-d5c59952456d",
+      "sources": [
+        {
+          "title": "Justified – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/424620c6-e416-3ce8-bfcc-d5c59952456d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:16.468Z"
+        },
+        {
+          "title": "Wikidata Q513151",
+          "url": "https://www.wikidata.org/wiki/Q513151",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6QPkyl04rXwTGlGlcYaRoW",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02346a5742374ab4cf9ed32dee"
+    }
+  ]
+}

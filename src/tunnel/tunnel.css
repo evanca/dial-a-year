@@ -1,0 +1,91 @@
+/* S06 tunnel chrome, shared by the game and
+   app/tunnel/: the canvas, Skip Travel (S05's Skip, same place), the
+   whisper caption and the DOM fallback. In the game the tunnel is a layer
+   over the room, under the utility cluster, so Mute and Settings stay in
+   reach. Its faces come from public/assets/fonts/fonts.css, which each page
+   that loads this file links first. */
+
+.tn-root {
+  --tn-shadow-wall: #180704;
+  --tn-ivory: #efe3c6;
+  --tn-focus: #8f97e6;
+  --tn-font-ui: "Courier Prime", "Courier New", monospace;
+  --tn-font-read: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, sans-serif;
+  color: var(--tn-ivory);
+}
+.tn-layer { position: fixed; inset: 0; z-index: 8; background: #000; }
+body:has(.tn-layer) .utility-cluster { z-index: 30; }
+
+.tn-canvas, .tn-plate { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+.tn-plate { object-fit: cover; }
+
+.tn-skip {
+  position: fixed; top: 20px; left: 20px; z-index: 3; min-height: 44px; padding: 10px 16px;
+  font: 15px/1.2 var(--tn-font-ui); letter-spacing: 0.02em; color: #d9ccb2;
+  background: rgba(24, 7, 4, 0.72); border: 1px solid rgba(217, 204, 178, 0.35); border-radius: 2px;
+  cursor: pointer; transition: border-color 120ms, color 120ms;
+}
+.tn-skip:hover { border-color: rgba(217, 204, 178, 0.75); color: var(--tn-ivory); }
+.tn-skip:focus-visible { outline: 2px solid var(--tn-focus); outline-offset: 3px; }
+.tn-skip[aria-disabled="true"] { opacity: 0.5; cursor: default; }
+
+/* The whisper's line (ui.js): text only. Full motion: the line's dark veil
+   comes up, its letters appear one by one like a riddle (each from a soft
+   blur and glow, at its own --at; a few flicker in first), then the whole
+   line fades out at the end of its hold (--tn-hold). Reduced motion: the
+   whole line, a plain fade. Ivory on the dark backing: contrast over 12:1. */
+.tn-caption {
+  position: fixed; left: 0; right: 0; bottom: calc(6vh + 24px); z-index: 2;
+  width: fit-content; max-width: min(90vw, 680px); margin: 0 auto; padding: 10px 20px;
+  font: 18px/1.4 var(--tn-font-read); text-align: center; text-wrap: balance; letter-spacing: 0.04em;
+  color: var(--tn-ivory); background: rgba(12, 4, 2, 0.74); border-radius: 2px; pointer-events: none;
+  box-shadow: 0 0 22px 10px rgba(12, 4, 2, 0.55);
+  text-shadow: 0 0 10px rgba(239, 227, 198, 0.4);
+  animation: tn-fade var(--tn-hold, 2100ms) linear both;
+}
+.tn-caption--moves { animation-name: tn-veil; }
+.tn-l { display: inline-block; animation: tn-letter 650ms ease-out var(--at, 0ms) both; }
+.tn-l--flicker { animation: tn-letter-flicker 800ms steps(1, end) var(--at, 0ms) both; }
+@keyframes tn-fade {
+  0% { opacity: 0; }
+  15%, 80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes tn-veil {
+  0% { opacity: 0; }
+  8%, 84% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes tn-letter {
+  0% { opacity: 0; filter: blur(6px); text-shadow: 0 0 18px rgba(255, 236, 190, 0.95); }
+  55% { opacity: 1; filter: blur(1px); }
+  100% { opacity: 1; filter: none; text-shadow: 0 0 10px rgba(239, 227, 198, 0.4); }
+}
+@keyframes tn-letter-flicker {
+  0% { opacity: 0; }
+  12% { opacity: 0.7; text-shadow: 0 0 16px rgba(255, 236, 190, 0.9); }
+  24% { opacity: 0.1; }
+  40% { opacity: 0.85; }
+  52% { opacity: 0.2; }
+  68%, 100% { opacity: 1; text-shadow: 0 0 10px rgba(239, 227, 198, 0.4); }
+}
+
+.tn-fallback { position: fixed; inset: 0; background: var(--tn-shadow-wall); transition: opacity 80ms linear; }
+.tn-fallback__year {
+  position: absolute; left: 50%; top: 50%; margin: 0; translate: -50% -50%;
+  font: 600 clamp(72px, 14vw, 180px)/1 "Cormorant Infant", "Cormorant Garamond", Georgia, serif;
+  font-variant-numeric: lining-nums; color: #e9dcc0; letter-spacing: 0.01em;
+}
+.tn-fallback__paper { position: absolute; height: auto; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45); }
+
+.tn-root .visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+
+@media (orientation: portrait) {
+  .tn-caption { bottom: max(24px, calc(env(safe-area-inset-bottom) + 16px)); font-size: 16px; }
+  /* Beside the phone cluster (Unmute and Settings, about 165 px from 16 px
+     in): at 320 px Skip Travel ran 14 px under Unmute, so it wraps to two
+     lines rather than reach it. */
+  .tn-skip { top: 16px; left: 16px; max-width: calc(100vw - 32px - 8px - 170px); }
+}

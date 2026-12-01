@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "year": 2023,
+  "topic": "events",
+  "contentVersion": "f598f9cfd5f9",
+  "generatedAt": "2026-11-07T19:34:18.938Z",
+  "artifacts": [
+    {
+      "id": "wp-2023-84d2152f1b",
+      "category": "events",
+      "title": "Jupiter Icy Moons Explorer (JUICE) is launched by the European Space Agency (ESA) to search for life in the Jovian system…",
+      "summary": "Jupiter Icy Moons Explorer (JUICE) is launched by the European Space Agency (ESA) to search for life in the Jovian system, with an expected arrival year of 2031.",
+      "quality": "single-source",
+      "date": "2023-04-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-04-14"
+        },
+        {
+          "label": "About",
+          "value": "Jupiter Icy Moons Explorer"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/ESA_Headquarters_in_Paris.jpg/960px-ESA_Headquarters_in_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "European Space Agency",
+          "rights": "CC BY-SA 3.0 igo · ESA/P. Sebirot, CC BY-SA 3.0 IGO",
+          "source": {
+            "title": "File:ESA_Headquarters_in_Paris.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESA_Headquarters_in_Paris.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 igo"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jupiter_Icy_Moons_Explorer",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-8714e4143a",
+      "category": "events",
+      "title": "SpaceX's Starship rocket, the largest and most powerful rocket ever built, launches for the first time in a test flight from Texas.",
+      "summary": "SpaceX's Starship rocket, the largest and most powerful rocket ever built, launches for the first time in a test flight from Texas. It explodes four minutes after launch.",
+      "quality": "single-source",
+      "date": "2023-04-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-04-20"
+        },
+        {
+          "label": "About",
+          "value": "SpaceX Starship"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/StarshipLaunch_%28crop_2-3%29.jpg/960px-StarshipLaunch_%28crop_2-3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Starship flight test 1",
+          "rights": "CC BY-SA 4.0 · Osunpokeh",
+          "source": {
+            "title": "File:StarshipLaunch_(crop_2-3).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStarshipLaunch_(crop_2-3).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-4455ae832f",
+      "category": "events",
+      "title": "The coronation of Charles III and Camilla as King and Queen of the United Kingdom and the other Commonwealth realms is held in Westminster…",
+      "summary": "The coronation of Charles III and Camilla as King and Queen of the United Kingdom and the other Commonwealth realms is held in Westminster Abbey, London.",
+      "quality": "verified",
+      "date": "2023-05-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-05-06"
+        },
+        {
+          "label": "About",
+          "value": "Coronation of Charles III and Camilla"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2023_Coronation_Balcony.jpg/960px-2023_Coronation_Balcony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Coronation of Charles III and Camilla",
+          "rights": "OGL 3 · HM Government",
+          "source": {
+            "title": "File:2023_Coronation_Balcony.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2023_Coronation_Balcony.jpg",
+            "publisher": "Wikimedia",
+            "license": "OGL 3"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Coronation_of_Charles_III_and_Camilla",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q113857620",
+          "url": "https://www.wikidata.org/wiki/Q113857620",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-905b04282f",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2023 is held in Liverpool, UK. Swedish contestant Loreen wins with the song \"Tattoo\".",
+      "summary": "The Eurovision Song Contest 2023 is held in Liverpool, UK. Swedish contestant Loreen wins with the song \"Tattoo\".",
+      "quality": "verified",
+      "date": "2023-05-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-05-09"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2023"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/ESC_2023_Map_2.svg/960px-ESC_2023_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2023",
+          "rights": "CC BY-SA 4.0 · ImStevan",
+          "source": {
+            "title": "File:ESC_2023_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2023_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2023",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q107599005",
+          "url": "https://www.wikidata.org/wiki/Q107599005",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-57ae0f7d40",
+      "category": "events",
+      "title": "The 2023 FIFA Women's World Cup is held in Australia and New Zealand. In the final, Spain wins 1–0 against England.",
+      "summary": "The 2023 FIFA Women's World Cup is held in Australia and New Zealand. In the final, Spain wins 1–0 against England.",
+      "quality": "verified",
+      "date": "2023-07-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-07-20"
+        },
+        {
+          "label": "About",
+          "value": "2023 FIFA Women's World Cup"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023FWWC_Final_%28stadium%29.jpg/960px-2023FWWC_Final_%28stadium%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2023 FIFA Women's World Cup final",
+          "rights": "CC BY-SA 4.0 · Storm machine",
+          "source": {
+            "title": "File:2023FWWC_Final_(stadium).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2023FWWC_Final_(stadium).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_FIFA_Women's_World_Cup",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q19672232",
+          "url": "https://www.wikidata.org/wiki/Q19672232",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-0e2fb4727e",
+      "category": "events",
+      "title": "Danish cyclist Jonas Vingegaard wins the Tour de France for the second consecutive time.",
+      "summary": "Danish cyclist Jonas Vingegaard wins the Tour de France for the second consecutive time.",
+      "quality": "single-source",
+      "date": "2023-07-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-07-23"
+        },
+        {
+          "label": "About",
+          "value": "Tour de France"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/David_Gaudu%2C_Tadej_Poga%C4%8Dar%2C_Jonas_Vingegaard%2C_2023_Paris-Nice_%2852929456925%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jonas Vingegaard",
+          "rights": "CC BY-SA 4.0 · Martino Photos",
+          "source": {
+            "title": "File:David_Gaudu,_Tadej_Pogačar,_Jonas_Vingegaard,_2023_Paris-Nice_(52929456925)_(cropped2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADavid_Gaudu%2C_Tadej_Poga%C4%8Dar%2C_Jonas_Vingegaard%2C_2023_Paris-Nice_(52929456925)_(cropped2).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tour_de_France",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-a6571dc8aa",
+      "category": "events",
+      "title": "India's Chandrayaan-3 becomes the first spacecraft to land near the south pole of the Moon…",
+      "summary": "India's Chandrayaan-3 becomes the first spacecraft to land near the south pole of the Moon, carrying a lunar lander named Vikram and a lunar rover named Pragyan.",
+      "quality": "single-source",
+      "date": "2023-08-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-08-23"
+        },
+        {
+          "label": "About",
+          "value": "Chandrayaan-3"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Chandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_%28with_text%29.webp/960px-Chandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_%28with_text%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Chandrayaan-3",
+          "rights": "GODL-India · Indian Space Research Organisation",
+          "source": {
+            "title": "File:Chandrayaan-3_–_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST,_30_August_2023_from_15_meters_away_(with_text).webp",
+            "url": "https://commons.wikimedia.org/wiki/File%3AChandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_(with_text).webp",
+            "publisher": "Wikimedia",
+            "license": "GODL-India"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Chandrayaan-3",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-669c41bf43",
+      "category": "events",
+      "title": "The 2023 Rugby World Cup is held in France and is won by South Africa who beat New Zealand in the final at the Stade de France…",
+      "summary": "The 2023 Rugby World Cup is held in France and is won by South Africa who beat New Zealand in the final at the Stade de France, claiming a record fourth Rugby World Cup title.",
+      "quality": "verified",
+      "date": "2023-09-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-09-08"
+        },
+        {
+          "label": "About",
+          "value": "2023 Rugby World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Rugby_World_Cup",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q18124960",
+          "url": "https://www.wikidata.org/wiki/Q18124960",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-5f5dcee63b",
+      "category": "events",
+      "title": "Nagorno-Karabakh conflict: Azerbaijan launches a military offensive against the Armenia-backed Republic of Artsakh…",
+      "summary": "Nagorno-Karabakh conflict: Azerbaijan launches a military offensive against the Armenia-backed Republic of Artsakh, which ends with a swift Azerbaijani victory. Protests erupt in Armenia, Artsakh announces the dissolution of government institutions, and over 100,000 ethnic Armenians flee Nagorno-Karabakh.",
+      "quality": "verified",
+      "date": "2023-09-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-09-19"
+        },
+        {
+          "label": "About",
+          "value": "2023 Azerbaijani offensive in Nagorno-Karabakh"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2023_Nagorno-Karabakh_War.svg/960px-2023_Nagorno-Karabakh_War.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2023 Azerbaijani offensive in Nagorno-Karabakh",
+          "rights": "CC BY-SA 4.0 · Rr016",
+          "source": {
+            "title": "File:2023_Nagorno-Karabakh_War.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2023_Nagorno-Karabakh_War.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Azerbaijani_offensive_in_Nagorno-Karabakh",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q122700456",
+          "url": "https://www.wikidata.org/wiki/Q122700456",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-74e566d625",
+      "category": "events",
+      "title": "The 2023 Cricket World Cup is held in India, with Australia defeating India in the final.",
+      "summary": "The 2023 Cricket World Cup is held in India, with Australia defeating India in the final.",
+      "quality": "verified",
+      "date": "2023-10-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-10-05"
+        },
+        {
+          "label": "About",
+          "value": "2023 Cricket World Cup"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cricket_6.jpg/960px-Cricket_6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2023 Cricket World Cup final",
+          "rights": "CC BY-SA 4.0 · Pantman2",
+          "source": {
+            "title": "File:Cricket_6.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACricket_6.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        },
+        {
+          "title": "Wikidata Q16057443",
+          "url": "https://www.wikidata.org/wiki/Q16057443",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-b73b5d4e66",
+      "category": "events",
+      "title": "The Beatles release \"Now and Then\", the band's last ever song, featuring restored vocals by John Lennon (1940–1980)…",
+      "summary": "The Beatles release \"Now and Then\", the band's last ever song, featuring restored vocals by John Lennon (1940–1980), as well as guitar tracks by George Harrison (1943–2001).",
+      "quality": "single-source",
+      "date": "2023-11-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-11-02"
+        },
+        {
+          "label": "About",
+          "value": "Now and Then (Beatles song)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Now_and_Then_(Beatles_song)",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2023-d1b497d0d6",
+      "category": "events",
+      "title": "Google DeepMind releases the Gemini Language Model.",
+      "summary": "Google DeepMind releases the Gemini Language Model. Gemini will act as a foundational model integrated into Google's existing tools, including Search and Bard.",
+      "quality": "single-source",
+      "date": "2023-12-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2023-12-06"
+        },
+        {
+          "label": "About",
+          "value": "Gemini (language model)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gemini_(language_model)",
+      "sources": [
+        {
+          "title": "2023 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2023",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:34:19.854Z"
+        }
+      ]
+    }
+  ]
+}

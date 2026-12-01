@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "topic.schema.json",
+  "title": "One topic of one year: data/<year>/<topic>.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "year", "topic", "contentVersion", "generatedAt", "artifacts"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "year": { "type": "integer", "minimum": 1940, "maximum": 2025 },
+    "topic": { "$ref": "#/$defs/topic" },
+    "contentVersion": { "type": "string", "pattern": "^[0-9a-f]{12}$" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "reference": { "$ref": "#/$defs/reference" },
+    "artifacts": { "type": "array", "minItems": 1, "maxItems": 50, "items": { "$ref": "#/$defs/artifact" } }
+  },
+  "$defs": {
+    "topic": { "enum": ["music", "news", "movies", "events", "prices", "people", "mystery"] },
+    "text": { "type": "string", "minLength": 1, "maxLength": 400 },
+    "url": { "type": "string", "format": "uri", "maxLength": 2000 },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url"],
+      "properties": {
+        "title": { "$ref": "#/$defs/text" },
+        "url": { "$ref": "#/$defs/url" },
+        "publisher": { "$ref": "#/$defs/text" },
+        "retrievedAt": { "type": "string", "format": "date-time" },
+        "rights": { "$ref": "#/$defs/text" },
+        "license": { "$ref": "#/$defs/text" }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["year", "through", "months", "source"],
+      "properties": {
+        "year": { "type": "integer", "minimum": 1940, "maximum": 2100 },
+        "through": { "type": "string", "pattern": "^\\d{4}-(0[1-9]|1[0-2])$" },
+        "months": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "source": { "$ref": "#/$defs/source" }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "category", "title", "summary", "quality", "sources"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,79}$" },
+        "category": { "$ref": "#/$defs/topic" },
+        "horror": { "const": true },
+        "kind": { "enum": ["mystery", "ufo"] },
+        "title": { "$ref": "#/$defs/text" },
+        "summary": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "quality": { "enum": ["verified", "single-source", "partial", "sample"] },
+        "date": { "type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$" },
+        "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "facts": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "value"],
+            "properties": { "label": { "$ref": "#/$defs/text" }, "value": { "$ref": "#/$defs/text" } }
+          }
+        },
+        "media": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["url", "alt", "rights", "source"],
+            "properties": {
+              "url": { "$ref": "#/$defs/url" },
+              "alt": { "$ref": "#/$defs/text" },
+              "rights": { "$ref": "#/$defs/text" },
+              "source": { "$ref": "#/$defs/source" }
+            }
+          }
+        },
+        "externalUrl": { "$ref": "#/$defs/url" },
+        "spotifyTrackId": { "type": "string", "pattern": "^[0-9A-Za-z]{22}$" },
+        "spotifyAlbumId": { "type": "string", "pattern": "^[0-9A-Za-z]{22}$" },
+        "coverUrl": { "type": "string", "pattern": "^https://i\\.scdn\\.co/image/[0-9a-f]{40}$" },
+        "audio": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url", "rights"],
+          "properties": {
+            "url": { "$ref": "#/$defs/url" },
+            "rights": { "$ref": "#/$defs/text" },
+            "durationSeconds": { "type": "number", "minimum": 0, "maximum": 600 }
+          }
+        },
+        "sources": { "type": "array", "minItems": 1, "maxItems": 10, "items": { "$ref": "#/$defs/source" } }
+      }
+    }
+  }
+}

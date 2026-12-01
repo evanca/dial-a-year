@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1949,
+  "topic": "movies",
+  "contentVersion": "1f3e7132ef0d",
+  "generatedAt": "2026-11-07T19:11:35.490Z",
+  "artifacts": [
+    {
+      "id": "tmdb-13465",
+      "category": "movies",
+      "horror": true,
+      "title": "The Adventures of Ichabod and Mr. Toad",
+      "summary": "A concise adaptation of Kenneth Grahame's \"The Wind in the Willows\" about Mr. Toad's motor mania, followed by a short retelling of Washington Irving's \"The Legend of Sleepy Hollow\" concerning schoolmaster Ichabod Crane.",
+      "quality": "single-source",
+      "date": "1949-10-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-10-05"
+        },
+        {
+          "label": "Director",
+          "value": "Clyde Geronimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Bing Crosby, Basil Rathbone, Eric Blore"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/o6GfVkgPaaHJnXNywDLpHJII2tW.jpg",
+          "alt": "Poster for The Adventures of Ichabod and Mr. Toad",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Adventures of Ichabod and Mr. Toad – TMDB",
+            "url": "https://www.themoviedb.org/movie/13465",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13465",
+      "sources": [
+        {
+          "title": "The Adventures of Ichabod and Mr. Toad – TMDB",
+          "url": "https://www.themoviedb.org/movie/13465",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1092",
+      "category": "movies",
+      "title": "The Third Man",
+      "summary": "In postwar Vienna, Austria, Holly Martins, a writer of pulp Westerns, arrives penniless as a guest of his childhood chum Harry Lime, only to learn he has died.",
+      "quality": "single-source",
+      "date": "1949-08-31",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-08-31"
+        },
+        {
+          "label": "Director",
+          "value": "Carol Reed"
+        },
+        {
+          "label": "Starring",
+          "value": "Joseph Cotten, Alida Valli, Trevor Howard"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vqnFHTx1phgTAsLfxZoejSbMVHA.jpg",
+          "alt": "Poster for The Third Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Third Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/1092",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1092",
+      "sources": [
+        {
+          "title": "The Third Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/1092",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11898",
+      "category": "movies",
+      "title": "Kind Hearts and Coronets",
+      "summary": "When his mother eloped with an Italian opera singer, Louis Mazzini was cut off from her aristocratic family.",
+      "quality": "single-source",
+      "date": "1949-06-23",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-06-23"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Hamer"
+        },
+        {
+          "label": "Starring",
+          "value": "Dennis Price, Alec Guinness, Joan Greenwood"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eBvpyRjD3DcCsWgdV6Y9oqPS7dO.jpg",
+          "alt": "Poster for Kind Hearts and Coronets",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Kind Hearts and Coronets – TMDB",
+            "url": "https://www.themoviedb.org/movie/11898",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11898",
+      "sources": [
+        {
+          "title": "Kind Hearts and Coronets – TMDB",
+          "url": "https://www.themoviedb.org/movie/11898",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-15794",
+      "category": "movies",
+      "title": "White Heat",
+      "summary": "A psychopathic criminal with a mother complex makes a daring break from prison and then leads his old gang in a chemical plant payroll heist.",
+      "quality": "single-source",
+      "date": "1949-09-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-09-02"
+        },
+        {
+          "label": "Director",
+          "value": "Raoul Walsh"
+        },
+        {
+          "label": "Starring",
+          "value": "James Cagney, Virginia Mayo, Edmond O'Brien"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nWYCKGwByyyCUBe0jsJp7r7k0GI.jpg",
+          "alt": "Poster for White Heat",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "White Heat – TMDB",
+            "url": "https://www.themoviedb.org/movie/15794",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/15794",
+      "sources": [
+        {
+          "title": "White Heat – TMDB",
+          "url": "https://www.themoviedb.org/movie/15794",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-20530",
+      "category": "movies",
+      "title": "Late Spring",
+      "summary": "Noriko is perfectly happy living at home with her widowed father, Shukichi, and has no plans to marry -- that is, until her aunt Masa convinces Shukichi that unless he marries off his 27-year-old daughter soon, she will likely remain alone for the rest of her life.",
+      "quality": "single-source",
+      "date": "1949-09-13",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-09-13"
+        },
+        {
+          "label": "Director",
+          "value": "Yasujirō Ozu"
+        },
+        {
+          "label": "Starring",
+          "value": "Chishū Ryū, Setsuko Hara, Yumeji Tsukioka"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iNtRSY2AGjW1VDXDR79bKsNUdus.jpg",
+          "alt": "Poster for Late Spring",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Late Spring – TMDB",
+            "url": "https://www.themoviedb.org/movie/20530",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/20530",
+      "sources": [
+        {
+          "title": "Late Spring – TMDB",
+          "url": "https://www.themoviedb.org/movie/20530",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13909",
+      "category": "movies",
+      "title": "She Wore a Yellow Ribbon",
+      "summary": "On the eve of retirement, Captain Nathan Brittles takes out a last patrol to stop an impending massive Indian attack.",
+      "quality": "single-source",
+      "date": "1949-10-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-10-22"
+        },
+        {
+          "label": "Director",
+          "value": "John Ford"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Joanne Dru, John Agar"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2IXtuwkTVcDsaa09AiQnlkfxe7I.jpg",
+          "alt": "Poster for She Wore a Yellow Ribbon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "She Wore a Yellow Ribbon – TMDB",
+            "url": "https://www.themoviedb.org/movie/13909",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13909",
+      "sources": [
+        {
+          "title": "She Wore a Yellow Ribbon – TMDB",
+          "url": "https://www.themoviedb.org/movie/13909",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-30368",
+      "category": "movies",
+      "title": "Stray Dog",
+      "summary": "A bad day gets worse for young detective Murakami when a pickpocket steals his gun on a hot, crowded bus.",
+      "quality": "single-source",
+      "date": "1949-10-17",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-10-17"
+        },
+        {
+          "label": "Director",
+          "value": "Akira Kurosawa"
+        },
+        {
+          "label": "Starring",
+          "value": "Toshirō Mifune, Takashi Shimura, Keiko Awaji"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/riBzUgeYawBDi2q9PjARjHrQM7Z.jpg",
+          "alt": "Poster for Stray Dog",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Stray Dog – TMDB",
+            "url": "https://www.themoviedb.org/movie/30368",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/30368",
+      "sources": [
+        {
+          "title": "Stray Dog – TMDB",
+          "url": "https://www.themoviedb.org/movie/30368",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-25431",
+      "category": "movies",
+      "title": "Adam's Rib",
+      "summary": "A woman's attempted murder of her uncaring husband results in everyday quarrels in the lives of Adam and Amanda, a pair of happily married lawyers who end up on opposite sides of the case in court.",
+      "quality": "single-source",
+      "date": "1949-11-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-11-17"
+        },
+        {
+          "label": "Director",
+          "value": "George Cukor"
+        },
+        {
+          "label": "Starring",
+          "value": "Spencer Tracy, Katharine Hepburn, Judy Holliday"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/k9gT6d2sDT9Jd4dvzHowTt3l6Zg.jpg",
+          "alt": "Poster for Adam's Rib",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Adam's Rib – TMDB",
+            "url": "https://www.themoviedb.org/movie/25431",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/25431",
+      "sources": [
+        {
+          "title": "Adam's Rib – TMDB",
+          "url": "https://www.themoviedb.org/movie/25431",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-31516",
+      "category": "movies",
+      "title": "On the Town",
+      "summary": "Three sailors wreak havoc as they search for love during a whirlwind 24-hour leave in New York City.",
+      "quality": "single-source",
+      "date": "1949-12-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-12-08"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Donen"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Kelly, Frank Sinatra, Betty Garrett"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lEU8QQmIayAtPZrCDf2czQgTjQ1.jpg",
+          "alt": "Poster for On the Town",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "On the Town – TMDB",
+            "url": "https://www.themoviedb.org/movie/31516",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/31516",
+      "sources": [
+        {
+          "title": "On the Town – TMDB",
+          "url": "https://www.themoviedb.org/movie/31516",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-43650",
+      "category": "movies",
+      "title": "The Legend of Sleepy Hollow",
+      "summary": "Washington Irving's tale of Ichabod Crane and the headless horseman is brought to life, narrated by Bing Crosby.",
+      "quality": "single-source",
+      "date": "1949-10-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1949-10-08"
+        },
+        {
+          "label": "Director",
+          "value": "Jack Kinney"
+        },
+        {
+          "label": "Starring",
+          "value": "Bing Crosby, Pinto Colvig, Billy Bletcher"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gLOD5joJ9WP3VmW2qHmiYuVk91C.jpg",
+          "alt": "Poster for The Legend of Sleepy Hollow",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Legend of Sleepy Hollow – TMDB",
+            "url": "https://www.themoviedb.org/movie/43650",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:11:18.964Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/43650",
+      "sources": [
+        {
+          "title": "The Legend of Sleepy Hollow – TMDB",
+          "url": "https://www.themoviedb.org/movie/43650",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:11:18.964Z"
+        }
+      ]
+    }
+  ]
+}

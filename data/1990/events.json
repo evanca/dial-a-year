@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "year": 1990,
+  "topic": "events",
+  "contentVersion": "5e92bce9fe7d",
+  "generatedAt": "2026-11-07T19:21:57.414Z",
+  "artifacts": [
+    {
+      "id": "wp-1990-fccb2db10c",
+      "category": "events",
+      "title": "The comedy television series of Rowan Atkinson's Mr. Bean first airs on ITV in the United Kingdom.",
+      "summary": "The comedy television series of Rowan Atkinson's Mr. Bean first airs on ITV in the United Kingdom.",
+      "quality": "verified",
+      "date": "1990-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Mr. Bean"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mr._Bean",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        },
+        {
+          "title": "Wikidata Q484020",
+          "url": "https://www.wikidata.org/wiki/Q484020",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-431f29c0a3",
+      "category": "events",
+      "title": "Globalization – The first McDonald's in Moscow, Russian SFSR opens 8 months after construction began on May 3, 1989.",
+      "summary": "Globalization – The first McDonald's in Moscow, Russian SFSR opens 8 months after construction began on May 3, 1989. 8 months later the first McDonald's in Mainland China is opened in Shenzhen.",
+      "quality": "single-source",
+      "date": "1990-01-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-01-31"
+        },
+        {
+          "label": "About",
+          "value": "Globalization"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg/960px-Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Russian Soviet Federative Socialist Republic",
+          "rights": "Public domain · Pianist",
+          "source": {
+            "title": "File:Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_(1954–1991).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Russian_Soviet_Federative_Socialist_Republic_(1954%E2%80%931991).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Globalization",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-c025328fd7",
+      "category": "events",
+      "title": "The Pale Blue Dot photograph of Earth is sent back from the Voyager 1 probe after completing its primary mission…",
+      "summary": "The Pale Blue Dot photograph of Earth is sent back from the Voyager 1 probe after completing its primary mission, from around 5.6 billion kilometers (3.5 billion miles) away.",
+      "quality": "single-source",
+      "date": "1990-02-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-02-14"
+        },
+        {
+          "label": "About",
+          "value": "Pale Blue Dot"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pale_Blue_Dot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pale Blue Dot",
+          "rights": "Public domain · Voyager 1",
+          "source": {
+            "title": "File:Pale_Blue_Dot.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3APale_Blue_Dot.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pale_Blue_Dot",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-131a022f78",
+      "category": "events",
+      "title": "Singing Revolution: The Soviet Union announces that Lithuania's declaration of independence is invalid.",
+      "summary": "Singing Revolution: The Soviet Union announces that Lithuania's declaration of independence is invalid.",
+      "quality": "single-source",
+      "date": "1990-03-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-03-15"
+        },
+        {
+          "label": "About",
+          "value": "Lithuania"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Leaders_of_the_Supreme_Council_of_Lithuania_on_11_March_1990.jpg/960px-Leaders_of_the_Supreme_Council_of_Lithuania_on_11_March_1990.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Singing Revolution",
+          "rights": "CC BY 4.0 · Photographer Paulius Lileikis. Lithuanian Central State Archives.",
+          "source": {
+            "title": "File:Leaders_of_the_Supreme_Council_of_Lithuania_on_11_March_1990.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALeaders_of_the_Supreme_Council_of_Lithuania_on_11_March_1990.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lithuania",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-458771139c",
+      "category": "events",
+      "title": "After 75 years of South African rule since World War I, Namibia becomes independent.",
+      "summary": "After 75 years of South African rule since World War I, Namibia becomes independent.",
+      "quality": "single-source",
+      "date": "1990-03-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-03-21"
+        },
+        {
+          "label": "About",
+          "value": "Namibia"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Namibia.svg/960px-Flag_of_Namibia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Namibia",
+          "rights": "Public domain · SVG by Vzb83~commonswiki et al.",
+          "source": {
+            "title": "File:Flag_of_Namibia.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Namibia.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Namibia",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-2d734d0a54",
+      "category": "events",
+      "title": "STS-31: The Hubble Space Telescope is launched aboard Space Shuttle Discovery.",
+      "summary": "STS-31: The Hubble Space Telescope is launched aboard Space Shuttle Discovery.",
+      "quality": "single-source",
+      "date": "1990-04-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-04-24"
+        },
+        {
+          "label": "About",
+          "value": "Hubble Space Telescope"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/1990_s31_IMAX_view_of_HST_release.jpg/960px-1990_s31_IMAX_view_of_HST_release.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "STS-31",
+          "rights": "Public domain · NASA/IMAX",
+          "source": {
+            "title": "File:1990_s31_IMAX_view_of_HST_release.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1990_s31_IMAX_view_of_HST_release.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-b62688ca13",
+      "category": "events",
+      "title": "The 1990 FIFA World Cup begins in Italy. This was the first broadcast of digital HDTV in history…",
+      "summary": "The 1990 FIFA World Cup begins in Italy. This was the first broadcast of digital HDTV in history; Europe would not begin HDTV broadcasting en masse until 2004.",
+      "quality": "verified",
+      "date": "1990-06-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-06-08"
+        },
+        {
+          "label": "About",
+          "value": "1990 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        },
+        {
+          "title": "Wikidata Q132529",
+          "url": "https://www.wikidata.org/wiki/Q132529",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-b700b9e4df",
+      "category": "events",
+      "title": "In Latvia, Viktor Tsoi, co-founder and lead singer of the Soviet rock band Kino, dies in a car accident on the Sloka–Talsi highway.",
+      "summary": "In Latvia, Viktor Tsoi, co-founder and lead singer of the Soviet rock band Kino, dies in a car accident on the Sloka–Talsi highway.",
+      "quality": "single-source",
+      "date": "1990-08-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-08-15"
+        },
+        {
+          "label": "About",
+          "value": "Viktor Tsoi"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Viktor_Tsoi",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-ab980b9c41",
+      "category": "events",
+      "title": "The International Olympic Committee awards the 1996 Summer Olympics to Atlanta.",
+      "summary": "The International Olympic Committee awards the 1996 Summer Olympics to Atlanta.",
+      "quality": "single-source",
+      "date": "1990-09-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-09-18"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-4b8e755206",
+      "category": "events",
+      "title": "The Messeturm skyscraper in Frankfurt is completed, making it the tallest building in Europe, a distinction it will carry until 1997…",
+      "summary": "The Messeturm skyscraper in Frankfurt is completed, making it the tallest building in Europe, a distinction it will carry until 1997, when it is surpassed by the Commerzbank Tower, also in Frankfurt.",
+      "quality": "partial",
+      "date": "1990-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-10"
+        },
+        {
+          "label": "About",
+          "value": "Messeturm"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Messeturm",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-5f746eec08",
+      "category": "events",
+      "title": "Globalization: The first McDonald's restaurant is opened in Mainland China in Shenzhen, near Hong Kong.",
+      "summary": "Globalization: The first McDonald's restaurant is opened in Mainland China in Shenzhen, near Hong Kong. Since 1979, Shenzhen has been a Special economic zone.",
+      "quality": "single-source",
+      "date": "1990-10-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-10-08"
+        },
+        {
+          "label": "About",
+          "value": "Globalization"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Globalization",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1990-b5099954b8",
+      "category": "events",
+      "title": "Nintendo releases the Super Famicom in Japan alongside its launch games Super Mario World and F-Zero.",
+      "summary": "Nintendo releases the Super Famicom in Japan alongside its launch games Super Mario World and F-Zero.",
+      "quality": "single-source",
+      "date": "1990-11-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1990-11-21"
+        },
+        {
+          "label": "About",
+          "value": "Super Nintendo Entertainment System"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+      "sources": [
+        {
+          "title": "1990 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:58.080Z"
+        }
+      ]
+    }
+  ]
+}

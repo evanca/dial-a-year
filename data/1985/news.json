@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "year": 1985,
+  "topic": "news",
+  "contentVersion": "02fee9b01b91",
+  "generatedAt": "2026-11-07T19:05:50.395Z",
+  "artifacts": [
+    {
+      "id": "hl-1985-8f3ef93f29",
+      "category": "news",
+      "title": "Tancredo Neves Elected President of Brazil by the Congress",
+      "summary": "Tancredo Neves is elected president of Brazil by the Congress, ending the 21-year military rule.",
+      "quality": "verified",
+      "date": "1985-01-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-01-15"
+        },
+        {
+          "label": "Byline",
+          "value": "January 15, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "1985 Brazilian presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1985_Brazilian_presidential_election",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        },
+        {
+          "title": "Wikidata Q4958896",
+          "url": "https://www.wikidata.org/wiki/Q4958896",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-cdb846d2c0",
+      "category": "news",
+      "title": "William J. Schroeder Becomes the First Patient with an Artificial Heart",
+      "summary": "William J. Schroeder becomes the first patient with an artificial heart to leave the hospital.",
+      "quality": "single-source",
+      "date": "1985-02-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-02-19"
+        },
+        {
+          "label": "Byline",
+          "value": "February 19, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "Artificial heart"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Artificial_heart",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-815e2c36e5",
+      "category": "news",
+      "title": "Inaugural WrestleMania Held in Madison Square Garden, New York",
+      "summary": "The inaugural WrestleMania is held in Madison Square Garden, New York, and is \"main-evented\" by Hulk Hogan and Mr. T vs. Paul Orndorff and Roddy Piper in a tag-team match.",
+      "quality": "verified",
+      "date": "1985-03-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-03-31"
+        },
+        {
+          "label": "Byline",
+          "value": "March 31, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "WrestleMania I"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/WrestleMania_I",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        },
+        {
+          "title": "Wikidata Q50805",
+          "url": "https://www.wikidata.org/wiki/Q50805",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-7fe9833e21",
+      "category": "news",
+      "title": "South Africa Ends Its Ban on Interracial Marriages",
+      "summary": "South Africa ends its ban on interracial marriages.",
+      "quality": "single-source",
+      "date": "1985-04-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-04-15"
+        },
+        {
+          "label": "Byline",
+          "value": "April 15, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "Apartheid"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apartheid",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-c1c4611064",
+      "category": "news",
+      "title": "The 3rd Total Victory Day Parade Held on Red Square in Moscow",
+      "summary": "The 3rd total Victory Day Parade (the first being in 1945 and the next in 1965) is held on Red Square in Moscow in the Soviet Union. It features T-34-85 tanks, veterans of World War II from Poland, Czechoslovakia and the Soviet Union, and is the first parade to be held during the reign of Mikhail Gorbachev.",
+      "quality": "verified",
+      "date": "1985-05-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-05-09"
+        },
+        {
+          "label": "Byline",
+          "value": "May 9, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "1985 Moscow Victory Day Parade"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1985_Moscow_Victory_Day_Parade",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        },
+        {
+          "title": "Wikidata Q4344816",
+          "url": "https://www.wikidata.org/wiki/Q4344816",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-b874cd6f6c",
+      "category": "news",
+      "title": "Iconic U.S. Route 66 Is Officially Decommissioned",
+      "summary": "The iconic U.S. Route 66 is officially decommissioned.",
+      "quality": "single-source",
+      "date": "1985-06-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-06-26"
+        },
+        {
+          "label": "Byline",
+          "value": "June 26, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "U.S. Route 66"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/U.S._Route_66",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-b4d5290805",
+      "category": "news",
+      "title": "Capital Gains Tax Introduced to Australia",
+      "summary": "The capital gains tax is introduced to Australia.",
+      "quality": "single-source",
+      "date": "1985-09-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-09-20"
+        },
+        {
+          "label": "Byline",
+          "value": "September 20, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "Capital gains tax"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Capital_gains_tax",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-bfd02459d9",
+      "category": "news",
+      "title": "First Blockbuster Store Opened in Dallas, Texas",
+      "summary": "The first Blockbuster store opened in Dallas, Texas.",
+      "quality": "single-source",
+      "date": "1985-10-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-10-19"
+        },
+        {
+          "label": "Byline",
+          "value": "October 19, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "Blockbuster (retailer)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-3fe7a025fc",
+      "category": "news",
+      "title": "Total Solar Eclipse Occurs over Antarctica",
+      "summary": "A total solar eclipse occurs over Antarctica at 14:11:22 UTC.",
+      "quality": "verified",
+      "date": "1985-11-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-11-12"
+        },
+        {
+          "label": "Byline",
+          "value": "November 12, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of November 12, 1985"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_November_12%2C_1985",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        },
+        {
+          "title": "Wikidata Q7556567",
+          "url": "https://www.wikidata.org/wiki/Q7556567",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1985-5d36f12325",
+      "category": "news",
+      "title": "Pope John Paul II Announces the Institution of World Youth Day",
+      "summary": "Pope John Paul II announces the institution of World Youth Day for Catholic youths.",
+      "quality": "single-source",
+      "date": "1985-12-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1985-12-20"
+        },
+        {
+          "label": "Byline",
+          "value": "December 20, 1985 · Wikipedia, events of 1985"
+        },
+        {
+          "label": "About",
+          "value": "Pope John Paul II"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+      "sources": [
+        {
+          "title": "1985 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T18:47:36.740Z"
+        }
+      ]
+    }
+  ]
+}

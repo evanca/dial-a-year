@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "year": 2011,
+  "topic": "news",
+  "contentVersion": "656471f02e46",
+  "generatedAt": "2026-11-07T19:28:28.304Z",
+  "artifacts": [
+    {
+      "id": "hl-2011-c26d0543a8",
+      "category": "news",
+      "title": "The 2011 Cricket World Cup Held in India, Bangladesh",
+      "summary": "The 2011 Cricket World Cup is held in India, Bangladesh, and Sri Lanka with India defeating Sri Lanka in the final.",
+      "quality": "verified",
+      "date": "2011-02-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-02-19"
+        },
+        {
+          "label": "Byline",
+          "value": "February 19, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "2011 Cricket World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        },
+        {
+          "title": "Wikidata Q911295",
+          "url": "https://www.wikidata.org/wiki/Q911295",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2011-b9ed99327e",
+      "category": "news",
+      "title": "Egyptian Protestors Storm the State Security Headquarters",
+      "summary": "Egyptian protestors storm the State Security headquarters in the Nasr City district of Cairo.",
+      "quality": "single-source",
+      "date": "2011-03-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-03-05"
+        },
+        {
+          "label": "Byline",
+          "value": "March 5, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "State Security Investigations Service"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/State_Security_Investigations_Service",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2011-061e102272",
+      "category": "news",
+      "title": "Barcelona Beats Manchester United 3–1 in the 2011 UEFA Champions League Final",
+      "summary": "Barcelona beats Manchester United 3–1 in the 2011 UEFA Champions League final at the Wembley Stadium.",
+      "quality": "verified",
+      "date": "2011-05-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-05-28"
+        },
+        {
+          "label": "Byline",
+          "value": "May 28, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "2011 UEFA Champions League final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2011_UEFA_Champions_League_final",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        },
+        {
+          "title": "Wikidata Q719830",
+          "url": "https://www.wikidata.org/wiki/Q719830",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2011-b7f8c024f8",
+      "category": "news",
+      "title": "Former Winter Hill Gang Leader James \"Whitey\" Bulger Arrested in Santa Monica",
+      "summary": "Former Winter Hill Gang leader James \"Whitey\" Bulger is arrested in Santa Monica, California following an anonymous tip.",
+      "quality": "single-source",
+      "date": "2011-06-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-06-22"
+        },
+        {
+          "label": "Byline",
+          "value": "June 22, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "Whitey Bulger"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Whitey_Bulger",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2011-17e58ce598",
+      "category": "news",
+      "title": "Space Shuttle Atlantis Lands Successfully at Kennedy Space Center",
+      "summary": "Space Shuttle Atlantis lands successfully at Kennedy Space Center after completing STS-135, concluding NASA's Space Shuttle program.",
+      "quality": "single-source",
+      "date": "2011-07-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-07-21"
+        },
+        {
+          "label": "Byline",
+          "value": "July 21, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "STS-135"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-135",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2011-2fff2cb95b",
+      "category": "news",
+      "title": "India and Bangladesh Sign a Pact",
+      "summary": "India and Bangladesh sign a pact to end their 40-year border demarcation dispute.",
+      "quality": "single-source",
+      "date": "2011-09-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-09-05"
+        },
+        {
+          "label": "Byline",
+          "value": "September 5, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "India"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/India",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2011-570c310ad3",
+      "category": "news",
+      "title": "Date Selected by the UN as the Symbolic Date",
+      "summary": "Date selected by the UN as the symbolic date when global population reached seven billion.",
+      "quality": "verified",
+      "date": "2011-10-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-10-31"
+        },
+        {
+          "label": "Byline",
+          "value": "October 31, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "Day of Seven Billion"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Day_of_Seven_Billion",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        },
+        {
+          "title": "Wikidata Q28060171",
+          "url": "https://www.wikidata.org/wiki/Q28060171",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2011-053a3408cd",
+      "category": "news",
+      "title": "The Mars Science Laboratory Rover Curiosity, Launched from the Kennedy Space Center",
+      "summary": "The Mars Science Laboratory rover Curiosity, is launched from the Kennedy Space Center. It lands on Mars on August 6, 2012.",
+      "quality": "single-source",
+      "date": "2011-11-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-11-26"
+        },
+        {
+          "label": "Byline",
+          "value": "November 26, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "Curiosity (rover)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Curiosity_(rover)",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2011-17d530824d",
+      "category": "news",
+      "title": "Liechtenstein Becomes the 26th Member State of the Schengen Area",
+      "summary": "Liechtenstein becomes the 26th member state of the Schengen Area.",
+      "quality": "single-source",
+      "date": "2011-12-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2011-12-19"
+        },
+        {
+          "label": "Byline",
+          "value": "December 19, 2011 · Wikipedia, events of 2011"
+        },
+        {
+          "label": "About",
+          "value": "Schengen Area"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Schengen_Area",
+      "sources": [
+        {
+          "title": "2011 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2011",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:29.359Z"
+        }
+      ]
+    }
+  ]
+}

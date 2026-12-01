@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "topic": "prices",
+  "contentVersion": "a4a8627f8ec7",
+  "generatedAt": "2026-11-02T14:44:56.406Z",
+  "reference": {
+    "year": 2026,
+    "through": "2026-09",
+    "months": 9,
+    "source": {
+      "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, Jan–Sep 2026 average",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "license": "Public domain (U.S. government work)"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "bls-cpi-2022",
+      "category": "prices",
+      "title": "$1 in 2022 = $1.14 in 2026",
+      "summary": "By the US consumer price index (CPI-U, US city average, all items), what cost $1 in 2022 cost $1.14 in 2026. This is inflation equivalence in US dollars, not the price of any one thing.",
+      "quality": "single-source",
+      "date": "2022",
+      "country": "US",
+      "facts": [
+        {
+          "label": "CPI-U 2022 average",
+          "value": "292.7"
+        },
+        {
+          "label": "CPI-U 2026 average",
+          "value": "332.2"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "CUUR0000SA0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, not seasonally adjusted",
+          "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-eggs-2022",
+      "category": "prices",
+      "title": "A dozen eggs: $2.86",
+      "summary": "The average US price of a dozen grade A large eggs in 2022, from BLS monthly price surveys; in 2026 it was $2.30.",
+      "quality": "single-source",
+      "date": "2022",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2022 average",
+          "value": "$2.86"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$3.24"
+        },
+        {
+          "label": "2026 average",
+          "value": "$2.30"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000708111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000708111: average price, a dozen grade A large eggs, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000708111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bread-2022",
+      "category": "prices",
+      "title": "A pound of white bread: $1.70",
+      "summary": "The average US price of a pound of white bread in 2022, from BLS monthly price surveys; in 2026 it was $1.83.",
+      "quality": "single-source",
+      "date": "2022",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2022 average",
+          "value": "$1.70"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$1.93"
+        },
+        {
+          "label": "2026 average",
+          "value": "$1.83"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000702111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000702111: average price, a pound of white bread, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000702111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-milk-2022",
+      "category": "prices",
+      "title": "A gallon of milk: $4.09",
+      "summary": "The average US price of a gallon of whole milk in 2022, from BLS monthly price surveys; in 2026 it was $4.17.",
+      "quality": "single-source",
+      "date": "2022",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2022 average",
+          "value": "$4.09"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$4.64"
+        },
+        {
+          "label": "2026 average",
+          "value": "$4.17"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000709112"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000709112: average price, a gallon of whole milk, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000709112",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-gas-2022",
+      "category": "prices",
+      "title": "A gallon of gas: $4.09",
+      "summary": "The average US price of a gallon of unleaded regular gasoline in 2022, from BLS monthly price surveys; in 2026 it was $3.97.",
+      "quality": "single-source",
+      "date": "2022",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2022 average",
+          "value": "$4.09"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$4.65"
+        },
+        {
+          "label": "2026 average",
+          "value": "$3.97"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU000074714"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU000074714: average price, a gallon of unleaded regular gasoline, US city average",
+          "url": "https://data.bls.gov/timeseries/APU000074714",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-coffee-2022",
+      "category": "prices",
+      "title": "A pound of coffee: $5.89",
+      "summary": "The average US price of a pound of ground coffee in 2022, from BLS monthly price surveys; in 2026 it was $9.45.",
+      "quality": "single-source",
+      "date": "2022",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2022 average",
+          "value": "$5.89"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$6.69"
+        },
+        {
+          "label": "2026 average",
+          "value": "$9.45"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000717311"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000717311: average price, a pound of ground coffee, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000717311",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bananas-2022",
+      "category": "prices",
+      "title": "A pound of bananas: $0.64",
+      "summary": "The average US price of a pound of bananas in 2022, from BLS monthly price surveys; in 2026 it was $0.65.",
+      "quality": "single-source",
+      "date": "2022",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2022 average",
+          "value": "$0.64"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$0.72"
+        },
+        {
+          "label": "2026 average",
+          "value": "$0.65"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000711211"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000711211: average price, a pound of bananas, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000711211",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-usa-2022-07-01",
+      "category": "prices",
+      "title": "Big Mac in the United States: $5.15",
+      "summary": "A Big Mac cost 5.15 USD in the United States in The Economist's July 2022 Big Mac index survey.",
+      "quality": "single-source",
+      "date": "2022-07-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "5.15 USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2022-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "United States"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-euz-2022-07-01",
+      "category": "prices",
+      "title": "Big Mac in the Euro area: 4.65 EUR ($4.77)",
+      "summary": "A Big Mac cost 4.65 EUR in the Euro area in The Economist's July 2022 Big Mac index survey, about $4.77 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2022-07-01",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "4.65 EUR"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$4.77"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "0.9758 EUR per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2022-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "Euro area"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-gbr-2022-07-01",
+      "category": "prices",
+      "title": "Big Mac in Britain: 3.69 GBP ($4.44)",
+      "summary": "A Big Mac cost 3.69 GBP in Britain in The Economist's July 2022 Big Mac index survey, about $4.44 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2022-07-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "3.69 GBP"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$4.44"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "0.8311 GBP per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2022-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "Britain"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-jpn-2022-07-01",
+      "category": "prices",
+      "title": "Big Mac in Japan: 390 JPY ($2.83)",
+      "summary": "A Big Mac cost 390 JPY in Japan in The Economist's July 2022 Big Mac index survey, about $2.83 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2022-07-01",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "390 JPY"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$2.83"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "137.9 JPY per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2022-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "Japan"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-chn-2022-07-01",
+      "category": "prices",
+      "title": "Big Mac in China: 24 CNY ($3.56)",
+      "summary": "A Big Mac cost 24 CNY in China in The Economist's July 2022 Big Mac index survey, about $3.56 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2022-07-01",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "24 CNY"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$3.56"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "6.747 CNY per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2022-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "China"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-bra-2022-07-01",
+      "category": "prices",
+      "title": "Big Mac in Brazil: 22.90 BRL ($4.25)",
+      "summary": "A Big Mac cost 22.90 BRL in Brazil in The Economist's July 2022 Big Mac index survey, about $4.25 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2022-07-01",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "22.90 BRL"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$4.25"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "5.392 BRL per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2022-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "Brazil"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    }
+  ]
+}

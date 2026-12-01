@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "year": 1947,
+  "topic": "events",
+  "contentVersion": "483b91b2c17d",
+  "generatedAt": "2026-11-07T19:10:44.157Z",
+  "artifacts": [
+    {
+      "id": "wp-1947-5cca0a71a1",
+      "category": "events",
+      "title": "First issue of weekly magazine Der Spiegel published in Hanover, Germany, edited by Rudolf Augstein.",
+      "summary": "First issue of weekly magazine Der Spiegel published in Hanover, Germany, edited by Rudolf Augstein.",
+      "quality": "verified",
+      "date": "1947-01-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-01-04"
+        },
+        {
+          "label": "About",
+          "value": "Der Spiegel"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Der_Spiegel",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        },
+        {
+          "title": "Wikidata Q131478",
+          "url": "https://www.wikidata.org/wiki/Q131478",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-55007d70a5",
+      "category": "events",
+      "title": "Cold War: The Voice of America begins to transmit radio broadcasts into Eastern Europe and the Soviet Union",
+      "summary": "Cold War: The Voice of America begins to transmit radio broadcasts into Eastern Europe and the Soviet Union",
+      "quality": "single-source",
+      "date": "1947-02-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-02-17"
+        },
+        {
+          "label": "About",
+          "value": "Cold War"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cold_War",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-a3defac2e8",
+      "category": "events",
+      "title": "The first public demonstration of a TV camera zoom lens, the Jerry Fairbanks Zoomar, is held at NBC studios in New York.",
+      "summary": "The first public demonstration of a TV camera zoom lens, the Jerry Fairbanks Zoomar, is held at NBC studios in New York.",
+      "quality": "single-source",
+      "date": "1947-04-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-04-16"
+        },
+        {
+          "label": "About",
+          "value": "Zoom lens"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zoom_lens",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-e5bbbe0803",
+      "category": "events",
+      "title": "The movie Miracle on 34th Street, a Christmastime classic, is first shown in theaters.",
+      "summary": "The movie Miracle on 34th Street, a Christmastime classic, is first shown in theaters.",
+      "quality": "single-source",
+      "date": "1947-05-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-05-02"
+        },
+        {
+          "label": "About",
+          "value": "Miracle on 34th Street"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Miracle_on_34th_Street_%281947_film_poster%29.jpg/960px-Miracle_on_34th_Street_%281947_film_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Miracle on 34th Street",
+          "rights": "Public domain · \"Copyright 1947 by Twentieth Century–Fox Film Corp. \"",
+          "source": {
+            "title": "File:Miracle_on_34th_Street_(1947_film_poster).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMiracle_on_34th_Street_(1947_film_poster).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-efea5dfce3",
+      "category": "events",
+      "title": "The Ferrari 125 S, the first car to bear the Ferrari name, debuts.",
+      "summary": "The Ferrari 125 S, the first car to bear the Ferrari name, debuts.",
+      "quality": "single-source",
+      "date": "1947-05-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-05-11"
+        },
+        {
+          "label": "About",
+          "value": "Ferrari"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/1947-05-11_Piacenza_Ferrari_125_01C_Cortese.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ferrari 125 S",
+          "rights": "Public domain · Unknown photographer",
+          "source": {
+            "title": "File:1947-05-11_Piacenza_Ferrari_125_01C_Cortese.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1947-05-11_Piacenza_Ferrari_125_01C_Cortese.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ferrari",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-13b4cb1331",
+      "category": "events",
+      "title": "1947 Sylhet referendum: A referendum is held in Sylhet to decide its fate in the Partition of India.",
+      "summary": "1947 Sylhet referendum: A referendum is held in Sylhet to decide its fate in the Partition of India.",
+      "quality": "partial",
+      "date": "1947-07-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-07-06"
+        },
+        {
+          "label": "About",
+          "value": "Partition of India"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Partition_of_India",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        },
+        {
+          "title": "Wikidata Q129053",
+          "url": "https://www.wikidata.org/wiki/Q129053",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-52f18a0c8f",
+      "category": "events",
+      "title": "The first prototype AK-47 assault rifles are built to the design of Mikhail Kalashnikov.",
+      "summary": "The first prototype AK-47 assault rifles are built to the design of Mikhail Kalashnikov.",
+      "quality": "single-source",
+      "date": "1947-07-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-07-06"
+        },
+        {
+          "label": "About",
+          "value": "AK-47"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/AK-47",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-4dd4f97bc9",
+      "category": "events",
+      "title": "Jawaharlal Nehru takes office as the first prime minister of India, taking his oath from Louis Mountbatten, Viscount Mountbatten of Burma…",
+      "summary": "Jawaharlal Nehru takes office as the first prime minister of India, taking his oath from Louis Mountbatten, Viscount Mountbatten of Burma, Governor-General of India (but no longer viceroy).",
+      "quality": "single-source",
+      "date": "1947-08-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-08-15"
+        },
+        {
+          "label": "About",
+          "value": "Prime Minister of India"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_the_Governor-General_of_India_%281885%E2%80%931947%29.svg/960px-Flag_of_the_Governor-General_of_India_%281885%E2%80%931947%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Governor-General of India",
+          "rights": "Public domain · No machine-readable author provided. Greentubing~commonswiki assumed (based on copyright claims).",
+          "source": {
+            "title": "File:Flag_of_the_Governor-General_of_India_(1885–1947).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Governor-General_of_India_(1885%E2%80%931947).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Prime_Minister_of_India",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-6dfe1f7066",
+      "category": "events",
+      "title": "Indian Prime Minister Jawaharlal Nehru suggests the exchange of four million Hindus and Muslims between India and Pakistan.",
+      "summary": "Indian Prime Minister Jawaharlal Nehru suggests the exchange of four million Hindus and Muslims between India and Pakistan.",
+      "quality": "single-source",
+      "date": "1947-09-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-09-13"
+        },
+        {
+          "label": "About",
+          "value": "Pakistan"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/960px-Flag_of_Pakistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Pakistan",
+          "rights": "Public domain · User:Zscout370",
+          "source": {
+            "title": "File:Flag_of_Pakistan.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Pakistan.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pakistan",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-79f7df20fa",
+      "category": "events",
+      "title": "United States Air Force test pilot Captain Chuck Yeager flies a Bell X-1 rocket plane faster than the speed of sound…",
+      "summary": "United States Air Force test pilot Captain Chuck Yeager flies a Bell X-1 rocket plane faster than the speed of sound, the first time it has been accomplished.",
+      "quality": "single-source",
+      "date": "1947-10-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-10-14"
+        },
+        {
+          "label": "About",
+          "value": "United States Air Force"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/U.S._Air_Force_service_mark.svg/960px-U.S._Air_Force_service_mark.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "United States Air Force",
+          "rights": "Public domain · Arthur E. Dubois",
+          "source": {
+            "title": "File:U.S._Air_Force_service_mark.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AU.S._Air_Force_service_mark.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States_Air_Force",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-bc7c6b1cda",
+      "category": "events",
+      "title": "McCarthyism: The United States House of Representatives votes 346–17 to approve citations of Contempt of Congress…",
+      "summary": "McCarthyism: The United States House of Representatives votes 346–17 to approve citations of Contempt of Congress against the \"Hollywood Ten\", after the screenwriters and directors refuse to co-operate with the House Un-American Activities Committee concerning allegations of communist influences in the movie business. The ten men are blacklisted by the Hollywood movie studios on the following day.",
+      "quality": "single-source",
+      "date": "1947-11-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-11-24"
+        },
+        {
+          "label": "About",
+          "value": "United States House of Representatives"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States_House_of_Representatives",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1947-e558f58906",
+      "category": "events",
+      "title": "Arturo Toscanini conducts a concert performance of the first half of Giuseppe Verdi's opera Otello…",
+      "summary": "Arturo Toscanini conducts a concert performance of the first half of Giuseppe Verdi's opera Otello, for a broadcast on NBC Radio in the United States. The second half of the opera is broadcast a week later.",
+      "quality": "single-source",
+      "date": "1947-12-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1947-12-06"
+        },
+        {
+          "label": "About",
+          "value": "Giuseppe Verdi"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+      "sources": [
+        {
+          "title": "1947 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:45.201Z"
+        }
+      ]
+    }
+  ]
+}

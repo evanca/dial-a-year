@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2020,
+  "topic": "people",
+  "contentVersion": "365f02004311",
+  "generatedAt": "2026-11-07T19:32:35.686Z",
+  "artifacts": [
+    {
+      "id": "wd-q17515",
+      "category": "people",
+      "title": "Diego Maradona",
+      "summary": "Diego Armando Maradona (30 October 1960 – 25 November 2020) was an Argentine professional football player and manager. Widely regarded as one of the greatest players of all time, he was an attacking midfielder renowned for his exceptional creativity, passing, ball control, dribbling abilities, and free kick accuracy. He typically operated in the number 10 position as a playmaker and was nicknamed El Pibe de Oro (\"The Golden Boy\").",
+      "quality": "verified",
+      "date": "2020-11-25",
+      "country": "AR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-11-25"
+        },
+        {
+          "label": "Born",
+          "value": "1960"
+        },
+        {
+          "label": "Known as",
+          "value": "Argentine football player and manager (1960–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Diego Maradona",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Argentina_celebrando_copa_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AArgentina_celebrando_copa_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Diego_Maradona",
+      "sources": [
+        {
+          "title": "Wikidata Q17515",
+          "url": "https://www.wikidata.org/wiki/Q17515",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Diego Maradona – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Diego_Maradona",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q4573",
+      "category": "people",
+      "title": "Sean Connery",
+      "summary": "Sir Thomas Sean Connery (25 August 1930 – 31 October 2020) was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films between 1962 and 1983. He originated the role in Dr.",
+      "quality": "verified",
+      "date": "2020-10-31",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-10-31"
+        },
+        {
+          "label": "Born",
+          "value": "1930"
+        },
+        {
+          "label": "Known as",
+          "value": "Scottish actor (1930–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sean_Connery_as_James_Bond_at_Switzerland_1964_%28two_thirds_crop%29.jpg/960px-Sean_Connery_as_James_Bond_at_Switzerland_1964_%28two_thirds_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Sean Connery",
+          "rights": "CC BY-SA 4.0 · Unknown author Unknown author – Comet Photo AG (Zürich)",
+          "source": {
+            "title": "File:Sean_Connery_as_James_Bond_at_Switzerland_1964_(two_thirds_crop).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASean_Connery_as_James_Bond_at_Switzerland_1964_(two_thirds_crop).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sean_Connery",
+      "sources": [
+        {
+          "title": "Wikidata Q4573",
+          "url": "https://www.wikidata.org/wiki/Q4573",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Sean Connery – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sean_Connery",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q34105",
+      "category": "people",
+      "title": "Hosni Mubarak",
+      "summary": "Muhammad Hosni El Sayed Mubarak (4 May 1928 – 25 February 2020) was an Egyptian politician and military officer who served as the fourth president of Egypt from 1981 until his resignation in 2011, following the Egyptian revolution. He was previously the seventh vice president under President Anwar Sadat from 1975 until his accession to the presidency, and the 41st prime minister from 1981 to 1982. Before he entered politics, Mubarak was a career officer in the Egyptian Air Force.",
+      "quality": "verified",
+      "date": "2020-02-25",
+      "country": "EG",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-02-25"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Egypt from 1981 to 2011"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Hosni_Mubarak_-_Official_Photo_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Hosni Mubarak",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Hosni_Mubarak_-_Official_Photo_(cropped).JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHosni_Mubarak_-_Official_Photo_(cropped).JPG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hosni_Mubarak",
+      "sources": [
+        {
+          "title": "Wikidata Q34105",
+          "url": "https://www.wikidata.org/wiki/Q34105",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Hosni Mubarak – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hosni_Mubarak",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q25369",
+      "category": "people",
+      "title": "Kobe Bryant",
+      "summary": "Kobe Bean Bryant (August 23, 1978 – January 26, 2020) was an American professional basketball player. Nicknamed \"the Black Mamba\", he played his entire 20-year career with the Los Angeles Lakers in the National Basketball Association (NBA). Bryant was a five-time NBA champion, a two-time NBA Finals MVP, the 2008 NBA MVP, and a two-time gold medal recipient on the 2008 and 2012 U.S. Olympic teams.",
+      "quality": "verified",
+      "date": "2020-01-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-01-26"
+        },
+        {
+          "label": "Born",
+          "value": "1978"
+        },
+        {
+          "label": "Known as",
+          "value": "American basketball player (1978–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kobe_Bryant_Dec_2014.jpg/960px-Kobe_Bryant_Dec_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Kobe Bryant",
+          "rights": "CC BY-SA 2.0 · Keith Allison",
+          "source": {
+            "title": "File:Kobe_Bryant_Dec_2014.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKobe_Bryant_Dec_2014.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kobe_Bryant",
+      "sources": [
+        {
+          "title": "Wikidata Q25369",
+          "url": "https://www.wikidata.org/wiki/Q25369",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Kobe Bryant – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kobe_Bryant",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q2124",
+      "category": "people",
+      "title": "Valéry Giscard d'Estaing",
+      "summary": "Valéry René Marie Georges Giscard d'Estaing (2 February 1926 – 2 December 2020), also known as simply Giscard or VGE, was President of France from 1974 to 1981. After serving as Minister of Finance under prime ministers Jacques Chaban-Delmas and Pierre Messmer, Giscard d'Estaing won the presidential election of 1974 with 50.8% of the vote against François Mitterrand of the Socialist Party. His tenure was marked by a more liberal attitude on social issues—such as divorce, contraception and abortion—and by attempts to modernise the country and the office of the presidency, notably overseeing such far-reaching infrastructure projects as the TGV and the turn towards reliance on nuclear power as France's main energy source.",
+      "quality": "verified",
+      "date": "2020-12-02",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-12-02"
+        },
+        {
+          "label": "Born",
+          "value": "1926"
+        },
+        {
+          "label": "Known as",
+          "value": "French official and politician (1926–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Val%C3%A9ry_Giscard_d%27Estaing_%281975%29.jpg/960px-Val%C3%A9ry_Giscard_d%27Estaing_%281975%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Valéry Giscard d'Estaing",
+          "rights": "CC BY 4.0 · Christian Lambiotte",
+          "source": {
+            "title": "File:Valéry_Giscard_d'Estaing_(1975).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AVal%C3%A9ry_Giscard_d'Estaing_(1975).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Val%C3%A9ry_Giscard_d'Estaing",
+      "sources": [
+        {
+          "title": "Wikidata Q2124",
+          "url": "https://www.wikidata.org/wiki/Q2124",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Valéry Giscard d'Estaing – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Val%C3%A9ry_Giscard_d'Estaing",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q104027",
+      "category": "people",
+      "title": "Kirk Douglas",
+      "summary": "Kirk Douglas (born Issur Danielovitch; December 9, 1916 – February 5, 2020) was an American actor and filmmaker. After an impoverished childhood, he made his film debut in The Strange Love of Martha Ivers (1946) with Barbara Stanwyck. Douglas soon developed into a leading box-office star throughout the 1950s, known for serious dramas, including westerns and war films.",
+      "quality": "verified",
+      "date": "2020-02-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-02-05"
+        },
+        {
+          "label": "Born",
+          "value": "1916"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1916–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Studio_publicity_Kirk_Douglas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Kirk Douglas",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Studio_publicity_Kirk_Douglas.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStudio_publicity_Kirk_Douglas.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kirk_Douglas",
+      "sources": [
+        {
+          "title": "Wikidata Q104027",
+          "url": "https://www.wikidata.org/wiki/Q104027",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Kirk Douglas – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kirk_Douglas",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57446",
+      "category": "people",
+      "title": "Pranab Mukherjee",
+      "summary": "Pranab Mukherjee (11 December 1935 – 31 August 2020) was an Indian politician who served as the president of India from 2012 until 2017. He was the first person from West Bengal to hold the office. In a political career spanning five decades, Mukherjee was a senior leader in the Indian National Congress and occupied several top ministerial portfolios in the Government of India.",
+      "quality": "verified",
+      "date": "2020-08-31",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-08-31"
+        },
+        {
+          "label": "Born",
+          "value": "1935"
+        },
+        {
+          "label": "Known as",
+          "value": "President of India from 2012 to 2017"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pranab_Mukherjee_Portrait_%28cropped%29.jpg/960px-Pranab_Mukherjee_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Pranab Mukherjee",
+          "rights": "GODL-India · President's Secretariat",
+          "source": {
+            "title": "File:Pranab_Mukherjee_Portrait_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APranab_Mukherjee_Portrait_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "GODL-India"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pranab_Mukherjee",
+      "sources": [
+        {
+          "title": "Wikidata Q57446",
+          "url": "https://www.wikidata.org/wiki/Q57446",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Pranab Mukherjee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pranab_Mukherjee",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q23848",
+      "category": "people",
+      "title": "Ennio Morricone",
+      "summary": "Ennio Morricone (10 November 1928 – 6 July 2020) was an Italian composer, orchestrator, conductor, trumpeter, and pianist who wrote music in a wide range of styles. With more than 400 scores for cinema and television, as well as more than 100 classical works, Morricone is widely considered one of the greatest and most prolific film composers of all time. He received numerous accolades throughout his career, including two Academy Awards, three Grammy Awards, three Golden Globes, six BAFTAs, ten David di Donatello, eleven Nastro d'Argento, two European Film Awards, the Golden Lion Honorary Award, and the Polar Music Prize.",
+      "quality": "verified",
+      "date": "2020-07-06",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-07-06"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian composer, orchestrator and conductor (1928–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ennio_Morricone_Cannes_2007.jpg/960px-Ennio_Morricone_Cannes_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ennio Morricone",
+          "rights": "CC BY-SA 3.0 · Olivier Strecker",
+          "source": {
+            "title": "File:Ennio_Morricone_Cannes_2007.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEnnio_Morricone_Cannes_2007.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ennio_Morricone",
+      "sources": [
+        {
+          "title": "Wikidata Q23848",
+          "url": "https://www.wikidata.org/wiki/Q23848",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Ennio Morricone – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ennio_Morricone",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q892014",
+      "category": "people",
+      "title": "Qasem Soleimani",
+      "summary": "Qasem Soleimani (11 March 1957 – 3 January 2020) was an Iranian military officer who served as the 2nd commander of the Quds Force from March 1998 until his assassination by the United States in January 2020. He was described as \"the single most powerful operative in the Middle East\" and a \"genius of asymmetric warfare\". Former Mossad director Yossi Cohen said Soleimani's strategies had \"personally tightened a noose around Israel's neck\".",
+      "quality": "verified",
+      "date": "2020-01-03",
+      "country": "IR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-01-03"
+        },
+        {
+          "label": "Born",
+          "value": "1957"
+        },
+        {
+          "label": "Known as",
+          "value": "Iranian military officer (1957–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Qasem_Soleimani_with_Zolfaghar_Order.jpg/960px-Qasem_Soleimani_with_Zolfaghar_Order.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Qasem Soleimani",
+          "rights": "CC BY 4.0 · Unknown author Unknown author",
+          "source": {
+            "title": "File:Qasem_Soleimani_with_Zolfaghar_Order.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AQasem_Soleimani_with_Zolfaghar_Order.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Qasem_Soleimani",
+      "sources": [
+        {
+          "title": "Wikidata Q892014",
+          "url": "https://www.wikidata.org/wiki/Q892014",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Qasem Soleimani – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Qasem_Soleimani",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57331",
+      "category": "people",
+      "title": "Qaboos bin Said Al Said",
+      "summary": "Qaboos bin Said Al Said (18 November 1940 – 10 January 2020) was Sultan of Oman from 23 July 1970 until his death in 2020. A fifteenth-generation descendant of the founder of the Al Bu Said dynasty, he was the longest-serving leader in the Middle East and Arab world at the time of his death, having ruled for almost half a century. The only son of Said bin Taimur, Sultan of Muscat and Oman, Qaboos was educated in Suffolk, England.",
+      "quality": "verified",
+      "date": "2020-01-10",
+      "country": "OM",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-01-10"
+        },
+        {
+          "label": "Born",
+          "value": "1940"
+        },
+        {
+          "label": "Known as",
+          "value": "sultan of Oman from 1970 to 2020 (1940–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Official_portrait_of_Sultan_Qaboos_bin_Said_%28cropped%29.jpg/960px-Official_portrait_of_Sultan_Qaboos_bin_Said_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Qaboos bin Said",
+          "rights": "OGL-om 1.0 · Foreign Ministry of Oman",
+          "source": {
+            "title": "File:Official_portrait_of_Sultan_Qaboos_bin_Said_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Sultan_Qaboos_bin_Said_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "OGL-om 1.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Qaboos_bin_Said",
+      "sources": [
+        {
+          "title": "Wikidata Q57331",
+          "url": "https://www.wikidata.org/wiki/Q57331",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Qaboos bin Said – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Qaboos_bin_Said",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q287793",
+      "category": "people",
+      "title": "Carl Reiner",
+      "summary": "Carl Reiner (March 20, 1922 – June 29, 2020) was an American actor, author, comedian, director, and screenwriter whose career spanned seven decades. His awards and honors include 11 Primetime Emmy Awards, a Grammy Award, and the Mark Twain Prize for American Humor. He was inducted into the Television Hall of Fame in 1999.",
+      "quality": "verified",
+      "date": "2020-06-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-06-29"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Carl_Reiner_with_toupee_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Carl Reiner",
+          "rights": "Public domain · CBS Television",
+          "source": {
+            "title": "File:Carl_Reiner_with_toupee_1964.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACarl_Reiner_with_toupee_1964.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Carl_Reiner",
+      "sources": [
+        {
+          "title": "Wikidata Q287793",
+          "url": "https://www.wikidata.org/wiki/Q287793",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Carl Reiner – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carl_Reiner",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q11116",
+      "category": "people",
+      "title": "Ruth Bader Ginsburg",
+      "summary": "Joan Ruth Bader Ginsburg ( BAY-dər GHINZ-burg; née Bader; March 15, 1933 – September 18, 2020) was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020. She was nominated by President Bill Clinton to replace retiring justice Byron White, and at the time was viewed as a moderate consensus-builder. Ginsburg was the first Jewish woman and the second woman to serve on the Court, after Sandra Day O'Connor.",
+      "quality": "verified",
+      "date": "2020-09-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2020-09-18"
+        },
+        {
+          "label": "Born",
+          "value": "1933"
+        },
+        {
+          "label": "Known as",
+          "value": "American lawyer and jurist (1933–2020)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ruth_Bader_Ginsburg_2016_portrait.jpg/960px-Ruth_Bader_Ginsburg_2016_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ruth Bader Ginsburg",
+          "rights": "Public domain · Supreme Court of the United States, Photographer: Steve Petteway [1]",
+          "source": {
+            "title": "File:Ruth_Bader_Ginsburg_2016_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARuth_Bader_Ginsburg_2016_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+      "sources": [
+        {
+          "title": "Wikidata Q11116",
+          "url": "https://www.wikidata.org/wiki/Q11116",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:54.920Z"
+        },
+        {
+          "title": "Ruth Bader Ginsburg – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

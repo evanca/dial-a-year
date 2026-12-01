@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "year": 2016,
+  "topic": "events",
+  "contentVersion": "6be4a8b07de0",
+  "generatedAt": "2026-11-07T19:30:08.088Z",
+  "artifacts": [
+    {
+      "id": "wp-2016-3bf5e308a8",
+      "category": "events",
+      "title": "English singer, songwriter, musician, and actor David Bowie dies in his New York City apartment from liver cancer.",
+      "summary": "English singer, songwriter, musician, and actor David Bowie dies in his New York City apartment from liver cancer.",
+      "quality": "verified",
+      "date": "2016-01-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-01-10"
+        },
+        {
+          "label": "About",
+          "value": "Death of David Bowie"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/David_Bowie_Death_New_York_Apartment_Memorial_2016_7.JPG/960px-David_Bowie_Death_New_York_Apartment_Memorial_2016_7.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Death of David Bowie",
+          "rights": "CC BY 3.0 · David Shankbone",
+          "source": {
+            "title": "File:David_Bowie_Death_New_York_Apartment_Memorial_2016_7.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADavid_Bowie_Death_New_York_Apartment_Memorial_2016_7.JPG",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Death_of_David_Bowie",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q23022243",
+          "url": "https://www.wikidata.org/wiki/Q23022243",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-2e48d4c7cf",
+      "category": "events",
+      "title": "The International Consortium of Investigative Journalists (ICIJ) and the German newspaper Süddeutsche Zeitung publish the \"Panama Papers\",…",
+      "summary": "The International Consortium of Investigative Journalists (ICIJ) and the German newspaper Süddeutsche Zeitung publish the \"Panama Papers\", a set of 11.5 million confidential documents from the Panamanian corporate Mossack Fonseca that provides detailed information on more than 214,000 offshore companies, including the identities of shareholders and directors including noted personalities and heads of state.",
+      "quality": "single-source",
+      "date": "2016-04-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-04-03"
+        },
+        {
+          "label": "About",
+          "value": "Panama Papers"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Countries_implicated_in_the_Panama_Papers.svg/960px-Countries_implicated_in_the_Panama_Papers.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Panama Papers",
+          "rights": "CC BY-SA 4.0 · JayCoop",
+          "source": {
+            "title": "File:Countries_implicated_in_the_Panama_Papers.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACountries_implicated_in_the_Panama_Papers.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Panama_Papers",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-8d880a1010",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2016 is held in Stockholm, Sweden, and is won by Ukrainian entrant Jamala with the song \"1944\".",
+      "summary": "The Eurovision Song Contest 2016 is held in Stockholm, Sweden, and is won by Ukrainian entrant Jamala with the song \"1944\".",
+      "quality": "verified",
+      "date": "2016-05-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-05-10"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2016"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/ESC_2016_Map_2.svg/960px-ESC_2016_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2016",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2016_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2016_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2016",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q6015709",
+          "url": "https://www.wikidata.org/wiki/Q6015709",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-11d1590f3a",
+      "category": "events",
+      "title": "France hosts the UEFA Euro 2016 football tournament, which is won by Portugal.",
+      "summary": "France hosts the UEFA Euro 2016 football tournament, which is won by Portugal.",
+      "quality": "verified",
+      "date": "2016-06-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-06-10"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 2016"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q189571",
+          "url": "https://www.wikidata.org/wiki/Q189571",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-a255fd2951",
+      "category": "events",
+      "title": "The United Kingdom votes in a referendum to leave the European Union, triggering the so-called Brexit.",
+      "summary": "The United Kingdom votes in a referendum to leave the European Union, triggering the so-called Brexit.",
+      "quality": "verified",
+      "date": "2016-06-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-06-23"
+        },
+        {
+          "label": "About",
+          "value": "2016 United Kingdom European Union membership referendum"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Location_map_of_the_United_Kingdom_and_the_European_Union.svg/960px-Location_map_of_the_United_Kingdom_and_the_European_Union.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Brexit",
+          "rights": "Public domain · Furfur",
+          "source": {
+            "title": "File:Location_map_of_the_United_Kingdom_and_the_European_Union.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALocation_map_of_the_United_Kingdom_and_the_European_Union.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q21812812",
+          "url": "https://www.wikidata.org/wiki/Q21812812",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-33292dcdd3",
+      "category": "events",
+      "title": "The augmented reality mobile game Pokémon Go is released, breaking numerous records in terms of sales and revenue.",
+      "summary": "The augmented reality mobile game Pokémon Go is released, breaking numerous records in terms of sales and revenue.",
+      "quality": "single-source",
+      "date": "2016-07-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-07-06"
+        },
+        {
+          "label": "About",
+          "value": "Pokémon Go"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Augmented_Reality_for_eCommerce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Augmented reality",
+          "rights": "CC BY-SA 4.0 · ChristinaC.",
+          "source": {
+            "title": "File:Augmented_Reality_for_eCommerce.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAugmented_Reality_for_eCommerce.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-77a654b52d",
+      "category": "events",
+      "title": "The 2016 Summer Olympics are held in Rio de Janeiro, Brazil, the first time in South America.",
+      "summary": "The 2016 Summer Olympics are held in Rio de Janeiro, Brazil, the first time in South America.",
+      "quality": "verified",
+      "date": "2016-08-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-08-05"
+        },
+        {
+          "label": "About",
+          "value": "2016 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_Summer_Olympics",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q8613",
+          "url": "https://www.wikidata.org/wiki/Q8613",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-752eb12388",
+      "category": "events",
+      "title": "NASA launches OSIRIS-REx, its first asteroid sample return mission.",
+      "summary": "NASA launches OSIRIS-REx, its first asteroid sample return mission. The probe visited Bennu from 2018 to 2021 and would return samples to Earth on September 24, 2023.",
+      "quality": "verified",
+      "date": "2016-09-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-09-08"
+        },
+        {
+          "label": "About",
+          "value": "OSIRIS-REx"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/OSIRIS-REx_spacecraft_model.png/960px-OSIRIS-REx_spacecraft_model.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "OSIRIS-REx",
+          "rights": "Public domain · National Aeronautics and Space Administration (NASA) / Goddard Space Flight Center (GSFC) / University of Arizona / Lockheed Martin",
+          "source": {
+            "title": "File:OSIRIS-REx_spacecraft_model.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOSIRIS-REx_spacecraft_model.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/OSIRIS-REx",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q604428",
+          "url": "https://www.wikidata.org/wiki/Q604428",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-0e78555f02",
+      "category": "events",
+      "title": "The Chicago Cubs win the World Series for the first time since 1908…",
+      "summary": "The Chicago Cubs win the World Series for the first time since 1908, ending the longest championship drought in North American sports history.",
+      "quality": "verified",
+      "date": "2016-11-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-11-02"
+        },
+        {
+          "label": "About",
+          "value": "2016 World Series"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2016_World_Series.svg/960px-2016_World_Series.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2016 World Series",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:2016_World_Series.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2016_World_Series.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_World_Series",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q24906838",
+          "url": "https://www.wikidata.org/wiki/Q24906838",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-bb0b91bb66",
+      "category": "events",
+      "title": "2016 United States presidential election: Businessman and television personality Donald Trump is elected the 45th President of the United…",
+      "summary": "2016 United States presidential election: Businessman and television personality Donald Trump is elected the 45th President of the United States in a surprise upset against his opponent, former Secretary of State and First Lady Hillary Clinton.",
+      "quality": "verified",
+      "date": "2016-11-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-11-08"
+        },
+        {
+          "label": "About",
+          "value": "2016 United States presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/ElectoralCollege2016.svg/960px-ElectoralCollege2016.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2016 United States presidential election",
+          "rights": "CC BY-SA 4.0 · Gage",
+          "source": {
+            "title": "File:ElectoralCollege2016.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AElectoralCollege2016.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q699872",
+          "url": "https://www.wikidata.org/wiki/Q699872",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-2b97840cec",
+      "category": "events",
+      "title": "A constitutional referendum is held in Italy, resulting in the resignation of Prime Minister Matteo Renzi.",
+      "summary": "A constitutional referendum is held in Italy, resulting in the resignation of Prime Minister Matteo Renzi.",
+      "quality": "verified",
+      "date": "2016-12-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-12-04"
+        },
+        {
+          "label": "About",
+          "value": "2016 Italian constitutional referendum"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2016_Italian_constitutional_referendum.svg/960px-2016_Italian_constitutional_referendum.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2016 Italian constitutional referendum",
+          "rights": "CC BY-SA 4.0 · Erinthecute",
+          "source": {
+            "title": "File:2016_Italian_constitutional_referendum.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2016_Italian_constitutional_referendum.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_Italian_constitutional_referendum",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q23022426",
+          "url": "https://www.wikidata.org/wiki/Q23022426",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2016-d9fe65da47",
+      "category": "events",
+      "title": "Andrei Karlov, the Russian ambassador to Turkey, is assassinated by an off-duty Turkish police officer at an art exhibition in Ankara.",
+      "summary": "Andrei Karlov, the Russian ambassador to Turkey, is assassinated by an off-duty Turkish police officer at an art exhibition in Ankara.",
+      "quality": "verified",
+      "date": "2016-12-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-12-19"
+        },
+        {
+          "label": "About",
+          "value": "Assassination of Andrei Karlov"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Assassination_of_Andrei_Karlov",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q28036166",
+          "url": "https://www.wikidata.org/wiki/Q28036166",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

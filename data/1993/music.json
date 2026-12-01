@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "year": 1993,
+  "topic": "music",
+  "contentVersion": "b953752f8fd0",
+  "generatedAt": "2026-11-06T19:25:25.611Z",
+  "artifacts": [
+    {
+      "id": "mb-2a0981fb-9593-3019-864b-ce934d97a16e",
+      "category": "music",
+      "title": "In Utero — Nirvana",
+      "summary": "Album by Nirvana, first released 1993-09-21.",
+      "quality": "verified",
+      "date": "1993-09-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nirvana"
+        },
+        {
+          "label": "Released",
+          "value": "1993-09-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2a0981fb-9593-3019-864b-ce934d97a16e",
+      "sources": [
+        {
+          "title": "In Utero – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2a0981fb-9593-3019-864b-ce934d97a16e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q222001",
+          "url": "https://www.wikidata.org/wiki/Q222001",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5ui0CXmdpwspxyuxdXCSse",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b5d5ab5deed2ac22e6e9c272"
+    },
+    {
+      "id": "mb-cd76f76b-ff15-3784-a71d-4da3078a6851",
+      "category": "music",
+      "title": "Pablo Honey — Radiohead",
+      "summary": "Album by Radiohead, first released 1993-02-22.",
+      "quality": "verified",
+      "date": "1993-02-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Radiohead"
+        },
+        {
+          "label": "Released",
+          "value": "1993-02-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cd76f76b-ff15-3784-a71d-4da3078a6851",
+      "sources": [
+        {
+          "title": "Pablo Honey – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cd76f76b-ff15-3784-a71d-4da3078a6851",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q221241",
+          "url": "https://www.wikidata.org/wiki/Q221241",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-e171597d-e6d5-36c8-8d0e-63daf79796b8",
+      "category": "music",
+      "title": "Songs of Faith and Devotion — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 1993-03-22.",
+      "quality": "verified",
+      "date": "1993-03-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "1993-03-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e171597d-e6d5-36c8-8d0e-63daf79796b8",
+      "sources": [
+        {
+          "title": "Songs of Faith and Devotion – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e171597d-e6d5-36c8-8d0e-63daf79796b8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q390234",
+          "url": "https://www.wikidata.org/wiki/Q390234",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3aDxt4YYMw1pE2KokeBBZJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022a7d8495f75de1e3629efed9"
+    },
+    {
+      "id": "mb-7c705df7-46e7-3c27-9693-72b3ea559c48",
+      "category": "music",
+      "title": "Zooropa — U2",
+      "summary": "Album by U2, first released 1993-07-05.",
+      "quality": "verified",
+      "date": "1993-07-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "1993-07-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7c705df7-46e7-3c27-9693-72b3ea559c48",
+      "sources": [
+        {
+          "title": "Zooropa – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7c705df7-46e7-3c27-9693-72b3ea559c48",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q220336",
+          "url": "https://www.wikidata.org/wiki/Q220336",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0mGtbkb9zSSxZo1h3qXIDZ",
+      "spotifyAlbumId": "27kWhG6vYQDkk0cIe8RXaZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02eb4b2f34e042d281f5c7965c"
+    },
+    {
+      "id": "mb-41667bb1-8357-3c10-b8e0-e9db66aceebc",
+      "category": "music",
+      "title": "Strictly 4 My N.I.G.G.A.Z… — 2Pac",
+      "summary": "Album by 2Pac, first released 1993-02-15.",
+      "quality": "partial",
+      "date": "1993-02-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "2Pac"
+        },
+        {
+          "label": "Released",
+          "value": "1993-02-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/41667bb1-8357-3c10-b8e0-e9db66aceebc",
+      "sources": [
+        {
+          "title": "Strictly 4 My N.I.G.G.A.Z… – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/41667bb1-8357-3c10-b8e0-e9db66aceebc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q262226",
+          "url": "https://www.wikidata.org/wiki/Q262226",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1OWVxa79HkgHGOX8qt9Vxf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029f4932c81421643cd111a652"
+    },
+    {
+      "id": "mb-6891a28c-5865-36e2-9e5f-c9fac1d3595f",
+      "category": "music",
+      "title": "Debut — Björk",
+      "summary": "Album by Björk, first released 1993-07-12.",
+      "quality": "verified",
+      "date": "1993-07-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Björk"
+        },
+        {
+          "label": "Released",
+          "value": "1993-07-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6891a28c-5865-36e2-9e5f-c9fac1d3595f",
+      "sources": [
+        {
+          "title": "Debut – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6891a28c-5865-36e2-9e5f-c9fac1d3595f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q753601",
+          "url": "https://www.wikidata.org/wiki/Q753601",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2Fb37JsRMVPASJcl3wwDOa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02768d171a47a3adae90c7c48a"
+    },
+    {
+      "id": "mb-649762c9-8785-3d9c-803d-2f0496f168e5",
+      "category": "music",
+      "title": "Doggystyle — Snoop Doggy Dogg",
+      "summary": "Album by Snoop Doggy Dogg, first released 1993-11-23.",
+      "quality": "verified",
+      "date": "1993-11-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Snoop Doggy Dogg"
+        },
+        {
+          "label": "Released",
+          "value": "1993-11-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/649762c9-8785-3d9c-803d-2f0496f168e5",
+      "sources": [
+        {
+          "title": "Doggystyle – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/649762c9-8785-3d9c-803d-2f0496f168e5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q753494",
+          "url": "https://www.wikidata.org/wiki/Q753494",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2QioUoh1jheynkUHP4XsCN",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028ead8b6eb8d7bc24b26ef26c"
+    },
+    {
+      "id": "mb-7ef05688-558a-36a6-97a8-ff4e6174aae6",
+      "category": "music",
+      "title": "“The Spaghetti Incident?” — Guns N’ Roses",
+      "summary": "Album by Guns N’ Roses, first released 1993-11-21.",
+      "quality": "partial",
+      "date": "1993-11-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Guns N’ Roses"
+        },
+        {
+          "label": "Released",
+          "value": "1993-11-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7ef05688-558a-36a6-97a8-ff4e6174aae6",
+      "sources": [
+        {
+          "title": "“The Spaghetti Incident?” – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7ef05688-558a-36a6-97a8-ff4e6174aae6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q831651",
+          "url": "https://www.wikidata.org/wiki/Q831651",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0SYgpEYJZdh2wMkg8IC9na",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bc61a5a0278051218623462d"
+    },
+    {
+      "id": "mb-4859ab03-71a1-3217-93ec-df15dca6e2e3",
+      "category": "music",
+      "title": "The Battle Rages On… — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1993-07-27.",
+      "quality": "verified",
+      "date": "1993-07-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1993-07-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4859ab03-71a1-3217-93ec-df15dca6e2e3",
+      "sources": [
+        {
+          "title": "The Battle Rages On… – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4859ab03-71a1-3217-93ec-df15dca6e2e3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q828293",
+          "url": "https://www.wikidata.org/wiki/Q828293",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0bYajtRIqIDLyEeZTNST2t",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0286c2bd53daa0944a32e59e05"
+    },
+    {
+      "id": "mb-50ac60c4-fb35-37f8-a065-222996ea139c",
+      "category": "music",
+      "title": "Vs. — Pearl Jam",
+      "summary": "Album by Pearl Jam, first released 1993-10-08.",
+      "quality": "verified",
+      "date": "1993-10-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pearl Jam"
+        },
+        {
+          "label": "Released",
+          "value": "1993-10-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/50ac60c4-fb35-37f8-a065-222996ea139c",
+      "sources": [
+        {
+          "title": "Vs. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/50ac60c4-fb35-37f8-a065-222996ea139c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q174218",
+          "url": "https://www.wikidata.org/wiki/Q174218",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1IbWeuKHK34rttmwkUJGIs",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f948e882fd2f6479ee4e976c"
+    },
+    {
+      "id": "mb-e7affd78-d157-4772-a468-675fa4309c61",
+      "category": "music",
+      "title": "Modern Life Is Rubbish — Blur",
+      "summary": "Album by Blur, first released 1993-05-10.",
+      "quality": "verified",
+      "date": "1993-05-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Blur"
+        },
+        {
+          "label": "Released",
+          "value": "1993-05-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e7affd78-d157-4772-a468-675fa4309c61",
+      "sources": [
+        {
+          "title": "Modern Life Is Rubbish – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e7affd78-d157-4772-a468-675fa4309c61",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q839345",
+          "url": "https://www.wikidata.org/wiki/Q839345",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4filJ9pPVmAczwssCkpePe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c6d7306503f7f59d3583c457"
+    },
+    {
+      "id": "mb-7625cb89-79a6-3a00-bc38-d44552add611",
+      "category": "music",
+      "title": "Music Box — Mariah Carey",
+      "summary": "Album by Mariah Carey, first released 1993-08-31.",
+      "quality": "verified",
+      "date": "1993-08-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mariah Carey"
+        },
+        {
+          "label": "Released",
+          "value": "1993-08-31"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7625cb89-79a6-3a00-bc38-d44552add611",
+      "sources": [
+        {
+          "title": "Music Box – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7625cb89-79a6-3a00-bc38-d44552add611",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:05:54.200Z"
+        },
+        {
+          "title": "Wikidata Q275259",
+          "url": "https://www.wikidata.org/wiki/Q275259",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2NKxb7pk04CuZab5udkGUl",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024c0f9e15bccb777f14b9a228"
+    }
+  ]
+}

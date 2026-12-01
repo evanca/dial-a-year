@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 1957,
+  "topic": "mystery",
+  "contentVersion": "6bff9efaf326",
+  "generatedAt": "2026-11-06T07:16:55.850Z",
+  "artifacts": [
+    {
+      "id": "ufo-levelland-ufo-case",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Levelland UFO case",
+      "summary": "Drivers observed cigar-shaped lights above the highway, followed by electrical failures.",
+      "quality": "single-source",
+      "date": "1957-11-02",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1957-11-02"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Levelland, Texas"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Levelland_UFO_case",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Levelland UFO case – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Levelland_UFO_case",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

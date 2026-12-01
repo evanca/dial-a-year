@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dial a Year</title>
+  <meta name="description" content="Call the past. Hear what history remembers. An angry rotary telephone challenges you to call the past and rewards your courage with a shareable corkboard of real history.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dial a Year">
+  <meta property="og:description" content="Call the past. Hear what history remembers.">
+  <link rel="canonical" href="https://rewindthe.pages.dev/">
+  <meta property="og:url" content="https://rewindthe.pages.dev/">
+  <meta property="og:image" content="https://rewindthe.pages.dev/public/assets/icons/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Dial a Year title card: a torn telephone-directory page reading Dial a Year, Call the past. Hear what history remembers.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/public/assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/public/assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../public/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="room-items.css">
+  <link rel="stylesheet" href="settings-credits.css">
+  <link rel="stylesheet" href="artifact-panel.css">
+  <link rel="stylesheet" href="artifact-objects.css">
+  <link rel="stylesheet" href="artifact-paper.css">
+  <link rel="stylesheet" href="artifact-mystery.css">
+  <link rel="stylesheet" href="../../src/board/board.css">
+  <link rel="stylesheet" href="../../src/board/pins.css">
+  <link rel="stylesheet" href="../../src/board/objects.css">
+  <link rel="stylesheet" href="../../src/board/objects-paper.css">
+  <link rel="stylesheet" href="../../src/board/objects-kodachrome.css">
+  <link rel="stylesheet" href="../../src/board/objects-mixtape.css">
+  <link rel="stylesheet" href="../../src/board/objects-printout.css">
+  <link rel="stylesheet" href="../../src/board/objects-mystery.css">
+  <link rel="stylesheet" href="../../src/board/objects-cover.css">
+  <link rel="stylesheet" href="../../src/board/states.css">
+  <link rel="stylesheet" href="../../src/board/layout.css">
+  <link rel="stylesheet" href="../../src/board/motion.css">
+  <link rel="stylesheet" href="../../src/board/skins/instant.css">
+  <link rel="stylesheet" href="../../src/board/skins/faded.css">
+  <link rel="stylesheet" href="../../src/board/skins/kodachrome.css">
+  <link rel="stylesheet" href="../../src/board/skins/mixtape.css">
+  <link rel="stylesheet" href="../../src/board/skins/printout.css">
+  <link rel="stylesheet" href="../../src/board/birthday.css">
+  <link rel="stylesheet" href="../../src/board/day-card.css">
+  <link rel="stylesheet" href="../../src/board/birthday-skins.css">
+  <link rel="stylesheet" href="share/dialogs.css">
+  <link rel="stylesheet" href="share/entry.css">
+  <link rel="stylesheet" href="share/invite.css">
+  <link rel="stylesheet" href="share/birthday.css">
+  <link rel="stylesheet" href="share/gift.css">
+  <link rel="stylesheet" href="share/bad-link.css">
+  <link rel="stylesheet" href="exit/exit.css">
+  <link rel="stylesheet" href="../../src/air-text/air-text.css">
+  <link rel="stylesheet" href="dare.css">
+  <link rel="stylesheet" href="entrance.css">
+  <link rel="stylesheet" href="title-card.css">
+  <link rel="stylesheet" href="call.css">
+  <link rel="stylesheet" href="../../src/tunnel/tunnel.css">
+  <link rel="stylesheet" href="boot.css">
+  <link rel="stylesheet" href="fallback.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../../vendor/three/build/three.module.js",
+        "three/addons/": "../../vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <h1 class="visually-hidden">Dial a Year</h1>
+  <!-- The loading line: plain HTML, shown before any
+       module loads; boot.css hides it once <html data-boot> is set. -->
+  <div class="room-loading" id="room-loading">
+    <p class="room-loading-line" role="status">The room is waking up...</p>
+  </div>
+  <canvas id="scene" role="img" aria-label="A bedroom at night. Rain on the window, a lamp over the desk, a cream rotary phone. On the corkboard, one note: DON'T DO IT."></canvas>
+  <button id="view-toggle" class="view-toggle" type="button" disabled>Go to the dial</button>
+  <!-- Drag target laid over the 3D dial; it alone blocks touch scrolling. -->
+  <div id="dial-hit" class="dial-hit" hidden></div>
+  <section id="dial-panel" class="dial-panel" aria-label="Dial a year" tabindex="-1" hidden>
+    <!-- The Operator's line: spoken once on arrival, then fades. -->
+    <p class="whisper" aria-live="polite">Dial a year of the past, if you dare.</p>
+    <p class="eyebrow" id="year-label">Your year</p>
+    <output id="year-buffer" class="year-buffer" aria-labelledby="year-label" aria-live="polite">
+      <span></span><span></span><span></span><span></span>
+    </output>
+    <div class="dial-actions">
+      <button id="dial-delete" type="button" class="chip" aria-label="Delete last digit">⌫ Delete</button>
+      <button id="dial-clear" type="button" class="chip">Hang up / Clear</button>
+    </div>
+    <button id="type-toggle" type="button" class="text-link" aria-expanded="false" aria-controls="type-form">Type a year instead</button>
+    <form id="type-form" class="type-form" hidden>
+      <label for="type-input" class="visually-hidden">Year, four digits</label>
+      <input id="type-input" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="1985" aria-describedby="year-range">
+      <button type="submit" class="chip">Call</button>
+    </form>
+    <p id="year-range" class="year-range">Choose a year from 1940 to 2025.</p>
+    <p id="dial-status" class="dial-status" role="status"></p>
+  </section>
+  <p id="fallback" class="fallback" role="alert" hidden>The line is dead. This browser could not open the room (WebGL is off or unavailable).</p>
+  <!-- The boot gate first: the room's 10 s deadline runs while main.js loads. -->
+  <script type="module" src="../../src/scene/boot-gate.js"></script>
+  <script type="module" id="main-module" src="../../src/scene/main.js"></script>
+  <!-- Shows the fallback if a module import fails, which stops main.js before it runs. -->
+  <script src="../../src/scene/load-fallback.js"></script>
+</body>
+</html>

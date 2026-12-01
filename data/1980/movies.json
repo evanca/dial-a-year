@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1980,
+  "topic": "movies",
+  "contentVersion": "cf1700dd06f5",
+  "generatedAt": "2026-11-07T19:18:49.862Z",
+  "artifacts": [
+    {
+      "id": "tmdb-694",
+      "category": "movies",
+      "horror": true,
+      "title": "The Shining",
+      "summary": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter.",
+      "quality": "single-source",
+      "date": "1980-05-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-05-23"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Jack Nicholson, Shelley Duvall, Danny Lloyd"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+          "alt": "Poster for The Shining",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Shining – TMDB",
+            "url": "https://www.themoviedb.org/movie/694",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/694",
+      "sources": [
+        {
+          "title": "The Shining – TMDB",
+          "url": "https://www.themoviedb.org/movie/694",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1891",
+      "category": "movies",
+      "title": "The Empire Strikes Back",
+      "summary": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda.",
+      "quality": "single-source",
+      "date": "1980-05-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-05-20"
+        },
+        {
+          "label": "Director",
+          "value": "Irvin Kershner"
+        },
+        {
+          "label": "Starring",
+          "value": "Mark Hamill, Harrison Ford, Carrie Fisher"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+          "alt": "Poster for The Empire Strikes Back",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Empire Strikes Back – TMDB",
+            "url": "https://www.themoviedb.org/movie/1891",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1891",
+      "sources": [
+        {
+          "title": "The Empire Strikes Back – TMDB",
+          "url": "https://www.themoviedb.org/movie/1891",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-813",
+      "category": "movies",
+      "title": "Airplane!",
+      "summary": "An ex-fighter pilot is forced to take over the controls of an airliner when the flight crew succumbs to food poisoning.",
+      "quality": "single-source",
+      "date": "1980-06-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-06-27"
+        },
+        {
+          "label": "Director",
+          "value": "Jim Abrahams"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Hays, Julie Hagerty, Leslie Nielsen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg",
+          "alt": "Poster for Airplane!",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Airplane! – TMDB",
+            "url": "https://www.themoviedb.org/movie/813",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/813",
+      "sources": [
+        {
+          "title": "Airplane! – TMDB",
+          "url": "https://www.themoviedb.org/movie/813",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1578",
+      "category": "movies",
+      "title": "Raging Bull",
+      "summary": "The life of boxer Jake LaMotta, whose violence and temper that led him to the top in the ring destroyed his life outside of it.",
+      "quality": "single-source",
+      "date": "1980-11-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-11-14"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Scorsese"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert De Niro, Cathy Moriarty, Joe Pesci"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1WV7WlTS8LI1L5NkCgjWT9GSW3O.jpg",
+          "alt": "Poster for Raging Bull",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Raging Bull – TMDB",
+            "url": "https://www.themoviedb.org/movie/1578",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1578",
+      "sources": [
+        {
+          "title": "Raging Bull – TMDB",
+          "url": "https://www.themoviedb.org/movie/1578",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-525",
+      "category": "movies",
+      "title": "The Blues Brothers",
+      "summary": "Just released from prison, Jake Blues puts his old band back together with his brother Elwood to save the Catholic home where they were raised.",
+      "quality": "single-source",
+      "date": "1980-06-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-06-16"
+        },
+        {
+          "label": "Director",
+          "value": "John Landis"
+        },
+        {
+          "label": "Starring",
+          "value": "John Belushi, Dan Aykroyd, James Brown"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/b0hq1d2d7FIvRGNLewKLm79JNTK.jpg",
+          "alt": "Poster for The Blues Brothers",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Blues Brothers – TMDB",
+            "url": "https://www.themoviedb.org/movie/525",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/525",
+      "sources": [
+        {
+          "title": "The Blues Brothers – TMDB",
+          "url": "https://www.themoviedb.org/movie/525",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1955",
+      "category": "movies",
+      "title": "The Elephant Man",
+      "summary": "A Victorian surgeon rescues a heavily disfigured man being mistreated by his \"owner\" as a side-show freak.",
+      "quality": "single-source",
+      "date": "1980-10-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-10-09"
+        },
+        {
+          "label": "Director",
+          "value": "David Lynch"
+        },
+        {
+          "label": "Starring",
+          "value": "Anthony Hopkins, John Hurt, Anne Bancroft"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/u0wpPYjuSt8DIe1Y3Vapnh8jcKE.jpg",
+          "alt": "Poster for The Elephant Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Elephant Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/1955",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1955",
+      "sources": [
+        {
+          "title": "The Elephant Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/1955",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4488",
+      "category": "movies",
+      "title": "Friday the 13th",
+      "summary": "Camp counselors are stalked and murdered by an unknown assailant while trying to reopen a summer camp that was the site of a child's drowning.",
+      "quality": "single-source",
+      "date": "1980-05-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-05-09"
+        },
+        {
+          "label": "Director",
+          "value": "Sean S. Cunningham"
+        },
+        {
+          "label": "Starring",
+          "value": "Adrienne King, Jeannine Taylor, Robbi Morgan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uGGpnWHOmWTARVN9wbC1nPxNgps.jpg",
+          "alt": "Poster for Friday the 13th",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Friday the 13th – TMDB",
+            "url": "https://www.themoviedb.org/movie/4488",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4488",
+      "sources": [
+        {
+          "title": "Friday the 13th – TMDB",
+          "url": "https://www.themoviedb.org/movie/4488",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8536",
+      "category": "movies",
+      "title": "Superman II",
+      "summary": "Three Kryptonian criminals led by General Zod team up with Lex Luthor to conquer Earth, forcing a depowered Superman to regain his strength and stop them.",
+      "quality": "single-source",
+      "date": "1980-12-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-12-04"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Lester"
+        },
+        {
+          "label": "Starring",
+          "value": "Christopher Reeve, Margot Kidder, Terence Stamp"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3xk5cno9BHcnwc97XO9k21aI1Zi.jpg",
+          "alt": "Poster for Superman II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Superman II – TMDB",
+            "url": "https://www.themoviedb.org/movie/8536",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8536",
+      "sources": [
+        {
+          "title": "Superman II – TMDB",
+          "url": "https://www.themoviedb.org/movie/8536",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5689",
+      "category": "movies",
+      "title": "The Blue Lagoon",
+      "summary": "Two small children and a ship's cook survive a shipwreck and find safety on an idyllic tropical island.",
+      "quality": "single-source",
+      "date": "1980-07-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-07-05"
+        },
+        {
+          "label": "Director",
+          "value": "Randal Kleiser"
+        },
+        {
+          "label": "Starring",
+          "value": "Brooke Shields, Christopher Atkins, Leo McKern"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hg57Zr63A96mpIQKHxOjHYqCVhI.jpg",
+          "alt": "Poster for The Blue Lagoon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Blue Lagoon – TMDB",
+            "url": "https://www.themoviedb.org/movie/5689",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5689",
+      "sources": [
+        {
+          "title": "The Blue Lagoon – TMDB",
+          "url": "https://www.themoviedb.org/movie/5689",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8689",
+      "category": "movies",
+      "title": "Cannibal Holocaust",
+      "summary": "A New York University professor returns from a rescue mission to the Amazon rainforest with the footage shot by a lost team of documentarians who were making a film about the area's local cannibal tribes.",
+      "quality": "single-source",
+      "date": "1980-02-07",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1980-02-07"
+        },
+        {
+          "label": "Director",
+          "value": "Ruggero Deodato"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Kerman, Francesca Ciardi, Perry Pirkanen"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/otxZzMh53TsN7yYFqSZ3rwH1yMd.jpg",
+          "alt": "Poster for Cannibal Holocaust",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cannibal Holocaust – TMDB",
+            "url": "https://www.themoviedb.org/movie/8689",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:50.236Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8689",
+      "sources": [
+        {
+          "title": "Cannibal Holocaust – TMDB",
+          "url": "https://www.themoviedb.org/movie/8689",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:50.236Z"
+        }
+      ]
+    }
+  ]
+}

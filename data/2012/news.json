@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 2012,
+  "topic": "news",
+  "contentVersion": "3b4ce552a1f9",
+  "generatedAt": "2026-11-07T19:28:48.548Z",
+  "artifacts": [
+    {
+      "id": "hl-2012-3114948474",
+      "category": "news",
+      "title": "Eurozone Finance Ministers Reach an Agreement on a Second, €130-Billion Greek Bailout",
+      "summary": "Greek government-debt crisis: Eurozone finance ministers reach an agreement on a second, €130-billion Greek bailout.",
+      "quality": "single-source",
+      "date": "2012-02-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-02-21"
+        },
+        {
+          "label": "Byline",
+          "value": "February 21, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "Euro"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Euro",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-d2c5b66f41",
+      "category": "news",
+      "title": "Pakistan Wins the 2012 Asia Cup Cricket Tournament",
+      "summary": "Pakistan wins the 2012 Asia Cup cricket tournament.",
+      "quality": "verified",
+      "date": "2012-03-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-03-22"
+        },
+        {
+          "label": "Byline",
+          "value": "March 22, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "2012 Asia Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2012_Asia_Cup",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q3245967",
+          "url": "https://www.wikidata.org/wiki/Q3245967",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-2979dc229a",
+      "category": "news",
+      "title": "Tokyo Skytree Opened to the Public",
+      "summary": "Tokyo Skytree, the tallest self-supporting tower in the world at 634 metres high, is opened to the public.",
+      "quality": "single-source",
+      "date": "2012-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-05-22"
+        },
+        {
+          "label": "Byline",
+          "value": "May 22, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "Tokyo Skytree"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tokyo_Skytree",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-4ac0e08488",
+      "category": "news",
+      "title": "Shenzhou 9 Including the First-Ever Female, Docks Manually",
+      "summary": "Shenzhou 9, a Chinese spacecraft carrying three Chinese astronauts, including the first-ever female, docks manually with orbiting module Tiangong-1, making this the third country, after the United States and Russia, successfully to perform the mission.",
+      "quality": "single-source",
+      "date": "2012-06-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-06-18"
+        },
+        {
+          "label": "Byline",
+          "value": "June 18, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "Shenzhou 9"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Shenzhou_9",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-f0e25e2fd4",
+      "category": "news",
+      "title": "Sport Club Corinthians Paulista Wins the Copa Libertadores",
+      "summary": "Sport Club Corinthians Paulista wins the Copa Libertadores by beating the Boca Juniors.",
+      "quality": "verified",
+      "date": "2012-07-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-07-04"
+        },
+        {
+          "label": "Byline",
+          "value": "July 4, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "2012 Copa Libertadores"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2012_Copa_Libertadores",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q1130337",
+          "url": "https://www.wikidata.org/wiki/Q1130337",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-5d8d44f746",
+      "category": "news",
+      "title": "Curiosity Successfully Lands on Mars",
+      "summary": "Curiosity, the Mars Science Laboratory mission's rover, successfully lands on Mars.",
+      "quality": "single-source",
+      "date": "2012-08-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-08-06"
+        },
+        {
+          "label": "Byline",
+          "value": "August 6, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "Mars"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-c2dab50e3e",
+      "category": "news",
+      "title": "Windows 7 Overtakes Windows XP in Market Share Globally",
+      "summary": "Windows 7 overtakes Windows XP in market share globally.",
+      "quality": "single-source",
+      "date": "2012-09-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-09-04"
+        },
+        {
+          "label": "Byline",
+          "value": "September 4, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "Windows 7"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_7",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-6040804cdf",
+      "category": "news",
+      "title": "Jorge Lorenzo Becomes the World Champion of the 2012 Grand Prix Motorcycle Racing Season",
+      "summary": "Jorge Lorenzo becomes the World Champion of the 2012 Grand Prix motorcycle racing season.",
+      "quality": "verified",
+      "date": "2012-10-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-10-28"
+        },
+        {
+          "label": "Byline",
+          "value": "October 28, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "2012 MotoGP World Championship"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2012_MotoGP_World_Championship",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        },
+        {
+          "title": "Wikidata Q634431",
+          "url": "https://www.wikidata.org/wiki/Q634431",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-5742ebfd06",
+      "category": "news",
+      "title": "The UN General Assembly Approves a Motion Granting Palestine Non-Member Observer State Status",
+      "summary": "The UN General Assembly approves a motion granting Palestine non-member observer state status.",
+      "quality": "single-source",
+      "date": "2012-11-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-11-29"
+        },
+        {
+          "label": "Byline",
+          "value": "November 29, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "United Nations General Assembly resolution 67/19"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_resolution_67%2F19",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2012-341ebc7442",
+      "category": "news",
+      "title": "North Korea Successfully Launches Satellite Kwangmyongsong-3 Unit 2",
+      "summary": "North Korea successfully launches satellite Kwangmyongsong-3 Unit 2.",
+      "quality": "single-source",
+      "date": "2012-12-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2012-12-12"
+        },
+        {
+          "label": "Byline",
+          "value": "December 12, 2012 · Wikipedia, events of 2012"
+        },
+        {
+          "label": "About",
+          "value": "Kwangmyŏngsŏng-3 Unit 2"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2",
+      "sources": [
+        {
+          "title": "2012 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:28:49.484Z"
+        }
+      ]
+    }
+  ]
+}

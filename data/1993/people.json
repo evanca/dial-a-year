@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1993,
+  "topic": "people",
+  "contentVersion": "80f496188e03",
+  "generatedAt": "2026-11-07T19:23:32.073Z",
+  "artifacts": [
+    {
+      "id": "wd-q7371",
+      "category": "people",
+      "title": "Federico Fellini",
+      "summary": "Federico Fellini (20 January 1920 – 31 October 1993) was an Italian film director and screenwriter known for his distinctive style that blends fantasy and baroque images with earthiness. Recognized as one of the greatest and most influential filmmakers of all time, his films rank highly in critical polls such as that of Cahiers du Cinéma and Sight & Sound, which lists his 1963 film 8½ as the 10th-greatest film of all time. Fellini's best-known films include I Vitelloni (1953), La Strada (1954), Nights of Cabiria (1957), La Dolce Vita (1960), 8½ (1963), Juliet of the Spirits (1965), the \"Toby Dammit\" segment of Spirits of the Dead (1968), Fellini Satyricon (1969), Roma (1972), Amarcord (1973), and Fellini's Casanova (1976).",
+      "quality": "verified",
+      "date": "1993-10-31",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-10-31"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian filmmaker (1920–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Federico_Fellini_010.jpg/960px-Federico_Fellini_010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Federico Fellini",
+          "rights": "Public domain · Italiamia",
+          "source": {
+            "title": "File:Federico_Fellini_010.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFederico_Fellini_010.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Federico_Fellini",
+      "sources": [
+        {
+          "title": "Wikidata Q7371",
+          "url": "https://www.wikidata.org/wiki/Q7371",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Federico Fellini – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Federico_Fellini",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q42786",
+      "category": "people",
+      "title": "Audrey Hepburn",
+      "summary": "Audrey Kathleen Hepburn (née Ruston; 4 May 1929 – 20 January 1993) was a British actress and humanitarian. Recognised as a film and fashion icon, she was ranked by the American Film Institute as the third-greatest female screen legend from the Golden Age of Hollywood. She was inducted into the International Best Dressed Hall of Fame and is one of only a few entertainers who have won competitive Academy, Emmy, Grammy and Tony Awards.",
+      "quality": "verified",
+      "date": "1993-01-20",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-01-20"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "British actress (1929–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/AudreyKHepburn.jpg/960px-AudreyKHepburn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Audrey Hepburn",
+          "rights": "Public domain · Bud Fraker (1916-2002) [1]",
+          "source": {
+            "title": "File:AudreyKHepburn.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAudreyKHepburn.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+      "sources": [
+        {
+          "title": "Wikidata Q42786",
+          "url": "https://www.wikidata.org/wiki/Q42786",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Audrey Hepburn – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q44183",
+      "category": "people",
+      "title": "William Golding",
+      "summary": "Sir William Gerald Golding (19 September 1911 – 19 June 1993) was a British novelist, playwright, and poet. Best known for his debut novel Lord of the Flies (1954), Golding published another 12 volumes of fiction in his lifetime. In 1980, Golding was awarded the Booker Prize for Rites of Passage, the first novel in what became his sea trilogy, To the Ends of the Earth.",
+      "quality": "verified",
+      "date": "1993-06-19",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-06-19"
+        },
+        {
+          "label": "Born",
+          "value": "1911"
+        },
+        {
+          "label": "Known as",
+          "value": "British novelist, poet, playwright and Nobel Prize for Literature laureate (1911–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/William_Golding_1983.jpg/960px-William_Golding_1983.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "William Golding",
+          "rights": "CC BY-SA 3.0 nl · Unknown author Unknown author",
+          "source": {
+            "title": "File:William_Golding_1983.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWilliam_Golding_1983.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 nl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/William_Golding",
+      "sources": [
+        {
+          "title": "Wikidata Q44183",
+          "url": "https://www.wikidata.org/wiki/Q44183",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "William Golding – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/William_Golding",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q127330",
+      "category": "people",
+      "title": "Frank Zappa",
+      "summary": "Frank Vincent Zappa (December 21, 1940 – December 4, 1993) was an American musician, actor, satirist, filmmaker, and activist. In a career spanning more than 30 years, Zappa composed rock, pop, jazz, jazz fusion, orchestral and musique concrète works; he additionally produced nearly all the 60-plus albums he released with his band the Mothers of Invention and as a solo artist. His discography is characterized by nonconformity, improvisation, sonic experimentation, musical virtuosity and satire of American culture.",
+      "quality": "verified",
+      "date": "1993-12-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-12-04"
+        },
+        {
+          "label": "Born",
+          "value": "1940"
+        },
+        {
+          "label": "Known as",
+          "value": "American musician (1940–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Zappa_16011977_01_300.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Frank Zappa",
+          "rights": "CC BY-SA 4.0 · Helge Øverås",
+          "source": {
+            "title": "File:Zappa_16011977_01_300.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AZappa_16011977_01_300.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Frank_Zappa",
+      "sources": [
+        {
+          "title": "Wikidata Q127330",
+          "url": "https://www.wikidata.org/wiki/Q127330",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Frank Zappa – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frank_Zappa",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q187447",
+      "category": "people",
+      "title": "Pablo Escobar",
+      "summary": "Pablo Emilio Escobar Gaviria (1 December 1949 – 2 December 1993) was a Colombian drug lord, narcoterrorist, and politician who was the founder and leader of the Medellín Cartel. Dubbed the \"King of Cocaine\", Escobar was one of the wealthiest conventional criminals in history, having amassed an estimated net worth of US$30 billion by his death, while his drug cartel monopolized the cocaine trade into the US in the 1980s and early 1990s. Born in Rionegro and raised in Medellín, Escobar studied briefly at the Universidad Autónoma Latinoamericana of Medellín but left without graduating; he instead began engaging in criminality, selling illegal cigarettes and fake lottery tickets, as well as participating in motor vehicle theft and more heinous crimes.",
+      "quality": "verified",
+      "date": "1993-12-02",
+      "country": "CO",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-12-02"
+        },
+        {
+          "label": "Born",
+          "value": "1949"
+        },
+        {
+          "label": "Known as",
+          "value": "Colombian politician and drug lord (1949–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Pablo_Escobar_Mug_%28cropped%29%28b%29.jpg/960px-Pablo_Escobar_Mug_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Pablo Escobar",
+          "rights": "Public domain · Colombian National Police",
+          "source": {
+            "title": "File:Pablo_Escobar_Mug_(cropped)(b).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APablo_Escobar_Mug_(cropped)(b).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pablo_Escobar",
+      "sources": [
+        {
+          "title": "Wikidata Q187447",
+          "url": "https://www.wikidata.org/wiki/Q187447",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Pablo Escobar – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pablo_Escobar",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q104183",
+      "category": "people",
+      "title": "Lillian Gish",
+      "summary": "Lillian Diana Gish (October 14, 1893 – February 27, 1993) was an American actress best known for her work in movies of the silent era. Her film-acting career spanned 75 years, from 1912, in silent film shorts, to 1987. Gish was dubbed the \"First Lady of the Screen\" by Vanity Fair in 1927 and is credited with pioneering fundamental film performance techniques.",
+      "quality": "verified",
+      "date": "1993-02-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-02-27"
+        },
+        {
+          "label": "Born",
+          "value": "1893"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor, actress, motion picture producers and director, screenwriter"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lillian_Gish-edit1.jpg/960px-Lillian_Gish-edit1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Lillian Gish",
+          "rights": "Public domain · Bain News Service; Uploaded by Calliopejen ; Edited by jjron .",
+          "source": {
+            "title": "File:Lillian_Gish-edit1.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALillian_Gish-edit1.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lillian_Gish",
+      "sources": [
+        {
+          "title": "Wikidata Q104183",
+          "url": "https://www.wikidata.org/wiki/Q104183",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Lillian Gish – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lillian_Gish",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q180280",
+      "category": "people",
+      "title": "Turgut Özal",
+      "summary": "Halil Turgut Özal (13 October 1927 – 17 April 1993) was a Turkish politician, bureaucrat, engineer and statesman who served as the president of Turkey from 1989 to 1993. He previously served as the prime minister of Turkey from 1983 to 1989 as the leader of the Motherland Party. He was the deputy prime minister of Turkey in the military government of Bülend Ulusu between 1980 and 1982.",
+      "quality": "verified",
+      "date": "1993-04-17",
+      "country": "TR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-04-17"
+        },
+        {
+          "label": "Born",
+          "value": "1927"
+        },
+        {
+          "label": "Known as",
+          "value": "8th President of the Republic of Turkey (1927–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Turgut Özal",
+          "rights": "CC BY 4.0 · European Communities / Christian Lambiotte",
+          "source": {
+            "title": "File:Turgut_Özal_as_Turkish_Prime_Minister.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATurgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Turgut_%C3%96zal",
+      "sources": [
+        {
+          "title": "Wikidata Q180280",
+          "url": "https://www.wikidata.org/wiki/Q180280",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Turgut Özal – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Turgut_%C3%96zal",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q217619",
+      "category": "people",
+      "title": "Anthony Burgess",
+      "summary": "John Anthony Burgess Wilson (25 February 1917 – 22 November 1993), commonly known as Anthony Burgess, was an English writer, screenwriter, and composer. Although Burgess was primarily a comic writer, his dystopian satire A Clockwork Orange remains his best-known novel. Burgess produced a number of other novels, including the Enderby quartet, and Earthly Powers.",
+      "quality": "verified",
+      "date": "1993-11-22",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-11-22"
+        },
+        {
+          "label": "Born",
+          "value": "1917"
+        },
+        {
+          "label": "Known as",
+          "value": "English writer and composer (1917–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Anthony_Burgess_appearing_on_%22After_Dark%22%2C_21_May_1988.jpg/960px-Anthony_Burgess_appearing_on_%22After_Dark%22%2C_21_May_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Anthony Burgess",
+          "rights": "CC BY-SA 3.0 · Open Media Ltd.",
+          "source": {
+            "title": "File:Anthony_Burgess_appearing_on_\"After_Dark\",_21_May_1988.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnthony_Burgess_appearing_on_%22After_Dark%22%2C_21_May_1988.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anthony_Burgess",
+      "sources": [
+        {
+          "title": "Wikidata Q217619",
+          "url": "https://www.wikidata.org/wiki/Q217619",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Anthony Burgess – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anthony_Burgess",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q218435",
+      "category": "people",
+      "title": "Zviad Gamsakhurdia",
+      "summary": "Zviad Konstantines dze Gamsakhurdia (31 March 1939 – 31 December 1993) was a Georgian politician, human rights activist, dissident, professor of English language studies and American literature at Tbilisi State University, and writer who became the first democratically elected President of Georgia in May 1991. A prominent exponent of Georgian nationalism and pan-Caucasianism, Zviad Gamsakhurdia was involved in Soviet dissident movement from his youth. His activities attracted attention of authorities in the Soviet Union and Gamsakhurdia was arrested and imprisoned numerous times.",
+      "quality": "verified",
+      "date": "1993-12-31",
+      "country": "GE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-12-31"
+        },
+        {
+          "label": "Born",
+          "value": "1939"
+        },
+        {
+          "label": "Known as",
+          "value": "Georgian politician, dissident and writer, first President of Georgia (1991–1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Zviad_Gamsakhurdia%2C_Tbilisi%2C_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Zviad Gamsakhurdia",
+          "rights": "Public domain · George barateli by George Barateli in 1989",
+          "source": {
+            "title": "File:Zviad_Gamsakhurdia,_Tbilisi,_1988.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AZviad_Gamsakhurdia%2C_Tbilisi%2C_1988.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zviad_Gamsakhurdia",
+      "sources": [
+        {
+          "title": "Wikidata Q218435",
+          "url": "https://www.wikidata.org/wiki/Q218435",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Zviad Gamsakhurdia – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zviad_Gamsakhurdia",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q84217",
+      "category": "people",
+      "title": "Rudolf Nureyev",
+      "summary": "Rudolf Khametovich Nureyev (17 March 1938 – 6 January 1993) was a Soviet-born ballet dancer and choreographer. Nureyev is widely regarded as the preeminent male ballet dancer of the 20th century, as well as one of the greatest ballet dancers of all time. Nureyev was born on a Trans-Siberian train near Lake Baikal, in Siberia, Soviet Union.",
+      "quality": "verified",
+      "date": "1993-01-06",
+      "country": "AT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-01-06"
+        },
+        {
+          "label": "Born",
+          "value": "1938"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet ballet dancer and choreographer (1938–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nureyev_9_Allan_Warren.jpg/960px-Nureyev_9_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Rudolf Nureyev",
+          "rights": "CC BY-SA 3.0 · Allan Warren",
+          "source": {
+            "title": "File:Nureyev_9_Allan_Warren.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANureyev_9_Allan_Warren.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rudolf_Nureyev",
+      "sources": [
+        {
+          "title": "Wikidata Q84217",
+          "url": "https://www.wikidata.org/wiki/Q84217",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Rudolf Nureyev – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rudolf_Nureyev",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q186273",
+      "category": "people",
+      "title": "Kōbō Abe",
+      "summary": "Kimifusa Abe (安部 公房, Abe Kimifusa; March 7, 1924 – January 22, 1993), known by his pen name Kōbō Abe (安部 公房, Abe Kōbō), was a Japanese writer, playwright and director. His 1962 novel The Woman in the Dunes was made into an award-winning film by Hiroshi Teshigahara in 1964. Abe has often been compared to Franz Kafka for his modernist sensibilities and his surreal, often nightmarish explorations of individuals in contemporary society.",
+      "quality": "verified",
+      "date": "1993-01-22",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-01-22"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "Japanese writer, playwright, photographer and inventor"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kinema-Junpo-1967-January-Special-3.jpg/960px-Kinema-Junpo-1967-January-Special-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Kōbō Abe",
+          "rights": "Public domain · キネマ旬報社",
+          "source": {
+            "title": "File:Kinema-Junpo-1967-January-Special-3.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKinema-Junpo-1967-January-Special-3.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/K%C5%8Db%C5%8D_Abe",
+      "sources": [
+        {
+          "title": "Wikidata Q186273",
+          "url": "https://www.wikidata.org/wiki/Q186273",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Kōbō Abe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/K%C5%8Db%C5%8D_Abe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q213302",
+      "category": "people",
+      "title": "Helen Hayes",
+      "summary": "Helen Hayes MacArthur (née Brown; October 10, 1900 – March 17, 1993) was an American actress. Often referred to as the \"First Lady of American Theatre\", she was the second person and first woman to win the EGOT (an Emmy, a Grammy, an Oscar, and a Tony Award), and the first person to win the Triple Crown of Acting. Hayes also received the Presidential Medal of Freedom, America's highest civilian honor, from President Ronald Reagan in 1986.",
+      "quality": "verified",
+      "date": "1993-03-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1993-03-17"
+        },
+        {
+          "label": "Born",
+          "value": "1900"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress (1900–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Helen_Hayes_1948.jpg/960px-Helen_Hayes_1948.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Helen Hayes",
+          "rights": "Public domain · Toronto Star",
+          "source": {
+            "title": "File:Helen_Hayes_1948.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHelen_Hayes_1948.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Helen_Hayes",
+      "sources": [
+        {
+          "title": "Wikidata Q213302",
+          "url": "https://www.wikidata.org/wiki/Q213302",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:52.357Z"
+        },
+        {
+          "title": "Helen Hayes – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Helen_Hayes",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "year": 1949,
+  "topic": "events",
+  "contentVersion": "cf49b41f1f4e",
+  "generatedAt": "2026-11-07T19:11:35.490Z",
+  "artifacts": [
+    {
+      "id": "wp-1949-935ca9f5ef",
+      "category": "events",
+      "title": "The first half of Giuseppe Verdi's opera Aida, conducted by legendary conductor Arturo Toscanini…",
+      "summary": "The first half of Giuseppe Verdi's opera Aida, conducted by legendary conductor Arturo Toscanini, and performed in concert (i.e. no scenery or costumes), is telecast by NBC, live from Studio 8H at Rockefeller Center. The second half is telecast a week later. This is the only complete opera that Toscanini ever conducts on television.",
+      "quality": "single-source",
+      "date": "1949-03-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-03-26"
+        },
+        {
+          "label": "About",
+          "value": "Giuseppe Verdi"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-3dd1920db2",
+      "category": "events",
+      "title": "English astronomer Fred Hoyle coins the term Big Bang (although describing the model as \"unsatisfactory\") during a BBC Third Programme…",
+      "summary": "English astronomer Fred Hoyle coins the term Big Bang (although describing the model as \"unsatisfactory\") during a BBC Third Programme radio broadcast.",
+      "quality": "single-source",
+      "date": "1949-03-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-03-28"
+        },
+        {
+          "label": "About",
+          "value": "Big Bang"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Big_Bang",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-154146e51a",
+      "category": "events",
+      "title": "The North Atlantic Treaty is signed in Washington, D.C., creating the NATO defense alliance.",
+      "summary": "The North Atlantic Treaty is signed in Washington, D.C., creating the NATO defense alliance.",
+      "quality": "single-source",
+      "date": "1949-04-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-04-04"
+        },
+        {
+          "label": "About",
+          "value": "NATO"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/NATOTreatyCopyAuthenticationPage.jpg/960px-NATOTreatyCopyAuthenticationPage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "North Atlantic Treaty",
+          "rights": "Public domain · Photo by Daniel Bright",
+          "source": {
+            "title": "File:NATOTreatyCopyAuthenticationPage.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANATOTreatyCopyAuthenticationPage.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/NATO",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-d1cf9f46c6",
+      "category": "events",
+      "title": "Rodgers and Hammerstein's South Pacific, starring Mary Martin and Ezio Pinza, opens on Broadway…",
+      "summary": "Rodgers and Hammerstein's South Pacific, starring Mary Martin and Ezio Pinza, opens on Broadway, and goes on to become Rodgers and Hammerstein's second longest-running musical. It becomes an instant classic of the musical theatre. The score's biggest hit is the song \"Some Enchanted Evening\".",
+      "quality": "single-source",
+      "date": "1949-04-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-04-07"
+        },
+        {
+          "label": "About",
+          "value": "South Pacific (musical)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ezio_Pinza_SP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ezio Pinza",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Ezio_Pinza_SP.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEzio_Pinza_SP.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/South_Pacific_(musical)",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-350128efce",
+      "category": "events",
+      "title": "George Orwell's dystopian novel Nineteen Eighty-Four is published in London.",
+      "summary": "George Orwell's dystopian novel Nineteen Eighty-Four is published in London.",
+      "quality": "single-source",
+      "date": "1949-06-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-06-08"
+        },
+        {
+          "label": "About",
+          "value": "Nineteen Eighty-Four"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Nineteen Eighty-Four",
+          "rights": "Public domain · Michael Kennard",
+          "source": {
+            "title": "File:1984_first_edition_cover.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1984_first_edition_cover.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-6bdbaeaac7",
+      "category": "events",
+      "title": "Bhutan signs a Treaty of Friendship with newly independent India, agreeing non-interference in internal affairs…",
+      "summary": "Bhutan signs a Treaty of Friendship with newly independent India, agreeing non-interference in internal affairs, but allowing India to \"guide\" its foreign policy (similar to the previous arrangements with the British administration in India).",
+      "quality": "single-source",
+      "date": "1949-08-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-08-08"
+        },
+        {
+          "label": "About",
+          "value": "Bhutan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bhutan",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-3c986f6fca",
+      "category": "events",
+      "title": "The Council of Europe meets for the first time.",
+      "summary": "The Council of Europe meets for the first time.",
+      "quality": "single-source",
+      "date": "1949-08-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-08-29"
+        },
+        {
+          "label": "About",
+          "value": "Council of Europe"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/960px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Council of Europe",
+          "rights": "Public domain · User:Verdy p , User:-xfi- , User:Paddu , User:Nightstallion , User:Funakoshi , User:Jeltz , User:Dbenbenn , User:Zscout370",
+          "source": {
+            "title": "File:Flag_of_Europe.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Europe.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Council_of_Europe",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-835eeee1b3",
+      "category": "events",
+      "title": "Film noir The Third Man, with screenplay by Graham Greene and set in Allied-occupied Vienna, is released in the United Kingdom…",
+      "summary": "Film noir The Third Man, with screenplay by Graham Greene and set in Allied-occupied Vienna, is released in the United Kingdom; it wins the 1949 Grand Prix at the Cannes Film Festival.",
+      "quality": "single-source",
+      "date": "1949-09-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-09-02"
+        },
+        {
+          "label": "About",
+          "value": "Graham Greene"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/The_Third_Man_%281949_American_theatrical_poster%29.jpg/960px-The_Third_Man_%281949_American_theatrical_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "The Third Man",
+          "rights": "Public domain · \"Copyright 1949 Selznick Releasing Organization, Inc. Country of Origin U.S.A.\"",
+          "source": {
+            "title": "File:The_Third_Man_(1949_American_theatrical_poster).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThe_Third_Man_(1949_American_theatrical_poster).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Graham_Greene",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-8a4db38583",
+      "category": "events",
+      "title": "The People's Republic of China is officially proclaimed.",
+      "summary": "The People's Republic of China is officially proclaimed.",
+      "quality": "single-source",
+      "date": "1949-10-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-10-01"
+        },
+        {
+          "label": "About",
+          "value": "China"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "China",
+          "rights": "Public domain · Zeng Liansong",
+          "source": {
+            "title": "File:Flag_of_the_People's_Republic_of_China.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_People's_Republic_of_China.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/China",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-c31a0cad5f",
+      "category": "events",
+      "title": "The German Democratic Republic (East Germany) is officially established (until 1990).",
+      "summary": "The German Democratic Republic (East Germany) is officially established (until 1990).",
+      "quality": "single-source",
+      "date": "1949-10-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-10-07"
+        },
+        {
+          "label": "About",
+          "value": "East Germany"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/East_Germany",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-5e00732bb7",
+      "category": "events",
+      "title": "The Volkswagen Type 2 panel van is unveiled in Germany.",
+      "summary": "The Volkswagen Type 2 panel van is unveiled in Germany.",
+      "quality": "single-source",
+      "date": "1949-11-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-11-12"
+        },
+        {
+          "label": "About",
+          "value": "Germany"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/960px-Flag_of_Germany.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Germany",
+          "rights": "PD",
+          "source": {
+            "title": "File:Flag_of_Germany.svg",
+            "url": "https://en.wikipedia.org/wiki/File%3AFlag_of_Germany.svg",
+            "publisher": "Wikimedia",
+            "license": "PD"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Germany",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1949-d3f9451206",
+      "category": "events",
+      "title": "KC2XAK of Bridgeport, Connecticut, becomes the first Ultra high frequency (UHF) television station to operate a daily schedule.",
+      "summary": "KC2XAK of Bridgeport, Connecticut, becomes the first Ultra high frequency (UHF) television station to operate a daily schedule.",
+      "quality": "single-source",
+      "date": "1949-12-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1949-12-29"
+        },
+        {
+          "label": "About",
+          "value": "Ultra high frequency"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ultra_high_frequency",
+      "sources": [
+        {
+          "title": "1949 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1949",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:11:19.680Z"
+        }
+      ]
+    }
+  ]
+}

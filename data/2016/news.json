@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 2016,
+  "topic": "news",
+  "contentVersion": "7d6ce44b6b2f",
+  "generatedAt": "2026-11-07T19:30:08.088Z",
+  "artifacts": [
+    {
+      "id": "hl-2016-3d4f19e66e",
+      "category": "news",
+      "title": "The Democratic Progressive Party Secured a Majority in the Legislative Yuan",
+      "summary": "In the general election of the Republic of China (Taiwan), the Democratic Progressive Party, led by Tsai Ing-wen, secured a majority in the Legislative Yuan, resulting in the first majority by a non-KMT party and the first majority won by the DPP. Tsai became the 14th President for Taiwan, and also became the first female leader in China.",
+      "quality": "verified",
+      "date": "2016-01-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-01-16"
+        },
+        {
+          "label": "Byline",
+          "value": "January 16, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "2016 Taiwanese general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_Taiwanese_general_election",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q10845966",
+          "url": "https://www.wikidata.org/wiki/Q10845966",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-9a11820387",
+      "category": "news",
+      "title": "The ESA and Roscosmos Launch the Joint ExoMars Trace Gas Orbiter",
+      "summary": "The ESA and Roscosmos launch the joint ExoMars Trace Gas Orbiter on a mission to Mars.",
+      "quality": "single-source",
+      "date": "2016-03-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-03-14"
+        },
+        {
+          "label": "Byline",
+          "value": "March 14, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "Trace Gas Orbiter"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Trace_Gas_Orbiter",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-714e753f71",
+      "category": "news",
+      "title": "Pope Francis' Apostolic Exhortation Amoris Laetitia Published in the Vatican",
+      "summary": "Pope Francis' apostolic exhortation Amoris laetitia (dated March 19) is published in the Vatican; it appears to amend the Roman Catholic Church's position on the availability of sacraments to Catholics who have divorced and contracted a civil remarriage.",
+      "quality": "single-source",
+      "date": "2016-04-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-04-08"
+        },
+        {
+          "label": "Byline",
+          "value": "April 8, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "Amoris laetitia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Amoris_laetitia",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-4f1ea97e9d",
+      "category": "news",
+      "title": "Leicester City Are Officially Confirmed Premier League Champions Against 5000:1 Odds",
+      "summary": "Leicester City are officially confirmed Premier League Champions against 5000:1 odds at the start of the season.",
+      "quality": "single-source",
+      "date": "2016-05-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-05-02"
+        },
+        {
+          "label": "Byline",
+          "value": "May 2, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "Premier League"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Premier_League",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-57fc4900f0",
+      "category": "news",
+      "title": "Malcolm Turnbull's Liberal/National Coalition Government Is Narrowly Re-Elected",
+      "summary": "2016 Australian federal election: Malcolm Turnbull's Liberal/National Coalition Government is narrowly re-elected, defeating the Labor Party led by Bill Shorten.",
+      "quality": "verified",
+      "date": "2016-07-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-07-02"
+        },
+        {
+          "label": "Byline",
+          "value": "July 2, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "2016 Australian federal election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_Australian_federal_election",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q17016874",
+          "url": "https://www.wikidata.org/wiki/Q17016874",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-a86814e2e5",
+      "category": "news",
+      "title": "The Brazilian Senate Votes to Impeach the President of Brazil Dilma Rousseff",
+      "summary": "The Brazilian Senate votes (61–20) to impeach the President of Brazil Dilma Rousseff. The Vice President of Brazil, Michel Temer, who had assumed the presidential powers and duties as Acting President of Brazil during Rousseff's suspension, takes office for the remainder of her term.",
+      "quality": "single-source",
+      "date": "2016-08-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-08-31"
+        },
+        {
+          "label": "Byline",
+          "value": "August 31, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "Dilma Rousseff"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dilma_Rousseff",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-d7faf39f0c",
+      "category": "news",
+      "title": "Annular Solar Eclipse Was Visible from Gabon the Democratic Republic of Congo",
+      "summary": "An annular solar eclipse was visible from Gabon, the Republic of the Congo, the Democratic Republic of Congo, Tanzania, Mozambique and Madagascar.",
+      "quality": "verified",
+      "date": "2016-09-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-09-01"
+        },
+        {
+          "label": "Byline",
+          "value": "September 1, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of September 1, 2016"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_September_1%2C_2016",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q1314098",
+          "url": "https://www.wikidata.org/wiki/Q1314098",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-dac99ed3d8",
+      "category": "news",
+      "title": "The Maldives Announces Its Decision to Withdraw from the Commonwealth of Nations",
+      "summary": "The Maldives announces its decision to withdraw from the Commonwealth of Nations.",
+      "quality": "single-source",
+      "date": "2016-10-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-10-13"
+        },
+        {
+          "label": "Byline",
+          "value": "October 13, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "Maldives"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Maldives",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-cfbdb2cd39",
+      "category": "news",
+      "title": "Government of India Announces the Demonetisation of ₹1000 and ₹500 Banknotes",
+      "summary": "The government of India announces the demonetisation of ₹1000 and ₹500 banknotes, causing prolonged cash shortages in the weeks that follow and significant disruption throughout the economy.",
+      "quality": "verified",
+      "date": "2016-11-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-11-08"
+        },
+        {
+          "label": "Byline",
+          "value": "November 8, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "2016 Indian banknote demonetisation"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2016_Indian_banknote_demonetisation",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q27794967",
+          "url": "https://www.wikidata.org/wiki/Q27794967",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2016-7880952fbd",
+      "category": "news",
+      "title": "South Korean President Park Geun-Hye Suspended After MPs Vote to Impeach Her",
+      "summary": "South Korean President Park Geun-hye is suspended after MPs vote to impeach her, following a political scandal.",
+      "quality": "verified",
+      "date": "2016-12-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2016-12-09"
+        },
+        {
+          "label": "Byline",
+          "value": "December 9, 2016 · Wikipedia, events of 2016"
+        },
+        {
+          "label": "About",
+          "value": "Impeachment of Park Geun-hye"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Impeachment_of_Park_Geun-hye",
+      "sources": [
+        {
+          "title": "2016 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:08.962Z"
+        },
+        {
+          "title": "Wikidata Q27942570",
+          "url": "https://www.wikidata.org/wiki/Q27942570",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

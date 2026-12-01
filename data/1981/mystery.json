@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 1981,
+  "topic": "mystery",
+  "contentVersion": "62a540c2715f",
+  "generatedAt": "2026-11-06T07:17:05.819Z",
+  "artifacts": [
+    {
+      "id": "ufo-trans-en-provence-case",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Trans-en-Provence case",
+      "summary": "Retired contractor, Renato Nicolai reported the landing of a flying object near his home to local police. Renato believed it to be a military craft.",
+      "quality": "single-source",
+      "date": "1981-01-08",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1981-01-08"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "France; Trans-en-Provence, Provence-Alpes-Côte d'Azur"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Trans-en-Provence_case",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Trans-en-Provence case – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Trans-en-Provence_case",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

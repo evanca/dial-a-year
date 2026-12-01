@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "year": 1995,
+  "topic": "events",
+  "contentVersion": "87d16dcb5fef",
+  "generatedAt": "2026-11-07T19:24:09.419Z",
+  "artifacts": [
+    {
+      "id": "wp-1995-b4bf25ed3c",
+      "category": "events",
+      "title": "The World Youth Day 1995 festival is held in Manila, Philippines…",
+      "summary": "The World Youth Day 1995 festival is held in Manila, Philippines, culminating in 5 million people gathering for John Paul II's concluding mass in Quirino Grandstand.",
+      "quality": "verified",
+      "date": "1995-01-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-01-10"
+        },
+        {
+          "label": "About",
+          "value": "World Youth Day 1995"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/World_Youth_Day_1995",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        },
+        {
+          "title": "Wikidata Q2705677",
+          "url": "https://www.wikidata.org/wiki/Q2705677",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-f98eeb9826",
+      "category": "events",
+      "title": "Norwegian rocket incident: A rocket launched from the space exploration centre at Andøya, Norway…",
+      "summary": "Norwegian rocket incident: A rocket launched from the space exploration centre at Andøya, Norway, is briefly interpreted by the Russians as an incoming attack.",
+      "quality": "verified",
+      "date": "1995-01-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-01-25"
+        },
+        {
+          "label": "About",
+          "value": "Norwegian rocket incident"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Norwegian_rocket_incident",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        },
+        {
+          "title": "Wikidata Q2632754",
+          "url": "https://www.wikidata.org/wiki/Q2632754",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-8f081ec869",
+      "category": "events",
+      "title": "Astronaut Norman Thagard becomes the first American to ride into space aboard a Russian launch vehicle (the Soyuz TM-21)…",
+      "summary": "Astronaut Norman Thagard becomes the first American to ride into space aboard a Russian launch vehicle (the Soyuz TM-21), lifting off from the Baikonur Cosmodrome in Kazakhstan.",
+      "quality": "single-source",
+      "date": "1995-03-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-03-14"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz TM-21"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Soyuz-TM_during_STS-71.jpg/960px-Soyuz-TM_during_STS-71.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Soyuz TM-21",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Soyuz-TM_during_STS-71.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASoyuz-TM_during_STS-71.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_TM-21",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-576a4613c0",
+      "category": "events",
+      "title": "English football team Everton win the FA Cup, beating reigning champions Manchester United with a score of 1 – 0.",
+      "summary": "English football team Everton win the FA Cup, beating reigning champions Manchester United with a score of 1 – 0. A goal at 30 minutes by Paul Rideout secured the win for Everton their first major trophy in 8 years and also constituted their last title ever since.",
+      "quality": "single-source",
+      "date": "1995-05-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-05-20"
+        },
+        {
+          "label": "About",
+          "value": "Manchester United F.C."
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-4c80e3475b",
+      "category": "events",
+      "title": "The 1995 Rugby World Cup takes place in South Africa and is won by the host nation after beating New Zealand in the final…",
+      "summary": "The 1995 Rugby World Cup takes place in South Africa and is won by the host nation after beating New Zealand in the final; this was the Springboks tournament debut after World Rugby lifted their ban following the end of apartheid.",
+      "quality": "verified",
+      "date": "1995-05-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-05-25"
+        },
+        {
+          "label": "About",
+          "value": "1995 Rugby World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1995_Rugby_World_Cup",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        },
+        {
+          "title": "Wikidata Q1130017",
+          "url": "https://www.wikidata.org/wiki/Q1130017",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-4e57244c3a",
+      "category": "events",
+      "title": "The IOC selects Salt Lake City to host the 2002 Winter Olympics.",
+      "summary": "The IOC selects Salt Lake City to host the 2002 Winter Olympics.",
+      "quality": "single-source",
+      "date": "1995-06-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-06-16"
+        },
+        {
+          "label": "About",
+          "value": "2002 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2002_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-95e494df11",
+      "category": "events",
+      "title": "STS-71: Space Shuttle Atlantis docks with the Russian Mir space station for the first time.",
+      "summary": "STS-71: Space Shuttle Atlantis docks with the Russian Mir space station for the first time.",
+      "quality": "single-source",
+      "date": "1995-06-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-06-29"
+        },
+        {
+          "label": "About",
+          "value": "STS-71"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Atlantis_docked_to_MIR_-_GPN-2000-001315.jpg/960px-Atlantis_docked_to_MIR_-_GPN-2000-001315.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "STS-71",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Atlantis_docked_to_MIR_-_GPN-2000-001315.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAtlantis_docked_to_MIR_-_GPN-2000-001315.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-71",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-1410aba806",
+      "category": "events",
+      "title": "Croatian forces, with the cooperation of the ARBiH, launch Operation Storm against rebel forces of the Republic of Serbian Krajina…",
+      "summary": "Croatian forces, with the cooperation of the ARBiH, launch Operation Storm against rebel forces of the Republic of Serbian Krajina, which subsequently ceases to exist as a political entity.",
+      "quality": "verified",
+      "date": "1995-08-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-08-04"
+        },
+        {
+          "label": "About",
+          "value": "Operation Storm"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Map_49_-_Croatia_-_Operation_Oluja%2C_4-8_August_1995.jpg/960px-Map_49_-_Croatia_-_Operation_Oluja%2C_4-8_August_1995.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Operation Storm",
+          "rights": "Public domain · CIA, from \"Balkan Battlegrounds\", 2003",
+          "source": {
+            "title": "File:Map_49_-_Croatia_-_Operation_Oluja,_4-8_August_1995.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMap_49_-_Croatia_-_Operation_Oluja%2C_4-8_August_1995.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Operation_Storm",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        },
+        {
+          "title": "Wikidata Q769377",
+          "url": "https://www.wikidata.org/wiki/Q769377",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-76b2cf564b",
+      "category": "events",
+      "title": "Microsoft releases Windows 95 to the public.",
+      "summary": "Microsoft releases Windows 95 to the public.",
+      "quality": "single-source",
+      "date": "1995-08-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-08-24"
+        },
+        {
+          "label": "About",
+          "value": "Windows 95"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_95",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-f6aef3b69d",
+      "category": "events",
+      "title": "The European Parliament elects the first European Ombudsman, Jacob Söderman, who takes up office this month.",
+      "summary": "The European Parliament elects the first European Ombudsman, Jacob Söderman, who takes up office this month.",
+      "quality": "partial",
+      "date": "1995-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-09"
+        },
+        {
+          "label": "About",
+          "value": "European Ombudsman"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/European_Ombudsman",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-eb692db50d",
+      "category": "events",
+      "title": "Quebec independentists narrowly lose a referendum for a mandate to negotiate independence from Canada.",
+      "summary": "Quebec independentists narrowly lose a referendum for a mandate to negotiate independence from Canada.",
+      "quality": "verified",
+      "date": "1995-10-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-10-30"
+        },
+        {
+          "label": "About",
+          "value": "1995 Quebec referendum"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Quebec_referendum%2C_1995_-_Results_By_Riding.svg/960px-Quebec_referendum%2C_1995_-_Results_By_Riding.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1995 Quebec referendum",
+          "rights": "CC BY-SA 4.0 · DrRandomFactor",
+          "source": {
+            "title": "File:Quebec_referendum,_1995_-_Results_By_Riding.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AQuebec_referendum%2C_1995_-_Results_By_Riding.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1995_Quebec_referendum",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        },
+        {
+          "title": "Wikidata Q943044",
+          "url": "https://www.wikidata.org/wiki/Q943044",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1995-283564533a",
+      "category": "events",
+      "title": "Israeli Prime Minister Yitzhak Rabin is assassinated at a peace rally in Tel Aviv.",
+      "summary": "Israeli Prime Minister Yitzhak Rabin is assassinated at a peace rally in Tel Aviv.",
+      "quality": "verified",
+      "date": "1995-11-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1995-11-04"
+        },
+        {
+          "label": "About",
+          "value": "Assassination of Yitzhak Rabin"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Assassination_of_Prime_Minister_Yitzhak_Rabin%2C_1995_Dan_Hadani_Archive.jpg/960px-Assassination_of_Prime_Minister_Yitzhak_Rabin%2C_1995_Dan_Hadani_Archive.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Assassination of Yitzhak Rabin",
+          "rights": "CC BY 4.0 · Israel Press and Photo Agency (I.P.P.A.) photographer",
+          "source": {
+            "title": "File:Assassination_of_Prime_Minister_Yitzhak_Rabin,_1995_Dan_Hadani_Archive.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAssassination_of_Prime_Minister_Yitzhak_Rabin%2C_1995_Dan_Hadani_Archive.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Assassination_of_Yitzhak_Rabin",
+      "sources": [
+        {
+          "title": "1995 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1995",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:10.259Z"
+        },
+        {
+          "title": "Wikidata Q2608162",
+          "url": "https://www.wikidata.org/wiki/Q2608162",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

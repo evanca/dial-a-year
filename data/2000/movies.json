@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2000,
+  "topic": "movies",
+  "contentVersion": "061766501c07",
+  "generatedAt": "2026-11-07T19:25:02.855Z",
+  "artifacts": [
+    {
+      "id": "tmdb-9532",
+      "category": "movies",
+      "horror": true,
+      "title": "Final Destination",
+      "summary": "After a teenager has a terrifying vision of him and his friends dying in a plane crash, he prevents the accident only to have Death hunt them down, one by one.",
+      "quality": "single-source",
+      "date": "2000-03-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-03-17"
+        },
+        {
+          "label": "Director",
+          "value": "James Wong"
+        },
+        {
+          "label": "Starring",
+          "value": "Devon Sawa, Ali Larter, Kerr Smith"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1mXhlQMnlfvJ2frxTjZSQNnA9Vp.jpg",
+          "alt": "Poster for Final Destination",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Final Destination – TMDB",
+            "url": "https://www.themoviedb.org/movie/9532",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9532",
+      "sources": [
+        {
+          "title": "Final Destination – TMDB",
+          "url": "https://www.themoviedb.org/movie/9532",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-98",
+      "category": "movies",
+      "title": "Gladiator",
+      "summary": "After the death of Emperor Marcus Aurelius, his devious son takes power and demotes Maximus, one of Rome's most capable generals who Marcus preferred.",
+      "quality": "single-source",
+      "date": "2000-05-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-05-04"
+        },
+        {
+          "label": "Director",
+          "value": "Ridley Scott"
+        },
+        {
+          "label": "Starring",
+          "value": "Russell Crowe, Joaquin Phoenix, Connie Nielsen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+          "alt": "Poster for Gladiator",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gladiator – TMDB",
+            "url": "https://www.themoviedb.org/movie/98",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/98",
+      "sources": [
+        {
+          "title": "Gladiator – TMDB",
+          "url": "https://www.themoviedb.org/movie/98",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1359",
+      "category": "movies",
+      "title": "American Psycho",
+      "summary": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
+      "quality": "single-source",
+      "date": "2000-04-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-04-13"
+        },
+        {
+          "label": "Director",
+          "value": "Mary Harron"
+        },
+        {
+          "label": "Starring",
+          "value": "Christian Bale, Justin Theroux, Josh Lucas"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
+          "alt": "Poster for American Psycho",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "American Psycho – TMDB",
+            "url": "https://www.themoviedb.org/movie/1359",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1359",
+      "sources": [
+        {
+          "title": "American Psycho – TMDB",
+          "url": "https://www.themoviedb.org/movie/1359",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8358",
+      "category": "movies",
+      "title": "Cast Away",
+      "summary": "Chuck Noland, a top international manager for FedEx, and Kelly, a Ph.D. student, are in love and heading towards marriage.",
+      "quality": "single-source",
+      "date": "2000-12-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-12-22"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Zemeckis"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hanks, Helen Hunt, Nick Searcy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7lLJgKnAicAcR5UEuo8xhSMj18w.jpg",
+          "alt": "Poster for Cast Away",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cast Away – TMDB",
+            "url": "https://www.themoviedb.org/movie/8358",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8358",
+      "sources": [
+        {
+          "title": "Cast Away – TMDB",
+          "url": "https://www.themoviedb.org/movie/8358",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-641",
+      "category": "movies",
+      "title": "Requiem for a Dream",
+      "summary": "The drug-induced utopias of four Coney Island residents are shattered when their addictions run deep.",
+      "quality": "single-source",
+      "date": "2000-10-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-10-06"
+        },
+        {
+          "label": "Director",
+          "value": "Darren Aronofsky"
+        },
+        {
+          "label": "Starring",
+          "value": "Ellen Burstyn, Jared Leto, Jennifer Connelly"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9BTwsLaMVHOGFlmsSlx5QYCaXb.jpg",
+          "alt": "Poster for Requiem for a Dream",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Requiem for a Dream – TMDB",
+            "url": "https://www.themoviedb.org/movie/641",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/641",
+      "sources": [
+        {
+          "title": "Requiem for a Dream – TMDB",
+          "url": "https://www.themoviedb.org/movie/641",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-107",
+      "category": "movies",
+      "title": "Snatch",
+      "summary": "Unscrupulous boxing promoters, violent bookies, a Russian gangster, incompetent amateur robbers, and supposedly Jewish jewellers fight to track down a priceless stolen diamond.",
+      "quality": "single-source",
+      "date": "2000-09-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-09-01"
+        },
+        {
+          "label": "Director",
+          "value": "Guy Ritchie"
+        },
+        {
+          "label": "Starring",
+          "value": "Jason Statham, Alan Ford, Stephen Graham"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg",
+          "alt": "Poster for Snatch",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Snatch – TMDB",
+            "url": "https://www.themoviedb.org/movie/107",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/107",
+      "sources": [
+        {
+          "title": "Snatch – TMDB",
+          "url": "https://www.themoviedb.org/movie/107",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9741",
+      "category": "movies",
+      "title": "Unbreakable",
+      "summary": "An ordinary man makes an extraordinary discovery when a train accident leaves his fellow passengers dead — and him unscathed.",
+      "quality": "single-source",
+      "date": "2000-11-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-11-22"
+        },
+        {
+          "label": "Director",
+          "value": "M. Night Shyamalan"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Willis, Samuel L. Jackson, Robin Wright"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/mLuehrGLiK5zFCyRmDDOH6gbfPf.jpg",
+          "alt": "Poster for Unbreakable",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Unbreakable – TMDB",
+            "url": "https://www.themoviedb.org/movie/9741",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9741",
+      "sources": [
+        {
+          "title": "Unbreakable – TMDB",
+          "url": "https://www.themoviedb.org/movie/9741",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8871",
+      "category": "movies",
+      "title": "How the Grinch Stole Christmas",
+      "summary": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+      "quality": "single-source",
+      "date": "2000-11-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-11-17"
+        },
+        {
+          "label": "Director",
+          "value": "Ron Howard"
+        },
+        {
+          "label": "Starring",
+          "value": "Jim Carrey, Taylor Momsen, Jeffrey Tambor"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+          "alt": "Poster for How the Grinch Stole Christmas",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "How the Grinch Stole Christmas – TMDB",
+            "url": "https://www.themoviedb.org/movie/8871",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8871",
+      "sources": [
+        {
+          "title": "How the Grinch Stole Christmas – TMDB",
+          "url": "https://www.themoviedb.org/movie/8871",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4247",
+      "category": "movies",
+      "title": "Scary Movie",
+      "summary": "A familiar-looking group of teenagers find themselves being stalked by a more-than-vaguely recognizable masked killer!",
+      "quality": "single-source",
+      "date": "2000-07-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-07-07"
+        },
+        {
+          "label": "Director",
+          "value": "Keenen Ivory Wayans"
+        },
+        {
+          "label": "Starring",
+          "value": "Anna Faris, Regina Hall, Marlon Wayans"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fVQFPRuw3yWXojYDJvA5EoFjUOY.jpg",
+          "alt": "Poster for Scary Movie",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Scary Movie – TMDB",
+            "url": "https://www.themoviedb.org/movie/4247",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4247",
+      "sources": [
+        {
+          "title": "Scary Movie – TMDB",
+          "url": "https://www.themoviedb.org/movie/4247",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-955",
+      "category": "movies",
+      "title": "Mission: Impossible II",
+      "summary": "With computer genius Luther Stickell at his side and a beautiful thief on his mind, agent Ethan Hunt races across Australia and Spain to stop a former IMF agent from unleashing a genetically engineered biological weapon called Chimera.",
+      "quality": "single-source",
+      "date": "2000-05-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2000-05-24"
+        },
+        {
+          "label": "Director",
+          "value": "John Woo"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Cruise, Dougray Scott, Thandiwe Newton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hfnrual76gPeNFduhD4xzHWpfTw.jpg",
+          "alt": "Poster for Mission: Impossible II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mission: Impossible II – TMDB",
+            "url": "https://www.themoviedb.org/movie/955",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:03.335Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/955",
+      "sources": [
+        {
+          "title": "Mission: Impossible II – TMDB",
+          "url": "https://www.themoviedb.org/movie/955",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:03.335Z"
+        }
+      ]
+    }
+  ]
+}

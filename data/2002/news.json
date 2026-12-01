@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 2002,
+  "topic": "news",
+  "contentVersion": "1c3b842427cf",
+  "generatedAt": "2026-11-07T19:25:33.190Z",
+  "artifacts": [
+    {
+      "id": "hl-2002-746444990e",
+      "category": "news",
+      "title": "NASA Launches the Reuven Ramaty High Energy Solar Spectroscopic Imager",
+      "summary": "NASA launches the Reuven Ramaty High Energy Solar Spectroscopic Imager as part of the Explorers Program.",
+      "quality": "single-source",
+      "date": "2002-02-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-02-05"
+        },
+        {
+          "label": "Byline",
+          "value": "February 5, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "Reuven Ramaty High Energy Solar Spectroscopic Imager"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Reuven_Ramaty_High_Energy_Solar_Spectroscopic_Imager",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-716c88ea0d",
+      "category": "news",
+      "title": "The Tribute in Light Installed at the World Trade Center Site",
+      "summary": "The Tribute in Light is installed at the World Trade Center site in New York City.",
+      "quality": "single-source",
+      "date": "2002-03-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-03-11"
+        },
+        {
+          "label": "Byline",
+          "value": "March 11, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "Tribute in Light"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tribute_in_Light",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-170985014a",
+      "category": "news",
+      "title": "South African Mark Shuttleworth Blasts off from the Baikonur Cosmodrome",
+      "summary": "South African Mark Shuttleworth blasts off from the Baikonur Cosmodrome on the Soyuz TM-34, becoming the first African space tourist.",
+      "quality": "single-source",
+      "date": "2002-04-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-04-25"
+        },
+        {
+          "label": "Byline",
+          "value": "April 25, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz TM-34"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_TM-34",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-7805ec96f2",
+      "category": "news",
+      "title": "NASA Launches the Aqua Satellite as Part of the Earth Observing System",
+      "summary": "NASA launches the Aqua satellite as part of the Earth Observing System.",
+      "quality": "single-source",
+      "date": "2002-05-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-05-04"
+        },
+        {
+          "label": "Byline",
+          "value": "May 4, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "Aqua (satellite)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aqua_(satellite)",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-529fc897f8",
+      "category": "news",
+      "title": "Afghanistan Changes Its Official Longform Name",
+      "summary": "Afghanistan changes its official longform name to the Transitional Islamic State of Afghanistan.",
+      "quality": "single-source",
+      "date": "2002-06-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-06-13"
+        },
+        {
+          "label": "Byline",
+          "value": "June 13, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "Transitional Islamic State of Afghanistan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Transitional_Islamic_State_of_Afghanistan",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-4792ac0ead",
+      "category": "news",
+      "title": "NASA Launches the CONTOUR Satellite but Loses Contact",
+      "summary": "NASA launches the CONTOUR satellite but loses contact.",
+      "quality": "single-source",
+      "date": "2002-07-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-07-03"
+        },
+        {
+          "label": "Byline",
+          "value": "July 3, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "CONTOUR"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/CONTOUR",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-8d6e352d7c",
+      "category": "news",
+      "title": "Hurricane Isidore Crosses Cuba and Louisiana",
+      "summary": "Hurricane Isidore crosses Cuba, the Yucatán Peninsula, and Louisiana.",
+      "quality": "verified",
+      "date": "2002-09-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-09-14"
+        },
+        {
+          "label": "Byline",
+          "value": "September 14, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "Hurricane Isidore"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hurricane_Isidore",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q723307",
+          "url": "https://www.wikidata.org/wiki/Q723307",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-b0f6013f25",
+      "category": "news",
+      "title": "Luiz Inácio Lula da Silva Elected President of Brazil",
+      "summary": "2002 Brazilian general election: Luiz Inácio Lula da Silva is elected President of Brazil.",
+      "quality": "verified",
+      "date": "2002-10-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-10-27"
+        },
+        {
+          "label": "Byline",
+          "value": "October 27, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "2002 Brazilian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2002_Brazilian_general_election",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q3722534",
+          "url": "https://www.wikidata.org/wiki/Q3722534",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-0596360ee4",
+      "category": "news",
+      "title": "The United Nations Security Council Unanimously Adopts Resolution 1441, Forcing Iraq",
+      "summary": "The United Nations Security Council unanimously adopts Resolution 1441, forcing Iraq to either disarm or face \"serious consequences\". Iraq agrees to the terms of the resolution on November 13.",
+      "quality": "single-source",
+      "date": "2002-11-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-11-08"
+        },
+        {
+          "label": "Byline",
+          "value": "November 8, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "United Nations Security Council Resolution 1441"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1441",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2002-fb6b72d8cc",
+      "category": "news",
+      "title": "Kenya Holds Its First Free Elections",
+      "summary": "2002 Kenyan general election: Kenya holds its first free elections, ousting the dominant Kenya African National Union Party following a victory of the National Rainbow Coalition.",
+      "quality": "verified",
+      "date": "2002-12-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2002-12-27"
+        },
+        {
+          "label": "Byline",
+          "value": "December 27, 2002 · Wikipedia, events of 2002"
+        },
+        {
+          "label": "About",
+          "value": "2002 Kenyan general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2002_Kenyan_general_election",
+      "sources": [
+        {
+          "title": "2002 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:34.283Z"
+        },
+        {
+          "title": "Wikidata Q1144639",
+          "url": "https://www.wikidata.org/wiki/Q1144639",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

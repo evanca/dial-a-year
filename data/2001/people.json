@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 2001,
+  "topic": "people",
+  "contentVersion": "e8251e3f6437",
+  "generatedAt": "2026-11-07T19:25:15.738Z",
+  "artifacts": [
+    {
+      "id": "wd-q2643",
+      "category": "people",
+      "title": "George Harrison",
+      "summary": "George Harrison (25 February 1943 – 29 November 2001) was an English musician who achieved international fame with the Beatles, in which he initially played lead guitar and later adopted rhythm and bass guitar, organ, and non-Western instruments. Known as \"the quiet Beatle\", Harrison played a significant role in shaping the band's musical direction and established a successful solo career, particularly through his interest in Eastern musical influences. Although most of the band's songs were written by John Lennon and Paul McCartney, most Beatles albums contained at least one Harrison composition.",
+      "quality": "verified",
+      "date": "2001-11-29",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-11-29"
+        },
+        {
+          "label": "Born",
+          "value": "1943"
+        },
+        {
+          "label": "Known as",
+          "value": "English musician and member of the Beatles (1943–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/George-wa-portrait.jpg/960px-George-wa-portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "George Harrison",
+          "rights": "Public domain · John Kelly",
+          "source": {
+            "title": "File:George-wa-portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeorge-wa-portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/George_Harrison",
+      "sources": [
+        {
+          "title": "Wikidata Q2643",
+          "url": "https://www.wikidata.org/wiki/Q2643",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "George Harrison – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q154545",
+      "category": "people",
+      "title": "Léopold Sédar Senghor",
+      "summary": "Léopold Sédar Senghor (9 October 1906 – 20 December 2001) was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980. Ideologically an African socialist, Senghor was one of the major theoreticians of Négritude. He was a proponent of African culture, black identity, and African empowerment within the framework of French-African ties.",
+      "quality": "verified",
+      "date": "2001-12-20",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-12-20"
+        },
+        {
+          "label": "Born",
+          "value": "1906"
+        },
+        {
+          "label": "Known as",
+          "value": "first president of Senegal, poet, and cultural theorist (1906–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/UNESCO_History%2C_Visite_de_S._Exc._M._L%C3%A9opold_Sedar_Senghor%2C_Pr%C3%A9sident_de_la_R%C3%A9publique_du_S%C3%A9n%C3%A9gal_-_UNESCO_-_PHOTO0000002688_0001_%28cropped%29.tiff/lossy-page1-960px-UNESCO_History%2C_Visite_de_S._Exc._M._L%C3%A9opold_Sedar_Senghor%2C_Pr%C3%A9sident_de_la_R%C3%A9publique_du_S%C3%A9n%C3%A9gal_-_UNESCO_-_PHOTO0000002688_0001_%28cropped%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Léopold Sédar Senghor",
+          "rights": "CC BY-SA 3.0 igo · Dominique Roger",
+          "source": {
+            "title": "File:UNESCO_History,_Visite_de_S._Exc._M._Léopold_Sedar_Senghor,_Président_de_la_République_du_Sénégal_-_UNESCO_-_PHOTO0000002688_0001_(cropped).tiff",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUNESCO_History%2C_Visite_de_S._Exc._M._L%C3%A9opold_Sedar_Senghor%2C_Pr%C3%A9sident_de_la_R%C3%A9publique_du_S%C3%A9n%C3%A9gal_-_UNESCO_-_PHOTO0000002688_0001_(cropped).tiff",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 igo"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/L%C3%A9opold_S%C3%A9dar_Senghor",
+      "sources": [
+        {
+          "title": "Wikidata Q154545",
+          "url": "https://www.wikidata.org/wiki/Q154545",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Léopold Sédar Senghor – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/L%C3%A9opold_S%C3%A9dar_Senghor",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q102071",
+      "category": "people",
+      "title": "Tove Jansson",
+      "summary": "Tove Marika Jansson (9 August 1914 – 27 June 2001) was a Finland-Swedish author, novelist and comic strip author, painter and illustrator. Brought up by artistic parents, her mother an illustrator and postage stamp designer, her father a sculptor, Jansson studied art from 1930 to 1938 in Helsinki, Stockholm, and Paris. She held her first solo art exhibition in 1943.",
+      "quality": "verified",
+      "date": "2001-06-27",
+      "country": "FI",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-06-27"
+        },
+        {
+          "label": "Born",
+          "value": "1914"
+        },
+        {
+          "label": "Known as",
+          "value": "Finnish children's writer and illustrator (1914–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tove_Jansson_with_flower_crown_001.tiff/lossy-page1-960px-Tove_Jansson_with_flower_crown_001.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Tove Jansson",
+          "rights": "CC BY 3.0 · Per Olov Jansson",
+          "source": {
+            "title": "File:Tove_Jansson_with_flower_crown_001.tiff",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATove_Jansson_with_flower_crown_001.tiff",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tove_Jansson",
+      "sources": [
+        {
+          "title": "Wikidata Q102071",
+          "url": "https://www.wikidata.org/wiki/Q102071",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Tove Jansson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tove_Jansson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83484",
+      "category": "people",
+      "title": "Anthony Quinn",
+      "summary": "Manuel Antonio Rodolfo Quinn Oaxaca (April 21, 1915 – June 3, 2001), known as Anthony Quinn, was a Mexican and American actor. He was known for his portrayal of earthy, passionate characters \"marked by a brutal and elemental virility\" in over 100 film, television and stage roles between 1936 and 2001. His accolades include two Academy Awards and a Cecil B. DeMille Award, in addition to nominations for two BAFTAs, five Golden Globes, a Tony Award, and a Primetime Emmy Award.",
+      "quality": "verified",
+      "date": "2001-06-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-06-03"
+        },
+        {
+          "label": "Born",
+          "value": "1915"
+        },
+        {
+          "label": "Known as",
+          "value": "Mexican and American actor (1915–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Anthony_Quinn_around_the_1960s.jpg/960px-Anthony_Quinn_around_the_1960s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Anthony Quinn",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Anthony_Quinn_around_the_1960s.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnthony_Quinn_around_the_1960s.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anthony_Quinn",
+      "sources": [
+        {
+          "title": "Wikidata Q83484",
+          "url": "https://www.wikidata.org/wiki/Q83484",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Anthony Quinn – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anthony_Quinn",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q94123",
+      "category": "people",
+      "title": "Jack Lemmon",
+      "summary": "John Uhler Lemmon III (February 8, 1925 – June 27, 2001) was an American actor. Considered proficient in both dramatic and comic roles, he was known for his anxious, middle-class everyman screen persona in comedy-drama films. He received numerous accolades including two Academy Awards, five Golden Globe Awards, three BAFTA Awards, two Primetime Emmy Awards and one Volpi Cup.",
+      "quality": "verified",
+      "date": "2001-06-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-06-27"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1925–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jack_Lemmon_-_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jack Lemmon",
+          "rights": "Public domain · Wire photo",
+          "source": {
+            "title": "File:Jack_Lemmon_-_1968.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJack_Lemmon_-_1968.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jack_Lemmon",
+      "sources": [
+        {
+          "title": "Wikidata Q94123",
+          "url": "https://www.wikidata.org/wiki/Q94123",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Jack Lemmon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jack_Lemmon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q184440",
+      "category": "people",
+      "title": "Jorge Amado",
+      "summary": "Jorge Leal Amado de Faria (ZHOR-zhee; 10 August 1912 – 6 August 2001), known as Jorge Amado, was a Brazilian writer of the modernist school. He remains the best-known of modern Brazilian writers, with his work having been translated into some 49 languages and popularized in film, including Dona Flor and Her Two Husbands in 1976, and having been nominated for the Nobel Prize in Literature at least seven times. His work reflects the image of a Mestiço Brazil and is marked by religious syncretism.",
+      "quality": "verified",
+      "date": "2001-08-06",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-08-06"
+        },
+        {
+          "label": "Born",
+          "value": "1912"
+        },
+        {
+          "label": "Known as",
+          "value": "Brazilian writer (1912–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jorge_Amado%2C_gtfy.00010.jpg/960px-Jorge_Amado%2C_gtfy.00010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jorge Amado",
+          "rights": "Public domain · Bernard Gotfryd",
+          "source": {
+            "title": "File:Jorge_Amado,_gtfy.00010.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJorge_Amado%2C_gtfy.00010.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jorge_Amado",
+      "sources": [
+        {
+          "title": "Wikidata Q184440",
+          "url": "https://www.wikidata.org/wiki/Q184440",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Jorge Amado – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jorge_Amado",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q200029",
+      "category": "people",
+      "title": "Ahmad Shah Massoud",
+      "summary": "Ahmad Shah Massoud (c. 1953 – 9 September 2001) was an Afghan military leader and politician. Known as the \"Lion of Panjshir\", he was the foremost commander of the Afghan mujahideen against Soviet occupation during the Soviet–Afghan War from 1979 to 1989. Later, in the 1990s, he led the government's military wing against rival militias, and actively fought against the Taliban and their allies, from the time the regime rose to power in 1996, and until his assassination in 2001.",
+      "quality": "verified",
+      "date": "2001-09-09",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-09-09"
+        },
+        {
+          "label": "Born",
+          "value": "1953"
+        },
+        {
+          "label": "Known as",
+          "value": "Tajik military leader (1953–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ahmad_Shah_Massoud_EP_2001_%285%29_%28cropped%29.jpg/960px-Ahmad_Shah_Massoud_EP_2001_%285%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ahmad Shah Massoud",
+          "rights": "European Parliament · European Parliament",
+          "source": {
+            "title": "File:Ahmad_Shah_Massoud_EP_2001_(5)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAhmad_Shah_Massoud_EP_2001_(5)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "European Parliament"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ahmad_Shah_Massoud",
+      "sources": [
+        {
+          "title": "Wikidata Q200029",
+          "url": "https://www.wikidata.org/wiki/Q200029",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Ahmad Shah Massoud – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ahmad_Shah_Massoud",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q11617",
+      "category": "people",
+      "title": "Aaliyah",
+      "summary": "Aaliyah Dana Haughton ( ah-LEE-ə; January 16, 1979 – August 25, 2001) was an American singer, actress, dancer, and model. Known as the \"Princess of R&B\" and \"Queen of Urban Pop\", she is credited with helping to redefine contemporary R&B, pop, and hip-hop. Her accolades include three American Music Awards and two MTV VMAs, along with five Grammy Award nominations.",
+      "quality": "verified",
+      "date": "2001-08-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-08-25"
+        },
+        {
+          "label": "Born",
+          "value": "1979"
+        },
+        {
+          "label": "Known as",
+          "value": "American R&B singer (1979–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Aaliyah-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Aaliyah",
+          "rights": "CC BY-SA 3.0 · mika-photography.com",
+          "source": {
+            "title": "File:Aaliyah-02.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAaliyah-02.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aaliyah",
+      "sources": [
+        {
+          "title": "Wikidata Q11617",
+          "url": "https://www.wikidata.org/wiki/Q11617",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Aaliyah – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aaliyah",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83557",
+      "category": "people",
+      "title": "Nikolay Basov",
+      "summary": "Nikolay Gennadiyevich Basov (14 December 1922 – 1 July 2001) was a Soviet physicist and educator. For his fundamental work in the field of quantum electronics that led to the development of laser and maser, Basov shared the 1964 Nobel Prize in Physics with Alexander Prokhorov and Charles Hard Townes.",
+      "quality": "verified",
+      "date": "2001-07-01",
+      "country": "RU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-07-01"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet physicist (1922-2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Basov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Nikolay Basov",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Basov.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABasov.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nikolay_Basov",
+      "sources": [
+        {
+          "title": "Wikidata Q83557",
+          "url": "https://www.wikidata.org/wiki/Q83557",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Nikolay Basov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolay_Basov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q92760",
+      "category": "people",
+      "title": "Claude Shannon",
+      "summary": "Claude Elwood Shannon (April 30, 1916 – February 24, 2001) was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\" and is generally credited with laying the foundations of the Information Age. Shannon was among the first to describe the use of Boolean algebra—essential to all digital electronic circuits—and helped found the field of artificial intelligence. The roboticist Rodney Brooks declared Shannon the 20th century engineer who contributed the most to 21st century technologies, and the mathematician Solomon W. Golomb described his intellectual achievement as \"one of the greatest of the twentieth century\".",
+      "quality": "verified",
+      "date": "2001-02-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-02-24"
+        },
+        {
+          "label": "Born",
+          "value": "1916"
+        },
+        {
+          "label": "Known as",
+          "value": "American mathematician and information theorist (1916–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg/960px-C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Claude Shannon",
+          "rights": "CC BY 2.0 · Unknown author Unknown author",
+          "source": {
+            "title": "File:C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AC.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Claude_Shannon",
+      "sources": [
+        {
+          "title": "Wikidata Q92760",
+          "url": "https://www.wikidata.org/wiki/Q92760",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Claude Shannon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Claude_Shannon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q181529",
+      "category": "people",
+      "title": "Herbert Simon",
+      "summary": "Herbert Alexander Simon (June 15, 1916 – February 9, 2001) was an American scholar whose work influenced the fields of computer science, economics, and cognitive psychology. His primary research interest was decision-making within organizations and he is best known for the theories of \"bounded rationality\" and \"satisficing\". He and Allen Newell received the ACM Turing Award in 1975, and he received the Nobel Memorial Prize in Economic Sciences in 1978.",
+      "quality": "verified",
+      "date": "2001-02-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-02-09"
+        },
+        {
+          "label": "Born",
+          "value": "1916"
+        },
+        {
+          "label": "Known as",
+          "value": "American political scientist, economist, sociologist, and psychologist (1916–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Herbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg/960px-Herbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Herbert A. Simon",
+          "rights": "Public domain · Rochester Institute of Technology",
+          "source": {
+            "title": "File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHerbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Herbert_A._Simon",
+      "sources": [
+        {
+          "title": "Wikidata Q181529",
+          "url": "https://www.wikidata.org/wiki/Q181529",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Herbert A. Simon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Herbert_A._Simon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q183397",
+      "category": "people",
+      "title": "Fred Hoyle",
+      "summary": "Sir Fred Hoyle (24 June 1915 – 20 August 2001) was an English astronomer. With Margaret and Geoffrey Burbidge and William Alfred Fowler, he formulated the theory of stellar nucleosynthesis in the influential B2FH paper. He held controversial views on some scientific matters – in particular, in his rejection of the \"Big Bang\" theory (a term he jokingly coined on BBC Radio, though he later denied doing so in derision) in favour of a \"steady-state model\", and his promotion of panspermia as the origin of life on Earth.",
+      "quality": "verified",
+      "date": "2001-08-20",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2001-08-20"
+        },
+        {
+          "label": "Born",
+          "value": "1915"
+        },
+        {
+          "label": "Known as",
+          "value": "British astronomer (1915–2001)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fred_Hoyle_1967.jpg/960px-Fred_Hoyle_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Fred Hoyle",
+          "rights": "Attribution · AIP Emilio Segrè Visual Archives, Clayton Collection",
+          "source": {
+            "title": "File:Fred_Hoyle_1967.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFred_Hoyle_1967.jpg",
+            "publisher": "Wikimedia",
+            "license": "Attribution"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fred_Hoyle",
+      "sources": [
+        {
+          "title": "Wikidata Q183397",
+          "url": "https://www.wikidata.org/wiki/Q183397",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:25:21.013Z"
+        },
+        {
+          "title": "Fred Hoyle – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fred_Hoyle",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

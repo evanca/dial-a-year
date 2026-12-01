@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "topic": "events",
+  "contentVersion": "d6fbc72e8772",
+  "generatedAt": "2026-11-07T19:33:38.808Z",
+  "artifacts": [
+    {
+      "id": "wp-2022-73181a0e61",
+      "category": "events",
+      "title": "A nationwide state of emergency is declared in Kazakhstan in response to the 2022 Kazakh unrest.",
+      "summary": "A nationwide state of emergency is declared in Kazakhstan in response to the 2022 Kazakh unrest. The cabinet of prime minister Askar Mamin resigns, while president Kassym-Jomart Tokayev removes former president Nursultan Nazarbayev, widely regarded as being the real power in the country, from his position as Chairman of the Security Council of Kazakhstan.",
+      "quality": "verified",
+      "date": "2022-01-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-01-05"
+        },
+        {
+          "label": "About",
+          "value": "2022 Kazakh unrest"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg/960px-%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2022 Kazakh unrest",
+          "rights": "CC BY-SA 4.0 · Kalabaha1969",
+          "source": {
+            "title": "File:Здание_акимата_Алматы.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q110413718",
+          "url": "https://www.wikidata.org/wiki/Q110413718",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-7724fd92cd",
+      "category": "events",
+      "title": "The 2021 Africa Cup of Nations is held in Cameroon, with Senegal winning their first championship.",
+      "summary": "The 2021 Africa Cup of Nations is held in Cameroon, with Senegal winning their first championship.",
+      "quality": "verified",
+      "date": "2022-01-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-01-09"
+        },
+        {
+          "label": "About",
+          "value": "2021 Africa Cup of Nations"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_Africa_Cup_of_Nations",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q18113389",
+          "url": "https://www.wikidata.org/wiki/Q18113389",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-45375e5d43",
+      "category": "events",
+      "title": "The 2022 Winter Olympics are held in Beijing, China, making it the first city ever to host both the Summer Olympics and Winter Olympics.",
+      "summary": "The 2022 Winter Olympics are held in Beijing, China, making it the first city ever to host both the Summer Olympics and Winter Olympics.",
+      "quality": "verified",
+      "date": "2022-02-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-02-04"
+        },
+        {
+          "label": "About",
+          "value": "2022 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Winter_Olympics",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q193074",
+          "url": "https://www.wikidata.org/wiki/Q193074",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-4a78eb1a36",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2022 is held in Turin, Italy.",
+      "summary": "The Eurovision Song Contest 2022 is held in Turin, Italy. The contest is won by Ukrainian folk-rap group Kalush Orchestra with their song \"Stefania\".",
+      "quality": "verified",
+      "date": "2022-05-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-05-10"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2022"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/ESC_2022_Map_2.svg/960px-ESC_2022_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2022",
+          "rights": "CC BY-SA 4.0 · ImStevan",
+          "source": {
+            "title": "File:ESC_2022_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2022_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2022",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q96929880",
+          "url": "https://www.wikidata.org/wiki/Q96929880",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-446fee473b",
+      "category": "events",
+      "title": "Spanish club Real Madrid beat English club Liverpool 1–0 to win the UEFA Champions League final played at the Stade de France in Paris…",
+      "summary": "Spanish club Real Madrid beat English club Liverpool 1–0 to win the UEFA Champions League final played at the Stade de France in Paris, France.",
+      "quality": "verified",
+      "date": "2022-05-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-05-28"
+        },
+        {
+          "label": "About",
+          "value": "2022 UEFA Champions League final"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/Stade_de_France_France_Croatie_03.jpg/960px-Stade_de_France_France_Croatie_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2021–22 UEFA Champions League",
+          "rights": "CC-BY-SA-4.0 · Zakarie Faibis",
+          "source": {
+            "title": "File:Stade_de_France_France_Croatie_03.jpg",
+            "url": "https://en.wikipedia.org/wiki/File%3AStade_de_France_France_Croatie_03.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC-BY-SA-4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q67593010",
+          "url": "https://www.wikidata.org/wiki/Q67593010",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-207aa1bd33",
+      "category": "events",
+      "title": "Former Prime Minister of Japan Shinzo Abe is assassinated while giving a public speech in the city of Nara, Japan.",
+      "summary": "Former Prime Minister of Japan Shinzo Abe is assassinated while giving a public speech in the city of Nara, Japan.",
+      "quality": "verified",
+      "date": "2022-07-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-07-08"
+        },
+        {
+          "label": "About",
+          "value": "Assassination of Shinzo Abe"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_vicinity_of_Kintetsu_Yamato-Saidaiji_station_northern_entrance_on_8th_July_2022.jpg/960px-The_vicinity_of_Kintetsu_Yamato-Saidaiji_station_northern_entrance_on_8th_July_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Assassination of Shinzo Abe",
+          "rights": "CC BY-SA 4.0 · Tokumeigakarinoaoshima",
+          "source": {
+            "title": "File:The_vicinity_of_Kintetsu_Yamato-Saidaiji_station_northern_entrance_on_8th_July_2022.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThe_vicinity_of_Kintetsu_Yamato-Saidaiji_station_northern_entrance_on_8th_July_2022.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Assassination_of_Shinzo_Abe",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q112967003",
+          "url": "https://www.wikidata.org/wiki/Q112967003",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-1ff4ece5fa",
+      "category": "events",
+      "title": "The first operational image from the James Webb Space Telescope, showing the galaxy cluster SMACS 0723, is revealed to the public.",
+      "summary": "The first operational image from the James Webb Space Telescope, showing the galaxy cluster SMACS 0723, is revealed to the public.",
+      "quality": "single-source",
+      "date": "2022-07-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-07-11"
+        },
+        {
+          "label": "About",
+          "value": "Webb's First Deep Field"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/960px-Webb%27s_First_Deep_Field.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Webb's First Deep Field",
+          "rights": "Public domain · NASA, ESA, CSA, and STScI",
+          "source": {
+            "title": "File:Webb's_First_Deep_Field.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWebb's_First_Deep_Field.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Webb's_First_Deep_Field",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-84e21f7a28",
+      "category": "events",
+      "title": "Spanish club Real Madrid beat German club Eintracht Frankfurt 2–0 to win the 2022 UEFA Super Cup played at the Olympic Stadium…",
+      "summary": "Spanish club Real Madrid beat German club Eintracht Frankfurt 2–0 to win the 2022 UEFA Super Cup played at the Olympic Stadium in Helsinki, Finland.",
+      "quality": "verified",
+      "date": "2022-08-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-08-10"
+        },
+        {
+          "label": "About",
+          "value": "2022 UEFA Super Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q86951065",
+          "url": "https://www.wikidata.org/wiki/Q86951065",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-afd85b486d",
+      "category": "events",
+      "title": "The state funeral of Elizabeth II is held in Westminster Abbey, London.",
+      "summary": "The state funeral of Elizabeth II is held in Westminster Abbey, London. Her coffin is then taken by procession to Windsor Castle for burial with her husband, parents and sister in the King George VI Memorial Chapel. The funeral is speculated to be the most watched television event in world history.",
+      "quality": "partial",
+      "date": "2022-09-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-09-19"
+        },
+        {
+          "label": "About",
+          "value": "Death and state funeral of Elizabeth II"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Queen_Elizabeth_II_Funeral_Procession_%281%29.jpg/960px-Queen_Elizabeth_II_Funeral_Procession_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Death and state funeral of Elizabeth II",
+          "rights": "OGL 3 · No 10 Downing Street",
+          "source": {
+            "title": "File:Queen_Elizabeth_II_Funeral_Procession_(1).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AQueen_Elizabeth_II_Funeral_Procession_(1).jpg",
+            "publisher": "Wikimedia",
+            "license": "OGL 3"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Elizabeth_II",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q113846055",
+          "url": "https://www.wikidata.org/wiki/Q113846055",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-71666fef37",
+      "category": "events",
+      "title": "Russian occupation authorities in Ukraine claim…",
+      "summary": "Russian occupation authorities in Ukraine claim that their annexation referendums show an overwhelming support for the annexation by Russia of the Donetsk People's Republic, the Luhansk People's Republic, and parts of Kherson Oblast and Zaporizhzhia Oblast. However, the voting is widely dismissed as a sham referendum.",
+      "quality": "single-source",
+      "date": "2022-09-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-09-27"
+        },
+        {
+          "label": "About",
+          "value": "Donetsk People's Republic"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Russian_Occupation_of_Donetsk_Oblast.svg/960px-Russian_Occupation_of_Donetsk_Oblast.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Donetsk People's Republic",
+          "rights": "CC BY-SA 4.0 · Physeters",
+          "source": {
+            "title": "File:Russian_Occupation_of_Donetsk_Oblast.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARussian_Occupation_of_Donetsk_Oblast.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Donetsk_People's_Republic",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-7b0fbd6165",
+      "category": "events",
+      "title": "The 2022 FIFA World Cup is held in Qatar and won by Argentina.",
+      "summary": "The 2022 FIFA World Cup is held in Qatar and won by Argentina.",
+      "quality": "verified",
+      "date": "2022-11-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-11-20"
+        },
+        {
+          "label": "About",
+          "value": "2022 FIFA World Cup"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Montiel_patea_el_penal_de_la_victoria.jpg/960px-Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Montiel_patea_el_penal_de_la_victoria.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2022 FIFA World Cup final",
+          "rights": "CC BY 3.0 · Sebas",
+          "source": {
+            "title": "File:Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Montiel_patea_el_penal_de_la_victoria.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AArgentina_3-3_Francia_-_Copa_Mundial_2022_-_Montiel_patea_el_penal_de_la_victoria.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q284163",
+          "url": "https://www.wikidata.org/wiki/Q284163",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2022-1898d70589",
+      "category": "events",
+      "title": "OpenAI releases ChatGPT, an artificial intelligence chatbot able to answer questions and write essays.",
+      "summary": "OpenAI releases ChatGPT, an artificial intelligence chatbot able to answer questions and write essays.",
+      "quality": "single-source",
+      "date": "2022-11-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-11-30"
+        },
+        {
+          "label": "About",
+          "value": "ChatGPT"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/ChatGPT",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        }
+      ]
+    }
+  ]
+}

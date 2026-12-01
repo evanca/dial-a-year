@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "year": 1961,
+  "topic": "people",
+  "contentVersion": "189c8cc15bba",
+  "generatedAt": "2026-11-07T19:13:44.838Z",
+  "artifacts": [
+    {
+      "id": "wd-q23434",
+      "category": "people",
+      "title": "Ernest Hemingway",
+      "summary": "Ernest Miller Hemingway ( HEM-ing-way; July 21, 1899 – July 2, 1961) was an American novelist, short-story writer, and journalist. Known for an economical, understated style that influenced later 20th-century writers, he has been romanticized for his adventurous lifestyle and outspoken, blunt public image. Some of his seven novels, six short-story collections and two non-fiction works have become classics of American literature, and he was awarded the 1954 Nobel Prize in Literature.",
+      "quality": "verified",
+      "date": "1961-07-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-07-02"
+        },
+        {
+          "label": "Born",
+          "value": "1899"
+        },
+        {
+          "label": "Known as",
+          "value": "American author and journalist (1899–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ErnestHemingway.jpg/960px-ErnestHemingway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ernest Hemingway",
+          "rights": "Public domain · Lloyd Arnold",
+          "source": {
+            "title": "File:ErnestHemingway.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AErnestHemingway.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+      "sources": [
+        {
+          "title": "Wikidata Q23434",
+          "url": "https://www.wikidata.org/wiki/Q23434",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Ernest Hemingway – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q9130",
+      "category": "people",
+      "title": "Erwin Schrödinger",
+      "summary": "Erwin Rudolf Josef Alexander Schrödinger (12 August 1887 – 4 January 1961) was an Austrian theoretical physicist who developed fundamental results in quantum theory. In particular, he is recognized for devising the Schrödinger equation, an equation that provides a way to calculate the wave function of a system and how it changes dynamically in time. He coined the term \"quantum entanglement\" in 1935.",
+      "quality": "verified",
+      "date": "1961-01-04",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-01-04"
+        },
+        {
+          "label": "Born",
+          "value": "1887"
+        },
+        {
+          "label": "Known as",
+          "value": "Austrian physicist (1887–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg/960px-Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Erwin Schrödinger",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Erwin_Schrödinger_-_Narodowe_Archiwum_Cyfrowe_(1-E-939).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AErwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_(1-E-939).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger",
+      "sources": [
+        {
+          "title": "Wikidata Q9130",
+          "url": "https://www.wikidata.org/wiki/Q9130",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Erwin Schrödinger – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q41532",
+      "category": "people",
+      "title": "Carl Jung",
+      "summary": "Carl Gustav Jung (YUUNG; 26 July 1875 – 6 June 1961) was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology. He was a prolific author of over twenty books, illustrator, correspondent, and academic, best known for his concept of archetypes. Widely considered one of the most influential psychologists of all time, Jung's work has fostered not only scholarship, but also popular interest.",
+      "quality": "verified",
+      "date": "1961-06-06",
+      "country": "CH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-06-06"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "Swiss psychiatrist and psychotherapist (1875–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/ETH-BIB-Jung%2C_Carl_Gustav_%281875-1961%29-Portrait-Portr_14163_%28cropped%29.tif/lossy-page1-960px-ETH-BIB-Jung%2C_Carl_Gustav_%281875-1961%29-Portrait-Portr_14163_%28cropped%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Carl Jung",
+          "rights": "PDM-owner · Unbekannt",
+          "source": {
+            "title": "File:ETH-BIB-Jung,_Carl_Gustav_(1875-1961)-Portrait-Portr_14163_(cropped).tif",
+            "url": "https://commons.wikimedia.org/wiki/File%3AETH-BIB-Jung%2C_Carl_Gustav_(1875-1961)-Portrait-Portr_14163_(cropped).tif",
+            "publisher": "Wikimedia",
+            "license": "PDM-owner"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Carl_Jung",
+      "sources": [
+        {
+          "title": "Wikidata Q41532",
+          "url": "https://www.wikidata.org/wiki/Q41532",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Carl Jung – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carl_Jung",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1267",
+      "category": "people",
+      "title": "Dag Hammarskjöld",
+      "summary": "Dag Hjalmar Agne Carl Hammarskjöld (HAM-ər-shuuld; 29 July 1905 – 18 September 1961) was a Swedish economist and diplomat who served as the second Secretary-General of the United Nations from April 1953 until his death in a plane crash in September 1961. As of 2026, he remains the youngest person to have held the post, having been 47 years old when he was elected. He was a son of Hjalmar Hammarskjöld, who served as Prime Minister of Sweden from 1914 to 1917.",
+      "quality": "verified",
+      "date": "1961-09-18",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-09-18"
+        },
+        {
+          "label": "Born",
+          "value": "1905"
+        },
+        {
+          "label": "Known as",
+          "value": "Swedish diplomat, economist, and author (1905–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dag_Hammarskj%C3%B6ld.jpg/960px-Dag_Hammarskj%C3%B6ld.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Dag Hammarskjöld",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Dag_Hammarskjöld.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADag_Hammarskj%C3%B6ld.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld",
+      "sources": [
+        {
+          "title": "Wikidata Q1267",
+          "url": "https://www.wikidata.org/wiki/Q1267",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Dag Hammarskjöld – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q161672",
+      "category": "people",
+      "title": "Patrice Lumumba",
+      "summary": "Patrice Émery Lumumba ( pə-TREESS luu-MUUM-bə; born Isaïe Tasumbu Tawosa; 2 July 1925 – 17 January 1961) was a Congolese politician, independence leader, and revolutionary who served as the first prime minister of the First Congolese Republic (modern day Democratic Republic of the Congo) from June until September 1960, following his party's success in the May 1960 election. Lumumba was the leader of the Congolese National Movement (MNC) from 1958 until his assassination in 1961. Ideologically an African nationalist and pan-Africanist, he played a significant role in the transformation of the Congo from a colony of Belgium into an independent republic.",
+      "quality": "verified",
+      "date": "1961-01-17",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-01-17"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "Congolese politician and independence leader (1925–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/PatriceLumumba1960.jpg/960px-PatriceLumumba1960.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Patrice Lumumba",
+          "rights": "CC BY 4.0 · Harry Pot for Anefo )",
+          "source": {
+            "title": "File:PatriceLumumba1960.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APatriceLumumba1960.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+      "sources": [
+        {
+          "title": "Wikidata Q161672",
+          "url": "https://www.wikidata.org/wiki/Q161672",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Patrice Lumumba – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q93957",
+      "category": "people",
+      "title": "Gary Cooper",
+      "summary": "Gary Cooper (born Frank James Cooper; May 7, 1901 – May 13, 1961) was an American actor known for his strong, silent screen persona and understated acting style. The American Film Institute (AFI) ranked Cooper at number 11 on its list of the 50 greatest screen legends. He won the Academy Award for Best Actor for Sergeant York (1941) and High Noon (1952) and an Academy Honorary Award in 1961.",
+      "quality": "verified",
+      "date": "1961-05-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-05-13"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1901–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Gary_Cooper_%281952%29.jpg/960px-Gary_Cooper_%281952%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gary Cooper",
+          "rights": "Public domain · Eiga no Tomo",
+          "source": {
+            "title": "File:Gary_Cooper_(1952).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGary_Cooper_(1952).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gary_Cooper",
+      "sources": [
+        {
+          "title": "Wikidata Q93957",
+          "url": "https://www.wikidata.org/wiki/Q93957",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Gary Cooper – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gary_Cooper",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q151820",
+      "category": "people",
+      "title": "Louis-Ferdinand Céline",
+      "summary": "Louis Ferdinand Auguste Destouches (27 May 1894 – 1 July 1961), better known by the pen name Louis-Ferdinand Céline (say-LEEN), was a French novelist, polemicist, and physician. His first novel Journey to the End of the Night (1932) won the Prix Renaudot but divided critics due to the author's pessimistic depiction of the human condition and his writing style based on working-class speech. In subsequent novels such as Death on the Installment Plan (1936), Guignol's Band (1944) and Castle to Castle (1957), Céline further developed an innovative and distinctive literary style.",
+      "quality": "verified",
+      "date": "1961-07-01",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-07-01"
+        },
+        {
+          "label": "Born",
+          "value": "1894"
+        },
+        {
+          "label": "Known as",
+          "value": "French writer (1894–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/L.-F._C%C3%A9line_c_Meurisse_1932.jpg/960px-L.-F._C%C3%A9line_c_Meurisse_1932.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Louis-Ferdinand Céline",
+          "rights": "Public domain · Agence de presse Meurisse",
+          "source": {
+            "title": "File:L.-F._Céline_c_Meurisse_1932.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AL.-F._C%C3%A9line_c_Meurisse_1932.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Louis-Ferdinand_C%C3%A9line",
+      "sources": [
+        {
+          "title": "Wikidata Q151820",
+          "url": "https://www.wikidata.org/wiki/Q151820",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Louis-Ferdinand Céline – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Louis-Ferdinand_C%C3%A9line",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q215139",
+      "category": "people",
+      "title": "Emily Greene Balch",
+      "summary": "Emily Greene Balch (January 8, 1867 – January 9, 1961) was an American economist, sociologist and pacifist. Balch combined an academic career at Wellesley College with a long-standing interest in social issues such as poverty, child labor, and immigration, as well as settlement work to uplift poor immigrants and reduce juvenile delinquency. She moved into the peace movement at the start of World War I in 1914, and began collaborating with Jane Addams of Chicago.",
+      "quality": "verified",
+      "date": "1961-01-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-01-09"
+        },
+        {
+          "label": "Born",
+          "value": "1867"
+        },
+        {
+          "label": "Known as",
+          "value": "American economist and writer"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/EmilyGreeneBalch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Emily Greene Balch",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:EmilyGreeneBalch.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEmilyGreeneBalch.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Emily_Greene_Balch",
+      "sources": [
+        {
+          "title": "Wikidata Q215139",
+          "url": "https://www.wikidata.org/wiki/Q215139",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Emily Greene Balch – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emily_Greene_Balch",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q172118",
+      "category": "people",
+      "title": "Percy Williams Bridgman",
+      "summary": "Percy Williams Bridgman (April 21, 1882 – August 20, 1961) was an American physicist who received the Nobel Prize in Physics in 1946 for his work on the physics of high pressures. He also wrote extensively on the scientific method and on other aspects of the philosophy of science. The Bridgman effect, the Bridgman–Stockbarger technique, and the high-pressure mineral bridgmanite are named after him.",
+      "quality": "verified",
+      "date": "1961-08-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-08-20"
+        },
+        {
+          "label": "Born",
+          "value": "1882"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bridgman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Percy Williams Bridgman",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Bridgman.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABridgman.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Percy_Williams_Bridgman",
+      "sources": [
+        {
+          "title": "Wikidata Q172118",
+          "url": "https://www.wikidata.org/wiki/Q172118",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Percy Williams Bridgman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Percy_Williams_Bridgman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q193670",
+      "category": "people",
+      "title": "Frantz Fanon",
+      "summary": "Frantz Omar Fanon (20 July 1925 – 6 December 1961) was a French psychiatrist and political philosopher, who made critical contributions to the fields of post-colonial studies and critical theory. As well as an intellectual, Fanon was a political radical and Pan-Africanist, concerned with the psychopathology of colonization and the human, social, and cultural consequences of decolonization. In the course of his work as a physician and psychiatrist, Fanon supported the Algerian War of independence (1954–1962) from France and joined the Algerian National Liberation Front.",
+      "quality": "verified",
+      "date": "1961-12-06",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-12-06"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "French West Indian psychiatrist and philosopher (1925–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_%281967%29_dust_jacket.webp/960px-Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_%281967%29_dust_jacket.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Frantz Fanon",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp",
+            "url": "https://commons.wikimedia.org/wiki/File%3APhotograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+      "sources": [
+        {
+          "title": "Wikidata Q193670",
+          "url": "https://www.wikidata.org/wiki/Q193670",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Frantz Fanon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q186335",
+      "category": "people",
+      "title": "Dashiell Hammett",
+      "summary": "Samuel Dashiell Hammett ( duh-SHEEL HAM-it; May 27, 1894 – January 10, 1961) was an American writer of hard-boiled detective novels and short stories. He was also a screenwriter and political activist. Among the characters he created are Sam Spade (The Maltese Falcon), Nick and Nora Charles (The Thin Man), The Continental Op (Red Harvest and The Dain Curse) and the comic strip character Secret Agent X-9.",
+      "quality": "verified",
+      "date": "1961-01-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-01-10"
+        },
+        {
+          "label": "Born",
+          "value": "1894"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer (1894–1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Dashiell_Hammett_1951.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Dashiell Hammett",
+          "rights": "Public domain · Unknown, dedicated to Bettmann Archive",
+          "source": {
+            "title": "File:Dashiell_Hammett_1951.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADashiell_Hammett_1951.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dashiell_Hammett",
+      "sources": [
+        {
+          "title": "Wikidata Q186335",
+          "url": "https://www.wikidata.org/wiki/Q186335",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Dashiell Hammett – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dashiell_Hammett",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q211787",
+      "category": "people",
+      "title": "Jules Bordet",
+      "summary": "Jules Jean Baptiste Vincent Bordet (13 June 1870 – 6 April 1961) was a Belgian immunologist and microbiologist. The bacterial genus Bordetella is named after him. The Nobel Prize in Physiology or Medicine was awarded to him in 1919 for his discoveries relating to immunity.",
+      "quality": "verified",
+      "date": "1961-04-06",
+      "country": "BE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1961-04-06"
+        },
+        {
+          "label": "Born",
+          "value": "1870"
+        },
+        {
+          "label": "Known as",
+          "value": "Belgian immunologist and microbiologist (1870-1961)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jules_Bordet_signed.jpg/960px-Jules_Bordet_signed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jules Bordet",
+          "rights": "Public domain · A. B. Lagrelius Westphal, Stockholm",
+          "source": {
+            "title": "File:Jules_Bordet_signed.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJules_Bordet_signed.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jules_Bordet",
+      "sources": [
+        {
+          "title": "Wikidata Q211787",
+          "url": "https://www.wikidata.org/wiki/Q211787",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:45.875Z"
+        },
+        {
+          "title": "Jules Bordet – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jules_Bordet",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

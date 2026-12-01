@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 1994,
+  "topic": "news",
+  "contentVersion": "1f2a6486b9bd",
+  "generatedAt": "2026-11-07T19:23:57.177Z",
+  "artifacts": [
+    {
+      "id": "hl-1994-18c1b437f3",
+      "category": "news",
+      "title": "Valeri Polyakov Begins His 437.7-day Orbit of the Earth",
+      "summary": "Soyuz TM-18: Valeri Polyakov begins his 437.7-day orbit of the Earth, eventually setting the world record for days spent in orbit.",
+      "quality": "single-source",
+      "date": "1994-01-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-01-08"
+        },
+        {
+          "label": "Byline",
+          "value": "January 8, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz TM-18"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_TM-18",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-66e295f135",
+      "category": "news",
+      "title": "Edvard Munch's Painting The Scream Stolen in Oslo",
+      "summary": "Edvard Munch's painting The Scream is stolen in Oslo (it is recovered on May 7).",
+      "quality": "single-source",
+      "date": "1994-02-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-02-12"
+        },
+        {
+          "label": "Byline",
+          "value": "February 12, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "Edvard Munch"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Edvard_Munch",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-013bab4efc",
+      "category": "news",
+      "title": "Referendum in Moldova Results in the Electorate Voting Against Possible Reunification",
+      "summary": "A referendum in Moldova results in the electorate voting against possible reunification with Romania.",
+      "quality": "verified",
+      "date": "1994-03-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-03-06"
+        },
+        {
+          "label": "Byline",
+          "value": "March 6, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "1994 Moldovan referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1994_Moldovan_referendum",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        },
+        {
+          "title": "Wikidata Q6895850",
+          "url": "https://www.wikidata.org/wiki/Q6895850",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-93db191bbb",
+      "category": "news",
+      "title": "Pope John Paul II Issues the Apostolic Letter Ordinatio Sacerdotalis",
+      "summary": "Pope John Paul II issues the Apostolic Letter Ordinatio sacerdotalis from the Vatican, expounding the Catholic Church's position requiring \"the reservation of priestly ordination to men alone\".",
+      "quality": "single-source",
+      "date": "1994-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-05-22"
+        },
+        {
+          "label": "Byline",
+          "value": "May 22, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "Ordinatio sacerdotalis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ordinatio_sacerdotalis",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-390d8bd99d",
+      "category": "news",
+      "title": "NASA's Space Station Processing Facility Officially Opens at Kennedy Space Center",
+      "summary": "NASA's Space Station Processing Facility, a new state-of-the-art manufacturing building for the International Space Station, officially opens at Kennedy Space Center.",
+      "quality": "single-source",
+      "date": "1994-06-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-06-23"
+        },
+        {
+          "label": "Byline",
+          "value": "June 23, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "International Space Station"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Space_Station",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-ef1e332124",
+      "category": "news",
+      "title": "The Allied Occupation of Berlin Officially Ends",
+      "summary": "The Allied occupation of Berlin officially ends with a casing of the colors ceremony attended by U.S. president Bill Clinton.",
+      "quality": "single-source",
+      "date": "1994-07-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-07-12"
+        },
+        {
+          "label": "Byline",
+          "value": "July 12, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "Bill Clinton"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bill_Clinton",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-a1b9bbb318",
+      "category": "news",
+      "title": "The Russian Army Leaves Estonia and Latvia",
+      "summary": "The Russian Army leaves Estonia and Latvia, ending the last traces of Eastern Europe's Soviet occupation.",
+      "quality": "single-source",
+      "date": "1994-08-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-08-31"
+        },
+        {
+          "label": "Byline",
+          "value": "August 31, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "Russian Ground Forces"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Russian_Ground_Forces",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-f8320b8b76",
+      "category": "news",
+      "title": "In Slovakia, Populist Leader Vladimír Mečiar Wins the General Election",
+      "summary": "In Slovakia, populist leader Vladimír Mečiar wins the general election.",
+      "quality": "verified",
+      "date": "1994-10-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-10-01"
+        },
+        {
+          "label": "Byline",
+          "value": "October 1, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "1994 Slovak parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1994_Slovak_parliamentary_election",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        },
+        {
+          "title": "Wikidata Q1308966",
+          "url": "https://www.wikidata.org/wiki/Q1308966",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-27a763c340",
+      "category": "news",
+      "title": "Voters in Norway Decide Not to Join the European Union",
+      "summary": "Voters in Norway decide not to join the European Union in a referendum.",
+      "quality": "verified",
+      "date": "1994-11-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-11-28"
+        },
+        {
+          "label": "Byline",
+          "value": "November 28, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "1994 Norwegian European Union membership referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1994_Norwegian_European_Union_membership_referendum",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        },
+        {
+          "title": "Wikidata Q1774974",
+          "url": "https://www.wikidata.org/wiki/Q1774974",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1994-1b96e46052",
+      "category": "news",
+      "title": "This Date Skipped by the Phoenix Islands",
+      "summary": "This date is skipped by the Phoenix Islands to switch from the UTC−11 time zone to UTC+13, and by the Line Islands to switch from UTC−10 to UTC+14. The latter becomes the earliest time zone in the world, one full day ahead of Hawaii.",
+      "quality": "single-source",
+      "date": "1994-12-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1994-12-31"
+        },
+        {
+          "label": "Byline",
+          "value": "December 31, 1994 · Wikipedia, events of 1994"
+        },
+        {
+          "label": "About",
+          "value": "Time zone"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Time_zone",
+      "sources": [
+        {
+          "title": "1994 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:58.107Z"
+        }
+      ]
+    }
+  ]
+}

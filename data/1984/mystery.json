@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "year": 1984,
+  "topic": "mystery",
+  "contentVersion": "0d47861dc4a4",
+  "generatedAt": "2026-11-06T07:17:05.916Z",
+  "artifacts": [
+    {
+      "id": "ufo-1984-hudson-valley-ufo-sightings",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "1984 Hudson Valley UFO sightings",
+      "summary": "The 1984 Hudson Valley UFO Sightings, also called \"The Westchester Boomerang\", were UFO sightings that stretched throughout 1983–1984 in New York and Western Connecticut. State police reported that Cessna 152s had flown in tight formation with bright lights that could change colors, the pilots of which expressed amusement at the confusion caused by their hoax.",
+      "quality": "partial",
+      "date": "1984",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1984"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_Hudson_Valley_UFO_sightings",
+      "sources": [
+        {
+          "title": "1984 Hudson Valley UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984_Hudson_Valley_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:49.160Z"
+        },
+        {
+          "title": "Wikidata Q120824095",
+          "url": "https://www.wikidata.org/wiki/Q120824095",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    }
+  ]
+}

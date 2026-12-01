@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1984,
+  "topic": "movies",
+  "contentVersion": "2acdd7c5f364",
+  "generatedAt": "2026-11-07T19:20:05.940Z",
+  "artifacts": [
+    {
+      "id": "tmdb-9730",
+      "category": "movies",
+      "horror": true,
+      "title": "Friday the 13th: The Final Chapter",
+      "summary": "After his revival in a hospital morgue, Jason fixes his vengeful attention on the Jarvis family and a group of hitherto carefree teenagers.",
+      "quality": "single-source",
+      "date": "1984-04-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-04-13"
+        },
+        {
+          "label": "Director",
+          "value": "Joseph Zito"
+        },
+        {
+          "label": "Starring",
+          "value": "Kimberly Beck, Peter Barton, Corey Feldman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1J7zudfR3VLPwAf9lK5YPfSu0n6.jpg",
+          "alt": "Poster for Friday the 13th: The Final Chapter",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Friday the 13th: The Final Chapter – TMDB",
+            "url": "https://www.themoviedb.org/movie/9730",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9730",
+      "sources": [
+        {
+          "title": "Friday the 13th: The Final Chapter – TMDB",
+          "url": "https://www.themoviedb.org/movie/9730",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-218",
+      "category": "movies",
+      "title": "The Terminator",
+      "summary": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents against 21st century mechanical hegemony.",
+      "quality": "single-source",
+      "date": "1984-10-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-10-26"
+        },
+        {
+          "label": "Director",
+          "value": "James Cameron"
+        },
+        {
+          "label": "Starring",
+          "value": "Arnold Schwarzenegger, Michael Biehn, Linda Hamilton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+          "alt": "Poster for The Terminator",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Terminator – TMDB",
+            "url": "https://www.themoviedb.org/movie/218",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/218",
+      "sources": [
+        {
+          "title": "The Terminator – TMDB",
+          "url": "https://www.themoviedb.org/movie/218",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-87",
+      "category": "movies",
+      "title": "Indiana Jones and the Temple of Doom",
+      "summary": "After arriving in India, Indiana Jones is asked by a desperate village to find a mystical stone.",
+      "quality": "single-source",
+      "date": "1984-05-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-05-23"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Harrison Ford, Kate Capshaw, Ke Huy Quan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gpdVNUaa4LhRMLfJOPj1AZdhAZ3.jpg",
+          "alt": "Poster for Indiana Jones and the Temple of Doom",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Indiana Jones and the Temple of Doom – TMDB",
+            "url": "https://www.themoviedb.org/movie/87",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/87",
+      "sources": [
+        {
+          "title": "Indiana Jones and the Temple of Doom – TMDB",
+          "url": "https://www.themoviedb.org/movie/87",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-620",
+      "category": "movies",
+      "title": "Ghostbusters",
+      "summary": "After losing their university jobs, three parapsychologists start a ghost-catching business in New York City and uncover a supernatural threat that could destroy the world.",
+      "quality": "single-source",
+      "date": "1984-06-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-06-08"
+        },
+        {
+          "label": "Director",
+          "value": "Ivan Reitman"
+        },
+        {
+          "label": "Starring",
+          "value": "Bill Murray, Dan Aykroyd, Harold Ramis"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg",
+          "alt": "Poster for Ghostbusters",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ghostbusters – TMDB",
+            "url": "https://www.themoviedb.org/movie/620",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/620",
+      "sources": [
+        {
+          "title": "Ghostbusters – TMDB",
+          "url": "https://www.themoviedb.org/movie/620",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-927",
+      "category": "movies",
+      "title": "Gremlins",
+      "summary": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+      "quality": "single-source",
+      "date": "1984-06-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-06-08"
+        },
+        {
+          "label": "Director",
+          "value": "Joe Dante"
+        },
+        {
+          "label": "Starring",
+          "value": "Zach Galligan, Phoebe Cates, Hoyt Axton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+          "alt": "Poster for Gremlins",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gremlins – TMDB",
+            "url": "https://www.themoviedb.org/movie/927",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/927",
+      "sources": [
+        {
+          "title": "Gremlins – TMDB",
+          "url": "https://www.themoviedb.org/movie/927",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-311",
+      "category": "movies",
+      "title": "Once Upon a Time in America",
+      "summary": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan over thirty years later, where he once again must confront the ghosts and regrets of his old life.",
+      "quality": "single-source",
+      "date": "1984-05-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-05-23"
+        },
+        {
+          "label": "Director",
+          "value": "Sergio Leone"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert De Niro, James Woods, Elizabeth McGovern"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+          "alt": "Poster for Once Upon a Time in America",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Once Upon a Time in America – TMDB",
+            "url": "https://www.themoviedb.org/movie/311",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/311",
+      "sources": [
+        {
+          "title": "Once Upon a Time in America – TMDB",
+          "url": "https://www.themoviedb.org/movie/311",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-279",
+      "category": "movies",
+      "title": "Amadeus",
+      "summary": "Disciplined Italian composer Antonio Salieri becomes consumed by jealousy and resentment towards the hedonistic and remarkably talented young Salzburger composer Wolfgang Amadeus Mozart.",
+      "quality": "single-source",
+      "date": "1984-09-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-09-19"
+        },
+        {
+          "label": "Director",
+          "value": "Miloš Forman"
+        },
+        {
+          "label": "Starring",
+          "value": "F. Murray Abraham, Tom Hulce, Elizabeth Berridge"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+          "alt": "Poster for Amadeus",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Amadeus – TMDB",
+            "url": "https://www.themoviedb.org/movie/279",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/279",
+      "sources": [
+        {
+          "title": "Amadeus – TMDB",
+          "url": "https://www.themoviedb.org/movie/279",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1885",
+      "category": "movies",
+      "title": "The Karate Kid",
+      "summary": "New Jersey teen Daniel LaRusso moves to Los Angeles with his mother, and soon strikes up a relationship with Ali.",
+      "quality": "single-source",
+      "date": "1984-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-06-22"
+        },
+        {
+          "label": "Director",
+          "value": "John G. Avildsen"
+        },
+        {
+          "label": "Starring",
+          "value": "Ralph Macchio, Pat Morita, Elisabeth Shue"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1mp4ViklKvA0WXXsNvNx0RBuiit.jpg",
+          "alt": "Poster for The Karate Kid",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Karate Kid – TMDB",
+            "url": "https://www.themoviedb.org/movie/1885",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1885",
+      "sources": [
+        {
+          "title": "The Karate Kid – TMDB",
+          "url": "https://www.themoviedb.org/movie/1885",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-90",
+      "category": "movies",
+      "title": "Beverly Hills Cop",
+      "summary": "Fast-talking, quick-thinking Detroit street cop Axel Foley has bent more than a few rules and regs in his time, but when his best friend is murdered, he heads to sunny Beverly Hills to work the case like only he can.",
+      "quality": "single-source",
+      "date": "1984-12-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-12-05"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Brest"
+        },
+        {
+          "label": "Starring",
+          "value": "Eddie Murphy, Judge Reinhold, John Ashton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eBJEvKkhQ0tUt1dBAcTEYW6kCle.jpg",
+          "alt": "Poster for Beverly Hills Cop",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Beverly Hills Cop – TMDB",
+            "url": "https://www.themoviedb.org/movie/90",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/90",
+      "sources": [
+        {
+          "title": "Beverly Hills Cop – TMDB",
+          "url": "https://www.themoviedb.org/movie/90",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-34584",
+      "category": "movies",
+      "title": "The NeverEnding Story",
+      "summary": "While hiding from bullies in his school's attic, a young boy discovers the extraordinary land of Fantasia, through a magical book called The Neverending Story.",
+      "quality": "single-source",
+      "date": "1984-04-06",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1984-04-06"
+        },
+        {
+          "label": "Director",
+          "value": "Wolfgang Petersen"
+        },
+        {
+          "label": "Starring",
+          "value": "Noah Hathaway, Barret Oliver, Tami Stronach"
+        },
+        {
+          "label": "Country",
+          "value": "DE"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ddYCa91iDXfJCxaqSYzwi2fjfnl.jpg",
+          "alt": "Poster for The NeverEnding Story",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The NeverEnding Story – TMDB",
+            "url": "https://www.themoviedb.org/movie/34584",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:06.259Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/34584",
+      "sources": [
+        {
+          "title": "The NeverEnding Story – TMDB",
+          "url": "https://www.themoviedb.org/movie/34584",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:06.259Z"
+        }
+      ]
+    }
+  ]
+}

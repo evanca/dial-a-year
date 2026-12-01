@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1965,
+  "topic": "movies",
+  "contentVersion": "5be85b953548",
+  "generatedAt": "2026-11-07T19:14:39.471Z",
+  "artifacts": [
+    {
+      "id": "tmdb-31119",
+      "category": "movies",
+      "horror": true,
+      "title": "Monster a Go-Go!",
+      "summary": "A space capsule crash-lands on Earth, and the astronaut aboard disappears.",
+      "quality": "single-source",
+      "date": "1965-07-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-07-01"
+        },
+        {
+          "label": "Director",
+          "value": "Bill Rebane"
+        },
+        {
+          "label": "Starring",
+          "value": "Henry Hite, Phil Morton, Lois Brooks"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qo7KOaQjodrJ2KfHjQaUwi6MTKw.jpg",
+          "alt": "Poster for Monster a Go-Go!",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Monster a Go-Go! – TMDB",
+            "url": "https://www.themoviedb.org/movie/31119",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/31119",
+      "sources": [
+        {
+          "title": "Monster a Go-Go! – TMDB",
+          "url": "https://www.themoviedb.org/movie/31119",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-938",
+      "category": "movies",
+      "title": "For a Few Dollars More",
+      "summary": "Two bounty hunters both pursue the brutal and sadistic bandit, El Indio, who has a large bounty on his head.",
+      "quality": "single-source",
+      "date": "1965-12-18",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Sergio Leone"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Lee Van Cleef, Gian Maria Volonté"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ooqASvA7qxlTVKL3KwOzBwy57Dh.jpg",
+          "alt": "Poster for For a Few Dollars More",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "For a Few Dollars More – TMDB",
+            "url": "https://www.themoviedb.org/movie/938",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/938",
+      "sources": [
+        {
+          "title": "For a Few Dollars More – TMDB",
+          "url": "https://www.themoviedb.org/movie/938",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-15121",
+      "category": "movies",
+      "title": "The Sound of Music",
+      "summary": "In the years before World War II, a tomboyish postulant at an Austrian abbey is hired as a governess in the home of a widowed naval captain with seven children and brings a new love of life and music into the home.",
+      "quality": "single-source",
+      "date": "1965-03-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-03-29"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Wise"
+        },
+        {
+          "label": "Starring",
+          "value": "Julie Andrews, Christopher Plummer, Eleanor Parker"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/c6CrUZypAsBCaRWX0M3RVRDbhNS.jpg",
+          "alt": "Poster for The Sound of Music",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Sound of Music – TMDB",
+            "url": "https://www.themoviedb.org/movie/15121",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/15121",
+      "sources": [
+        {
+          "title": "The Sound of Music – TMDB",
+          "url": "https://www.themoviedb.org/movie/15121",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-660",
+      "category": "movies",
+      "title": "Thunderball",
+      "summary": "A criminal organization has obtained two nuclear bombs and are asking for a 100 million pound ransom in the form of diamonds in seven days or they will use the weapons.",
+      "quality": "single-source",
+      "date": "1965-12-11",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-12-11"
+        },
+        {
+          "label": "Director",
+          "value": "Terence Young"
+        },
+        {
+          "label": "Starring",
+          "value": "Sean Connery, Claudine Auger, Adolfo Celi"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wCc4qllaTDsQN8zgGkAgQrKO6N9.jpg",
+          "alt": "Poster for Thunderball",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Thunderball – TMDB",
+            "url": "https://www.themoviedb.org/movie/660",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/660",
+      "sources": [
+        {
+          "title": "Thunderball – TMDB",
+          "url": "https://www.themoviedb.org/movie/660",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-907",
+      "category": "movies",
+      "title": "Doctor Zhivago",
+      "summary": "The life of a Russian physician and poet who, although married to another, falls in love with a political activist's wife and experiences hardship during World War I and then the October Revolution.",
+      "quality": "single-source",
+      "date": "1965-12-22",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-12-22"
+        },
+        {
+          "label": "Director",
+          "value": "David Lean"
+        },
+        {
+          "label": "Starring",
+          "value": "Omar Sharif, Julie Christie, Geraldine Chaplin"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/r0Iv2BiCFYDnzc6uU1q3AJ56igT.jpg",
+          "alt": "Poster for Doctor Zhivago",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Doctor Zhivago – TMDB",
+            "url": "https://www.themoviedb.org/movie/907",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/907",
+      "sources": [
+        {
+          "title": "Doctor Zhivago – TMDB",
+          "url": "https://www.themoviedb.org/movie/907",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11481",
+      "category": "movies",
+      "title": "Repulsion",
+      "summary": "Beautiful young manicurist Carole suffers from androphobia (the pathological fear of interaction with men).",
+      "quality": "single-source",
+      "date": "1965-06-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-06-01"
+        },
+        {
+          "label": "Director",
+          "value": "Roman Polanski"
+        },
+        {
+          "label": "Starring",
+          "value": "Catherine Deneuve, Ian Hendry, John Fraser"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dtyCKEPLqv9wxyVazL4b843vtUb.jpg",
+          "alt": "Poster for Repulsion",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Repulsion – TMDB",
+            "url": "https://www.themoviedb.org/movie/11481",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11481",
+      "sources": [
+        {
+          "title": "Repulsion – TMDB",
+          "url": "https://www.themoviedb.org/movie/11481",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2786",
+      "category": "movies",
+      "title": "Pierrot le Fou",
+      "summary": "Pierrot escapes his boring society and travels from Paris to the Mediterranean Sea with Marianne, a girl chased by hit-men from Algeria.",
+      "quality": "single-source",
+      "date": "1965-11-05",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-11-05"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Luc Godard"
+        },
+        {
+          "label": "Starring",
+          "value": "Jean-Paul Belmondo, Anna Karina, Graziella Galvani"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/i124H6iQB4CawrgFW9aZaZs7OBO.jpg",
+          "alt": "Poster for Pierrot le Fou",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pierrot le Fou – TMDB",
+            "url": "https://www.themoviedb.org/movie/2786",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2786",
+      "sources": [
+        {
+          "title": "Pierrot le Fou – TMDB",
+          "url": "https://www.themoviedb.org/movie/2786",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13187",
+      "category": "movies",
+      "title": "A Charlie Brown Christmas",
+      "summary": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant.",
+      "quality": "single-source",
+      "date": "1965-12-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-12-09"
+        },
+        {
+          "label": "Director",
+          "value": "Bill Melendez"
+        },
+        {
+          "label": "Starring",
+          "value": "Peter Robbins, Christopher Shea, Tracy Stratford"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6fDmxNVFGSYlVR01zbYSZ4M0lU0.jpg",
+          "alt": "Poster for A Charlie Brown Christmas",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Charlie Brown Christmas – TMDB",
+            "url": "https://www.themoviedb.org/movie/13187",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13187",
+      "sources": [
+        {
+          "title": "A Charlie Brown Christmas – TMDB",
+          "url": "https://www.themoviedb.org/movie/13187",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-25866",
+      "category": "movies",
+      "title": "The Sucker",
+      "summary": "In this Franco-Italian gangster parody, a shopkeeper on his way to an Italian holiday suffers a crash that totals his car.",
+      "quality": "single-source",
+      "date": "1965-03-24",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-03-24"
+        },
+        {
+          "label": "Director",
+          "value": "Gérard Oury"
+        },
+        {
+          "label": "Starring",
+          "value": "Bourvil, Louis de Funès, Venantino Venantini"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kGFE3U01sMApp5Q7h0akEvdTwPK.jpg",
+          "alt": "Poster for The Sucker",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Sucker – TMDB",
+            "url": "https://www.themoviedb.org/movie/25866",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/25866",
+      "sources": [
+        {
+          "title": "The Sucker – TMDB",
+          "url": "https://www.themoviedb.org/movie/25866",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8072",
+      "category": "movies",
+      "title": "Alphaville",
+      "summary": "Lemmy Caution is on a mission to eliminate Professor Von Braun, the creator of a malevolent computer that rules the city of Alphaville.",
+      "quality": "single-source",
+      "date": "1965-05-05",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1965-05-05"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Luc Godard"
+        },
+        {
+          "label": "Starring",
+          "value": "Eddie Constantine, Anna Karina, Akim Tamiroff"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fFJP3D5fJDFxN7ChqSye1DZ0fTL.jpg",
+          "alt": "Poster for Alphaville",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Alphaville – TMDB",
+            "url": "https://www.themoviedb.org/movie/8072",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:39.781Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8072",
+      "sources": [
+        {
+          "title": "Alphaville – TMDB",
+          "url": "https://www.themoviedb.org/movie/8072",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:39.781Z"
+        }
+      ]
+    }
+  ]
+}

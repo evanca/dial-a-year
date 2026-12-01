@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "year": 1972,
+  "topic": "people",
+  "contentVersion": "e77e3bfc0f6a",
+  "generatedAt": "2026-11-07T19:16:33.053Z",
+  "artifacts": [
+    {
+      "id": "wd-q11613",
+      "category": "people",
+      "title": "Harry S. Truman",
+      "summary": "Harry S. Truman (May 8, 1884 – December 26, 1972) was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt in April. Truman set up the Marshall Plan to rebuild the badly damaged economy of Western Europe.",
+      "quality": "verified",
+      "date": "1972-12-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-12-26"
+        },
+        {
+          "label": "Born",
+          "value": "1884"
+        },
+        {
+          "label": "Known as",
+          "value": "president of the United States from 1945 to 1953; politician (1884–1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Harry S. Truman",
+          "rights": "Public domain · National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library.",
+          "source": {
+            "title": "File:TRUMAN_58-766-06_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATRUMAN_58-766-06_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+      "sources": [
+        {
+          "title": "Wikidata Q11613",
+          "url": "https://www.wikidata.org/wiki/Q11613",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Harry S. Truman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q8620",
+      "category": "people",
+      "title": "Kwame Nkrumah",
+      "summary": "Kwame Nkrumah (born Francis Nwia Kofi Nkrumah (ə)n-KROO-mə; 21 September 1909 – 27 April 1972) was a Ghanaian politician, political theorist and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United Kingdom. He was then the first prime minister and then the president of Ghana, from 1957 until 1966.",
+      "quality": "verified",
+      "date": "1972-04-27",
+      "country": "GH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-04-27"
+        },
+        {
+          "label": "Born",
+          "value": "1909"
+        },
+        {
+          "label": "Known as",
+          "value": "Ghanaian politician (1909–1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kwame_Nkrumah_Portrait%2C_The_National_Archives_UK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Kwame Nkrumah",
+          "rights": "OGL v1.0 · The National Archives UK - Flickr account",
+          "source": {
+            "title": "File:Kwame_Nkrumah_Portrait,_The_National_Archives_UK.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKwame_Nkrumah_Portrait%2C_The_National_Archives_UK.jpg",
+            "publisher": "Wikimedia",
+            "license": "OGL v1.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+      "sources": [
+        {
+          "title": "Wikidata Q8620",
+          "url": "https://www.wikidata.org/wiki/Q8620",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Kwame Nkrumah – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q43736",
+      "category": "people",
+      "title": "Yasunari Kawabata",
+      "summary": "Yasunari Kawabata (川端 康成, Kawabata Yasunari), referred to in rare circumstances as Kōsei Kawabata, was a Japanese novelist and short story writer whose spare, lyrical, subtly-shaded prose works won him the 1968 Nobel Prize in Literature, the first Japanese author to receive the award. His works have enjoyed broad international appeal and are still widely read.",
+      "quality": "single-source",
+      "date": "1972-04-16",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-04-16"
+        },
+        {
+          "label": "Born",
+          "value": "1899"
+        },
+        {
+          "label": "Known as",
+          "value": "Japanese novelist (1899–1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Yasunari_Kawabata_1938.jpg/960px-Yasunari_Kawabata_1938.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Yasunari Kawabata",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Yasunari_Kawabata_1938.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AYasunari_Kawabata_1938.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yasunari_Kawabata",
+      "sources": [
+        {
+          "title": "Wikidata Q43736",
+          "url": "https://www.wikidata.org/wiki/Q43736",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Yasunari Kawabata – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yasunari_Kawabata",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q163366",
+      "category": "people",
+      "title": "Ezra Pound",
+      "summary": "Ezra Weston Loomis Pound (30 October 1885 – 1 November 1972) was an American poet and critic, a major figure in the early modernist poetry movement, and a collaborator in Fascist Italy and the Salò Republic during World War II. His works include Ripostes (1912), Hugh Selwyn Mauberley (1920), and The Cantos (c. 1915–1962). Pound's contribution to poetry began in the early 20th century with his role in developing Imagism, a movement stressing precision and economy of language. Working in London as foreign editor of several American literary magazines, he helped to discover and shape the work of contemporaries such as H.D., Robert Frost, T. S. Eliot, Ernest Hemingway, and James Joyce.",
+      "quality": "verified",
+      "date": "1972-11-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-11-01"
+        },
+        {
+          "label": "Born",
+          "value": "1885"
+        },
+        {
+          "label": "Known as",
+          "value": "American poet and critic (1885–1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/Ezra_Pound_by_Alvin_Langdon_Coburn%2C_1913.jpg/960px-Ezra_Pound_by_Alvin_Langdon_Coburn%2C_1913.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ezra Pound",
+          "rights": "Public domain · Alvin Langdon Coburn (1882–1966)",
+          "source": {
+            "title": "File:Ezra_Pound_by_Alvin_Langdon_Coburn,_1913.jpg",
+            "url": "https://en.wikipedia.org/wiki/File%3AEzra_Pound_by_Alvin_Langdon_Coburn%2C_1913.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ezra_Pound",
+      "sources": [
+        {
+          "title": "Wikidata Q163366",
+          "url": "https://www.wikidata.org/wiki/Q163366",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Ezra Pound – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ezra_Pound",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q590227",
+      "category": "people",
+      "title": "Edward VIII",
+      "summary": "Edward VIII (Edward Albert Christian George Andrew Patrick David; 23 June 1894 – 28 May 1972), later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year. Edward was born during the reign of his great-grandmother Queen Victoria as the eldest child of the Duke and Duchess of York, later King George V and Queen Mary. He was created Prince of Wales on his 16th birthday, seven weeks after his father succeeded as king.",
+      "quality": "verified",
+      "date": "1972-05-28",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-05-28"
+        },
+        {
+          "label": "Born",
+          "value": "1894"
+        },
+        {
+          "label": "Known as",
+          "value": "King of the United Kingdom in 1936"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/HRH_The_Prince_of_Wales_No_4_%28HS85-10-36416%29.jpg/960px-HRH_The_Prince_of_Wales_No_4_%28HS85-10-36416%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Edward VIII",
+          "rights": "Public domain · Freeland Studio",
+          "source": {
+            "title": "File:HRH_The_Prince_of_Wales_No_4_(HS85-10-36416).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHRH_The_Prince_of_Wales_No_4_(HS85-10-36416).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Edward_VIII",
+      "sources": [
+        {
+          "title": "Wikidata Q590227",
+          "url": "https://www.wikidata.org/wiki/Q590227",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Edward VIII – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edward_VIII",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57100",
+      "category": "people",
+      "title": "Maria Göppert Mayer",
+      "summary": "Maria Goeppert Mayer (née Göppert; June 28, 1906 – February 20, 1972) was a German–American theoretical physicist who shared the 1963 Nobel Prize in Physics with J. Hans D. Jensen and Eugene Wigner. One half of the prize was awarded jointly to Goeppert Mayer and Jensen \"for their discoveries concerning nuclear shell structure.\" She was the second woman to win the Nobel Prize in Physics, the first being Marie Curie in 1903. In 1986, the Maria Goeppert-Mayer Award for early-career women physicists was established in her honor.",
+      "quality": "verified",
+      "date": "1972-02-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-02-20"
+        },
+        {
+          "label": "Born",
+          "value": "1906"
+        },
+        {
+          "label": "Known as",
+          "value": "German-born American theoretical physicist (1906-1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Maria_Goeppert-Mayer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Maria Goeppert Mayer",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Maria_Goeppert-Mayer.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMaria_Goeppert-Mayer.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Maria_Goeppert_Mayer",
+      "sources": [
+        {
+          "title": "Wikidata Q57100",
+          "url": "https://www.wikidata.org/wiki/Q57100",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Maria Goeppert Mayer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maria_Goeppert_Mayer",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1470",
+      "category": "people",
+      "title": "M. C. Escher",
+      "summary": "Maurits Cornelis Escher (17 June 1898 – 27 March 1972) was a Dutch graphic artist who made woodcuts, lithographs, and mezzotints, many of which were inspired by mathematics. Despite wide popular interest, for most of his life Escher was neglected in the art world, even in his native Netherlands. He was 70 before a retrospective exhibition was held.",
+      "quality": "verified",
+      "date": "1972-03-27",
+      "country": "NL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-03-27"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "Dutch graphic artist (1898–1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Maurits_Cornelis_Escher.jpg/960px-Maurits_Cornelis_Escher.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "M. C. Escher",
+          "rights": "CC0 · Hans Peters for Anefo",
+          "source": {
+            "title": "File:Maurits_Cornelis_Escher.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMaurits_Cornelis_Escher.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/M._C._Escher",
+      "sources": [
+        {
+          "title": "Wikidata Q1470",
+          "url": "https://www.wikidata.org/wiki/Q1470",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "M. C. Escher – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/M._C._Escher",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q128604",
+      "category": "people",
+      "title": "Lester B. Pearson",
+      "summary": "Lester Bowles Pearson (23 April 1897 – 27 December 1972) was a Canadian politician, diplomat, and scholar who served as the 14th prime minister of Canada from 1963 to 1968. He also served as leader of the Liberal Party from 1958 to 1968 and as leader of the Official Opposition from 1958 to 1963. Born in Newtonbrook, Ontario (now part of Toronto), Pearson pursued a career in the Department of External Affairs and served as the Canadian ambassador to the United States from 1944 to 1946.",
+      "quality": "verified",
+      "date": "1972-12-27",
+      "country": "CA",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-12-27"
+        },
+        {
+          "label": "Born",
+          "value": "1897"
+        },
+        {
+          "label": "Known as",
+          "value": "14th Prime Minister of Canada, from 1963 to 1968 (1897–1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Lester_B._Pearson_%281963_ABC_press_photo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Lester B. Pearson",
+          "rights": "Public domain · ABC Television",
+          "source": {
+            "title": "File:Lester_B._Pearson_(1963_ABC_press_photo).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALester_B._Pearson_(1963_ABC_press_photo).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lester_B._Pearson",
+      "sources": [
+        {
+          "title": "Wikidata Q128604",
+          "url": "https://www.wikidata.org/wiki/Q128604",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Lester B. Pearson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lester_B._Pearson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q106001",
+      "category": "people",
+      "title": "Maurice Chevalier",
+      "summary": "Maurice Auguste Chevalier (12 September 1888 – 1 January 1972) was a French singer, actor, and entertainer. He is best known for his signature songs, including \"Livin' In The Sunlight\", \"Valentine\", \"Louise\", \"Mimi\", and \"Thank Heaven for Little Girls\", and for his films, including The Love Parade, The Big Pond, The Smiling Lieutenant, One Hour with You, and Love Me Tonight. His trademark attire was a boater hat and tuxedo.",
+      "quality": "verified",
+      "date": "1972-01-01",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-01-01"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "French singer, actor, and entertainer (1888–1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Maurice_Chevalier-publicity.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Maurice Chevalier",
+          "rights": "Public domain · Paramount Pictures",
+          "source": {
+            "title": "File:Maurice_Chevalier-publicity.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMaurice_Chevalier-publicity.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Maurice_Chevalier",
+      "sources": [
+        {
+          "title": "Wikidata Q106001",
+          "url": "https://www.wikidata.org/wiki/Q106001",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Maurice Chevalier – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maurice_Chevalier",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q232404",
+      "category": "people",
+      "title": "Asta Nielsen",
+      "summary": "Asta Sofie Amalie Nielsen (11 September 1881 – 24 May 1972) was a Danish silent film actress who was one of the most popular leading ladies of the 1910s and one of the first international movie stars. Seventy of Nielsen's 74 films were made in Germany where she was known simply as Die Asta (The Asta). Known for her large dark eyes, mask-like face and boyish figure, Nielsen most often portrayed strong-willed passionate women trapped by tragic circumstances.",
+      "quality": "partial",
+      "date": "1972-05-25",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-05-25"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "Danish actress (1881-1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Asta_Nielsen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Asta Nielsen",
+          "rights": "Public domain · Unknown (Bain News Service, publisher)",
+          "source": {
+            "title": "File:Asta_Nielsen.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAsta_Nielsen.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Asta_Nielsen",
+      "sources": [
+        {
+          "title": "Wikidata Q232404",
+          "url": "https://www.wikidata.org/wiki/Q232404",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Asta Nielsen – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Asta_Nielsen",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q212446",
+      "category": "people",
+      "title": "Igor Sikorsky",
+      "summary": "Igor Ivanovich Sikorsky (25 May 1889 – 26 October 1972) was a Russian-American aviation pioneer in both helicopters and fixed-wing aircraft. His first success came with the Sikorsky S-2, the second aircraft of his design and construction. His fifth airplane, the S-5, won him national recognition in Russia and secured F.A.I. pilot's license number 64.",
+      "quality": "verified",
+      "date": "1972-10-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-10-26"
+        },
+        {
+          "label": "Born",
+          "value": "1889"
+        },
+        {
+          "label": "Known as",
+          "value": "American aviation pioneer from Russian Empire (1889–1972)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sikorsky%2C_Igor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Igor Sikorsky",
+          "rights": "Public domain · SDASM Archives",
+          "source": {
+            "title": "File:Sikorsky,_Igor.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASikorsky%2C_Igor.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Igor_Sikorsky",
+      "sources": [
+        {
+          "title": "Wikidata Q212446",
+          "url": "https://www.wikidata.org/wiki/Q212446",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Igor Sikorsky – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Igor_Sikorsky",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q151312",
+      "category": "people",
+      "title": "Frederik IX of Denmark",
+      "summary": "Frederik IX (Christian Frederik Franz Michael Carl Valdemar Georg; 11 March 1899 – 14 January 1972) was King of Denmark from 1947 to 1972. Frederik was born into the House of Glücksburg during the reign of his great-grandfather King Christian IX. He was the first child of Prince Christian of Denmark and Princess Alexandrine of Mecklenburg-Schwerin (later King Christian X and Queen Alexandrine). He became crown prince when his father succeeded as king in 1912.",
+      "quality": "verified",
+      "date": "1972-01-14",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1972-01-14"
+        },
+        {
+          "label": "Born",
+          "value": "1899"
+        },
+        {
+          "label": "Known as",
+          "value": "King of Denmark from 1947 to 1972"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Fotografisk_portr%C3%A6t_af_kong_Friedrich_IX.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Frederik IX",
+          "rights": "Public domain · unknow person",
+          "source": {
+            "title": "File:Fotografisk_portræt_af_kong_Friedrich_IX.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFotografisk_portr%C3%A6t_af_kong_Friedrich_IX.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Frederik_IX",
+      "sources": [
+        {
+          "title": "Wikidata Q151312",
+          "url": "https://www.wikidata.org/wiki/Q151312",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:16:36.825Z"
+        },
+        {
+          "title": "Frederik IX – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frederik_IX",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

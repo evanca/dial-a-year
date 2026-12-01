@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "year": 1952,
+  "topic": "events",
+  "contentVersion": "1d77bc3e9fd7",
+  "generatedAt": "2026-11-07T19:12:05.216Z",
+  "artifacts": [
+    {
+      "id": "wp-1952-f74bd9b7d6",
+      "category": "events",
+      "title": "Black Saturday in Egypt: Rioters burn Cairo's central business district, targeting British and upper-class Egyptian businesses.",
+      "summary": "Black Saturday in Egypt: Rioters burn Cairo's central business district, targeting British and upper-class Egyptian businesses.",
+      "quality": "verified",
+      "date": "1952-01-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-01-26"
+        },
+        {
+          "label": "About",
+          "value": "Cairo fire"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cairo_Fire_1952_Rivoli_Cinema.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Cairo fire",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Cairo_Fire_1952_Rivoli_Cinema.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACairo_Fire_1952_Rivoli_Cinema.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cairo_fire",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        },
+        {
+          "title": "Wikidata Q2015343",
+          "url": "https://www.wikidata.org/wiki/Q2015343",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-fe8df6e852",
+      "category": "events",
+      "title": "The Winter Olympics are held in Oslo, Norway.",
+      "summary": "The Winter Olympics are held in Oslo, Norway.",
+      "quality": "verified",
+      "date": "1952-02-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-02-14"
+        },
+        {
+          "label": "About",
+          "value": "1952 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1952_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        },
+        {
+          "title": "Wikidata Q9623",
+          "url": "https://www.wikidata.org/wiki/Q9623",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-50489a0978",
+      "category": "events",
+      "title": "At a tribunal in The Hague, Israel demands reparations worth $3 billion from West Germany.",
+      "summary": "At a tribunal in The Hague, Israel demands reparations worth $3 billion from West Germany.",
+      "quality": "partial",
+      "date": "1952-04-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-04-04"
+        },
+        {
+          "label": "About",
+          "value": "Reparations Agreement between Israel and the Federal Republic of Germany"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        },
+        {
+          "title": "Wikidata Q660521",
+          "url": "https://www.wikidata.org/wiki/Q660521",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-8ae58beb72",
+      "category": "events",
+      "title": "The I Love Lucy episode \"The Marriage License\", aired this evening in the United States…",
+      "summary": "The I Love Lucy episode \"The Marriage License\", aired this evening in the United States, is the first television show in history to be seen in around 10,000,000 homes, according to the American Research Bureau.",
+      "quality": "single-source",
+      "date": "1952-04-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-04-07"
+        },
+        {
+          "label": "About",
+          "value": "I Love Lucy"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-d29d14b619",
+      "category": "events",
+      "title": "The First Miss Universe pageant is held. Armi Kuusela from Finland wins the title of Miss Universe 1952.",
+      "summary": "The First Miss Universe pageant is held. Armi Kuusela from Finland wins the title of Miss Universe 1952.",
+      "quality": "verified",
+      "date": "1952-06-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-06-28"
+        },
+        {
+          "label": "About",
+          "value": "Miss Universe"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Armi_Kuusela-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Miss Universe 1952",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Armi_Kuusela-1.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AArmi_Kuusela-1.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Miss_Universe",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        },
+        {
+          "title": "Wikidata Q161376",
+          "url": "https://www.wikidata.org/wiki/Q161376",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-43420b2572",
+      "category": "events",
+      "title": "The 1952 Summer Olympics are held in Helsinki, Finland.",
+      "summary": "The 1952 Summer Olympics are held in Helsinki, Finland.",
+      "quality": "verified",
+      "date": "1952-07-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-07-19"
+        },
+        {
+          "label": "About",
+          "value": "1952 Summer Olympics"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Helsingin_olympialaiset_1952_-_XLVIII-301_-_hkm.HKMS000005-km0000mrig.jpg/960px-Helsingin_olympialaiset_1952_-_XLVIII-301_-_hkm.HKMS000005-km0000mrig.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1952 Summer Olympics",
+          "rights": "CC BY 4.0 · Olympia-kuva Oy",
+          "source": {
+            "title": "File:Helsingin_olympialaiset_1952_-_XLVIII-301_-_hkm.HKMS000005-km0000mrig.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHelsingin_olympialaiset_1952_-_XLVIII-301_-_hkm.HKMS000005-km0000mrig.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1952_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        },
+        {
+          "title": "Wikidata Q8407",
+          "url": "https://www.wikidata.org/wiki/Q8407",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-1981c8fd7a",
+      "category": "events",
+      "title": "Composer John Cage's 4′33″, during which the performer does not play, premieres in Woodstock, New York.",
+      "summary": "Composer John Cage's 4′33″, during which the performer does not play, premieres in Woodstock, New York.",
+      "quality": "single-source",
+      "date": "1952-08-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-08-29"
+        },
+        {
+          "label": "About",
+          "value": "4′33″"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/4%2733%27_%28John_Cage%29_Original_Cover.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "4′33″",
+          "rights": "Public domain · John Cage",
+          "source": {
+            "title": "File:4'33'_(John_Cage)_Original_Cover.webp",
+            "url": "https://commons.wikimedia.org/wiki/File%3A4'33'_(John_Cage)_Original_Cover.webp",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-e7403978e6",
+      "category": "events",
+      "title": "The CBC in Montreal, Quebec, goes on air launching television in Canada.",
+      "summary": "The CBC in Montreal, Quebec, goes on air launching television in Canada.",
+      "quality": "single-source",
+      "date": "1952-09-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-09-06"
+        },
+        {
+          "label": "About",
+          "value": "Canadian Broadcasting Corporation"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Canadian_Broadcasting_Corporation",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-5a5e9ef760",
+      "category": "events",
+      "title": "The United Nations begins work in the new United Nations building in New York City, designed by Le Corbusier and Oscar Niemeyer.",
+      "summary": "The United Nations begins work in the new United Nations building in New York City, designed by Le Corbusier and Oscar Niemeyer.",
+      "quality": "single-source",
+      "date": "1952-10-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-10-14"
+        },
+        {
+          "label": "About",
+          "value": "Headquarters of the United Nations"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-49347616bf",
+      "category": "events",
+      "title": "Martial law is declared in Kenya, in the face of the Mau Mau uprising.",
+      "summary": "Martial law is declared in Kenya, in the face of the Mau Mau uprising.",
+      "quality": "verified",
+      "date": "1952-10-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-10-20"
+        },
+        {
+          "label": "About",
+          "value": "Mau Mau rebellion"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/KAR_Mau_Mau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mau Mau rebellion",
+          "rights": "Public domain · Ministry of Defence POST-1945 OFFICIAL COLLECTION",
+          "source": {
+            "title": "File:KAR_Mau_Mau.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKAR_Mau_Mau.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        },
+        {
+          "title": "Wikidata Q476855",
+          "url": "https://www.wikidata.org/wiki/Q476855",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-6c83709292",
+      "category": "events",
+      "title": "1952 United States presidential election: Republican General Dwight D. Eisenhower defeats Democratic Governor of Illinois Adlai Stevenson…",
+      "summary": "1952 United States presidential election: Republican General Dwight D. Eisenhower defeats Democratic Governor of Illinois Adlai Stevenson (correctly predicted by the UNIVAC computer).",
+      "quality": "verified",
+      "date": "1952-11-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-11-04"
+        },
+        {
+          "label": "About",
+          "value": "1952 United States presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1952_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        },
+        {
+          "title": "Wikidata Q699548",
+          "url": "https://www.wikidata.org/wiki/Q699548",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1952-359d8b2589",
+      "category": "events",
+      "title": "The 9.0 Severo-Kurilsk earthquake hits the Kamchatka Peninsula of the Soviet Union with a maximum Mercalli intensity of XI (Extreme).",
+      "summary": "The 9.0 Severo-Kurilsk earthquake hits the Kamchatka Peninsula of the Soviet Union with a maximum Mercalli intensity of XI (Extreme). A tsunami took the lives of more than 2,300 people.",
+      "quality": "partial",
+      "date": "1952-11-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1952-11-05"
+        },
+        {
+          "label": "About",
+          "value": "1952 Severo-Kurilsk earthquake"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1952_Severo-Kurilsk_earthquake",
+      "sources": [
+        {
+          "title": "1952 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1952",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:12:05.997Z"
+        },
+        {
+          "title": "Wikidata Q3661284",
+          "url": "https://www.wikidata.org/wiki/Q3661284",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

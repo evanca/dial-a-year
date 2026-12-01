@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1947,
+  "topic": "movies",
+  "contentVersion": "5ea3c814b9d3",
+  "generatedAt": "2026-11-07T19:10:44.157Z",
+  "artifacts": [
+    {
+      "id": "tmdb-44296",
+      "category": "movies",
+      "horror": true,
+      "title": "Fireworks",
+      "summary": "A dissatisfied dreamer awakes, goes out in the night seeking a 'light' and is drawn through the needle's eye.",
+      "quality": "single-source",
+      "date": "1947-12-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-12-31"
+        },
+        {
+          "label": "Director",
+          "value": "Kenneth Anger"
+        },
+        {
+          "label": "Starring",
+          "value": "Kenneth Anger, Gordon Gray, Bill Seltzer"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bn2Fh6NPJQ3wVzkP54aLhaSWFEE.jpg",
+          "alt": "Poster for Fireworks",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fireworks – TMDB",
+            "url": "https://www.themoviedb.org/movie/44296",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/44296",
+      "sources": [
+        {
+          "title": "Fireworks – TMDB",
+          "url": "https://www.themoviedb.org/movie/44296",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11881",
+      "category": "movies",
+      "title": "Miracle on 34th Street",
+      "summary": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade.",
+      "quality": "single-source",
+      "date": "1947-06-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-06-04"
+        },
+        {
+          "label": "Director",
+          "value": "George Seaton"
+        },
+        {
+          "label": "Starring",
+          "value": "Maureen O'Hara, John Payne, Edmund Gwenn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
+          "alt": "Poster for Miracle on 34th Street",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Miracle on 34th Street – TMDB",
+            "url": "https://www.themoviedb.org/movie/11881",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11881",
+      "sources": [
+        {
+          "title": "Miracle on 34th Street – TMDB",
+          "url": "https://www.themoviedb.org/movie/11881",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3766",
+      "category": "movies",
+      "title": "The Lady from Shanghai",
+      "summary": "A romantic drifter gets caught between a corrupt tycoon and his voluptuous wife.",
+      "quality": "single-source",
+      "date": "1947-12-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-12-24"
+        },
+        {
+          "label": "Director",
+          "value": "Orson Welles"
+        },
+        {
+          "label": "Starring",
+          "value": "Rita Hayworth, Orson Welles, Everett Sloane"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/whqdqWavNMSoeXTx1X3DauO1LG6.jpg",
+          "alt": "Poster for The Lady from Shanghai",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Lady from Shanghai – TMDB",
+            "url": "https://www.themoviedb.org/movie/3766",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3766",
+      "sources": [
+        {
+          "title": "The Lady from Shanghai – TMDB",
+          "url": "https://www.themoviedb.org/movie/3766",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-678",
+      "category": "movies",
+      "title": "Out of the Past",
+      "summary": "The peaceful life of a gas station owner is disrupted when a man from his past arrives in town and forces him to return to the dark world he had tried to escape.",
+      "quality": "single-source",
+      "date": "1947-11-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-11-25"
+        },
+        {
+          "label": "Director",
+          "value": "Jacques Tourneur"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Mitchum, Jane Greer, Kirk Douglas"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lnUK6Cg5ARM0qaq0B5SG20VAM0h.jpg",
+          "alt": "Poster for Out of the Past",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Out of the Past – TMDB",
+            "url": "https://www.themoviedb.org/movie/678",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/678",
+      "sources": [
+        {
+          "title": "Out of the Past – TMDB",
+          "url": "https://www.themoviedb.org/movie/678",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16391",
+      "category": "movies",
+      "title": "Black Narcissus",
+      "summary": "A group of Anglican nuns, led by Sister Clodagh, are sent to a mountain in the Himalayas.",
+      "quality": "single-source",
+      "date": "1947-05-26",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-05-26"
+        },
+        {
+          "label": "Director",
+          "value": "Emeric Pressburger"
+        },
+        {
+          "label": "Starring",
+          "value": "Deborah Kerr, Sabu, David Farrar"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jSbFWWbkUq5N5ikewJHNATcWnxS.jpg",
+          "alt": "Poster for Black Narcissus",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Black Narcissus – TMDB",
+            "url": "https://www.themoviedb.org/movie/16391",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16391",
+      "sources": [
+        {
+          "title": "Black Narcissus – TMDB",
+          "url": "https://www.themoviedb.org/movie/16391",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-46929",
+      "category": "movies",
+      "title": "Fun and Fancy Free",
+      "summary": "Jiminy Cricket hosts two Disney animated shorts: Bongo about a circus bear escaping to the wild, and Mickey and the Beanstalk, a take on the famous fairy tale.",
+      "quality": "single-source",
+      "date": "1947-09-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-09-27"
+        },
+        {
+          "label": "Director",
+          "value": "Hamilton Luske"
+        },
+        {
+          "label": "Starring",
+          "value": "Edgar Bergen, Dinah Shore, Luana Patten"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zBMBHx7JrHIB6U4wYT3q0yvwQuP.jpg",
+          "alt": "Poster for Fun and Fancy Free",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fun and Fancy Free – TMDB",
+            "url": "https://www.themoviedb.org/movie/46929",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/46929",
+      "sources": [
+        {
+          "title": "Fun and Fancy Free – TMDB",
+          "url": "https://www.themoviedb.org/movie/46929",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-30588",
+      "category": "movies",
+      "title": "Monsieur Verdoux",
+      "summary": "The film is about an unemployed banker, Henri Verdoux, and his sociopathic methods of attaining income.",
+      "quality": "single-source",
+      "date": "1947-08-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-08-27"
+        },
+        {
+          "label": "Director",
+          "value": "Charlie Chaplin"
+        },
+        {
+          "label": "Starring",
+          "value": "Charlie Chaplin, Mady Correll, Allison Roddan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/mUPXIinTQsBdLlDaWiSl7GwQXVs.jpg",
+          "alt": "Poster for Monsieur Verdoux",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Monsieur Verdoux – TMDB",
+            "url": "https://www.themoviedb.org/movie/30588",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/30588",
+      "sources": [
+        {
+          "title": "Monsieur Verdoux – TMDB",
+          "url": "https://www.themoviedb.org/movie/30588",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-22292",
+      "category": "movies",
+      "title": "The Ghost and Mrs. Muir",
+      "summary": "In 1900, young widow Lucy Muir learns that her seaside cottage is haunted and forms a unique relationship with the ghost.",
+      "quality": "single-source",
+      "date": "1947-05-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "Joseph L. Mankiewicz"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Tierney, Rex Harrison, George Sanders"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/idoD3cwfwj86BPvVoWVgWhnT2xq.jpg",
+          "alt": "Poster for The Ghost and Mrs. Muir",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Ghost and Mrs. Muir – TMDB",
+            "url": "https://www.themoviedb.org/movie/22292",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/22292",
+      "sources": [
+        {
+          "title": "The Ghost and Mrs. Muir – TMDB",
+          "url": "https://www.themoviedb.org/movie/22292",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16227",
+      "category": "movies",
+      "title": "Dark Passage",
+      "summary": "A man convicted of murdering his wife escapes from prison and works with a woman to try and prove his innocence.",
+      "quality": "single-source",
+      "date": "1947-09-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-09-05"
+        },
+        {
+          "label": "Director",
+          "value": "Delmer Daves"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Lauren Bacall, Bruce Bennett"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dvwmiD6qQ05gojrFQRaFbdhbNDF.jpg",
+          "alt": "Poster for Dark Passage",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dark Passage – TMDB",
+            "url": "https://www.themoviedb.org/movie/16227",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16227",
+      "sources": [
+        {
+          "title": "Dark Passage – TMDB",
+          "url": "https://www.themoviedb.org/movie/16227",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-19490",
+      "category": "movies",
+      "title": "The Bishop's Wife",
+      "summary": "An Episcopal Bishop, Henry Brougham, has been working for months on the plans for an elaborate new cathedral which he hopes will be paid for primarily by a wealthy, stubborn widow.",
+      "quality": "single-source",
+      "date": "1947-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1947-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Henry Koster"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Grant, Loretta Young, David Niven"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2sMpffmvoJlW7WBcvyHTPR9DEsj.jpg",
+          "alt": "Poster for The Bishop's Wife",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Bishop's Wife – TMDB",
+            "url": "https://www.themoviedb.org/movie/19490",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:44.453Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/19490",
+      "sources": [
+        {
+          "title": "The Bishop's Wife – TMDB",
+          "url": "https://www.themoviedb.org/movie/19490",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:44.453Z"
+        }
+      ]
+    }
+  ]
+}

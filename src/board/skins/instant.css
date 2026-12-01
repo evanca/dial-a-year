@@ -1,0 +1,21 @@
+/* Skin "instant" (1980s): Dymo tape titles, a ruled
+   index card, a sticky note. Only rules under [data-skin="instant"]. */
+.yb [data-skin="instant"] {
+  /* Dark: the base cork, lamp and vignette (board.css). */
+  & .tag {
+    padding: 5px 11px 4px; background: linear-gradient(#262028, #0f0b10 55%, #19141a);
+    border-radius: 2px; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.55);
+    font: 700 15px/1.2 var(--font-ui); letter-spacing: 0.13em; text-transform: uppercase; color: #f4efe6;
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.8), 0 -1px 0 rgba(255, 255, 255, 0.18);
+  }
+  & .tag--violet { background: linear-gradient(#3a3070, #221a4a 55%, #2b2356); }
+  & .tag--blue { background: linear-gradient(#2c4a82, #172b52 55%, #1e3766); }
+
+  & .year { background: #f6f1e4; isolation: isolate; }
+  & .year::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(transparent 30px, rgba(200, 48, 30, 0.45) 30px 32px, transparent 32px),
+                repeating-linear-gradient(transparent 0 25px, rgba(85, 124, 186, 0.3) 25px 26px);
+    background-position: 0 0, 0 6px;
+  }
+}

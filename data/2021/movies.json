@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2021,
+  "topic": "movies",
+  "contentVersion": "1b41bddfafa4",
+  "generatedAt": "2026-11-07T19:33:04.745Z",
+  "artifacts": [
+    {
+      "id": "tmdb-423108",
+      "category": "movies",
+      "horror": true,
+      "title": "The Conjuring: The Devil Made Me Do It",
+      "summary": "Paranormal investigators Ed and Lorraine Warren encounter what would become one of the most sensational cases from their files.",
+      "quality": "single-source",
+      "date": "2021-05-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Chaves"
+        },
+        {
+          "label": "Starring",
+          "value": "Vera Farmiga, Patrick Wilson, Sterling Jerins"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xbSuFiJbbBWCkyCCKIMfuDCA4yV.jpg",
+          "alt": "Poster for The Conjuring: The Devil Made Me Do It",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Conjuring: The Devil Made Me Do It – TMDB",
+            "url": "https://www.themoviedb.org/movie/423108",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/423108",
+      "sources": [
+        {
+          "title": "The Conjuring: The Devil Made Me Do It – TMDB",
+          "url": "https://www.themoviedb.org/movie/423108",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-634649",
+      "category": "movies",
+      "title": "Spider-Man: No Way Home",
+      "summary": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero.",
+      "quality": "single-source",
+      "date": "2021-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-12-15"
+        },
+        {
+          "label": "Director",
+          "value": "Jon Watts"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Holland, Zendaya, Benedict Cumberbatch"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+          "alt": "Poster for Spider-Man: No Way Home",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spider-Man: No Way Home – TMDB",
+            "url": "https://www.themoviedb.org/movie/634649",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/634649",
+      "sources": [
+        {
+          "title": "Spider-Man: No Way Home – TMDB",
+          "url": "https://www.themoviedb.org/movie/634649",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-438631",
+      "category": "movies",
+      "title": "Dune",
+      "summary": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people.",
+      "quality": "single-source",
+      "date": "2021-09-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-09-15"
+        },
+        {
+          "label": "Director",
+          "value": "Denis Villeneuve"
+        },
+        {
+          "label": "Starring",
+          "value": "Timothée Chalamet, Rebecca Ferguson, Oscar Isaac"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+          "alt": "Poster for Dune",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dune – TMDB",
+            "url": "https://www.themoviedb.org/movie/438631",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/438631",
+      "sources": [
+        {
+          "title": "Dune – TMDB",
+          "url": "https://www.themoviedb.org/movie/438631",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-497698",
+      "category": "movies",
+      "title": "Black Widow",
+      "summary": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises.",
+      "quality": "single-source",
+      "date": "2021-07-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-07-07"
+        },
+        {
+          "label": "Director",
+          "value": "Cate Shortland"
+        },
+        {
+          "label": "Starring",
+          "value": "Scarlett Johansson, Florence Pugh, Rachel Weisz"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
+          "alt": "Poster for Black Widow",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Black Widow – TMDB",
+            "url": "https://www.themoviedb.org/movie/497698",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/497698",
+      "sources": [
+        {
+          "title": "Black Widow – TMDB",
+          "url": "https://www.themoviedb.org/movie/497698",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-580489",
+      "category": "movies",
+      "title": "Venom: Let There Be Carnage",
+      "summary": "After finding a host body in investigative reporter Eddie Brock, the alien symbiote must face a new enemy, Carnage, the alter ego of serial killer Cletus Kasady.",
+      "quality": "single-source",
+      "date": "2021-09-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-09-30"
+        },
+        {
+          "label": "Director",
+          "value": "Andy Serkis"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hardy, Woody Harrelson, Michelle Williams"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
+          "alt": "Poster for Venom: Let There Be Carnage",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Venom: Let There Be Carnage – TMDB",
+            "url": "https://www.themoviedb.org/movie/580489",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/580489",
+      "sources": [
+        {
+          "title": "Venom: Let There Be Carnage – TMDB",
+          "url": "https://www.themoviedb.org/movie/580489",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-791373",
+      "category": "movies",
+      "title": "Zack Snyder's Justice League",
+      "summary": "Determined to ensure Superman's ultimate sacrifice was not in vain, Bruce Wayne aligns forces with Diana Prince with plans to recruit a team of metahumans to protect the world from an approaching threat of catastrophic proportions.",
+      "quality": "single-source",
+      "date": "2021-03-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-03-18"
+        },
+        {
+          "label": "Director",
+          "value": "Zack Snyder"
+        },
+        {
+          "label": "Starring",
+          "value": "Ben Affleck, Henry Cavill, Gal Gadot"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg",
+          "alt": "Poster for Zack Snyder's Justice League",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Zack Snyder's Justice League – TMDB",
+            "url": "https://www.themoviedb.org/movie/791373",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/791373",
+      "sources": [
+        {
+          "title": "Zack Snyder's Justice League – TMDB",
+          "url": "https://www.themoviedb.org/movie/791373",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-566525",
+      "category": "movies",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "summary": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
+      "quality": "single-source",
+      "date": "2021-09-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-09-01"
+        },
+        {
+          "label": "Director",
+          "value": "Destin Daniel Cretton"
+        },
+        {
+          "label": "Starring",
+          "value": "Simu Liu, Tony Leung Chiu-wai, Awkwafina"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
+          "alt": "Poster for Shang-Chi and the Legend of the Ten Rings",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Shang-Chi and the Legend of the Ten Rings – TMDB",
+            "url": "https://www.themoviedb.org/movie/566525",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/566525",
+      "sources": [
+        {
+          "title": "Shang-Chi and the Legend of the Ten Rings – TMDB",
+          "url": "https://www.themoviedb.org/movie/566525",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-399566",
+      "category": "movies",
+      "title": "Godzilla vs. Kong",
+      "summary": "In a time when monsters walk the Earth, humanity’s fight for its future sets Godzilla and Kong on a collision course that will see the two most powerful forces of nature on the planet collide in a spectacular battle for the ages.",
+      "quality": "single-source",
+      "date": "2021-03-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-03-24"
+        },
+        {
+          "label": "Director",
+          "value": "Adam Wingard"
+        },
+        {
+          "label": "Starring",
+          "value": "Alexander Skarsgård, Rebecca Hall, Kaylee Hottle"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pgqgaUx1cJb5oZQQ5v0tNARCeBp.jpg",
+          "alt": "Poster for Godzilla vs. Kong",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Godzilla vs. Kong – TMDB",
+            "url": "https://www.themoviedb.org/movie/399566",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/399566",
+      "sources": [
+        {
+          "title": "Godzilla vs. Kong – TMDB",
+          "url": "https://www.themoviedb.org/movie/399566",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-568124",
+      "category": "movies",
+      "title": "Encanto",
+      "summary": "The tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia, in a magical house, in a vibrant town, in a wondrous, charmed place called an Encanto.",
+      "quality": "single-source",
+      "date": "2021-11-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-11-24"
+        },
+        {
+          "label": "Director",
+          "value": "Byron Howard"
+        },
+        {
+          "label": "Starring",
+          "value": "Stephanie Beatriz, María Cecilia Botero, John Leguizamo"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
+          "alt": "Poster for Encanto",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Encanto – TMDB",
+            "url": "https://www.themoviedb.org/movie/568124",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/568124",
+      "sources": [
+        {
+          "title": "Encanto – TMDB",
+          "url": "https://www.themoviedb.org/movie/568124",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-337404",
+      "category": "movies",
+      "title": "Cruella",
+      "summary": "In 1970s London amidst the punk rock revolution, a young grifter named Estella is determined to make a name for herself with her designs.",
+      "quality": "single-source",
+      "date": "2021-05-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2021-05-26"
+        },
+        {
+          "label": "Director",
+          "value": "Craig Gillespie"
+        },
+        {
+          "label": "Starring",
+          "value": "Emma Stone, Emma Thompson, Joel Fry"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hjS9mH8KvRiGHgjk6VUZH7OT0Ng.jpg",
+          "alt": "Poster for Cruella",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cruella – TMDB",
+            "url": "https://www.themoviedb.org/movie/337404",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:05.107Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/337404",
+      "sources": [
+        {
+          "title": "Cruella – TMDB",
+          "url": "https://www.themoviedb.org/movie/337404",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:05.107Z"
+        }
+      ]
+    }
+  ]
+}

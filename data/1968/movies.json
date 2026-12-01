@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1968,
+  "topic": "movies",
+  "contentVersion": "af1761d90ae3",
+  "generatedAt": "2026-11-07T19:15:22.884Z",
+  "artifacts": [
+    {
+      "id": "tmdb-10331",
+      "category": "movies",
+      "horror": true,
+      "title": "Night of the Living Dead",
+      "summary": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
+      "quality": "single-source",
+      "date": "1968-10-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-10-04"
+        },
+        {
+          "label": "Director",
+          "value": "George A. Romero"
+        },
+        {
+          "label": "Starring",
+          "value": "Judith O'Dea, Duane Jones, Marilyn Eastman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rb2NWyb008u1EcKCOyXs2Nmj0ra.jpg",
+          "alt": "Poster for Night of the Living Dead",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Night of the Living Dead – TMDB",
+            "url": "https://www.themoviedb.org/movie/10331",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10331",
+      "sources": [
+        {
+          "title": "Night of the Living Dead – TMDB",
+          "url": "https://www.themoviedb.org/movie/10331",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-62",
+      "category": "movies",
+      "title": "2001: A Space Odyssey",
+      "summary": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+      "quality": "single-source",
+      "date": "1968-04-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-04-02"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Keir Dullea, Gary Lockwood, William Sylvester"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+          "alt": "Poster for 2001: A Space Odyssey",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "2001: A Space Odyssey – TMDB",
+            "url": "https://www.themoviedb.org/movie/62",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/62",
+      "sources": [
+        {
+          "title": "2001: A Space Odyssey – TMDB",
+          "url": "https://www.themoviedb.org/movie/62",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-335",
+      "category": "movies",
+      "title": "Once Upon a Time in the West",
+      "summary": "As the railroad builders advance unstoppably through the Arizona desert on their way to the sea, Jill arrives in the small town of Flagstone with the intention of starting a new life.",
+      "quality": "single-source",
+      "date": "1968-12-21",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-12-21"
+        },
+        {
+          "label": "Director",
+          "value": "Sergio Leone"
+        },
+        {
+          "label": "Starring",
+          "value": "Claudia Cardinale, Henry Fonda, Jason Robards"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
+          "alt": "Poster for Once Upon a Time in the West",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Once Upon a Time in the West – TMDB",
+            "url": "https://www.themoviedb.org/movie/335",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/335",
+      "sources": [
+        {
+          "title": "Once Upon a Time in the West – TMDB",
+          "url": "https://www.themoviedb.org/movie/335",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-805",
+      "category": "movies",
+      "title": "Rosemary's Baby",
+      "summary": "A young couple, Rosemary and Guy, moves into an infamous New York apartment building, known by frightening legends and mysterious events, with the purpose of starting a family.",
+      "quality": "single-source",
+      "date": "1968-06-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-06-12"
+        },
+        {
+          "label": "Director",
+          "value": "Roman Polanski"
+        },
+        {
+          "label": "Starring",
+          "value": "Mia Farrow, John Cassavetes, Ruth Gordon"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kKvQ0pyMnJweWVz2Pwbyeivq5Zk.jpg",
+          "alt": "Poster for Rosemary's Baby",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rosemary's Baby – TMDB",
+            "url": "https://www.themoviedb.org/movie/805",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/805",
+      "sources": [
+        {
+          "title": "Rosemary's Baby – TMDB",
+          "url": "https://www.themoviedb.org/movie/805",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-871",
+      "category": "movies",
+      "title": "Planet of the Apes",
+      "summary": "Astronaut Taylor crash lands on a distant planet ruled by apes who use a primitive race of humans for experimentation and sport.",
+      "quality": "single-source",
+      "date": "1968-02-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-02-07"
+        },
+        {
+          "label": "Director",
+          "value": "Franklin J. Schaffner"
+        },
+        {
+          "label": "Starring",
+          "value": "Charlton Heston, Roddy McDowall, Kim Hunter"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg",
+          "alt": "Poster for Planet of the Apes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Planet of the Apes – TMDB",
+            "url": "https://www.themoviedb.org/movie/871",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/871",
+      "sources": [
+        {
+          "title": "Planet of the Apes – TMDB",
+          "url": "https://www.themoviedb.org/movie/871",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-916",
+      "category": "movies",
+      "title": "Bullitt",
+      "summary": "Senator Walter Chalmers is aiming to take down mob boss Pete Ross with the help of testimony from the criminal's hothead brother Johnny, who is in protective custody in San Francisco under the watch of police lieutenant Frank Bullitt.",
+      "quality": "single-source",
+      "date": "1968-10-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-10-17"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Yates"
+        },
+        {
+          "label": "Starring",
+          "value": "Steve McQueen, Robert Vaughn, Jacqueline Bisset"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2ffzF1WmeXtH420fSUoCrecFvDA.jpg",
+          "alt": "Poster for Bullitt",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bullitt – TMDB",
+            "url": "https://www.themoviedb.org/movie/916",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/916",
+      "sources": [
+        {
+          "title": "Bullitt – TMDB",
+          "url": "https://www.themoviedb.org/movie/916",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9929",
+      "category": "movies",
+      "title": "Asterix and Cleopatra",
+      "summary": "Popular animated hero Asterix and his faithful sidekick Obelix travel to ancient Egypt to help Cleopatra build a new summer home.",
+      "quality": "single-source",
+      "date": "1968-12-19",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-12-19"
+        },
+        {
+          "label": "Director",
+          "value": "René Goscinny"
+        },
+        {
+          "label": "Starring",
+          "value": "Roger Carel, Jacques Morel, Micheline Dax"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gNpKAmWFsCiWKKx39Ap8pF7EWQg.jpg",
+          "alt": "Poster for Asterix and Cleopatra",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Asterix and Cleopatra – TMDB",
+            "url": "https://www.themoviedb.org/movie/9929",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9929",
+      "sources": [
+        {
+          "title": "Asterix and Cleopatra – TMDB",
+          "url": "https://www.themoviedb.org/movie/9929",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11046",
+      "category": "movies",
+      "title": "Where Eagles Dare",
+      "summary": "World War II is raging, and an American general has been captured and is being held hostage in the Schloss Adler, a Bavarian castle that's nearly impossible to breach.",
+      "quality": "single-source",
+      "date": "1968-12-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-12-04"
+        },
+        {
+          "label": "Director",
+          "value": "Brian G. Hutton"
+        },
+        {
+          "label": "Starring",
+          "value": "Richard Burton, Clint Eastwood, Mary Ure"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dnyiVS4Ad4w4rfS4Bm1YalEdonx.jpg",
+          "alt": "Poster for Where Eagles Dare",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Where Eagles Dare – TMDB",
+            "url": "https://www.themoviedb.org/movie/11046",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11046",
+      "sources": [
+        {
+          "title": "Where Eagles Dare – TMDB",
+          "url": "https://www.themoviedb.org/movie/11046",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-30197",
+      "category": "movies",
+      "title": "The Producers",
+      "summary": "A conniving Broadway producer and his meek accountant plan to profit from charming wealthy old biddies to invest in an overbudget production, and then put on a sure-fire disaster, so nobody will ask for their money back — and what's more disastrous than a tasteless musical celebrating Adolf Hitler.",
+      "quality": "single-source",
+      "date": "1968-03-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-03-18"
+        },
+        {
+          "label": "Director",
+          "value": "Mel Brooks"
+        },
+        {
+          "label": "Starring",
+          "value": "Zero Mostel, Gene Wilder, Dick Shawn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9qCIkNWGuRj5lMyeOXwJs8z9nRz.jpg",
+          "alt": "Poster for The Producers",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Producers – TMDB",
+            "url": "https://www.themoviedb.org/movie/30197",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/30197",
+      "sources": [
+        {
+          "title": "The Producers – TMDB",
+          "url": "https://www.themoviedb.org/movie/30197",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4929",
+      "category": "movies",
+      "title": "Hang 'em High",
+      "summary": "Marshall Jed Cooper survives a hanging, vowing revenge on the lynch mob that left him dangling.",
+      "quality": "single-source",
+      "date": "1968-04-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1968-04-12"
+        },
+        {
+          "label": "Director",
+          "value": "Ted Post"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Inger Stevens, Ed Begley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gFvRKgCAa1MKlcAKZfoDNdR2dgy.jpg",
+          "alt": "Poster for Hang 'em High",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Hang 'em High – TMDB",
+            "url": "https://www.themoviedb.org/movie/4929",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:23.248Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4929",
+      "sources": [
+        {
+          "title": "Hang 'em High – TMDB",
+          "url": "https://www.themoviedb.org/movie/4929",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:23.248Z"
+        }
+      ]
+    }
+  ]
+}

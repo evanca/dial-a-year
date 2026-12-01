@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "topic": "movies",
+  "contentVersion": "ef708315b19e",
+  "generatedAt": "2026-11-07T19:33:38.808Z",
+  "artifacts": [
+    {
+      "id": "tmdb-756999",
+      "category": "movies",
+      "horror": true,
+      "title": "The Black Phone",
+      "summary": "Finney Blake, a shy but clever 13-year-old boy, is abducted by a sadistic killer and trapped in a soundproof basement where screaming is of little use.",
+      "quality": "single-source",
+      "date": "2022-06-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-06-16"
+        },
+        {
+          "label": "Director",
+          "value": "Scott Derrickson"
+        },
+        {
+          "label": "Starring",
+          "value": "Mason Thames, Madeleine McGraw, Ethan Hawke"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/p9ZUzCyy9wRTDuuQexkQ78R2BgF.jpg",
+          "alt": "Poster for The Black Phone",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Black Phone – TMDB",
+            "url": "https://www.themoviedb.org/movie/756999",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/756999",
+      "sources": [
+        {
+          "title": "The Black Phone – TMDB",
+          "url": "https://www.themoviedb.org/movie/756999",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-76600",
+      "category": "movies",
+      "title": "Avatar: The Way of Water",
+      "summary": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
+      "quality": "single-source",
+      "date": "2022-12-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-12-14"
+        },
+        {
+          "label": "Director",
+          "value": "James Cameron"
+        },
+        {
+          "label": "Starring",
+          "value": "Sam Worthington, Zoe Saldaña, Sigourney Weaver"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+          "alt": "Poster for Avatar: The Way of Water",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Avatar: The Way of Water – TMDB",
+            "url": "https://www.themoviedb.org/movie/76600",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/76600",
+      "sources": [
+        {
+          "title": "Avatar: The Way of Water – TMDB",
+          "url": "https://www.themoviedb.org/movie/76600",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-414906",
+      "category": "movies",
+      "title": "The Batman",
+      "summary": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
+      "quality": "single-source",
+      "date": "2022-03-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-03-01"
+        },
+        {
+          "label": "Director",
+          "value": "Matt Reeves"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Pattinson, Zoë Kravitz, Jeffrey Wright"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+          "alt": "Poster for The Batman",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Batman – TMDB",
+            "url": "https://www.themoviedb.org/movie/414906",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/414906",
+      "sources": [
+        {
+          "title": "The Batman – TMDB",
+          "url": "https://www.themoviedb.org/movie/414906",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-361743",
+      "category": "movies",
+      "title": "Top Gun: Maverick",
+      "summary": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+      "quality": "single-source",
+      "date": "2022-05-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-05-21"
+        },
+        {
+          "label": "Director",
+          "value": "Joseph Kosinski"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Cruise, Miles Teller, Jennifer Connelly"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+          "alt": "Poster for Top Gun: Maverick",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Top Gun: Maverick – TMDB",
+            "url": "https://www.themoviedb.org/movie/361743",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/361743",
+      "sources": [
+        {
+          "title": "Top Gun: Maverick – TMDB",
+          "url": "https://www.themoviedb.org/movie/361743",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-453395",
+      "category": "movies",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "summary": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.",
+      "quality": "single-source",
+      "date": "2022-05-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-05-04"
+        },
+        {
+          "label": "Director",
+          "value": "Sam Raimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Benedict Cumberbatch, Xochitl Gomez, Elizabeth Olsen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg",
+          "alt": "Poster for Doctor Strange in the Multiverse of Madness",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Doctor Strange in the Multiverse of Madness – TMDB",
+            "url": "https://www.themoviedb.org/movie/453395",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/453395",
+      "sources": [
+        {
+          "title": "Doctor Strange in the Multiverse of Madness – TMDB",
+          "url": "https://www.themoviedb.org/movie/453395",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-315162",
+      "category": "movies",
+      "title": "Puss in Boots: The Last Wish",
+      "summary": "Puss in Boots discovers that his passion for adventure has taken its toll: He has burned through eight of his nine lives, leaving him with only one life left.",
+      "quality": "single-source",
+      "date": "2022-12-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-12-07"
+        },
+        {
+          "label": "Director",
+          "value": "Joel Crawford"
+        },
+        {
+          "label": "Starring",
+          "value": "Antonio Banderas, Salma Hayek Pinault, Harvey Guillén"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
+          "alt": "Poster for Puss in Boots: The Last Wish",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Puss in Boots: The Last Wish – TMDB",
+            "url": "https://www.themoviedb.org/movie/315162",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/315162",
+      "sources": [
+        {
+          "title": "Puss in Boots: The Last Wish – TMDB",
+          "url": "https://www.themoviedb.org/movie/315162",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-616037",
+      "category": "movies",
+      "title": "Thor: Love and Thunder",
+      "summary": "After his retirement is interrupted by Gorr the God Butcher, a galactic killer who seeks the extinction of the gods, Thor Odinson enlists the help of King Valkyrie, Korg, and ex-girlfriend Jane Foster, who now wields Mjolnir as the Mighty Thor.",
+      "quality": "single-source",
+      "date": "2022-07-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-07-06"
+        },
+        {
+          "label": "Director",
+          "value": "Taika Waititi"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Hemsworth, Natalie Portman, Christian Bale"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+          "alt": "Poster for Thor: Love and Thunder",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Thor: Love and Thunder – TMDB",
+            "url": "https://www.themoviedb.org/movie/616037",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/616037",
+      "sources": [
+        {
+          "title": "Thor: Love and Thunder – TMDB",
+          "url": "https://www.themoviedb.org/movie/616037",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-545611",
+      "category": "movies",
+      "title": "Everything Everywhere All at Once",
+      "summary": "An aging Chinese immigrant is swept up in an insane adventure, where she alone can save what's important to her by connecting with the lives she could have led in other universes.",
+      "quality": "single-source",
+      "date": "2022-03-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-03-24"
+        },
+        {
+          "label": "Director",
+          "value": "Daniel Scheinert"
+        },
+        {
+          "label": "Starring",
+          "value": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/u68AjlvlutfEIcpmbYpKcdi09ut.jpg",
+          "alt": "Poster for Everything Everywhere All at Once",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Everything Everywhere All at Once – TMDB",
+            "url": "https://www.themoviedb.org/movie/545611",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/545611",
+      "sources": [
+        {
+          "title": "Everything Everywhere All at Once – TMDB",
+          "url": "https://www.themoviedb.org/movie/545611",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-718930",
+      "category": "movies",
+      "title": "Bullet Train",
+      "summary": "Unlucky assassin Ladybug is determined to do his job peacefully after one too many gigs gone off the rails.",
+      "quality": "single-source",
+      "date": "2022-08-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-08-03"
+        },
+        {
+          "label": "Director",
+          "value": "David Leitch"
+        },
+        {
+          "label": "Starring",
+          "value": "Brad Pitt, Joey King, Aaron Taylor-Johnson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/j8szC8OgrejDQjjMKSVXyaAjw3V.jpg",
+          "alt": "Poster for Bullet Train",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bullet Train – TMDB",
+            "url": "https://www.themoviedb.org/movie/718930",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/718930",
+      "sources": [
+        {
+          "title": "Bullet Train – TMDB",
+          "url": "https://www.themoviedb.org/movie/718930",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-766507",
+      "category": "movies",
+      "title": "Prey",
+      "summary": "When danger threatens her camp, the fierce and highly skilled Comanche warrior Naru sets out to protect her people.",
+      "quality": "single-source",
+      "date": "2022-08-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2022-08-05"
+        },
+        {
+          "label": "Director",
+          "value": "Dan Trachtenberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Amber Midthunder, Dakota Beavers, Michelle Thrush"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2FKjLRt7oK1bRRIrxgWmthbBdFh.jpg",
+          "alt": "Poster for Prey",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Prey – TMDB",
+            "url": "https://www.themoviedb.org/movie/766507",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:33:39.123Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/766507",
+      "sources": [
+        {
+          "title": "Prey – TMDB",
+          "url": "https://www.themoviedb.org/movie/766507",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:33:39.123Z"
+        }
+      ]
+    }
+  ]
+}

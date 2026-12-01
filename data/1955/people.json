@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1955,
+  "topic": "people",
+  "contentVersion": "5fcd98e8b851",
+  "generatedAt": "2026-11-07T19:05:04.797Z",
+  "artifacts": [
+    {
+      "id": "wd-q937",
+      "category": "people",
+      "title": "Albert Einstein",
+      "summary": "Albert Einstein (14 March 1879 – 18 April 1955) was a German-born theoretical physicist best known for developing the theory of relativity. Einstein also made important contributions to quantum theory. His mass–energy equivalence formula E = mc2, which arises from special relativity, has been called \"the world's most famous equation\".",
+      "quality": "verified",
+      "date": "1955-04-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-04-18"
+        },
+        {
+          "label": "Born",
+          "value": "1879"
+        },
+        {
+          "label": "Known as",
+          "value": "German-born theoretical physicist (1879–1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/960px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Albert Einstein",
+          "rights": "Public domain · Oren Jack Turner",
+          "source": {
+            "title": "File:Albert_Einstein_Head_cleaned.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlbert_Einstein_Head_cleaned.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Albert_Einstein",
+      "sources": [
+        {
+          "title": "Wikidata Q937",
+          "url": "https://www.wikidata.org/wiki/Q937",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Albert Einstein – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q37030",
+      "category": "people",
+      "title": "Thomas Mann",
+      "summary": "Paul Thomas Mann (6 June 1875 – 12 August 1955) was a German novelist, short story writer, social critic, philanthropist, essayist, and the 1929 Nobel Prize in Literature laureate. His highly symbolic and ironic epic novels and novellas are noted for their insight into the psychology of the artist and the intellectual. His analysis and critique of the European and German soul used modern versions of German and Biblical stories, as well as the ideas of Johann Wolfgang von Goethe, Friedrich Nietzsche, and Arthur Schopenhauer.",
+      "quality": "verified",
+      "date": "1955-08-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-08-12"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "German novelist and Nobel Prize laureate (1875–1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Thomas_Mann_1929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Thomas Mann",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Thomas_Mann_1929.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThomas_Mann_1929.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Thomas_Mann",
+      "sources": [
+        {
+          "title": "Wikidata Q37030",
+          "url": "https://www.wikidata.org/wiki/Q37030",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Thomas Mann – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Mann",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q37064",
+      "category": "people",
+      "title": "Alexander Fleming",
+      "summary": "Sir Alexander Fleming (6 August 1881 – 11 March 1955) was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its curative effect in various infectious diseases\". This was the first antibiotic substance discovered.",
+      "quality": "verified",
+      "date": "1955-03-11",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-03-11"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "Scottish biologist, pharmacologist, botanist, and Nobel laureate (1881–1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Synthetic_Production_of_Penicillin_TR1468.jpg/960px-Synthetic_Production_of_Penicillin_TR1468.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Alexander Fleming",
+          "rights": "Public domain · Official photographer",
+          "source": {
+            "title": "File:Synthetic_Production_of_Penicillin_TR1468.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASynthetic_Production_of_Penicillin_TR1468.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+      "sources": [
+        {
+          "title": "Wikidata Q37064",
+          "url": "https://www.wikidata.org/wiki/Q37064",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Alexander Fleming – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83359",
+      "category": "people",
+      "title": "James Dean",
+      "summary": "James Byron Dean (February 8, 1931 – September 30, 1955) was an American actor. He became one of the most influential figures in Hollywood in the 1950s, and his impact on cinema and popular culture was profound, although his career lasted only five years. He appeared in just three major films: East of Eden (1955), which showcased his intense emotional range; Rebel Without a Cause (1955), in which he portrayed a disillusioned and rebellious teenager; and Giant (1956), a sprawling drama.",
+      "quality": "verified",
+      "date": "1955-09-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-09-30"
+        },
+        {
+          "label": "Born",
+          "value": "1931"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1931–1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/James_Dean_in_Rebel_Without_a_Cause_%28HQ%29.jpg/960px-James_Dean_in_Rebel_Without_a_Cause_%28HQ%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "James Dean",
+          "rights": "Public domain · In-house publicity still",
+          "source": {
+            "title": "File:James_Dean_in_Rebel_Without_a_Cause_(HQ).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJames_Dean_in_Rebel_Without_a_Cause_(HQ).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/James_Dean",
+      "sources": [
+        {
+          "title": "Wikidata Q83359",
+          "url": "https://www.wikidata.org/wiki/Q83359",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "James Dean – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Dean",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q230762",
+      "category": "people",
+      "title": "Dale Carnegie",
+      "summary": "Dale Carnegie ( KAR-nig-ee; spelled Carnagey until c. 1922; November 24, 1888 – November 1, 1955) was an American writer and teacher of courses in self-improvement, salesmanship, corporate training, public speaking, and interpersonal skills. Born into poverty on a farm in Missouri, he was the author of How to Win Friends and Influence People (1936), a bestseller that remains popular today.",
+      "quality": "verified",
+      "date": "1955-11-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-11-01"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer and lecturer (1888-1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dale_Carnegie_%281937%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Dale Carnegie",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Dale_Carnegie_(1937).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADale_Carnegie_(1937).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dale_Carnegie",
+      "sources": [
+        {
+          "title": "Wikidata Q230762",
+          "url": "https://www.wikidata.org/wiki/Q230762",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Dale Carnegie – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dale_Carnegie",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q153020",
+      "category": "people",
+      "title": "José Ortega y Gasset",
+      "summary": "José Ortega y Gasset (or-TAY-gə; 9 May 1883 – 18 October 1955) was a Spanish philosopher and essayist. He worked during the first half of the 20th century while Spain oscillated between monarchy, republicanism and dictatorship. His philosophy has been characterized as a \"philosophy of life\" that comprised \"a long-hidden beginning in a pragmatist metaphysics\" inspired by William James and with a general method from a realist phenomenology imitating Edmund Husserl, which served both his proto-existentialism (prior to Martin Heidegger's), and his realist historicism, which has been compared to both Wilhelm Dilthey and Benedetto Croce.",
+      "quality": "verified",
+      "date": "1955-10-18",
+      "country": "ES",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-10-18"
+        },
+        {
+          "label": "Born",
+          "value": "1883"
+        },
+        {
+          "label": "Known as",
+          "value": "Spanish liberal philosopher and essayist (1883–1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/JoseOrtegayGasset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "José Ortega y Gasset",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:JoseOrtegayGasset.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJoseOrtegayGasset.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ortega_y_Gasset",
+      "sources": [
+        {
+          "title": "Wikidata Q153020",
+          "url": "https://www.wikidata.org/wiki/Q153020",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "José Ortega y Gasset – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ortega_y_Gasset",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q71029",
+      "category": "people",
+      "title": "Hermann Weyl",
+      "summary": "Hermann Klaus Hugo Weyl (VILE; 9 November 1885 – 8 December 1955) was a German mathematician, theoretical physicist, logician and philosopher. Although much of his working life was spent in Zürich, Switzerland, and then Princeton, New Jersey, he is associated with the University of Göttingen tradition of mathematics, represented by Carl Friedrich Gauss, David Hilbert and Hermann Minkowski. His research has had major significance for theoretical physics as well as purely mathematical disciplines such as number theory.",
+      "quality": "verified",
+      "date": "1955-12-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-12-08"
+        },
+        {
+          "label": "Born",
+          "value": "1885"
+        },
+        {
+          "label": "Known as",
+          "value": "German mathematician (1885–1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Hermann_Weyl_ETH-Bib_Portr_00890.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Hermann Weyl",
+          "rights": "CC BY-SA 3.0 · ETH Zürich",
+          "source": {
+            "title": "File:Hermann_Weyl_ETH-Bib_Portr_00890.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHermann_Weyl_ETH-Bib_Portr_00890.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hermann_Weyl",
+      "sources": [
+        {
+          "title": "Wikidata Q71029",
+          "url": "https://www.wikidata.org/wiki/Q71029",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Hermann Weyl – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hermann_Weyl",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q103767",
+      "category": "people",
+      "title": "Charlie Parker",
+      "summary": "Charles Parker Jr. (August 29, 1920 – March 12, 1955), nicknamed \"Bird\" or \"Yardbird\", was an American jazz saxophonist, bandleader, and composer. Parker was a highly influential soloist and leading figure in the development of bebop, a form of jazz characterized by fast tempos, virtuosic technique, and advanced harmonies.",
+      "quality": "verified",
+      "date": "1955-03-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-03-12"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "American jazz saxophonist (1920–1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Portrait_of_Charlie_Parker_in_1947.jpg/960px-Portrait_of_Charlie_Parker_in_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Charlie Parker",
+          "rights": "Public domain · William P. Gottlieb",
+          "source": {
+            "title": "File:Portrait_of_Charlie_Parker_in_1947.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Charlie_Parker_in_1947.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Charlie_Parker",
+      "sources": [
+        {
+          "title": "Wikidata Q103767",
+          "url": "https://www.wikidata.org/wiki/Q103767",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Charlie Parker – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charlie_Parker",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q295830",
+      "category": "people",
+      "title": "Paul Claudel",
+      "summary": "Paul Claudel (6 August 1868 – 23 February 1955) was a French poet, dramatist and diplomat, and the younger brother of the sculptor Camille Claudel. He is most famous for his verse dramas, which often convey his devout Catholicism, and for institutionalizing his sister.",
+      "quality": "verified",
+      "date": "1955-02-23",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-02-23"
+        },
+        {
+          "label": "Born",
+          "value": "1868"
+        },
+        {
+          "label": "Known as",
+          "value": "French diplomat, poet and playwright (1868-1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Paul_Claudel_cph.3b31258.jpg/960px-Paul_Claudel_cph.3b31258.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Paul Claudel",
+          "rights": "Public domain · Underwood Underwood",
+          "source": {
+            "title": "File:Paul_Claudel_cph.3b31258.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APaul_Claudel_cph.3b31258.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Paul_Claudel",
+      "sources": [
+        {
+          "title": "Wikidata Q295830",
+          "url": "https://www.wikidata.org/wiki/Q295830",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Paul Claudel – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Claudel",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q189564",
+      "category": "people",
+      "title": "Pierre Teilhard de Chardin",
+      "summary": "Pierre Teilhard de Chardin, S.J. (1 May 1881 – 10 April 1955) was a French Jesuit priest, scientist, paleontologist, philosopher, mystic and teacher. He investigated the theory of evolution from a perspective influenced by Henri Bergson and Christian mysticism, writing scientific and religious works on the subject. His mainstream scientific achievements include his paleontological research in China, taking part in the discovery of the significant Peking Man fossils from the Zhoukoudian cave complex, near Beijing.",
+      "quality": "verified",
+      "date": "1955-04-10",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-04-10"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "French philosopher, Jesuit priest, and paleontologist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/TeilhardP_1955a.jpg/960px-TeilhardP_1955a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Pierre Teilhard de Chardin",
+          "rights": "CC BY-SA 3.0 · Phillippe Halsman",
+          "source": {
+            "title": "File:TeilhardP_1955a.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATeilhardP_1955a.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin",
+      "sources": [
+        {
+          "title": "Wikidata Q189564",
+          "url": "https://www.wikidata.org/wiki/Q189564",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Pierre Teilhard de Chardin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q202979",
+      "category": "people",
+      "title": "Cordell Hull",
+      "summary": "Cordell Hull (October 2, 1871 – July 23, 1955) was an American politician and diplomat who served as the United States secretary of state for nearly twelve years under President Franklin D. Roosevelt, from 1933 to 1944. A member of the Democratic Party, he is the longest-serving secretary of state in United States history. Hull previously represented Tennessee in both houses of the United States Congress for 24 years, first as a member of the U.S. House of Representatives from 1907 to 1921 and again from 1923 to 1931, and as a U.S. senator from 1931 to 1933.",
+      "quality": "verified",
+      "date": "1955-07-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-07-23"
+        },
+        {
+          "label": "Born",
+          "value": "1871"
+        },
+        {
+          "label": "Known as",
+          "value": "American politician, U.S. Secretary of State from 1933 to 1944"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/HULL%2C_CORDELL._HONORABLE_LCCN2016862713_%28cropped%29%282%29.jpg/960px-HULL%2C_CORDELL._HONORABLE_LCCN2016862713_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Cordell Hull",
+          "rights": "Public domain · Harris Ewing, photographer",
+          "source": {
+            "title": "File:HULL,_CORDELL._HONORABLE_LCCN2016862713_(cropped)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHULL%2C_CORDELL._HONORABLE_LCCN2016862713_(cropped)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cordell_Hull",
+      "sources": [
+        {
+          "title": "Wikidata Q202979",
+          "url": "https://www.wikidata.org/wiki/Q202979",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "Cordell Hull – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cordell_Hull",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q106756",
+      "category": "people",
+      "title": "James Batcheller Sumner",
+      "summary": "James Batcheller Sumner (November 19, 1887 – August 12, 1955) was an American biochemist. He discovered that enzymes can be crystallized, for which he shared the Nobel Prize in Chemistry in 1946 with John Howard Northrop and Wendell Meredith Stanley. He was also the first to prove that enzymes are proteins.",
+      "quality": "verified",
+      "date": "1955-08-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1955-08-12"
+        },
+        {
+          "label": "Born",
+          "value": "1887"
+        },
+        {
+          "label": "Known as",
+          "value": "American chemist (1887-1955)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/James_Batcheller_Sumner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "James B. Sumner",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:James_Batcheller_Sumner.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJames_Batcheller_Sumner.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/James_B._Sumner",
+      "sources": [
+        {
+          "title": "Wikidata Q106756",
+          "url": "https://www.wikidata.org/wiki/Q106756",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:08.306Z"
+        },
+        {
+          "title": "James B. Sumner – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_B._Sumner",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

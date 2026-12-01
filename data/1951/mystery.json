@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 1951,
+  "topic": "mystery",
+  "contentVersion": "fe653777c88a",
+  "generatedAt": "2026-11-06T07:16:53.822Z",
+  "artifacts": [
+    {
+      "id": "ufo-lubbock-lights",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Lubbock Lights",
+      "summary": "Several lights in V-shaped formations were repeatedly spotted flying over the city. Witnesses included W. I. Robinson, A. G. Oberg, and W. L. Ducker, professors of geology, chemical engineering, and petroleum engineering respectively.",
+      "quality": "single-source",
+      "date": "1951-08-25",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1951-08-25"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Lubbock, Texas"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lubbock_Lights",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Lubbock Lights – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lubbock_Lights",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "topic": "news",
+  "contentVersion": "a8b44fa5c309",
+  "generatedAt": "2026-11-07T19:33:38.808Z",
+  "artifacts": [
+    {
+      "id": "hl-2022-49d0e57a82",
+      "category": "news",
+      "title": "Large Eruption of Hunga Tonga–Hunga Ha'apai Triggers Tsunami Warnings in Australia, Canada",
+      "summary": "A large eruption of Hunga Tonga–Hunga Ha'apai, a submarine volcano in Tonga, triggers tsunami warnings in Australia, Canada, Chile, Fiji, Japan, New Zealand, Samoa, and the United States.",
+      "quality": "verified",
+      "date": "2022-01-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-01-15"
+        },
+        {
+          "label": "Byline",
+          "value": "January 15, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022 Hunga Tonga–Hunga Haʻapai eruption and tsunami"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Hunga_Tonga%E2%80%93Hunga_Ha%CA%BBapai_eruption_and_tsunami",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q110567218",
+          "url": "https://www.wikidata.org/wiki/Q110567218",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-a00ac8bcbf",
+      "category": "news",
+      "title": "The 2022 Winter Paralympics Held in Beijing, China",
+      "summary": "The 2022 Winter Paralympics are held in Beijing, China, making it the first city to host both Summer Paralympics and Winter Paralympics.",
+      "quality": "verified",
+      "date": "2022-03-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-03-04"
+        },
+        {
+          "label": "Byline",
+          "value": "March 4, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022 Winter Paralympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Winter_Paralympics",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q10854366",
+          "url": "https://www.wikidata.org/wiki/Q10854366",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-7ca2075af3",
+      "category": "news",
+      "title": "The 2022 Slovenian Parliamentary Election Held",
+      "summary": "The 2022 Slovenian parliamentary election is held to elect all 90 members of the National Assembly of Slovenia, the lower house of the Slovenian Parliament; the Freedom Movement party becomes the largest party, winning 41 of 90 seats.",
+      "quality": "verified",
+      "date": "2022-04-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-04-24"
+        },
+        {
+          "label": "Byline",
+          "value": "April 24, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022 Slovenian parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Slovenian_parliamentary_election",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q65119188",
+          "url": "https://www.wikidata.org/wiki/Q65119188",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-61bc20a8c9",
+      "category": "news",
+      "title": "Outbreak of Monkeypox Begins When the First Monkeypox Virus Case Reported",
+      "summary": "2022 monkeypox outbreak: An outbreak of monkeypox begins when the first monkeypox virus case is reported in London, the United Kingdom.",
+      "quality": "verified",
+      "date": "2022-05-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-05-06"
+        },
+        {
+          "label": "Byline",
+          "value": "May 6, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022–2023 mpox outbreak"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022%E2%80%932023_mpox_outbreak",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q112070734",
+          "url": "https://www.wikidata.org/wiki/Q112070734",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-334b0c6da6",
+      "category": "news",
+      "title": "Second Round of the 2022 Legislative Election Held in France",
+      "summary": "The second round of the 2022 legislative election is held in France, resulting in a hung parliament, with President Macron's coalition losing its majority in the National Assembly. A newly-formed coalition of left-wing parties, led by far-left Jean-Luc Mélenchon, makes significant gains. Marine Le Pen's far-right National Rally also makes historic gains, increasing its number of MPs tenfold and becoming the largest opposition party in Parliament. Two weeks later, Macron's government is reshuffled, continuing as a minority administration.",
+      "quality": "partial",
+      "date": "2022-06-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-06-19"
+        },
+        {
+          "label": "Byline",
+          "value": "June 19, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022 French legislative election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_French_legislative_election",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q106253677",
+          "url": "https://www.wikidata.org/wiki/Q106253677",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-d2c08ba62e",
+      "category": "news",
+      "title": "The 2022 Commonwealth Games Held in Birmingham, England",
+      "summary": "The 2022 Commonwealth Games is held in Birmingham, England.",
+      "quality": "verified",
+      "date": "2022-07-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-07-28"
+        },
+        {
+          "label": "Byline",
+          "value": "July 28, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022 Commonwealth Games"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Commonwealth_Games",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q4630396",
+          "url": "https://www.wikidata.org/wiki/Q4630396",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-02d85bcaa9",
+      "category": "news",
+      "title": "The 2022 Italian General Election Held",
+      "summary": "The 2022 Italian general election is held to elect all 400 seats of the Chamber of Deputies and 200 seats of the Senate of the Republic (reduced from 630 and 215 respectively according to the outcome of the 2020 constitutional referendum). Observers commented that the results shifted the geopolitics of the European Union, following far-right gains in France, Spain, and Sweden. It was also noted that the election outcome would mark Italy's most right-wing government since 1945.",
+      "quality": "verified",
+      "date": "2022-09-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-09-25"
+        },
+        {
+          "label": "Byline",
+          "value": "September 25, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022 Italian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Italian_general_election",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q50379923",
+          "url": "https://www.wikidata.org/wiki/Q50379923",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-6177e3e1dd",
+      "category": "news",
+      "title": "Luiz Inácio Lula da Silva Defeats Incumbent Jair Bolsonaro",
+      "summary": "2022 Brazilian general election: Luiz Inácio Lula da Silva defeats incumbent Jair Bolsonaro in a runoff election after neither candidate secured a majority in the first round of voting. Lula da Silva is the first president elected three times, and also the oldest one, at 77.",
+      "quality": "partial",
+      "date": "2022-10-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-10-30"
+        },
+        {
+          "label": "Byline",
+          "value": "October 30, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022 Brazilian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_Brazilian_general_election",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q65053343",
+          "url": "https://www.wikidata.org/wiki/Q65053343",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-fb08b490cb",
+      "category": "news",
+      "title": "NASA Launches Artemis 1 the Most Powerful Rocket Ever to Reach Orbit",
+      "summary": "NASA launches Artemis 1, the first uncrewed mission of its Space Launch System, the most powerful rocket ever to reach orbit. The onboard Orion capsule orbits the Moon before returning to Earth, as a demonstration of planned human missions.",
+      "quality": "single-source",
+      "date": "2022-11-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-11-16"
+        },
+        {
+          "label": "Byline",
+          "value": "November 16, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "Artemis I"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Artemis_I",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2022-69cd68ccbd",
+      "category": "news",
+      "title": "The Chinese Government Eases on Its COVID Restrictions",
+      "summary": "After substantial protests against China's Zero-COVID policies, the Chinese government eases on its COVID restrictions.",
+      "quality": "partial",
+      "date": "2022-12-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2022-12-07"
+        },
+        {
+          "label": "Byline",
+          "value": "December 7, 2022 · Wikipedia, events of 2022"
+        },
+        {
+          "label": "About",
+          "value": "2022 COVID-19 protests in China"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2022_COVID-19_protests_in_China",
+      "sources": [
+        {
+          "title": "2022 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:39.797Z"
+        },
+        {
+          "title": "Wikidata Q115468992",
+          "url": "https://www.wikidata.org/wiki/Q115468992",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

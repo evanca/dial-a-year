@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 2021,
+  "topic": "news",
+  "contentVersion": "0772845e44e1",
+  "generatedAt": "2026-11-07T19:33:04.745Z",
+  "artifacts": [
+    {
+      "id": "hl-2021-5d258c0662",
+      "category": "news",
+      "title": "The 2021 Ugandan General Election Held",
+      "summary": "The 2021 Ugandan general election is held. Incumbent president Yoweri Museveni, who has ruled since 1986, wins re-election.",
+      "quality": "verified",
+      "date": "2021-01-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-01-14"
+        },
+        {
+          "label": "Byline",
+          "value": "January 14, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "2021 Ugandan general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_Ugandan_general_election",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q101499718",
+          "url": "https://www.wikidata.org/wiki/Q101499718",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-05c26360fe",
+      "category": "news",
+      "title": "Ever Given Runs Aground and Obstructs the Suez Canal, Disrupting Global Trade",
+      "summary": "Ever Given, one of the largest container ships in the world, runs aground and obstructs the Suez Canal, disrupting global trade. The ship is freed on March 29.",
+      "quality": "verified",
+      "date": "2021-03-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-03-23"
+        },
+        {
+          "label": "Byline",
+          "value": "March 23, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "2021 Suez Canal obstruction"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q106185868",
+          "url": "https://www.wikidata.org/wiki/Q106185868",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-225c7fe968",
+      "category": "news",
+      "title": "Twelve Football Clubs Agree to Join a New Breakaway European Super League",
+      "summary": "Twelve football clubs, including three from La Liga and leading clubs from the Premier League and Serie A, agree to join a new breakaway European Super League, prompting international condemnation. Two days later, following major protests from supporters, other clubs and politicians, Manchester City withdraw from the league; this prompts all the remaining Premier League clubs and three others to do the same.",
+      "quality": "single-source",
+      "date": "2021-04-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-04-18"
+        },
+        {
+          "label": "Byline",
+          "value": "April 18, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "European Super League"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/European_Super_League",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-39d6c678b3",
+      "category": "news",
+      "title": "Ryanair Flight 4978 Forced to Land by Belarusian Authorities",
+      "summary": "Ryanair Flight 4978 is forced to land by Belarusian authorities to detain dissident journalist Roman Protasevich.",
+      "quality": "verified",
+      "date": "2021-05-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-05-23"
+        },
+        {
+          "label": "Byline",
+          "value": "May 23, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "Ryanair Flight 4978"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ryanair_Flight_4978",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q106949910",
+          "url": "https://www.wikidata.org/wiki/Q106949910",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-4291e5d4f4",
+      "category": "news",
+      "title": "The 2021 Copa América Held, and Won by Argentina",
+      "summary": "The 2021 Copa América, hosted behind closed doors by Brazil, is held, and is won by Argentina.",
+      "quality": "verified",
+      "date": "2021-06-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-06-13"
+        },
+        {
+          "label": "Byline",
+          "value": "June 13, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "2021 Copa América"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q58039558",
+          "url": "https://www.wikidata.org/wiki/Q58039558",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-d2d1f31dfa",
+      "category": "news",
+      "title": "Roscosmos' Nauka Laboratory Docks with the International Space Station",
+      "summary": "Roscosmos' Nauka laboratory docks with the International Space Station following a protracted seventeen-year development and launch on 21 July. Hours after docking, a malfunction of its thrusters causes a temporary loss of control of the station, spinning it up to 45 degrees from its normal orbital attitude.",
+      "quality": "single-source",
+      "date": "2021-07-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-07-29"
+        },
+        {
+          "label": "Byline",
+          "value": "July 29, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "Nauka (ISS module)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nauka_(ISS_module)",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-56e6673279",
+      "category": "news",
+      "title": "Inspiration4 Becomes the First All-Civilian Private Spaceflight",
+      "summary": "Inspiration4, launched by SpaceX, becomes the first all-civilian private spaceflight, carrying a four-person crew on a three-day orbit of the Earth. Sian Proctor becomes first female commercial astronaut spaceship pilot and Hayley Arceneaux becomes first astronaut with a prosthesis.",
+      "quality": "single-source",
+      "date": "2021-09-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-09-16"
+        },
+        {
+          "label": "Byline",
+          "value": "September 16, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "Inspiration4"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Inspiration4",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-957906c20c",
+      "category": "news",
+      "title": "Microsoft Releases the Desktop Operating System Windows 11",
+      "summary": "Microsoft releases the desktop operating system Windows 11.",
+      "quality": "single-source",
+      "date": "2021-10-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-10-05"
+        },
+        {
+          "label": "Byline",
+          "value": "October 5, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "Windows 11"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_11",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-f907cf730f",
+      "category": "news",
+      "title": "NASA Launches the Double Asteroid Redirection Test",
+      "summary": "NASA launches the Double Asteroid Redirection Test (DART), the first attempt to deflect an asteroid for the purpose of learning how to protect Earth.",
+      "quality": "single-source",
+      "date": "2021-11-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-11-24"
+        },
+        {
+          "label": "Byline",
+          "value": "November 24, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "Double Asteroid Redirection Test"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2021-d4d96224c8",
+      "category": "news",
+      "title": "The 2021 New Caledonian Independence Referendum Held",
+      "summary": "The 2021 New Caledonian independence referendum is held.",
+      "quality": "verified",
+      "date": "2021-12-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2021-12-12"
+        },
+        {
+          "label": "Byline",
+          "value": "December 12, 2021 · Wikipedia, events of 2021"
+        },
+        {
+          "label": "About",
+          "value": "2021 New Caledonian independence referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2021_New_Caledonian_independence_referendum",
+      "sources": [
+        {
+          "title": "2021 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:33:05.299Z"
+        },
+        {
+          "title": "Wikidata Q105547062",
+          "url": "https://www.wikidata.org/wiki/Q105547062",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

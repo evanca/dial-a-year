@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1948,
+  "topic": "people",
+  "contentVersion": "ed151c4a05de",
+  "generatedAt": "2026-11-07T19:10:56.064Z",
+  "artifacts": [
+    {
+      "id": "wd-q1001",
+      "category": "people",
+      "title": "Mahatma Gandhi",
+      "summary": "Mohandas Karamchand Gandhi (2 October 1869 – 30 January 1948) was an Indian lawyer, anti-colonial nationalist, and political ethicist who employed nonviolent resistance to lead the successful campaign for India's independence from British rule, and whose legacy would later inspire movements for civil rights and freedom across the world. The honorific Mahātmā, first applied to him in 1914 in South Africa, is now used throughout the world. Born and raised in a Hindu family in coastal Gujarat, Gandhi was trained in the law at the Inner Temple in London and was called to the bar at the age of 22.",
+      "quality": "verified",
+      "date": "1948-01-30",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-01-30"
+        },
+        {
+          "label": "Born",
+          "value": "1869"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian independence activist (1869–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/960px-Mahatma-Gandhi%2C_studio%2C_1931.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mahatma Gandhi",
+          "rights": "Public domain · Elliott Fry",
+          "source": {
+            "title": "File:Mahatma-Gandhi,_studio,_1931.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMahatma-Gandhi%2C_studio%2C_1931.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+      "sources": [
+        {
+          "title": "Wikidata Q1001",
+          "url": "https://www.wikidata.org/wiki/Q1001",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Mahatma Gandhi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q8003",
+      "category": "people",
+      "title": "Sergei Eisenstein",
+      "summary": "Sergei Mikhailovich Eisenstein (22 January [O.S. 10 January] 1898 – 11 February 1948) was a Soviet film director, screenwriter, film editor and film theorist. Considered one of the greatest filmmakers of all time, he was a pioneer in the theory and practice of montage. He is noted in particular for his silent films Strike (1925), Battleship Potemkin (1925) and October (1928), as well as the historical epics Alexander Nevsky (1938) and Ivan the Terrible (1945/1958).",
+      "quality": "verified",
+      "date": "1948-02-11",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-02-11"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet filmmaker (1898–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sergei_Eisenstein_03.jpg/960px-Sergei_Eisenstein_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Sergei Eisenstein",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Sergei_Eisenstein_03.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASergei_Eisenstein_03.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sergei_Eisenstein",
+      "sources": [
+        {
+          "title": "Wikidata Q8003",
+          "url": "https://www.wikidata.org/wiki/Q8003",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Sergei Eisenstein – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sergei_Eisenstein",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q160554",
+      "category": "people",
+      "title": "Mohammad Ali Jinnah",
+      "summary": "Muhammad Ali Jinnah (born Mahomedali Jinnahbhai; 25 December 1876 – 11 September 1948) was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and then as the first Governor-General of Pakistan until his death a year later in 1948. Born at Wazir Mansion in Karachi, Jinnah was trained as a barrister at Lincoln's Inn in London, England.",
+      "quality": "verified",
+      "date": "1948-09-11",
+      "country": "PK",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-09-11"
+        },
+        {
+          "label": "Born",
+          "value": "1876"
+        },
+        {
+          "label": "Known as",
+          "value": "politician and the founder of Pakistan (1876–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jinnah1945c.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Muhammad Ali Jinnah",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Jinnah1945c.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJinnah1945c.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+      "sources": [
+        {
+          "title": "Wikidata Q160554",
+          "url": "https://www.wikidata.org/wiki/Q160554",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Muhammad Ali Jinnah – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q327195",
+      "category": "people",
+      "title": "Edgar de Wahl",
+      "summary": "Edgar von Wahl (born Edgar Alexis Robert von Wahl; 23 August 1867 – 9 March 1948) was a Baltic German mathematics and physics teacher who lived in Tallinn, Estonia. He also used the pseudonym Julian Prorók, and is best known as the creator of Interlingue, an international auxiliary language that was known as Occidental throughout his life. He was born to the Baltic German noble von Wahl family in the then Russian Empire and spent most of his childhood in Tallinn (Reval) and the capital Saint Petersburg.",
+      "quality": "verified",
+      "date": "1948-03-09",
+      "country": "EE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-03-09"
+        },
+        {
+          "label": "Born",
+          "value": "1867"
+        },
+        {
+          "label": "Known as",
+          "value": "Estonian teacher and linguist (1867–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Edgar_de_Wahl_1926.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Edgar de Wahl",
+          "rights": "Public domain · Edgar de Wahl",
+          "source": {
+            "title": "File:Edgar_de_Wahl_1926.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEdgar_de_Wahl_1926.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Edgar_de_Wahl",
+      "sources": [
+        {
+          "title": "Wikidata Q327195",
+          "url": "https://www.wikidata.org/wiki/Q327195",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Edgar de Wahl – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edgar_de_Wahl",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q160847",
+      "category": "people",
+      "title": "Hideki Tojo",
+      "summary": "Hideki Tojo (30 December 1884 – 23 December 1948) was a Japanese military officer and politician who served as Prime Minister of Japan from 1941 to 1944 during World War II. His leadership was marked by widespread state violence and mass killings perpetrated in the name of Japanese nationalism. Born into a military family of samurai descent in Kōjimachi, Tokyo, Tojo followed in his father's footsteps by pursuing a military career, graduating from the Imperial Japanese Army Academy in 1905. After serving as a military attaché in Germany, he rose to prominence in the 1930s as a member of the Tōseiha (lit. 'Control Faction') within the Imperial Japanese Army (IJA).",
+      "quality": "verified",
+      "date": "1948-12-23",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-12-23"
+        },
+        {
+          "label": "Born",
+          "value": "1884"
+        },
+        {
+          "label": "Known as",
+          "value": "Japanese general and politician (1884–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hideki_Tojo_Portrait_1941_%283x4_cropped%29%282%29.jpg/960px-Hideki_Tojo_Portrait_1941_%283x4_cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Hideki Tojo",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Hideki_Tojo_Portrait_1941_(3x4_cropped)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHideki_Tojo_Portrait_1941_(3x4_cropped)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hideki_Tojo",
+      "sources": [
+        {
+          "title": "Wikidata Q160847",
+          "url": "https://www.wikidata.org/wiki/Q160847",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Hideki Tojo – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hideki_Tojo",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q51123",
+      "category": "people",
+      "title": "D. W. Griffith",
+      "summary": "David Wark Griffith (January 22, 1875 – July 23, 1948) was an American film director. Considered one of the most influential figures in the history of the motion picture, he pioneered many aspects of film editing and expanded the art of the narrative film. To modern audiences, Griffith is known primarily for directing the 1915 film The Birth of a Nation.",
+      "quality": "verified",
+      "date": "1948-07-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-07-23"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "American filmmaker (1875–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/David_Wark_Griffith_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "D. W. Griffith",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:David_Wark_Griffith_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADavid_Wark_Griffith_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/D._W._Griffith",
+      "sources": [
+        {
+          "title": "Wikidata Q51123",
+          "url": "https://www.wikidata.org/wiki/Q51123",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "D. W. Griffith – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/D._W._Griffith",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q213812",
+      "category": "people",
+      "title": "Babe Ruth",
+      "summary": "George Herman \"Babe\" Ruth (February 6, 1895 – August 16, 1948) was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935. Nicknamed \"the Bambino\" and \"the Sultan of Swat\", he began his MLB career as a star left-handed pitcher for the Boston Red Sox, but achieved his greatest fame as a slugging outfielder for the New York Yankees. Ruth is regarded as one of the greatest sports heroes in American culture and is considered by many to be the greatest baseball player of all time.",
+      "quality": "verified",
+      "date": "1948-08-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-08-16"
+        },
+        {
+          "label": "Born",
+          "value": "1895"
+        },
+        {
+          "label": "Known as",
+          "value": "American baseball player (1895–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Babe_Ruth2.jpg/960px-Babe_Ruth2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Babe Ruth",
+          "rights": "Public domain · Irwin, La Broad, Pudlin.",
+          "source": {
+            "title": "File:Babe_Ruth2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABabe_Ruth2.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Babe_Ruth",
+      "sources": [
+        {
+          "title": "Wikidata Q213812",
+          "url": "https://www.wikidata.org/wiki/Q213812",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Babe Ruth – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Babe_Ruth",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q187166",
+      "category": "people",
+      "title": "Antonin Artaud",
+      "summary": "Antoine Maria Joseph Paul Artaud (4 September 1896 – 4 March 1948), better known as Antonin Artaud, was a French artist who worked across a variety of media. He is best known for his writings, as well as his work in the theatre and cinema. Widely recognized as a major figure of the European avant-garde, he had a particularly strong influence on twentieth-century theatre through his conceptualization of the Theatre of Cruelty.",
+      "quality": "verified",
+      "date": "1948-03-04",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-03-04"
+        },
+        {
+          "label": "Born",
+          "value": "1896"
+        },
+        {
+          "label": "Known as",
+          "value": "French-Occitanian poet, playwright, actor and theatre director (1896-1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Antonin_Artaud_1926.jpg/960px-Antonin_Artaud_1926.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Antonin Artaud",
+          "rights": "Public domain · Agence de presse Meurisse",
+          "source": {
+            "title": "File:Antonin_Artaud_1926.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAntonin_Artaud_1926.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Antonin_Artaud",
+      "sources": [
+        {
+          "title": "Wikidata Q187166",
+          "url": "https://www.wikidata.org/wiki/Q187166",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Antonin Artaud – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antonin_Artaud",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q184656",
+      "category": "people",
+      "title": "Nikolai Berdyaev",
+      "summary": "Nikolai Alexandrovich Berdyaev (18 March [O.S. 6 March] 1874 – 24 March 1948) was a Russian philosopher, theologian, and Christian existentialist who emphasized the existential spiritual significance of human freedom and the human person.",
+      "quality": "verified",
+      "date": "1948-03-24",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-03-24"
+        },
+        {
+          "label": "Born",
+          "value": "1874"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian philosopher (1874–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/NBerdyaev.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Nikolai Berdyaev",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:NBerdyaev.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANBerdyaev.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nikolai_Berdyaev",
+      "sources": [
+        {
+          "title": "Wikidata Q184656",
+          "url": "https://www.wikidata.org/wiki/Q184656",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Nikolai Berdyaev – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolai_Berdyaev",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q152274",
+      "category": "people",
+      "title": "Edvard Beneš",
+      "summary": "Edvard Beneš (28 May 1884 – 3 September 1948) was a Czech politician and statesman who served as the president of Czechoslovakia from 1935 to 1938, and again from 1939 to 1948. During the first six years of his second stint, he led the Czechoslovak government-in-exile during World War II. As president, Beneš faced two major crises, which both resulted in his resignation. His first resignation came after the Munich Agreement and subsequent German occupation of Czechoslovakia in 1938, which resulted in his government's exile in the United Kingdom.",
+      "quality": "verified",
+      "date": "1948-09-03",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-09-03"
+        },
+        {
+          "label": "Born",
+          "value": "1884"
+        },
+        {
+          "label": "Known as",
+          "value": "Czechoslovak politician (1884-1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Edvard_Bene%C5%A1.jpg/960px-Edvard_Bene%C5%A1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Edvard Beneš",
+          "rights": "Public domain · Unknown Unknown . Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.",
+          "source": {
+            "title": "File:Edvard_Beneš.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEdvard_Bene%C5%A1.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Edvard_Bene%C5%A1",
+      "sources": [
+        {
+          "title": "Wikidata Q152274",
+          "url": "https://www.wikidata.org/wiki/Q152274",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Edvard Beneš – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edvard_Bene%C5%A1",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76346",
+      "category": "people",
+      "title": "Mileva Marić",
+      "summary": "Mileva Marić (19 December 1875 – 4 August 1948), sometimes called Mileva Marić-Einstein (Милева Марић-Ајнштајн, Mileva Marić-Ajnštajn), was a Serbian mathematician and the first wife of Albert Einstein from 1903 to 1919. She was the only woman among Einstein's fellow students at Zurich Polytechnic. Marić and Einstein were study colleagues and lovers, and had a daughter Lieserl in 1902, who likely died of scarlet fever at one and a half years old.",
+      "quality": "verified",
+      "date": "1948-08-04",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-08-04"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "Serbian mathematician and wife of Albert Einstein (1875–1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Mileva_Maric.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mileva Marić",
+          "rights": "Public domain · I am unsure whether PD-old license is correct here, because the photographer's name and date of death is missing. However , assuming it was taken in Switzerland, the image may not be copyrightable, but see also Wikipedia:Media_copyright_questions and Image on wikipedia . Please note http://www.bhm.ch/en/news_04a.cfm?bid=4 jahr=2006 claims reproduction rights, whether they are…",
+          "source": {
+            "title": "File:Mileva_Maric.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMileva_Maric.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mileva_Mari%C4%87",
+      "sources": [
+        {
+          "title": "Wikidata Q76346",
+          "url": "https://www.wikidata.org/wiki/Q76346",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Mileva Marić – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mileva_Mari%C4%87",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q228822",
+      "category": "people",
+      "title": "Ruth Benedict",
+      "summary": "Ruth Fulton Benedict (June 5, 1887 – September 17, 1948) was an American anthropologist and folklorist. She was born in New York City, attended Vassar College, and graduated in 1909. After studying anthropology at the New School of Social Research under Elsie Clews Parsons, she entered graduate studies at Columbia University in 1921, where she studied under Franz Boas.",
+      "quality": "verified",
+      "date": "1948-09-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1948-09-17"
+        },
+        {
+          "label": "Born",
+          "value": "1887"
+        },
+        {
+          "label": "Known as",
+          "value": "American anthropologist and folklorologist (1887-1948)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ruth_Benedict.jpg/960px-Ruth_Benedict.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ruth Benedict",
+          "rights": "Public domain · World Telegram staff photographer",
+          "source": {
+            "title": "File:Ruth_Benedict.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARuth_Benedict.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ruth_Benedict",
+      "sources": [
+        {
+          "title": "Wikidata Q228822",
+          "url": "https://www.wikidata.org/wiki/Q228822",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:59.171Z"
+        },
+        {
+          "title": "Ruth Benedict – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ruth_Benedict",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

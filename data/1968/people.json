@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1968,
+  "topic": "people",
+  "contentVersion": "fac64b39cae4",
+  "generatedAt": "2026-11-07T19:15:22.884Z",
+  "artifacts": [
+    {
+      "id": "wd-q8027",
+      "category": "people",
+      "title": "Martin Luther King Jr.",
+      "summary": "Martin Luther King Jr. (born Michael King Jr.; January 15, 1929 – April 4, 1968) was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968. He advanced civil rights in the United States through the use of nonviolence and sometimes civil disobedience against Jim Crow laws and other forms of legalized discrimination, which most commonly affected African Americans.",
+      "quality": "verified",
+      "date": "1968-04-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-04-04"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "American Baptist minister and civil rights leader (1929–1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg/960px-Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Martin Luther King Jr.",
+          "rights": "Public domain · Yoichi Okamoto",
+          "source": {
+            "title": "File:Martin_Luther_King,_Jr._and_Lyndon_Johnson_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMartin_Luther_King%2C_Jr._and_Lyndon_Johnson_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+      "sources": [
+        {
+          "title": "Wikidata Q8027",
+          "url": "https://www.wikidata.org/wiki/Q8027",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Martin Luther King Jr. – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q7327",
+      "category": "people",
+      "title": "Yuri Gagarin",
+      "summary": "Yuri Alekseyevich Gagarin (9 March 1934 – 27 March 1968) was a Soviet pilot and cosmonaut who became the first person to journey into outer space during the first successful crewed spaceflight. He was launched from the Baikonur Cosmodrome in the Kazakh SSR. Travelling on Vostok 1, Gagarin completed one orbit of Earth on 12 April 1961. The flight took 108 minutes.",
+      "quality": "verified",
+      "date": "1968-03-27",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-03-27"
+        },
+        {
+          "label": "Born",
+          "value": "1934"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet pilot and cosmonaut, first human in space (1934–1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Yuri_Gagarin_with_awards_%28cropped%29_2.jpg/960px-Yuri_Gagarin_with_awards_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Yuri Gagarin",
+          "rights": "CC BY 4.0 · Александр Моклецов / СовИнформБюро",
+          "source": {
+            "title": "File:Yuri_Gagarin_with_awards_(cropped)_2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AYuri_Gagarin_with_awards_(cropped)_2.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+      "sources": [
+        {
+          "title": "Wikidata Q7327",
+          "url": "https://www.wikidata.org/wiki/Q7327",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Yuri Gagarin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q38203",
+      "category": "people",
+      "title": "Helen Keller",
+      "summary": "Helen Adams Keller (June 27, 1880 – June 1, 1968) was an American deafblind author, disability rights advocate, political activist and lecturer. Born in West Tuscumbia, Alabama, she lost her sight and her hearing after a bout of illness when she was 19 months old. She then communicated primarily using home signs until the age of seven, when she met her first teacher and life-long companion Anne Sullivan.",
+      "quality": "verified",
+      "date": "1968-06-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-06-01"
+        },
+        {
+          "label": "Born",
+          "value": "1880"
+        },
+        {
+          "label": "Known as",
+          "value": "American deafblind author, political activist, lecturer, scholar (1880-1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Helen_Keller_%28circa_1904%29.jpg/960px-Helen_Keller_%28circa_1904%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Helen Keller",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Helen_Keller_(circa_1904).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHelen_Keller_(circa_1904).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Helen_Keller",
+      "sources": [
+        {
+          "title": "Wikidata Q38203",
+          "url": "https://www.wikidata.org/wiki/Q38203",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Helen Keller – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Helen_Keller",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q39212",
+      "category": "people",
+      "title": "John Steinbeck",
+      "summary": "John Ernst Steinbeck ( STYNE-bek; February 27, 1902 – December 20, 1968) was an American writer and novelist. He was awarded the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social perception\". He has been called \"a giant of American letters\".",
+      "quality": "verified",
+      "date": "1968-12-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-12-20"
+        },
+        {
+          "label": "Born",
+          "value": "1902"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer (1902–1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/John_Steinbeck_1939_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "John Steinbeck",
+          "rights": "Public domain · McFadden Publications, Inc.; no photographer credited; photo likely the work of Sonya Noskowiak, as Steinbeck is wearing the same clothes from her 1935 studio session that produced the work shown here: https://www.si.edu/object/npg_NPG.2006.74",
+          "source": {
+            "title": "File:John_Steinbeck_1939_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Steinbeck_1939_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_Steinbeck",
+      "sources": [
+        {
+          "title": "Wikidata Q39212",
+          "url": "https://www.wikidata.org/wiki/Q39212",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "John Steinbeck – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Steinbeck",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q25310",
+      "category": "people",
+      "title": "Robert F. Kennedy",
+      "summary": "Robert Francis Kennedy (November 20, 1925 – June 6, 1968), also known by his initials RFK, was an American politician and lawyer. A member of the Democratic Party, Kennedy served as the 64th United States attorney general from 1961 to 1964, and as a U.S. senator from New York from 1965 until his assassination in 1968. Like his brothers John F. Kennedy and Ted Kennedy, he is considered an icon of modern American liberalism in the 21st century.",
+      "quality": "verified",
+      "date": "1968-06-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-06-06"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "American politician and lawyer (1925–1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Robert_F._Kennedy.jpg/960px-Robert_F._Kennedy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Robert F. Kennedy",
+          "rights": "Public domain · Harry Warnecke",
+          "source": {
+            "title": "File:Robert_F._Kennedy.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARobert_F._Kennedy.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Robert_F._Kennedy",
+      "sources": [
+        {
+          "title": "Wikidata Q25310",
+          "url": "https://www.wikidata.org/wiki/Q25310",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Robert F. Kennedy – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q133267",
+      "category": "people",
+      "title": "Lev Landau",
+      "summary": "Lev Davidovich Landau (22 January 1908 – 1 April 1968) was a Soviet physicist who made fundamental contributions to many areas of theoretical physics. He was considered as one of the last scientists who were universally well-versed and made seminal contributions to all branches of physics. He is credited with laying the foundations of twentieth century condensed matter physics, and is also considered arguably the greatest Soviet theoretical physicist.",
+      "quality": "verified",
+      "date": "1968-04-01",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-04-01"
+        },
+        {
+          "label": "Born",
+          "value": "1908"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet theoretical physicist (1908–1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Landau.jpg/960px-Landau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Lev Landau",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Landau.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALandau.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lev_Landau",
+      "sources": [
+        {
+          "title": "Wikidata Q133267",
+          "url": "https://www.wikidata.org/wiki/Q133267",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Lev Landau – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lev_Landau",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q56189",
+      "category": "people",
+      "title": "Lise Meitner",
+      "summary": "Elise \"Lise\" Meitner (MYTE-ner; 7 November 1878 – 27 October 1968) was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission. After completing her doctoral research in 1906, Meitner became the second woman to earn a doctorate in physics from the University of Vienna. She spent much of her scientific career in Berlin, where she was a physics professor and a department head at the Kaiser Wilhelm Institute for Chemistry.",
+      "quality": "verified",
+      "date": "1968-10-27",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-10-27"
+        },
+        {
+          "label": "Born",
+          "value": "1878"
+        },
+        {
+          "label": "Known as",
+          "value": "Austrian-Swedish physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lise_Meitner_NatGeo.jpg/960px-Lise_Meitner_NatGeo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Lise Meitner",
+          "rights": "Public domain · Harris Ewing",
+          "source": {
+            "title": "File:Lise_Meitner_NatGeo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALise_Meitner_NatGeo.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lise_Meitner",
+      "sources": [
+        {
+          "title": "Wikidata Q56189",
+          "url": "https://www.wikidata.org/wiki/Q56189",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Lise Meitner – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lise_Meitner",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83038",
+      "category": "people",
+      "title": "Salvatore Quasimodo",
+      "summary": "Salvatore Quasimodo (20 August 1901 – 14 June 1968) was an Italian poet and translator, awarded the 1959 Nobel Prize in Literature \"for his lyrical poetry, which with classical fire expresses the tragic experience of life in our own times\". Along with Giuseppe Ungaretti and Eugenio Montale, he was one of the foremost Italian poets of the 20th century.",
+      "quality": "verified",
+      "date": "1968-06-14",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-06-14"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian writer (1901-1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Salvatore_Quasimodo_1959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Salvatore Quasimodo",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Salvatore_Quasimodo_1959.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASalvatore_Quasimodo_1959.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Salvatore_Quasimodo",
+      "sources": [
+        {
+          "title": "Wikidata Q83038",
+          "url": "https://www.wikidata.org/wiki/Q83038",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Salvatore Quasimodo – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Salvatore_Quasimodo",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57065",
+      "category": "people",
+      "title": "Otto Hahn",
+      "summary": "Otto Hahn (8 March 1879 – 28 July 1968) was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear reactors and nuclear weapons. Hahn and Lise Meitner discovered isotopes of the radioactive elements radium, thorium, protactinium and uranium.",
+      "quality": "verified",
+      "date": "1968-07-28",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-07-28"
+        },
+        {
+          "label": "Born",
+          "value": "1879"
+        },
+        {
+          "label": "Known as",
+          "value": "German chemist and physicist (1879-1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Otto_Hahn_1970.jpg/960px-Otto_Hahn_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Otto Hahn",
+          "rights": "CC BY-SA 3.0 nl · Basch, [...] / Opdracht Anefo",
+          "source": {
+            "title": "File:Otto_Hahn_1970.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOtto_Hahn_1970.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 nl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Otto_Hahn",
+      "sources": [
+        {
+          "title": "Wikidata Q57065",
+          "url": "https://www.wikidata.org/wiki/Q57065",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Otto Hahn – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otto_Hahn",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q5912",
+      "category": "people",
+      "title": "Marcel Duchamp",
+      "summary": "Henri-Robert-Marcel Duchamp (28 July 1887 – 2 October 1968) was a French-American artist, chess player, and inventor who played a key role in the development of the avant-garde in the United States and in New York City, where he spent the last 25 years of his life. Duchamp is notable for his work of anti-art Fountain, where he signed the name \"R. Mutt 1917\" on a urinal. For his talk at the American Federation of the Arts in Houston, \"On the Creative Act\", for which he labeled himself a 'mere artist', Duchamp said, \"Let us consider two important factors, the two poles of the creation of art: the artist, on the one hand, and on the other the spectator who later becomes the posterity...if we give the attributes of a medium to the artist, we must then deny him the state of consciousness on the esthetic plane about what he is doing or why he is doing it.",
+      "quality": "verified",
+      "date": "1968-10-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-10-02"
+        },
+        {
+          "label": "Born",
+          "value": "1887"
+        },
+        {
+          "label": "Known as",
+          "value": "French painter, sculptor, and chess player (1887–1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/34/Man_Ray%2C_1920-21%2C_Portrait_of_Marcel_Duchamp%2C_gelatin_silver_print%2C_Yale_University_Art_Gallery.jpg/960px-Man_Ray%2C_1920-21%2C_Portrait_of_Marcel_Duchamp%2C_gelatin_silver_print%2C_Yale_University_Art_Gallery.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Marcel Duchamp",
+          "rights": "PD-US · Man Ray",
+          "source": {
+            "title": "File:Man_Ray,_1920-21,_Portrait_of_Marcel_Duchamp,_gelatin_silver_print,_Yale_University_Art_Gallery.jpg",
+            "url": "https://en.wikipedia.org/wiki/File%3AMan_Ray%2C_1920-21%2C_Portrait_of_Marcel_Duchamp%2C_gelatin_silver_print%2C_Yale_University_Art_Gallery.jpg",
+            "publisher": "Wikimedia",
+            "license": "PD-US"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Marcel_Duchamp",
+      "sources": [
+        {
+          "title": "Wikidata Q5912",
+          "url": "https://www.wikidata.org/wiki/Q5912",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Marcel Duchamp – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marcel_Duchamp",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q192069",
+      "category": "people",
+      "title": "Enid Blyton",
+      "summary": "Enid Mary Blyton (11 August 1897 – 28 November 1968) was an English children's writer. She remains one of the best-selling children's literature writers of all time. Blyton's books have been worldwide best-sellers since the 1930s, selling more than 600 million copies, and have been translated into ninety languages.",
+      "quality": "verified",
+      "date": "1968-11-28",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-11-28"
+        },
+        {
+          "label": "Born",
+          "value": "1897"
+        },
+        {
+          "label": "Known as",
+          "value": "English author (1897–1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Enid_Blyton_c._1923.jpg/960px-Enid_Blyton_c._1923.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Enid Blyton",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Enid_Blyton_c._1923.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEnid_Blyton_c._1923.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Enid_Blyton",
+      "sources": [
+        {
+          "title": "Wikidata Q192069",
+          "url": "https://www.wikidata.org/wiki/Q192069",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Enid Blyton – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Enid_Blyton",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1271",
+      "category": "people",
+      "title": "Trygve Lie",
+      "summary": "Trygve Halvdan Lie (16 July 1896 – 30 December 1968) was a Norwegian politician, labour leader, government official and author. He served as Norwegian foreign minister during the critical years of the Norwegian government in exile in London from 1940 to 1945. He was the first secretary-general of the United Nations.",
+      "quality": "verified",
+      "date": "1968-12-30",
+      "country": "NO",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1968-12-30"
+        },
+        {
+          "label": "Born",
+          "value": "1896"
+        },
+        {
+          "label": "Known as",
+          "value": "1st Secretary-General of the United Nations (1896–1968)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Trygve_Lie_1938.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Trygve Lie",
+          "rights": "CC BY-SA 3.0 · atelier Benkow",
+          "source": {
+            "title": "File:Trygve_Lie_1938.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATrygve_Lie_1938.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Trygve_Lie",
+      "sources": [
+        {
+          "title": "Wikidata Q1271",
+          "url": "https://www.wikidata.org/wiki/Q1271",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:42.842Z"
+        },
+        {
+          "title": "Trygve Lie – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Trygve_Lie",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

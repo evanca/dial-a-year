@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 1980,
+  "topic": "music",
+  "contentVersion": "22994c2ae34a",
+  "generatedAt": "2026-11-06T19:00:00.673Z",
+  "artifacts": [
+    {
+      "id": "mb-75702ddf-a46c-3cac-bace-0a466eb3c37c",
+      "category": "music",
+      "title": "The Game — Queen",
+      "summary": "Album by Queen, first released 1980-06-24.",
+      "quality": "partial",
+      "date": "1980-06-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1980-06-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/75702ddf-a46c-3cac-bace-0a466eb3c37c",
+      "sources": [
+        {
+          "title": "The Game – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/75702ddf-a46c-3cac-bace-0a466eb3c37c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q211405",
+          "url": "https://www.wikidata.org/wiki/Q211405",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5jLOYFZn7yaG88TJi54MNu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a0eaac3fbe5e4a9d92360c59"
+    },
+    {
+      "id": "mb-d3bc1a64-7561-3787-b680-0003aa50f8f1",
+      "category": "music",
+      "title": "Back in Black — AC/DC",
+      "summary": "Album by AC/DC, first released 1980-07-25.",
+      "quality": "verified",
+      "date": "1980-07-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "AC/DC"
+        },
+        {
+          "label": "Released",
+          "value": "1980-07-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1",
+      "sources": [
+        {
+          "title": "Back in Black – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q155715",
+          "url": "https://www.wikidata.org/wiki/Q155715",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "08mG3Y1vljYA6bvDt4Wqkj",
+      "spotifyAlbumId": "6mUdeDZCsExyJLMdAfDuwh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
+    },
+    {
+      "id": "mb-88a735ad-1f8a-3f96-b410-7e5058dff7f6",
+      "category": "music",
+      "title": "Iron Maiden — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1980-04-14.",
+      "quality": "verified",
+      "date": "1980-04-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1980-04-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/88a735ad-1f8a-3f96-b410-7e5058dff7f6",
+      "sources": [
+        {
+          "title": "Iron Maiden – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/88a735ad-1f8a-3f96-b410-7e5058dff7f6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q209646",
+          "url": "https://www.wikidata.org/wiki/Q209646",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0Mm8vJP2HYAILhABqJKNjO",
+      "spotifyAlbumId": "5J5fnu7PEwhgzdkiBBtblw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e91c81a99ca80d2c1a490b1d"
+    },
+    {
+      "id": "mb-53b0d89e-f856-3015-a3a6-a70e1e935fd6",
+      "category": "music",
+      "title": "Boy — U2",
+      "summary": "Album by U2, first released 1980-10-20.",
+      "quality": "verified",
+      "date": "1980-10-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "1980-10-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/53b0d89e-f856-3015-a3a6-a70e1e935fd6",
+      "sources": [
+        {
+          "title": "Boy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/53b0d89e-f856-3015-a3a6-a70e1e935fd6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q207662",
+          "url": "https://www.wikidata.org/wiki/Q207662",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2co53OwPjlTvPDQTpErBtU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027e781bfae8ee048ceed80b9e"
+    },
+    {
+      "id": "mb-5bd56af7-2bd6-392e-a815-b39354e3780d",
+      "category": "music",
+      "title": "British Steel — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1980-04-14.",
+      "quality": "verified",
+      "date": "1980-04-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1980-04-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5bd56af7-2bd6-392e-a815-b39354e3780d",
+      "sources": [
+        {
+          "title": "British Steel – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5bd56af7-2bd6-392e-a815-b39354e3780d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q750274",
+          "url": "https://www.wikidata.org/wiki/Q750274",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5bqtZRbUZUxUps8mrO9tGY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02be0e5ebab8c61469b1ff9f62"
+    },
+    {
+      "id": "mb-fa8dde87-048e-3d7c-a630-3428e1f7dc13",
+      "category": "music",
+      "title": "Unmasked — KISS",
+      "summary": "Album by KISS, first released 1980-05-20.",
+      "quality": "verified",
+      "date": "1980-05-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "KISS"
+        },
+        {
+          "label": "Released",
+          "value": "1980-05-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fa8dde87-048e-3d7c-a630-3428e1f7dc13",
+      "sources": [
+        {
+          "title": "Unmasked – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fa8dde87-048e-3d7c-a630-3428e1f7dc13",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q1140437",
+          "url": "https://www.wikidata.org/wiki/Q1140437",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3PlYLejxpxhtJcynfE08vE",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0223d04b20480a3ed0809d36ab"
+    },
+    {
+      "id": "mb-852f9715-24b3-37d5-b8a5-456f5e19b41e",
+      "category": "music",
+      "title": "Closer — Joy Division",
+      "summary": "Album by Joy Division, first released 1980-07-18.",
+      "quality": "verified",
+      "date": "1980-07-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Joy Division"
+        },
+        {
+          "label": "Released",
+          "value": "1980-07-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/852f9715-24b3-37d5-b8a5-456f5e19b41e",
+      "sources": [
+        {
+          "title": "Closer – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/852f9715-24b3-37d5-b8a5-456f5e19b41e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q756930",
+          "url": "https://www.wikidata.org/wiki/Q756930",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0KBdfMTMxi0oD1oVqApTjr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022a6822eba903a21913896ab1"
+    },
+    {
+      "id": "mb-24944755-2f68-3778-974e-f572a9e30108",
+      "category": "music",
+      "title": "Super Trouper — ABBA",
+      "summary": "Album by ABBA, first released 1980-11-03.",
+      "quality": "verified",
+      "date": "1980-11-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "ABBA"
+        },
+        {
+          "label": "Released",
+          "value": "1980-11-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/24944755-2f68-3778-974e-f572a9e30108",
+      "sources": [
+        {
+          "title": "Super Trouper – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/24944755-2f68-3778-974e-f572a9e30108",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q832452",
+          "url": "https://www.wikidata.org/wiki/Q832452",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "36PNa2n55qLfQd7KLXyeoy",
+      "spotifyAlbumId": "1nVUhbpkGwlTKxSIF6UJyM",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02226c848268e693f3812e7e69"
+    },
+    {
+      "id": "mb-1c318024-66cc-32f5-8e06-b06dc511b42c",
+      "category": "music",
+      "title": "Blizzard of Ozz — Ozzy Osbourne",
+      "summary": "Album by Ozzy Osbourne, first released 1980-09-18.",
+      "quality": "partial",
+      "date": "1980-09-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ozzy Osbourne"
+        },
+        {
+          "label": "Released",
+          "value": "1980-09-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1c318024-66cc-32f5-8e06-b06dc511b42c",
+      "sources": [
+        {
+          "title": "Blizzard of Ozz – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1c318024-66cc-32f5-8e06-b06dc511b42c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q591967",
+          "url": "https://www.wikidata.org/wiki/Q591967",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5FxbYXWhCbyQkUaVzj6hlo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ed5c19fd9206d2d7e73c140c"
+    },
+    {
+      "id": "mb-790ec782-7344-366c-af67-4a427bcaf991",
+      "category": "music",
+      "title": "Double Fantasy — John Lennon & Yoko Ono",
+      "summary": "Album by John Lennon & Yoko Ono, first released 1980-11-17.",
+      "quality": "verified",
+      "date": "1980-11-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Lennon & Yoko Ono"
+        },
+        {
+          "label": "Released",
+          "value": "1980-11-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/790ec782-7344-366c-af67-4a427bcaf991",
+      "sources": [
+        {
+          "title": "Double Fantasy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/790ec782-7344-366c-af67-4a427bcaf991",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q599833",
+          "url": "https://www.wikidata.org/wiki/Q599833",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1NWA2fPLUAW5df7UGI5thp",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020488a5c4e21edc24526652ae"
+    },
+    {
+      "id": "mb-43ac82b5-eceb-3909-a153-3c00ea9c7b9a",
+      "category": "music",
+      "title": "Heaven and Hell — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1980-04-25.",
+      "quality": "verified",
+      "date": "1980-04-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1980-04-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/43ac82b5-eceb-3909-a153-3c00ea9c7b9a",
+      "sources": [
+        {
+          "title": "Heaven and Hell – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/43ac82b5-eceb-3909-a153-3c00ea9c7b9a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q383462",
+          "url": "https://www.wikidata.org/wiki/Q383462",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5qxN63QA4Hk1zgdLCsZFE2",
+      "spotifyAlbumId": "2xlljcaxcJxmnGO4xJq7YZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a6c7686870e2761c038958ca"
+    },
+    {
+      "id": "mb-bb13cb45-254c-3a61-89a5-15d22a97e6d6",
+      "category": "music",
+      "title": "Scary Monsters… and Super Creeps — David Bowie",
+      "summary": "Album by David Bowie, first released 1980-09-12.",
+      "quality": "verified",
+      "date": "1980-09-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1980-09-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bb13cb45-254c-3a61-89a5-15d22a97e6d6",
+      "sources": [
+        {
+          "title": "Scary Monsters… and Super Creeps – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bb13cb45-254c-3a61-89a5-15d22a97e6d6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:04.228Z"
+        },
+        {
+          "title": "Wikidata Q1752993",
+          "url": "https://www.wikidata.org/wiki/Q1752993",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5fxvWHvIDPIALfTfRiwyB0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b62b49cec67e610f6f3d1221"
+    }
+  ]
+}

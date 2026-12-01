@@ -1,0 +1,79 @@
+/* Layout per breakpoint, from the mock's layout.css.
+   Wide: one composed board that fits the viewport, every slot placed by
+   hand in board percentages. The pins' places (--x, --y) come from
+   seats.js, by how many pins are up; their sizes are here. Tall and phone:
+   the same DOM order flows down a board that scrolls inside the scene. */
+.yb {
+  /* ---------- Wide: >= 1024 x 640 ---------- */
+  @media (min-width: 1024px) and (min-height: 640px) {
+    &.board-scene { overflow: hidden; }
+    & .board {
+      position: absolute; left: 50%; top: 72px; translate: -50% 0;
+      height: calc(100dvh - 72px - 58px); width: min(calc(100vw - 56px), calc((100dvh - 130px) * 1.9));
+    }
+    & .slot { position: absolute; z-index: 2; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: min(calc(var(--w) * 1cqw), calc(var(--h) * 1cqh)); }
+    /* The top row over the bottom row (seats.js TOP_ROW): a lifted paper
+       tucks under the title tape above it, so every tape stays readable. */
+    & .slot[data-row="top"] { z-index: 3; }
+    & .slot--year   { --x: 3;  --y: 6;  --w: 17; --h: 30; }
+    & .slot--news   { --w: 15; --h: 26; }
+    & .slot--music  { --w: 23; --h: 40; }
+    & .slot--prices { --w: 15; --h: 27; }
+    & .slot--movies { --w: 11.5; --h: 21; }
+    & .slot--people { --w: 16; --h: 28; }
+    & .slot--events { --w: 16.5; --h: 29; }
+    & .slot--mystery { --w: 12.5; --h: 22; }
+    & .slot--share  { --x: 81; --y: 47; --w: 15; --h: 26; }
+    & .dont         { left: 85%; top: 5%; z-index: 1; }
+    & .slot--share .share { width: 100%; }
+    & .room-btn     { right: 5%; bottom: -34px; }
+  }
+
+  /* ---------- Tall and phone: everything else ---------- */
+  @media not ((min-width: 1024px) and (min-height: 640px)) {
+    & .board { --frame: 14px; width: min(calc(100vw - 24px), 880px); margin: 76px auto 96px; }
+    & .cork {
+      container-type: inline-size; height: auto; padding: 44px 26px 64px; display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px 34px; align-items: start;
+    }
+    /* The title tape in flow under its paper, so a tape that wraps onto a
+       second or third strip pushes the next row down instead of covering
+       the paper (or the envelope) below it. */
+    & .card { display: flex; flex-direction: column; }
+    & .tag { position: relative; order: 1; top: auto; bottom: auto; left: -6px; margin-top: -2px; align-self: flex-start; }
+    & .slot--year { grid-column: span 2; max-width: 300px; }
+    & .slot--share { grid-column: 1 / -1; justify-self: end; margin-right: -8px; }
+    & .slot--share .share { position: relative; }
+    & :is(.board-head, .pins) { display: contents; }
+    & .slot { position: relative; }
+    & .pins .slot:nth-child(3n + 2) { margin-top: 26px; }
+    & .dont { left: 18px; bottom: 26px; width: 112px; font-size: 19px; }
+    & .room-btn { position: relative; display: block; grid-column: 1 / -1; justify-self: end; margin: 0 0 -34px; }
+    & .thread { display: none; }
+  }
+
+  /* ---------- Phone: <= 600 ---------- */
+  @media (max-width: 600px) {
+    & .board { --frame: 10px; width: calc(100vw - 16px); margin-top: 68px; }
+    & .cork { padding: 38px 16px 56px; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px 20px; }
+    & .pins .slot { grid-column: span 3; }
+    & .pins .slot:nth-child(3n + 2) { margin-top: 0; }
+    & .pins .slot:nth-child(odd) { margin-top: 22px; }
+    & .pins .slot--music { grid-column: 1 / -1; width: 86%; justify-self: center; margin-top: 0; }
+    & .slot--year { grid-column: span 3; }
+    & .year { padding: 14px 14px 12px; }
+    & .slot--share { grid-column: 2 / -1; }
+    & .dont { width: 96px; font-size: 17px; left: 14px; bottom: 30px; }
+    /* A tag ends at its card's edge, so it never reaches the paper beside
+       it; a longer title ("The Price of Life") wraps onto a second strip
+       of tape. */
+    & .tag { left: -2px; width: max-content; max-width: calc(100% + 2px); white-space: normal; text-wrap: balance; }
+    & .tag .open { white-space: normal; }
+    /* A pile's prints peek out less, inside the other half of the gutter. */
+    & .stack__under:nth-child(1) { rotate: -4deg; translate: -3px 4px; }
+    & .stack__under:nth-child(2) { rotate: 3.5deg; translate: 3px 2px; }
+    & .operator { bottom: 0; padding: 40px 16px 14px; background: linear-gradient(transparent, rgba(12, 5, 4, 0.92) 45%); }
+    /* While the line shows, the scrolling board stops above it, so it never covers a card. */
+    &.board-scene:has(> .operator:not(:empty)) { bottom: 88px; }
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "year": 1964,
+  "topic": "events",
+  "contentVersion": "4fa6b2bd1a57",
+  "generatedAt": "2026-11-07T19:14:26.074Z",
+  "artifacts": [
+    {
+      "id": "wp-1964-5b4f17cf1d",
+      "category": "events",
+      "title": "The 1964 Winter Olympics are held in Innsbruck, Austria.",
+      "summary": "The 1964 Winter Olympics are held in Innsbruck, Austria.",
+      "quality": "verified",
+      "date": "1964-01-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-01-29"
+        },
+        {
+          "label": "About",
+          "value": "1964 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1964_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        },
+        {
+          "title": "Wikidata Q9636",
+          "url": "https://www.wikidata.org/wiki/Q9636",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-4a4deb4f3e",
+      "category": "events",
+      "title": "The Beatles perform for the first time for an American audience on The Ed Sullivan Show to a record television audience of 73 million…",
+      "summary": "The Beatles perform for the first time for an American audience on The Ed Sullivan Show to a record television audience of 73 million people, launching Beatlemania in the United States, as part of The British Invasion.",
+      "quality": "single-source",
+      "date": "1964-02-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-02-09"
+        },
+        {
+          "label": "About",
+          "value": "The Beatles"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/The_Beatles_arrive_at_JFK_Airport.jpg/960px-The_Beatles_arrive_at_JFK_Airport.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Beatlemania",
+          "rights": "Public domain · United Press International, photographer unknown",
+          "source": {
+            "title": "File:The_Beatles_arrive_at_JFK_Airport.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThe_Beatles_arrive_at_JFK_Airport.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Beatles",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-fde70044d1",
+      "category": "events",
+      "title": "Non ho l'età (music by Nicola Salerno, text by Mario Panzeri), sung by Gigliola Cinquetti, wins the Eurovision Song Contest 1964…",
+      "summary": "Non ho l'età (music by Nicola Salerno, text by Mario Panzeri), sung by Gigliola Cinquetti, wins the Eurovision Song Contest 1964 (staged in Copenhagen) for Italy.",
+      "quality": "verified",
+      "date": "1964-03-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-03-21"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1964"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Mario_Panzeri_pianoforte_%28crop%2C_hq%29.webp/960px-Mario_Panzeri_pianoforte_%28crop%2C_hq%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mario Panzeri",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Mario_Panzeri_pianoforte_(crop,_hq).webp",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMario_Panzeri_pianoforte_(crop%2C_hq).webp",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1964",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        },
+        {
+          "title": "Wikidata Q203983",
+          "url": "https://www.wikidata.org/wiki/Q203983",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-411486d92a",
+      "category": "events",
+      "title": "Tanganyika and Zanzibar merge to form Tanzania.",
+      "summary": "Tanganyika and Zanzibar merge to form Tanzania.",
+      "quality": "single-source",
+      "date": "1964-04-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-04-26"
+        },
+        {
+          "label": "About",
+          "value": "Tanzania"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_Tanganyika_%281961%E2%80%931964%29.svg/960px-Flag_of_Tanganyika_%281961%E2%80%931964%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Tanganyika (1961–1964)",
+          "rights": "CC BY-SA 3.0 · Mysid",
+          "source": {
+            "title": "File:Flag_of_Tanganyika_(1961–1964).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Tanganyika_(1961%E2%80%931964).svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tanzania",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-12476ec879",
+      "category": "events",
+      "title": "At 4:00 a.m., John George Kemeny and Thomas Eugene Kurtz run the first computer program written in BASIC…",
+      "summary": "At 4:00 a.m., John George Kemeny and Thomas Eugene Kurtz run the first computer program written in BASIC (Beginners' All-purpose Symbolic Instruction Code), an easy to learn high level programming language which they have created. BASIC is eventually included on many computers and even some games consoles.",
+      "quality": "single-source",
+      "date": "1964-05-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-05-01"
+        },
+        {
+          "label": "About",
+          "value": "BASIC"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/BASIC",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-0fc17e6885",
+      "category": "events",
+      "title": "Spain beats the Soviet Union 2–1 to win the 1964 European Nations Cup.",
+      "summary": "Spain beats the Soviet Union 2–1 to win the 1964 European Nations Cup.",
+      "quality": "verified",
+      "date": "1964-06-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-06-21"
+        },
+        {
+          "label": "About",
+          "value": "1964 European Nations' Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1964_European_Nations'_Cup",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        },
+        {
+          "title": "Wikidata Q182205",
+          "url": "https://www.wikidata.org/wiki/Q182205",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-3964969ec0",
+      "category": "events",
+      "title": "Malawi receives its independence from the United Kingdom.",
+      "summary": "Malawi receives its independence from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1964-07-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-07-06"
+        },
+        {
+          "label": "About",
+          "value": "Malawi"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Malawi.svg/960px-Flag_of_Malawi.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Malawi",
+          "rights": "Public domain · Original: Unknown author Vector: Achim1999",
+          "source": {
+            "title": "File:Flag_of_Malawi.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Malawi.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Malawi",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-6cfc7c8fb8",
+      "category": "events",
+      "title": "The International Olympic Committee bans South Africa from the Tokyo Olympics on the grounds that its teams are racially segregated.",
+      "summary": "The International Olympic Committee bans South Africa from the Tokyo Olympics on the grounds that its teams are racially segregated.",
+      "quality": "partial",
+      "date": "1964-08-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-08-18"
+        },
+        {
+          "label": "About",
+          "value": "1964 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1964_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        },
+        {
+          "title": "Wikidata Q8420",
+          "url": "https://www.wikidata.org/wiki/Q8420",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-2488f27362",
+      "category": "events",
+      "title": "Walt Disney's Mary Poppins has its world premiere in Los Angeles.",
+      "summary": "Walt Disney's Mary Poppins has its world premiere in Los Angeles. It will go on to become Disney's biggest moneymaker, and winner of 5 Academy Awards, including a Best Actress for Julie Andrews. It is the first Disney film to be nominated for Best Picture.",
+      "quality": "single-source",
+      "date": "1964-08-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-08-27"
+        },
+        {
+          "label": "About",
+          "value": "Walt Disney"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Walt_Disney",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-58e06c5e23",
+      "category": "events",
+      "title": "In Jacksonville, Florida, during a tour of the United States, John Lennon announces that the Beatles will not play to a segregated audience.",
+      "summary": "In Jacksonville, Florida, during a tour of the United States, John Lennon announces that the Beatles will not play to a segregated audience.",
+      "quality": "single-source",
+      "date": "1964-09-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-09-11"
+        },
+        {
+          "label": "About",
+          "value": "The Beatles"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Beatles",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-7b99958e74",
+      "category": "events",
+      "title": "The island of Malta obtains independence from the United Kingdom.",
+      "summary": "The island of Malta obtains independence from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1964-09-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-09-21"
+        },
+        {
+          "label": "About",
+          "value": "Malta"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Malta",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1964-dfb21273a2",
+      "category": "events",
+      "title": "Northern Rhodesia, a former British protectorate, becomes the independent Republic of Zambia, ending 73 years of British rule.",
+      "summary": "Northern Rhodesia, a former British protectorate, becomes the independent Republic of Zambia, ending 73 years of British rule.",
+      "quality": "single-source",
+      "date": "1964-10-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1964-10-24"
+        },
+        {
+          "label": "About",
+          "value": "Zambia"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/960px-Flag_of_Zambia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Zambia",
+          "rights": "Public domain · Gabriel Ellison",
+          "source": {
+            "title": "File:Flag_of_Zambia.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Zambia.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zambia",
+      "sources": [
+        {
+          "title": "1964 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1964",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:26.814Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "year": 1959,
+  "topic": "music",
+  "contentVersion": "f2298507001c",
+  "generatedAt": "2026-11-06T18:40:21.951Z",
+  "artifacts": [
+    {
+      "id": "mb-8e8a594f-2175-38c7-a871-abb68ec363e7",
+      "category": "music",
+      "title": "Kind of Blue — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1959-08-17.",
+      "quality": "verified",
+      "date": "1959-08-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1959-08-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8e8a594f-2175-38c7-a871-abb68ec363e7",
+      "sources": [
+        {
+          "title": "Kind of Blue – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8e8a594f-2175-38c7-a871-abb68ec363e7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q283221",
+          "url": "https://www.wikidata.org/wiki/Q283221",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1weenld61qoidwYuZ1GESA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02387a29c90de3b2398c29c34f"
+    },
+    {
+      "id": "mb-687df0ac-d420-4809-9bfc-ccd69363783a",
+      "category": "music",
+      "title": "Hymns by Johnny Cash — Johnny Cash",
+      "summary": "Album by Johnny Cash, first released 1959-05.",
+      "quality": "verified",
+      "date": "1959-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Johnny Cash"
+        },
+        {
+          "label": "Released",
+          "value": "1959-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/687df0ac-d420-4809-9bfc-ccd69363783a",
+      "sources": [
+        {
+          "title": "Hymns by Johnny Cash – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/687df0ac-d420-4809-9bfc-ccd69363783a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q736041",
+          "url": "https://www.wikidata.org/wiki/Q736041",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7kBFVcdGUF4yMCTIpHZuna",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02634e23a277e91bd2e2995970"
+    },
+    {
+      "id": "mb-15a8abc8-5b8d-3152-83b0-f5d791fbfd79",
+      "category": "music",
+      "title": "Chuck Berry Is on Top — Chuck Berry",
+      "summary": "Album by Chuck Berry, first released 1959-07.",
+      "quality": "verified",
+      "date": "1959-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chuck Berry"
+        },
+        {
+          "label": "Released",
+          "value": "1959-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/15a8abc8-5b8d-3152-83b0-f5d791fbfd79",
+      "sources": [
+        {
+          "title": "Chuck Berry Is on Top – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/15a8abc8-5b8d-3152-83b0-f5d791fbfd79",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q1932980",
+          "url": "https://www.wikidata.org/wiki/Q1932980",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-035a7881-3e2c-39d2-b110-fe26a4de94e5",
+      "category": "music",
+      "title": "Time Out — The Dave Brubeck Quartet",
+      "summary": "Album by The Dave Brubeck Quartet, first released 1959-12-14.",
+      "quality": "verified",
+      "date": "1959-12-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Dave Brubeck Quartet"
+        },
+        {
+          "label": "Released",
+          "value": "1959-12-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/035a7881-3e2c-39d2-b110-fe26a4de94e5",
+      "sources": [
+        {
+          "title": "Time Out – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/035a7881-3e2c-39d2-b110-fe26a4de94e5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q498089",
+          "url": "https://www.wikidata.org/wiki/Q498089",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0nTTEAhCZsbbeplyDMIFuA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b6bd44cf06bf8f4d5ce1e080"
+    },
+    {
+      "id": "mb-85f7b747-aab0-3923-ae6c-312a7fd661c2",
+      "category": "music",
+      "title": "50,000,000 Elvis Fans Can’t Be Wrong: Elvis’ Gold Records, Volume 2 — Elvis Presley",
+      "summary": "Album by Elvis Presley, first released 1959-11-13.",
+      "quality": "verified",
+      "date": "1959-11-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elvis Presley"
+        },
+        {
+          "label": "Released",
+          "value": "1959-11-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/85f7b747-aab0-3923-ae6c-312a7fd661c2",
+      "sources": [
+        {
+          "title": "50,000,000 Elvis Fans Can’t Be Wrong: Elvis’ Gold Records, Volume 2 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/85f7b747-aab0-3923-ae6c-312a7fd661c2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q1766493",
+          "url": "https://www.wikidata.org/wiki/Q1766493",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-48ec720b-2fc2-35dd-8130-5b186c4abcbc",
+      "category": "music",
+      "title": "Mingus Ah Um — Charles Mingus",
+      "summary": "Album by Charles Mingus, first released 1959-10.",
+      "quality": "verified",
+      "date": "1959-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Charles Mingus"
+        },
+        {
+          "label": "Released",
+          "value": "1959-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/48ec720b-2fc2-35dd-8130-5b186c4abcbc",
+      "sources": [
+        {
+          "title": "Mingus Ah Um – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/48ec720b-2fc2-35dd-8130-5b186c4abcbc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q1787154",
+          "url": "https://www.wikidata.org/wiki/Q1787154",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4Z8nWz3dGybOP7lhMZpcOo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0294c40056445bf020b2a0e117"
+    },
+    {
+      "id": "mb-5879cfca-e1d0-3ef4-8014-3b284832ed18",
+      "category": "music",
+      "title": "The Shape of Jazz to Come — Ornette Coleman",
+      "summary": "Album by Ornette Coleman, first released 1959-10.",
+      "quality": "verified",
+      "date": "1959-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ornette Coleman"
+        },
+        {
+          "label": "Released",
+          "value": "1959-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5879cfca-e1d0-3ef4-8014-3b284832ed18",
+      "sources": [
+        {
+          "title": "The Shape of Jazz to Come – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5879cfca-e1d0-3ef4-8014-3b284832ed18",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q930325",
+          "url": "https://www.wikidata.org/wiki/Q930325",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2iPH3iUmpa9ufIpwY76keF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02959b7b4e572bf761177ea534"
+    },
+    {
+      "id": "mb-eecc0636-9539-424e-ac7e-c8e99686f69c",
+      "category": "music",
+      "title": "Dream Lover — Bobby Darin",
+      "summary": "Single by Bobby Darin, first released 1959.",
+      "quality": "verified",
+      "date": "1959",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bobby Darin"
+        },
+        {
+          "label": "Released",
+          "value": "1959"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/eecc0636-9539-424e-ac7e-c8e99686f69c",
+      "sources": [
+        {
+          "title": "Dream Lover – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/eecc0636-9539-424e-ac7e-c8e99686f69c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q256098",
+          "url": "https://www.wikidata.org/wiki/Q256098",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6iwYgEl6zoCWKJD3YwmELa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023bbf2fb1ca4d2bb8e03399c3"
+    },
+    {
+      "id": "mb-75d0f3a2-5938-3f4d-b845-174b81eace3b",
+      "category": "music",
+      "title": "Moanin’ in the Moonlight — Howlin’ Wolf",
+      "summary": "Album by Howlin’ Wolf, first released 1959.",
+      "quality": "verified",
+      "date": "1959",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Howlin’ Wolf"
+        },
+        {
+          "label": "Released",
+          "value": "1959"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/75d0f3a2-5938-3f4d-b845-174b81eace3b",
+      "sources": [
+        {
+          "title": "Moanin’ in the Moonlight – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/75d0f3a2-5938-3f4d-b845-174b81eace3b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q1649120",
+          "url": "https://www.wikidata.org/wiki/Q1649120",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "76MT4lqzC1oSvSYnHHjMam",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026181b1ed45a906d5b2c89af3"
+    },
+    {
+      "id": "mb-32bedf9b-b7cc-3dd7-8836-b2a913245c28",
+      "category": "music",
+      "title": "Come Dance With Me! — Frank Sinatra with Billy May and His Orchestra",
+      "summary": "Album by Frank Sinatra with Billy May and His Orchestra, first released 1959-01-05.",
+      "quality": "verified",
+      "date": "1959-01-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra with Billy May and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1959-01-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/32bedf9b-b7cc-3dd7-8836-b2a913245c28",
+      "sources": [
+        {
+          "title": "Come Dance With Me! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/32bedf9b-b7cc-3dd7-8836-b2a913245c28",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q1172887",
+          "url": "https://www.wikidata.org/wiki/Q1172887",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2XgFfM6SNKtNLGcN3joZro",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0275030531b99f5060604cb0de"
+    },
+    {
+      "id": "mb-9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+      "category": "music",
+      "title": "Chega de saudade — João Gilberto",
+      "summary": "Album by João Gilberto, first released 1959-03.",
+      "quality": "verified",
+      "date": "1959-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "João Gilberto"
+        },
+        {
+          "label": "Released",
+          "value": "1959-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+      "sources": [
+        {
+          "title": "Chega de saudade – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q1174281",
+          "url": "https://www.wikidata.org/wiki/Q1174281",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0dtfLd8TK0aJECxnXgTAZw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020ac742693f9fded1ebf621dd"
+    },
+    {
+      "id": "mb-32830984-751a-4308-91dc-94771f882ab7",
+      "category": "music",
+      "title": "Everybody Digs Bill Evans — Bill Evans Trio",
+      "summary": "Album by Bill Evans Trio, first released 1959-03.",
+      "quality": "verified",
+      "date": "1959-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bill Evans Trio"
+        },
+        {
+          "label": "Released",
+          "value": "1959-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/32830984-751a-4308-91dc-94771f882ab7",
+      "sources": [
+        {
+          "title": "Everybody Digs Bill Evans – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/32830984-751a-4308-91dc-94771f882ab7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:24.480Z"
+        },
+        {
+          "title": "Wikidata Q1382228",
+          "url": "https://www.wikidata.org/wiki/Q1382228",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2zSAVheEFBPMuUozd6C9gt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0286ae75aef90b01b817da4378"
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "year": 1990,
+  "topic": "music",
+  "contentVersion": "f993c41fab7a",
+  "generatedAt": "2026-11-06T19:04:23.368Z",
+  "artifacts": [
+    {
+      "id": "mb-71f1482e-e63f-3b2c-811b-939f62708f2a",
+      "category": "music",
+      "title": "Violator — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 1990-02-05.",
+      "quality": "partial",
+      "date": "1990-02-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "1990-02-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/71f1482e-e63f-3b2c-811b-939f62708f2a",
+      "sources": [
+        {
+          "title": "Violator – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/71f1482e-e63f-3b2c-811b-939f62708f2a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q683079",
+          "url": "https://www.wikidata.org/wiki/Q683079",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0Tg76MY2wNK4j37iCb6qyH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02234bbbad4dce31cd2950af3e"
+    },
+    {
+      "id": "mb-19e7c9f3-7c4c-3a56-ba50-4156b39f76ca",
+      "category": "music",
+      "title": "Rust in Peace — Megadeth",
+      "summary": "Album by Megadeth, first released 1990-09-21.",
+      "quality": "partial",
+      "date": "1990-09-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Megadeth"
+        },
+        {
+          "label": "Released",
+          "value": "1990-09-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/19e7c9f3-7c4c-3a56-ba50-4156b39f76ca",
+      "sources": [
+        {
+          "title": "Rust in Peace – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/19e7c9f3-7c4c-3a56-ba50-4156b39f76ca",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q14669",
+          "url": "https://www.wikidata.org/wiki/Q14669",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4e6ML9RBhDyyKTaTwbiRZv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0242be808911785ceb13140edc"
+    },
+    {
+      "id": "mb-1a2e5820-19f6-3559-b32b-888ddb340f6a",
+      "category": "music",
+      "title": "No Prayer for the Dying — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1990-10-01.",
+      "quality": "partial",
+      "date": "1990-10-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1990-10-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1a2e5820-19f6-3559-b32b-888ddb340f6a",
+      "sources": [
+        {
+          "title": "No Prayer for the Dying – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1a2e5820-19f6-3559-b32b-888ddb340f6a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q206445",
+          "url": "https://www.wikidata.org/wiki/Q206445",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1QEfmtZFmBz4cCh80Yfstr",
+      "spotifyAlbumId": "21ZEAwY2TDnoQvVMJKkjUk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02320e4fca6198cee1a6d7f0b3"
+    },
+    {
+      "id": "mb-384f9bb3-6437-386f-8f1e-ff7c1b772455",
+      "category": "music",
+      "title": "Painkiller — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1990-09-03.",
+      "quality": "verified",
+      "date": "1990-09-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1990-09-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/384f9bb3-6437-386f-8f1e-ff7c1b772455",
+      "sources": [
+        {
+          "title": "Painkiller – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/384f9bb3-6437-386f-8f1e-ff7c1b772455",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q726263",
+          "url": "https://www.wikidata.org/wiki/Q726263",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0L7zm6afBEtrNKo6C6Gj08",
+      "spotifyAlbumId": "7LgrhuKnAXpNEv8qzcVd2t",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0260db4ca924d17bc6754e89aa"
+    },
+    {
+      "id": "mb-c58228d1-05e9-3ce0-83f6-b0d33ffcaa90",
+      "category": "music",
+      "title": "39/Smooth — Green Day",
+      "summary": "EP by Green Day, first released 1990-02-23.",
+      "quality": "partial",
+      "date": "1990-02-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Green Day"
+        },
+        {
+          "label": "Released",
+          "value": "1990-02-23"
+        },
+        {
+          "label": "Type",
+          "value": "EP"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c58228d1-05e9-3ce0-83f6-b0d33ffcaa90",
+      "sources": [
+        {
+          "title": "39/Smooth – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c58228d1-05e9-3ce0-83f6-b0d33ffcaa90",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q727773",
+          "url": "https://www.wikidata.org/wiki/Q727773",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-b14e9927-081e-4a07-b0f7-8ddf22319b27",
+      "category": "music",
+      "title": "The Immaculate Collection — Madonna",
+      "summary": "Album by Madonna, first released 1990-11-12.",
+      "quality": "partial",
+      "date": "1990-11-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1990-11-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b14e9927-081e-4a07-b0f7-8ddf22319b27",
+      "sources": [
+        {
+          "title": "The Immaculate Collection – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b14e9927-081e-4a07-b0f7-8ddf22319b27",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q642470",
+          "url": "https://www.wikidata.org/wiki/Q642470",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5MzwGwnO9gkh0z6Nl4FF8h",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e275f1fbda1c7bc82f9c386b"
+    },
+    {
+      "id": "mb-67cd8314-bdfc-3023-b4d0-46a0b06ff819",
+      "category": "music",
+      "title": "Mariah Carey — Mariah Carey",
+      "summary": "Album by Mariah Carey, first released 1990-08-22.",
+      "quality": "partial",
+      "date": "1990-08-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mariah Carey"
+        },
+        {
+          "label": "Released",
+          "value": "1990-08-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/67cd8314-bdfc-3023-b4d0-46a0b06ff819",
+      "sources": [
+        {
+          "title": "Mariah Carey – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/67cd8314-bdfc-3023-b4d0-46a0b06ff819",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q732845",
+          "url": "https://www.wikidata.org/wiki/Q732845",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5SwNGsGw1I8H361DKiYnnn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cfce17aef1f25b93f1fcc350"
+    },
+    {
+      "id": "mb-e53bd9bb-31b9-3894-8967-5e1051c720fa",
+      "category": "music",
+      "title": "Rhythm of Love — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 1990-11-12.",
+      "quality": "verified",
+      "date": "1990-11-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "1990-11-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e53bd9bb-31b9-3894-8967-5e1051c720fa",
+      "sources": [
+        {
+          "title": "Rhythm of Love – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e53bd9bb-31b9-3894-8967-5e1051c720fa",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q648643",
+          "url": "https://www.wikidata.org/wiki/Q648643",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6LBEhmeUe0t0gIy9mGY2W0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ff2a72366adc19d1b30794b0"
+    },
+    {
+      "id": "mb-00f64d57-aeaf-3925-ac5e-072fdcb7c3f6",
+      "category": "music",
+      "title": "TYR — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1990-08-20.",
+      "quality": "verified",
+      "date": "1990-08-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1990-08-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/00f64d57-aeaf-3925-ac5e-072fdcb7c3f6",
+      "sources": [
+        {
+          "title": "TYR – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/00f64d57-aeaf-3925-ac5e-072fdcb7c3f6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q838304",
+          "url": "https://www.wikidata.org/wiki/Q838304",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6rwZCiC5asaBtHqp1b4z0V",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0201f64a596642816e1420870a"
+    },
+    {
+      "id": "mb-7d026b9c-9159-34b5-a40d-14f134718394",
+      "category": "music",
+      "title": "Facelift — Alice in Chains",
+      "summary": "Album by Alice in Chains, first released 1990-08-28.",
+      "quality": "partial",
+      "date": "1990-08-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Alice in Chains"
+        },
+        {
+          "label": "Released",
+          "value": "1990-08-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7d026b9c-9159-34b5-a40d-14f134718394",
+      "sources": [
+        {
+          "title": "Facelift – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7d026b9c-9159-34b5-a40d-14f134718394",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q1130127",
+          "url": "https://www.wikidata.org/wiki/Q1130127",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "24RN3saFUfzYYGLviEh4JZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029358816f8dcc91b7ede24e91"
+    },
+    {
+      "id": "mb-d8a27312-3b03-36a0-a184-49b032528c1d",
+      "category": "music",
+      "title": "Crazy World — Scorpions",
+      "summary": "Album by Scorpions, first released 1990-11-06.",
+      "quality": "verified",
+      "date": "1990-11-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Scorpions"
+        },
+        {
+          "label": "Released",
+          "value": "1990-11-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d8a27312-3b03-36a0-a184-49b032528c1d",
+      "sources": [
+        {
+          "title": "Crazy World – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d8a27312-3b03-36a0-a184-49b032528c1d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q274417",
+          "url": "https://www.wikidata.org/wiki/Q274417",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6j06giSGIfUer3FwUnDgXc",
+      "spotifyAlbumId": "3dLKM8bD8R3H3XnSOXGjTF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02787674b6a114f98cad6f834b"
+    },
+    {
+      "id": "mb-f00f78f4-f04c-3e38-9797-892c047f3a0a",
+      "category": "music",
+      "title": "Slaves and Masters — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1990-10-05.",
+      "quality": "verified",
+      "date": "1990-10-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1990-10-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f00f78f4-f04c-3e38-9797-892c047f3a0a",
+      "sources": [
+        {
+          "title": "Slaves and Masters – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f00f78f4-f04c-3e38-9797-892c047f3a0a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:33.109Z"
+        },
+        {
+          "title": "Wikidata Q745872",
+          "url": "https://www.wikidata.org/wiki/Q745872",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

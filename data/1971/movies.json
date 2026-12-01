@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1971,
+  "topic": "movies",
+  "contentVersion": "383e2f2296c1",
+  "generatedAt": "2026-11-07T19:15:59.111Z",
+  "artifacts": [
+    {
+      "id": "tmdb-16154",
+      "category": "movies",
+      "horror": true,
+      "title": "Let's Scare Jessica to Death",
+      "summary": "Newly released from a mental ward, Jessica hopes to return to life the way it was before her nervous breakdown.",
+      "quality": "single-source",
+      "date": "1971-08-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-08-27"
+        },
+        {
+          "label": "Director",
+          "value": "John D. Hancock"
+        },
+        {
+          "label": "Starring",
+          "value": "Zohra Lampert, Barton Heyman, Kevin O'Connor"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vR8H0KSUYptRjheMjysyidpbPSP.jpg",
+          "alt": "Poster for Let's Scare Jessica to Death",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Let's Scare Jessica to Death – TMDB",
+            "url": "https://www.themoviedb.org/movie/16154",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16154",
+      "sources": [
+        {
+          "title": "Let's Scare Jessica to Death – TMDB",
+          "url": "https://www.themoviedb.org/movie/16154",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-185",
+      "category": "movies",
+      "title": "A Clockwork Orange",
+      "summary": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please.",
+      "quality": "single-source",
+      "date": "1971-10-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-10-28"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Malcolm McDowell, Patrick Magee, Carl Duering"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4sHeTAp65WrSSuc05nRBKddhBxO.jpg",
+          "alt": "Poster for A Clockwork Orange",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Clockwork Orange – TMDB",
+            "url": "https://www.themoviedb.org/movie/185",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/185",
+      "sources": [
+        {
+          "title": "A Clockwork Orange – TMDB",
+          "url": "https://www.themoviedb.org/movie/185",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-252",
+      "category": "movies",
+      "title": "Willy Wonka & the Chocolate Factory",
+      "summary": "When eccentric candy man Willy Wonka promises a lifetime supply of sweets and a tour of his chocolate factory to five lucky kids, penniless Charlie Bucket seeks the golden ticket that will make him a winner.",
+      "quality": "single-source",
+      "date": "1971-06-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-06-29"
+        },
+        {
+          "label": "Director",
+          "value": "Mel Stuart"
+        },
+        {
+          "label": "Starring",
+          "value": "Peter Ostrum, Gene Wilder, Jack Albertson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg",
+          "alt": "Poster for Willy Wonka & the Chocolate Factory",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Willy Wonka & the Chocolate Factory – TMDB",
+            "url": "https://www.themoviedb.org/movie/252",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/252",
+      "sources": [
+        {
+          "title": "Willy Wonka & the Chocolate Factory – TMDB",
+          "url": "https://www.themoviedb.org/movie/252",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-984",
+      "category": "movies",
+      "title": "Dirty Harry",
+      "summary": "When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath.",
+      "quality": "single-source",
+      "date": "1971-12-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-12-23"
+        },
+        {
+          "label": "Director",
+          "value": "Don Siegel"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Harry Guardino, Reni Santoni"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/scl2JDHzYoIEs5xyYy5ITCfyY0G.jpg",
+          "alt": "Poster for Dirty Harry",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dirty Harry – TMDB",
+            "url": "https://www.themoviedb.org/movie/984",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/984",
+      "sources": [
+        {
+          "title": "Dirty Harry – TMDB",
+          "url": "https://www.themoviedb.org/movie/984",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-681",
+      "category": "movies",
+      "title": "Diamonds Are Forever",
+      "summary": "Diamonds are stolen only to be sold again in the international market.",
+      "quality": "single-source",
+      "date": "1971-12-14",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-12-14"
+        },
+        {
+          "label": "Director",
+          "value": "Guy Hamilton"
+        },
+        {
+          "label": "Starring",
+          "value": "Sean Connery, Jill St. John, Charles Gray"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ooDT0eKrWCxJCsn9JehPkD0QYNj.jpg",
+          "alt": "Poster for Diamonds Are Forever",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Diamonds Are Forever – TMDB",
+            "url": "https://www.themoviedb.org/movie/681",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/681",
+      "sources": [
+        {
+          "title": "Diamonds Are Forever – TMDB",
+          "url": "https://www.themoviedb.org/movie/681",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1051",
+      "category": "movies",
+      "title": "The French Connection",
+      "summary": "Tough narcotics detective 'Popeye' Doyle is in hot pursuit of a suave French drug dealer who may be the key to a huge heroin-smuggling operation.",
+      "quality": "single-source",
+      "date": "1971-10-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-10-09"
+        },
+        {
+          "label": "Director",
+          "value": "William Friedkin"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Hackman, Roy Scheider, Fernando Rey"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pH4saPwMjhnVGwmSH6RkMaHrt3s.jpg",
+          "alt": "Poster for The French Connection",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The French Connection – TMDB",
+            "url": "https://www.themoviedb.org/movie/1051",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1051",
+      "sources": [
+        {
+          "title": "The French Connection – TMDB",
+          "url": "https://www.themoviedb.org/movie/1051",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-839",
+      "category": "movies",
+      "title": "Duel",
+      "summary": "Traveling businessman David Mann angers the driver of a rusty tanker while crossing the California desert.",
+      "quality": "single-source",
+      "date": "1971-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Dennis Weaver, Jacqueline Scott, Eddie Firestone"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/w9Vk1Txx14vWvACELFYFlixrsfr.jpg",
+          "alt": "Poster for Duel",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Duel – TMDB",
+            "url": "https://www.themoviedb.org/movie/839",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/839",
+      "sources": [
+        {
+          "title": "Duel – TMDB",
+          "url": "https://www.themoviedb.org/movie/839",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1687",
+      "category": "movies",
+      "title": "Escape from the Planet of the Apes",
+      "summary": "The world is shocked by the appearance of three talking chimpanzees, who arrived mysteriously in a spacecraft.",
+      "quality": "single-source",
+      "date": "1971-05-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-05-20"
+        },
+        {
+          "label": "Director",
+          "value": "Don Taylor"
+        },
+        {
+          "label": "Starring",
+          "value": "Roddy McDowall, Kim Hunter, Bradford Dillman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vqD7qjBRizY7sPVIHbFRUZwgEXL.jpg",
+          "alt": "Poster for Escape from the Planet of the Apes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Escape from the Planet of the Apes – TMDB",
+            "url": "https://www.themoviedb.org/movie/1687",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1687",
+      "sources": [
+        {
+          "title": "Escape from the Planet of the Apes – TMDB",
+          "url": "https://www.themoviedb.org/movie/1687",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-343",
+      "category": "movies",
+      "title": "Harold and Maude",
+      "summary": "A deadpan young man obsessed with death meets an eccentric septuagenarian who teaches him to live life to the fullest.",
+      "quality": "single-source",
+      "date": "1971-12-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-12-20"
+        },
+        {
+          "label": "Director",
+          "value": "Hal Ashby"
+        },
+        {
+          "label": "Starring",
+          "value": "Ruth Gordon, Bud Cort, Vivian Pickles"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/t7qEuGwDjcYu8ajaKZ68DeDnOxw.jpg",
+          "alt": "Poster for Harold and Maude",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harold and Maude – TMDB",
+            "url": "https://www.themoviedb.org/movie/343",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/343",
+      "sources": [
+        {
+          "title": "Harold and Maude – TMDB",
+          "url": "https://www.themoviedb.org/movie/343",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-336",
+      "category": "movies",
+      "title": "Duck, You Sucker",
+      "summary": "At the beginning of the 1913 Mexican Revolution, greedy bandit Juan Miranda and idealist John H. Mallory, an Irish Republican Army explosives expert on the lam from the British, fall in with a band of revolutionaries plotting to strike a national bank.",
+      "quality": "single-source",
+      "date": "1971-10-29",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1971-10-29"
+        },
+        {
+          "label": "Director",
+          "value": "Sergio Leone"
+        },
+        {
+          "label": "Starring",
+          "value": "Rod Steiger, James Coburn, Romolo Valli"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nWmAtZf83qpOai0fzehf7Hn1S3R.jpg",
+          "alt": "Poster for Duck, You Sucker",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Duck, You Sucker – TMDB",
+            "url": "https://www.themoviedb.org/movie/336",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:59.390Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/336",
+      "sources": [
+        {
+          "title": "Duck, You Sucker – TMDB",
+          "url": "https://www.themoviedb.org/movie/336",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:59.390Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1954,
+  "topic": "movies",
+  "contentVersion": "de7a7f7df22d",
+  "generatedAt": "2026-11-07T19:12:39.058Z",
+  "artifacts": [
+    {
+      "id": "tmdb-23045",
+      "category": "movies",
+      "horror": true,
+      "title": "Killers from Space",
+      "summary": "Atomic scientist/pilot Doug Martin is missing after his plane crashes on an reconnaissance mission after a nuclear test.",
+      "quality": "single-source",
+      "date": "1954-01-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-01-23"
+        },
+        {
+          "label": "Director",
+          "value": "W. Lee Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "Peter Graves, Barbara Bestar, James Seay"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ajQgkwtcVvjqBcDq31qwbn8svyT.jpg",
+          "alt": "Poster for Killers from Space",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Killers from Space – TMDB",
+            "url": "https://www.themoviedb.org/movie/23045",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/23045",
+      "sources": [
+        {
+          "title": "Killers from Space – TMDB",
+          "url": "https://www.themoviedb.org/movie/23045",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-567",
+      "category": "movies",
+      "title": "Rear Window",
+      "summary": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+      "quality": "single-source",
+      "date": "1954-08-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-08-01"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "James Stewart, Grace Kelly, Wendell Corey"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+          "alt": "Poster for Rear Window",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rear Window – TMDB",
+            "url": "https://www.themoviedb.org/movie/567",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/567",
+      "sources": [
+        {
+          "title": "Rear Window – TMDB",
+          "url": "https://www.themoviedb.org/movie/567",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-346",
+      "category": "movies",
+      "title": "Seven Samurai",
+      "summary": "A samurai answers a village's request for protection after he falls on hard times.",
+      "quality": "single-source",
+      "date": "1954-04-26",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-04-26"
+        },
+        {
+          "label": "Director",
+          "value": "Akira Kurosawa"
+        },
+        {
+          "label": "Starring",
+          "value": "Toshirō Mifune, Takashi Shimura, Yoshio Inaba"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg",
+          "alt": "Poster for Seven Samurai",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Seven Samurai – TMDB",
+            "url": "https://www.themoviedb.org/movie/346",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/346",
+      "sources": [
+        {
+          "title": "Seven Samurai – TMDB",
+          "url": "https://www.themoviedb.org/movie/346",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-521",
+      "category": "movies",
+      "title": "Dial M for Murder",
+      "summary": "When her American lover visits London, a wealthy woman’s jealous husband hatches a plan to murder her and inherit her fortune.",
+      "quality": "single-source",
+      "date": "1954-05-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-05-29"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Ray Milland, Grace Kelly, Robert Cummings"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2gDCAgl2iBQNuJuk6p2xtuS1ewg.jpg",
+          "alt": "Poster for Dial M for Murder",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dial M for Murder – TMDB",
+            "url": "https://www.themoviedb.org/movie/521",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/521",
+      "sources": [
+        {
+          "title": "Dial M for Murder – TMDB",
+          "url": "https://www.themoviedb.org/movie/521",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-654",
+      "category": "movies",
+      "title": "On the Waterfront",
+      "summary": "A prizefighter-turned-longshoreman with a conscience goes up against labor leaders to expose corruption, extortion, and murder among the union ranks.",
+      "quality": "single-source",
+      "date": "1954-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-06-22"
+        },
+        {
+          "label": "Director",
+          "value": "Elia Kazan"
+        },
+        {
+          "label": "Starring",
+          "value": "Marlon Brando, Eva Marie Saint, Karl Malden"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/d4S8LpbCyFJsh1tGgwGQSJdGzKm.jpg",
+          "alt": "Poster for On the Waterfront",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "On the Waterfront – TMDB",
+            "url": "https://www.themoviedb.org/movie/654",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/654",
+      "sources": [
+        {
+          "title": "On the Waterfront – TMDB",
+          "url": "https://www.themoviedb.org/movie/654",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-6620",
+      "category": "movies",
+      "title": "Sabrina",
+      "summary": "After two years in Paris, chauffeur's daughter Sabrina returns home elegantly transformed and immediately catches the attention of David, the playboy son of her father's rich employers.",
+      "quality": "single-source",
+      "date": "1954-09-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-09-01"
+        },
+        {
+          "label": "Director",
+          "value": "Billy Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Audrey Hepburn, William Holden"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/e1Po9NDrH7IJZhv89467gJH5FS0.jpg",
+          "alt": "Poster for Sabrina",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Sabrina – TMDB",
+            "url": "https://www.themoviedb.org/movie/6620",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/6620",
+      "sources": [
+        {
+          "title": "Sabrina – TMDB",
+          "url": "https://www.themoviedb.org/movie/6620",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-405",
+      "category": "movies",
+      "title": "La Strada",
+      "summary": "When Gelsomina, a naïve young woman, is purchased from her impoverished mother by brutish circus strongman Zampanò to be his wife and partner, she loyally endures her husband's coldness and abuse as they travel the Italian countryside performing together.",
+      "quality": "single-source",
+      "date": "1954-09-23",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-09-23"
+        },
+        {
+          "label": "Director",
+          "value": "Federico Fellini"
+        },
+        {
+          "label": "Starring",
+          "value": "Giulietta Masina, Anthony Quinn, Richard Basehart"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rwjbT0zlsUDMztaCcWjlWuxaEL1.jpg",
+          "alt": "Poster for La Strada",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "La Strada – TMDB",
+            "url": "https://www.themoviedb.org/movie/405",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/405",
+      "sources": [
+        {
+          "title": "La Strada – TMDB",
+          "url": "https://www.themoviedb.org/movie/405",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1678",
+      "category": "movies",
+      "title": "Godzilla",
+      "summary": "Japan is thrown into a panic after several ships are sunk near Odo Island.",
+      "quality": "single-source",
+      "date": "1954-11-03",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-11-03"
+        },
+        {
+          "label": "Director",
+          "value": "Ishirō Honda"
+        },
+        {
+          "label": "Starring",
+          "value": "Akira Takarada, Momoko Kôchi, Akihiko Hirata"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2W0Yw0qrgVMgdsSCZRKtfvaAh0i.jpg",
+          "alt": "Poster for Godzilla",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Godzilla – TMDB",
+            "url": "https://www.themoviedb.org/movie/1678",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1678",
+      "sources": [
+        {
+          "title": "Godzilla – TMDB",
+          "url": "https://www.themoviedb.org/movie/1678",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-173",
+      "category": "movies",
+      "title": "20,000 Leagues Under the Sea",
+      "summary": "A ship sent to investigate a wave of mysterious sinkings encounters the advanced submarine, the Nautilus, commanded by Captain Nemo.",
+      "quality": "single-source",
+      "date": "1954-12-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-12-23"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Fleischer"
+        },
+        {
+          "label": "Starring",
+          "value": "Kirk Douglas, James Mason, Paul Lukas"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/heAEH85fdxEgV98LizHbQCL95iZ.jpg",
+          "alt": "Poster for 20,000 Leagues Under the Sea",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "20,000 Leagues Under the Sea – TMDB",
+            "url": "https://www.themoviedb.org/movie/173",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/173",
+      "sources": [
+        {
+          "title": "20,000 Leagues Under the Sea – TMDB",
+          "url": "https://www.themoviedb.org/movie/173",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10973",
+      "category": "movies",
+      "title": "Creature from the Black Lagoon",
+      "summary": "When scientists exploring the Amazon River stumble on a “missing link” connecting humans and fish, they plan to capture it for later study.",
+      "quality": "single-source",
+      "date": "1954-03-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1954-03-05"
+        },
+        {
+          "label": "Director",
+          "value": "Jack Arnold"
+        },
+        {
+          "label": "Starring",
+          "value": "Richard Carlson, Julie Adams, Richard Denning"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/euCzA2Exc70MpTDCVYih8tdE7z1.jpg",
+          "alt": "Poster for Creature from the Black Lagoon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Creature from the Black Lagoon – TMDB",
+            "url": "https://www.themoviedb.org/movie/10973",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:39.383Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10973",
+      "sources": [
+        {
+          "title": "Creature from the Black Lagoon – TMDB",
+          "url": "https://www.themoviedb.org/movie/10973",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:39.383Z"
+        }
+      ]
+    }
+  ]
+}

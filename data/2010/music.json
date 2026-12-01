@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "year": 2010,
+  "topic": "music",
+  "contentVersion": "3ec151e93d3c",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-65404106-2976-4f98-a0e2-4e76923ea06d",
+      "category": "music",
+      "title": "A Thousand Suns — Linkin Park",
+      "summary": "Album by Linkin Park, first released 2010-09-08.",
+      "quality": "partial",
+      "date": "2010-09-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2010-09-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/65404106-2976-4f98-a0e2-4e76923ea06d",
+      "sources": [
+        {
+          "title": "A Thousand Suns – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/65404106-2976-4f98-a0e2-4e76923ea06d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q13171",
+          "url": "https://www.wikidata.org/wiki/Q13171",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5uvXx5ZQswNRFCdHR521YZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0259211e56a493ac4509457bab"
+    },
+    {
+      "id": "mb-e6f683c9-fc85-412c-a352-d6e411fc2603",
+      "category": "music",
+      "title": "Teenage Dream — Katy Perry",
+      "summary": "Album by Katy Perry, first released 2010-08-24.",
+      "quality": "verified",
+      "date": "2010-08-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Katy Perry"
+        },
+        {
+          "label": "Released",
+          "value": "2010-08-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e6f683c9-fc85-412c-a352-d6e411fc2603",
+      "sources": [
+        {
+          "title": "Teenage Dream – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e6f683c9-fc85-412c-a352-d6e411fc2603",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q186188",
+          "url": "https://www.wikidata.org/wiki/Q186188",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4C6hUow5uc40ExxzLrrEmP",
+      "spotifyAlbumId": "06SY6Ke6mXzZHhURLVU57R",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f619042d5f6b2149a4f5e0ca"
+    },
+    {
+      "id": "mb-047d10e0-c2dc-4eb3-a4a7-e8f6ac75d256",
+      "category": "music",
+      "title": "Telephone — Lady Gaga and Beyoncé",
+      "summary": "Single by Lady Gaga and Beyoncé, first released 2010-01-26.",
+      "quality": "partial",
+      "date": "2010-01-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga and Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2010-01-26"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/047d10e0-c2dc-4eb3-a4a7-e8f6ac75d256",
+      "sources": [
+        {
+          "title": "Telephone – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/047d10e0-c2dc-4eb3-a4a7-e8f6ac75d256",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q188770",
+          "url": "https://www.wikidata.org/wiki/Q188770",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4TCL0qqKyqsMZml0G3M9IM",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025c9890c0456a3719eeecd8aa"
+    },
+    {
+      "id": "mb-ba1259eb-d41e-41c5-a70c-0e6fa73e6708",
+      "category": "music",
+      "title": "Speak Now — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2010-10-25.",
+      "quality": "verified",
+      "date": "2010-10-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2010-10-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ba1259eb-d41e-41c5-a70c-0e6fa73e6708",
+      "sources": [
+        {
+          "title": "Speak Now – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ba1259eb-d41e-41c5-a70c-0e6fa73e6708",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q385122",
+          "url": "https://www.wikidata.org/wiki/Q385122",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1nYWTzy5zu3zEPNgB1sItW",
+      "spotifyAlbumId": "5MfAxS5zz8MlfROjGQVXhy",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e11a75a2f2ff39cec788a015"
+    },
+    {
+      "id": "mb-51d7f0a3-f6f2-4875-8297-7c71f312eb60",
+      "category": "music",
+      "title": "Aphrodite — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 2010-06-30.",
+      "quality": "verified",
+      "date": "2010-06-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "2010-06-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/51d7f0a3-f6f2-4875-8297-7c71f312eb60",
+      "sources": [
+        {
+          "title": "Aphrodite – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/51d7f0a3-f6f2-4875-8297-7c71f312eb60",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q206848",
+          "url": "https://www.wikidata.org/wiki/Q206848",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3V5sFyVl69QrnHkZ8tcWnI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027aafb170cd6302177ce374e3"
+    },
+    {
+      "id": "mb-7c6de97d-bf6a-4793-82f5-f142baed33e6",
+      "category": "music",
+      "title": "Loud — Rihanna",
+      "summary": "Album by Rihanna, first released 2010-08-18.",
+      "quality": "partial",
+      "date": "2010-08-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rihanna"
+        },
+        {
+          "label": "Released",
+          "value": "2010-08-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7c6de97d-bf6a-4793-82f5-f142baed33e6",
+      "sources": [
+        {
+          "title": "Loud – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7c6de97d-bf6a-4793-82f5-f142baed33e6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q208340",
+          "url": "https://www.wikidata.org/wiki/Q208340",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7vN82vd1Vq44fjlhjfvHJp",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022ed326786e4c61c6b1dbf222"
+    },
+    {
+      "id": "mb-2e2758f6-c6d1-4fae-8e9f-cac72da1afe5",
+      "category": "music",
+      "title": "Waka Waka: This Time for Africa — Shakira feat. Freshlyground",
+      "summary": "Single by Shakira feat. Freshlyground, first released 2010-05-07.",
+      "quality": "partial",
+      "date": "2010-05-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Shakira feat. Freshlyground"
+        },
+        {
+          "label": "Released",
+          "value": "2010-05-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2e2758f6-c6d1-4fae-8e9f-cac72da1afe5",
+      "sources": [
+        {
+          "title": "Waka Waka: This Time for Africa – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2e2758f6-c6d1-4fae-8e9f-cac72da1afe5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q155894",
+          "url": "https://www.wikidata.org/wiki/Q155894",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0Ym1ryoC8tkeyC16g1up98",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a314ae5d63ee75dbea821f41"
+    },
+    {
+      "id": "mb-05ad9132-7eaf-4629-9d3f-fa2507f71308",
+      "category": "music",
+      "title": "Babez for Breakfast — Lordi",
+      "summary": "Album by Lordi, first released 2010-09-10.",
+      "quality": "partial",
+      "date": "2010-09-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lordi"
+        },
+        {
+          "label": "Released",
+          "value": "2010-09-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/05ad9132-7eaf-4629-9d3f-fa2507f71308",
+      "sources": [
+        {
+          "title": "Babez for Breakfast – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/05ad9132-7eaf-4629-9d3f-fa2507f71308",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q318477",
+          "url": "https://www.wikidata.org/wiki/Q318477",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7aq392W2i3xmDCuGTYteNC",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0289cddbb539fdc1bbaf03aa4b"
+    },
+    {
+      "id": "mb-0656d7fa-0ed7-4d3f-887e-ed728697c5ad",
+      "category": "music",
+      "title": "Michael — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 2010-12-10.",
+      "quality": "verified",
+      "date": "2010-12-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "2010-12-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0656d7fa-0ed7-4d3f-887e-ed728697c5ad",
+      "sources": [
+        {
+          "title": "Michael – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0656d7fa-0ed7-4d3f-887e-ed728697c5ad",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q381033",
+          "url": "https://www.wikidata.org/wiki/Q381033",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0yYWeLqonFk11pmb0RiMbP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023c23198a658bd9313295d243"
+    },
+    {
+      "id": "mb-c91d9596-dfa8-482d-b3ab-706e937fd3ec",
+      "category": "music",
+      "title": "Pink Friday — Nicki Minaj",
+      "summary": "Album by Nicki Minaj, first released 2010-11-21.",
+      "quality": "partial",
+      "date": "2010-11-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nicki Minaj"
+        },
+        {
+          "label": "Released",
+          "value": "2010-11-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c91d9596-dfa8-482d-b3ab-706e937fd3ec",
+      "sources": [
+        {
+          "title": "Pink Friday – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c91d9596-dfa8-482d-b3ab-706e937fd3ec",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q129684",
+          "url": "https://www.wikidata.org/wiki/Q129684",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2RfF6dGpYIN5u1mNkfG8Pb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029bf419fe907117ae12f74f45"
+    },
+    {
+      "id": "mb-a5056c3b-730f-493b-b10e-52f678d72b85",
+      "category": "music",
+      "title": "Recovery — Eminem",
+      "summary": "Album by Eminem, first released 2010-06-18.",
+      "quality": "verified",
+      "date": "2010-06-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eminem"
+        },
+        {
+          "label": "Released",
+          "value": "2010-06-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a5056c3b-730f-493b-b10e-52f678d72b85",
+      "sources": [
+        {
+          "title": "Recovery – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a5056c3b-730f-493b-b10e-52f678d72b85",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q274533",
+          "url": "https://www.wikidata.org/wiki/Q274533",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3PogVmhNucYNfyywZvTd7F",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f20b0a39716f7958ddda8c16"
+    },
+    {
+      "id": "mb-1ba23598-98e6-4fce-b26f-3cf076c14a12",
+      "category": "music",
+      "title": "The Final Frontier — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 2010-08-13.",
+      "quality": "verified",
+      "date": "2010-08-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "2010-08-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1ba23598-98e6-4fce-b26f-3cf076c14a12",
+      "sources": [
+        {
+          "title": "The Final Frontier – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1ba23598-98e6-4fce-b26f-3cf076c14a12",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:14:33.871Z"
+        },
+        {
+          "title": "Wikidata Q734951",
+          "url": "https://www.wikidata.org/wiki/Q734951",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3CE0SB7URLI49lxJcykXUi",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0239f549ad3dbd0c5383643bf2"
+    }
+  ]
+}

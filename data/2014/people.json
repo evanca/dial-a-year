@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "topic": "people",
+  "contentVersion": "8c4c7d050266",
+  "generatedAt": "2026-11-07T19:29:28.308Z",
+  "artifacts": [
+    {
+      "id": "wd-q5878",
+      "category": "people",
+      "title": "Gabriel García Márquez",
+      "summary": "Gabriel José García Márquez (6 March 1928 – 17 April 2014) was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America. Considered one of the most significant authors of the 20th century, particularly in the Spanish language, he was awarded the 1972 Neustadt International Prize for Literature and the 1982 Nobel Prize in Literature. He pursued a self-directed education that resulted in leaving law school for a career in journalism.",
+      "quality": "verified",
+      "date": "2014-04-17",
+      "country": "CO",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-04-17"
+        },
+        {
+          "label": "Born",
+          "value": "1927"
+        },
+        {
+          "label": "Known as",
+          "value": "Colombian writer and Nobel laureate (1927–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Gabriel_Garcia_Marquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Gabriel García Márquez",
+          "rights": "CC BY-SA 2.0 · Jose Lara",
+          "source": {
+            "title": "File:Gabriel_Garcia_Marquez.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGabriel_Garcia_Marquez.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+      "sources": [
+        {
+          "title": "Wikidata Q5878",
+          "url": "https://www.wikidata.org/wiki/Q5878",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Gabriel García Márquez – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83338",
+      "category": "people",
+      "title": "Robin Williams",
+      "summary": "Robin McLaurin Williams (July 21, 1951 – August 11, 2014) was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films, he is regarded as one of the greatest comedians of all time. Williams received numerous accolades including an Academy Award, two Primetime Emmy Awards, and six Golden Globe Awards, as well as five Grammy Awards and two Screen Actors Guild Awards.",
+      "quality": "verified",
+      "date": "2014-08-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-08-11"
+        },
+        {
+          "label": "Born",
+          "value": "1951"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor and comedian (1951–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg/960px-Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Robin Williams",
+          "rights": "CC BY-SA 2.0 · Kingkongphoto www.celebrity-photos.com from Laurel, Maryland, USA",
+          "source": {
+            "title": "File:Robin_Williams_1996_(cropped)_2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARobin_Williams_1996_(cropped)_2.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Robin_Williams",
+      "sources": [
+        {
+          "title": "Wikidata Q83338",
+          "url": "https://www.wikidata.org/wiki/Q83338",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Robin Williams – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robin_Williams",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q19526",
+      "category": "people",
+      "title": "Maya Angelou",
+      "summary": "Maya Angelou ( AN-jə-loh; born Marguerite Annie Johnson; April 4, 1928 – May 28, 2014) was an American memoirist, essayist, poet, and civil rights activist. She published seven autobiographies, three books of essays, several books of poetry, and is credited with a list of plays, movies, and television shows spanning more than 50 years. She received dozens of awards and more than 50 honorary degrees.",
+      "quality": "verified",
+      "date": "2014-05-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-05-28"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "American poet, author, and civil rights activist (1928–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Angelou_at_Clinton_inauguration_%28cropped_2%29.jpg/960px-Angelou_at_Clinton_inauguration_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Maya Angelou",
+          "rights": "Public domain · Clinton Library",
+          "source": {
+            "title": "File:Angelou_at_Clinton_inauguration_(cropped_2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAngelou_at_Clinton_inauguration_(cropped_2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Maya_Angelou",
+      "sources": [
+        {
+          "title": "Wikidata Q19526",
+          "url": "https://www.wikidata.org/wiki/Q19526",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Maya Angelou – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maya_Angelou",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47619",
+      "category": "people",
+      "title": "Nadine Gordimer",
+      "summary": "Nadine Gordimer (20 November 1923 – 13 July 2014) was a South African writer and political activist. She received the Nobel Prize in Literature in 1991, recognised as a writer \"who through her magnificent epic writing has ... been of very great benefit to humanity\".",
+      "quality": "verified",
+      "date": "2014-07-13",
+      "country": "ZA",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-07-13"
+        },
+        {
+          "label": "Born",
+          "value": "1923"
+        },
+        {
+          "label": "Known as",
+          "value": "South African writer (1923–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nadine_Gordimer_01.JPG/960px-Nadine_Gordimer_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Nadine Gordimer",
+          "rights": "CC BY 3.0 · Boberger . Photo: Bengt Oberger",
+          "source": {
+            "title": "File:Nadine_Gordimer_01.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANadine_Gordimer_01.JPG",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nadine_Gordimer",
+      "sources": [
+        {
+          "title": "Wikidata Q47619",
+          "url": "https://www.wikidata.org/wiki/Q47619",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Nadine Gordimer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nadine_Gordimer",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q60206",
+      "category": "people",
+      "title": "Ariel Sharon",
+      "summary": "Ariel \"Arik\" Sharon (Hebrew: אֲרִיאֵל \"אָרִיק\" שָׁרוֹן, [aʁiˈ(ʔ)el ʃaˈʁon] ; 26 February 1928 – 11 January 2014) was an Israeli general and politician who served as the prime minister of Israel from March 2001 until April 2006. Born in Kfar Malal in Mandatory Palestine to Jewish immigrants from the Russian Empire, he rose in the ranks of the Israeli Army from its creation in 1948, participating in the 1948 Palestine war as platoon commander of the Alexandroni Brigade and taking part in several battles. Sharon became an instrumental figure in the creation of Unit 101 and the reprisal operations, including the 1953 Qibya massacre, as well as in the 1956 Suez Crisis, the Six-Day War of 1967, the War of Attrition, and the Yom-Kippur War of 1973.",
+      "quality": "verified",
+      "date": "2014-01-11",
+      "country": "IL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-01-11"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime Minister of Israel from 2001 to 2006 (1928-2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ariel_Sharon_official_portrait_2001.webp/960px-Ariel_Sharon_official_portrait_2001.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ariel Sharon",
+          "rights": "CC BY-SA 3.0 · Avi Ohayon",
+          "source": {
+            "title": "File:Ariel_Sharon_official_portrait_2001.webp",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAriel_Sharon_official_portrait_2001.webp",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ariel_Sharon",
+      "sources": [
+        {
+          "title": "Wikidata Q60206",
+          "url": "https://www.wikidata.org/wiki/Q60206",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Ariel Sharon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ariel_Sharon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q104000",
+      "category": "people",
+      "title": "Lauren Bacall",
+      "summary": "Betty Joan Perske (September 16, 1924 – August 12, 2014), known professionally as Lauren Bacall ( bə-KAWL), was an American actress. She was named the 20th-greatest female star of classic Hollywood cinema by the American Film Institute and was one of the last surviving major stars from the Golden Age of Hollywood cinema. She received an Academy Honorary Award in 2009 in recognition of her contribution to the Golden Age of motion pictures.",
+      "quality": "verified",
+      "date": "2014-08-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-08-12"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress (1924–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lauren_Bacall_1945_press_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Lauren Bacall",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Lauren_Bacall_1945_press_photo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALauren_Bacall_1945_press_photo.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lauren_Bacall",
+      "sources": [
+        {
+          "title": "Wikidata Q104000",
+          "url": "https://www.wikidata.org/wiki/Q104000",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Lauren Bacall – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lauren_Bacall",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q151929",
+      "category": "people",
+      "title": "Eduard Shevardnadze",
+      "summary": "Eduard Ambrosis dze Shevardnadze (25 January 1928 – 7 July 2014) was a Soviet and Georgian politician and diplomat who governed Georgia for several non-consecutive periods from 1972 until his resignation in 2003 and also served as the final Soviet minister of foreign affairs from 1985 to 1991. Shevardnadze started his political career in the late 1940s as a leading member of his local Komsomol organisation. He was later appointed its Second Secretary, then its First Secretary.",
+      "quality": "verified",
+      "date": "2014-07-07",
+      "country": "GE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-07-07"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet and Georgian politician and diplomat, Soviet foreign minister and second President of Georgia (1995–2003)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Eduard_shevardnadze_%28cropped%29.jpg/960px-Eduard_shevardnadze_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eduard Shevardnadze",
+          "rights": "Public domain · Robert D. Ward",
+          "source": {
+            "title": "File:Eduard_shevardnadze_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEduard_shevardnadze_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eduard_Shevardnadze",
+      "sources": [
+        {
+          "title": "Wikidata Q151929",
+          "url": "https://www.wikidata.org/wiki/Q151929",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Eduard Shevardnadze – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eduard_Shevardnadze",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q182580",
+      "category": "people",
+      "title": "Shirley Temple",
+      "summary": "Shirley Jane Temple Black (née Temple; April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, politician, and diplomat, who was Hollywood's number-one box-office draw as a child actress from 1934 to 1938. Later, she was named United States Ambassador to Ghana and to Czechoslovakia, and also served as Chief of Protocol of the United States. Temple began her film career in 1931 when she was three years old and became well known for her performance in Bright Eyes, released in 1934.",
+      "quality": "verified",
+      "date": "2014-02-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-02-10"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress and diplomat (1928–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Shirleytemple.jpg/960px-Shirleytemple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Shirley Temple",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Shirleytemple.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AShirleytemple.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Shirley_Temple",
+      "sources": [
+        {
+          "title": "Wikidata Q182580",
+          "url": "https://www.wikidata.org/wiki/Q182580",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Shirley Temple – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shirley_Temple",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q162043",
+      "category": "people",
+      "title": "Eusébio",
+      "summary": "Eusébio da Silva Ferreira (25 January 1942 – 5 January 2014), nicknamed the \"Black Panther\", the \"Black Pearl\" or \"o Rei\" (\"the king\"), was a Portuguese footballer who played as a striker. He is considered one of the greatest players of all time as well as Benfica's best player ever. He was known for his speed, technique, athleticism and right-footed shot, making him a prolific goalscorer, accumulating 733 goals in 745 matches.",
+      "quality": "verified",
+      "date": "2014-01-05",
+      "country": "PT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-01-05"
+        },
+        {
+          "label": "Born",
+          "value": "1942"
+        },
+        {
+          "label": "Known as",
+          "value": "Portuguese footballer (1942–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Eusebio_en_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Eusébio",
+          "rights": "Public domain · Panini",
+          "source": {
+            "title": "File:Eusebio_en_1973.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEusebio_en_1973.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eus%C3%A9bio",
+      "sources": [
+        {
+          "title": "Wikidata Q162043",
+          "url": "https://www.wikidata.org/wiki/Q162043",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Eusébio – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eus%C3%A9bio",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q180560",
+      "category": "people",
+      "title": "Philip Seymour Hoffman",
+      "summary": "Philip Seymour Hoffman (July 23, 1967 – February 2, 2014) was an American actor. He was known for his distinctive supporting character roles and his memorable leading roles in many films and theatrical productions from the early 1990s until his death in 2014. He was voted the greatest film actor of the 21st century in a 2024 ranking by The Independent.",
+      "quality": "verified",
+      "date": "2014-02-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-02-02"
+        },
+        {
+          "label": "Born",
+          "value": "1967"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1967–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Philip_Seymour_Hoffman_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Philip Seymour Hoffman",
+          "rights": "CC BY-SA 3.0 · Georges Biard",
+          "source": {
+            "title": "File:Philip_Seymour_Hoffman_2011.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APhilip_Seymour_Hoffman_2011.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Philip_Seymour_Hoffman",
+      "sources": [
+        {
+          "title": "Wikidata Q180560",
+          "url": "https://www.wikidata.org/wiki/Q180560",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Philip Seymour Hoffman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Philip_Seymour_Hoffman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q164546",
+      "category": "people",
+      "title": "Alfredo Di Stéfano",
+      "summary": "Alfredo Stéfano Di Stéfano Laulhé (4 July 1926 – 7 July 2014) was an Argentine and Spanish professional footballer and manager who played as a forward. Nicknamed \"Saeta Rubia\" (\"The Blond Arrow\"), he played in all five of Madrid's European Cup victories during the 1950s and 1960s. He played international football for Argentina and Colombia before becoming a naturalised citizen of Spain and playing for its national team.",
+      "quality": "verified",
+      "date": "2014-07-07",
+      "country": "ES",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-07-07"
+        },
+        {
+          "label": "Born",
+          "value": "1926"
+        },
+        {
+          "label": "Known as",
+          "value": "Argentine-Spanish association football player (1926–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alfredo_Di_Stefano_River_Plate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Alfredo Di Stéfano",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Alfredo_Di_Stefano_River_Plate.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlfredo_Di_Stefano_River_Plate.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+      "sources": [
+        {
+          "title": "Wikidata Q164546",
+          "url": "https://www.wikidata.org/wiki/Q164546",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Alfredo Di Stéfano – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q244441",
+      "category": "people",
+      "title": "Pete Seeger",
+      "summary": "Peter Seeger (May 3, 1919 – January 27, 2014) was an American singer, songwriter, musician and social activist. He was a fixture on nationwide radio in the 1940s, and had a string of hit records in the early 1950s as a member of The Weavers, especially their recording of Lead Belly's \"Goodnight, Irene\", which topped the charts for 13 weeks in 1950. Members of the Weavers were blacklisted during the McCarthy Era.",
+      "quality": "verified",
+      "date": "2014-01-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2014-01-27"
+        },
+        {
+          "label": "Born",
+          "value": "1919"
+        },
+        {
+          "label": "Known as",
+          "value": "American folk singer (1919–2014)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pete_Seeger_NYWTS.jpg/960px-Pete_Seeger_NYWTS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Pete Seeger",
+          "rights": "Public domain · Fred Palumbo , World Telegram staff photographer",
+          "source": {
+            "title": "File:Pete_Seeger_NYWTS.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APete_Seeger_NYWTS.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pete_Seeger",
+      "sources": [
+        {
+          "title": "Wikidata Q244441",
+          "url": "https://www.wikidata.org/wiki/Q244441",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:33.256Z"
+        },
+        {
+          "title": "Pete Seeger – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pete_Seeger",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

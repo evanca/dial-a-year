@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "year": 1982,
+  "topic": "news",
+  "contentVersion": "46fa1766946a",
+  "generatedAt": "2026-11-07T19:19:36.743Z",
+  "artifacts": [
+    {
+      "id": "hl-1982-35c58b8c6a",
+      "category": "news",
+      "title": "First Computer Virus Written by 15-year Old Rich Skrenta, Found",
+      "summary": "The first computer virus, the Elk Cloner, written by 15-year old Rich Skrenta, is found. It infects Apple II computers via floppy disk.",
+      "quality": "single-source",
+      "date": "1982-01-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-01-30"
+        },
+        {
+          "label": "Byline",
+          "value": "January 30, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "Computer virus"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Computer_virus",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-8fdd3062f5",
+      "category": "news",
+      "title": "The Ireland General Election Gives a Boost to Fianna Fáil",
+      "summary": "The Ireland general election gives a boost to Fianna Fáil.",
+      "quality": "verified",
+      "date": "1982-02-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-02-18"
+        },
+        {
+          "label": "Byline",
+          "value": "February 18, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "February 1982 Irish general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/February_1982_Irish_general_election",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        },
+        {
+          "title": "Wikidata Q1809263",
+          "url": "https://www.wikidata.org/wiki/Q1809263",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-d1fae57b81",
+      "category": "news",
+      "title": "Space Shuttle Columbia Ends an Eight-Day Mission",
+      "summary": "Space Shuttle Columbia ends an eight-day mission, STS-3, by landing at White Sands Space Harbor near Alamogordo, New Mexico. It is the only time a Space Shuttle has landed at White Sands. The orbiter was forced to land here due to flooding at its originally planned landing site, Edwards Air Force Base in California.",
+      "quality": "single-source",
+      "date": "1982-03-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-03-30"
+        },
+        {
+          "label": "Byline",
+          "value": "March 30, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "STS-3"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-3",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-7517d865bb",
+      "category": "news",
+      "title": "Rex Hunt Surrenders the Islands to Argentine Forces, Leading to Their Occupation",
+      "summary": "Rex Hunt, the British governor of the Falkland Islands, surrenders the islands to Argentine forces, leading to their occupation.",
+      "quality": "verified",
+      "date": "1982-04-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-04-02"
+        },
+        {
+          "label": "Byline",
+          "value": "April 2, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "1982 invasion of the Falkland Islands"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1982_invasion_of_the_Falkland_Islands",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        },
+        {
+          "title": "Wikidata Q2992361",
+          "url": "https://www.wikidata.org/wiki/Q2992361",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-f7cd12a1ad",
+      "category": "news",
+      "title": "English Club Aston Villa F.C. Wins the European Cup",
+      "summary": "English club Aston Villa F.C. wins the European Cup, beating Bayern Munich 1–0 after a 69th-minute goal by Peter Withe in Rotterdam.",
+      "quality": "single-source",
+      "date": "1982-05-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-05-26"
+        },
+        {
+          "label": "Byline",
+          "value": "May 26, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Champions League"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Champions_League",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-fc33a4a3c2",
+      "category": "news",
+      "title": "British Airways Flight 9 Suffers a Temporary Four-Engine Flameout and Damage",
+      "summary": "British Airways Flight 9 suffers a temporary four-engine flameout and damage to the exterior of the plane after flying through the otherwise undetected volcanic ash plume from Indonesia's Mount Galunggung.",
+      "quality": "verified",
+      "date": "1982-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-06-24"
+        },
+        {
+          "label": "Byline",
+          "value": "June 24, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "British Airways Flight 009"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/British_Airways_Flight_009",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        },
+        {
+          "title": "Wikidata Q435605",
+          "url": "https://www.wikidata.org/wiki/Q435605",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-05d7438024",
+      "category": "news",
+      "title": "Mexico Announces It Is Unable to Pay Its Large Foreign Debt",
+      "summary": "Mexico announces it is unable to pay its large foreign debt, triggering a debt crisis that quickly spreads throughout Latin America.",
+      "quality": "verified",
+      "date": "1982-08-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-08-12"
+        },
+        {
+          "label": "Byline",
+          "value": "August 12, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "Latin American debt crisis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Latin_American_debt_crisis",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        },
+        {
+          "title": "Wikidata Q1806854",
+          "url": "https://www.wikidata.org/wiki/Q1806854",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-42a12ff4b9",
+      "category": "news",
+      "title": "The Socialist Party Wins the Election in Spain",
+      "summary": "The Socialist Party wins the election in Spain; Felipe González is elected Prime Minister.",
+      "quality": "verified",
+      "date": "1982-10-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-10-28"
+        },
+        {
+          "label": "Byline",
+          "value": "October 28, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "1982 Spanish general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1982_Spanish_general_election",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        },
+        {
+          "title": "Wikidata Q537616",
+          "url": "https://www.wikidata.org/wiki/Q537616",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-ed88c520fa",
+      "category": "news",
+      "title": "The Edmonton Eskimos Win an Unprecedented 5th Consecutive Grey Cup",
+      "summary": "The Edmonton Eskimos win an unprecedented 5th consecutive Grey Cup – a feat yet unaccomplished by any professional football franchise – to win the 70th Grey Cup, defeating the Toronto Argonauts 32–16.",
+      "quality": "verified",
+      "date": "1982-11-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-11-28"
+        },
+        {
+          "label": "Byline",
+          "value": "November 28, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "70th Grey Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/70th_Grey_Cup",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        },
+        {
+          "title": "Wikidata Q4643032",
+          "url": "https://www.wikidata.org/wiki/Q4643032",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1982-460a13d44f",
+      "category": "news",
+      "title": "Swedish Pop Group ABBA Make Their Final Public Performance",
+      "summary": "Swedish pop group ABBA make their final public performance on the British TV programme The Late, Late Breakfast Show.",
+      "quality": "partial",
+      "date": "1982-12-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1982-12-11"
+        },
+        {
+          "label": "Byline",
+          "value": "December 11, 1982 · Wikipedia, events of 1982"
+        },
+        {
+          "label": "About",
+          "value": "The Late, Late Breakfast Show"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Late%2C_Late_Breakfast_Show",
+      "sources": [
+        {
+          "title": "1982 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:37.859Z"
+        },
+        {
+          "title": "Wikidata Q7746269",
+          "url": "https://www.wikidata.org/wiki/Q7746269",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 2007,
+  "topic": "music",
+  "contentVersion": "56a5f46cf067",
+  "generatedAt": "2026-11-06T19:12:50.405Z",
+  "artifacts": [
+    {
+      "id": "mb-a4201f5c-f0d7-319c-ba9d-ba0bac38da7a",
+      "category": "music",
+      "title": "Minutes to Midnight — Linkin Park",
+      "summary": "Album by Linkin Park, first released 2007-05-11.",
+      "quality": "partial",
+      "date": "2007-05-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2007-05-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a4201f5c-f0d7-319c-ba9d-ba0bac38da7a",
+      "sources": [
+        {
+          "title": "Minutes to Midnight – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a4201f5c-f0d7-319c-ba9d-ba0bac38da7a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q19855",
+          "url": "https://www.wikidata.org/wiki/Q19855",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7pgs38iLfEqUtwgCRgvbND",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028145b51d1cdca483aff64358"
+    },
+    {
+      "id": "mb-0b8e14e1-d44d-3770-8617-5c6137a444a8",
+      "category": "music",
+      "title": "Blackout — Britney Spears",
+      "summary": "Album by Britney Spears, first released 2007-10-25.",
+      "quality": "verified",
+      "date": "2007-10-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "2007-10-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0b8e14e1-d44d-3770-8617-5c6137a444a8",
+      "sources": [
+        {
+          "title": "Blackout – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0b8e14e1-d44d-3770-8617-5c6137a444a8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q192755",
+          "url": "https://www.wikidata.org/wiki/Q192755",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4Zn6x4YZygDs3zOXkIMx27",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020d390ea90ea8676861f5d806"
+    },
+    {
+      "id": "mb-7e48f018-b774-32e6-a68b-b42db04535c0",
+      "category": "music",
+      "title": "Good Girl Gone Bad — Rihanna",
+      "summary": "Album by Rihanna, first released 2007-03-31.",
+      "quality": "partial",
+      "date": "2007-03-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rihanna"
+        },
+        {
+          "label": "Released",
+          "value": "2007-03-31"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7e48f018-b774-32e6-a68b-b42db04535c0",
+      "sources": [
+        {
+          "title": "Good Girl Gone Bad – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7e48f018-b774-32e6-a68b-b42db04535c0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q153391",
+          "url": "https://www.wikidata.org/wiki/Q153391",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1mXvgNB0Yu93Sdpm6U5yFw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0231cbdfc6a8ffd478adfa8680"
+    },
+    {
+      "id": "mb-61456a94-ba4c-3377-b2b9-0d2513e2ba37",
+      "category": "music",
+      "title": "The Best Damn Thing — Avril Lavigne",
+      "summary": "Album by Avril Lavigne, first released 2007-04-13.",
+      "quality": "verified",
+      "date": "2007-04-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Avril Lavigne"
+        },
+        {
+          "label": "Released",
+          "value": "2007-04-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/61456a94-ba4c-3377-b2b9-0d2513e2ba37",
+      "sources": [
+        {
+          "title": "The Best Damn Thing – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/61456a94-ba4c-3377-b2b9-0d2513e2ba37",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q192257",
+          "url": "https://www.wikidata.org/wiki/Q192257",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "25fgjE5rdkaAcj2ZLbcEk8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0288121161869cbf999e681719"
+    },
+    {
+      "id": "mb-c12897a3-af7a-3466-8892-58af84765813",
+      "category": "music",
+      "title": "Dark Passion Play — Nightwish",
+      "summary": "Album by Nightwish, first released 2007-09-26.",
+      "quality": "verified",
+      "date": "2007-09-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nightwish"
+        },
+        {
+          "label": "Released",
+          "value": "2007-09-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c12897a3-af7a-3466-8892-58af84765813",
+      "sources": [
+        {
+          "title": "Dark Passion Play – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c12897a3-af7a-3466-8892-58af84765813",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q212822",
+          "url": "https://www.wikidata.org/wiki/Q212822",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "33knvUBRR5ekNBrtLqQVTD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027988cb5b6506529454590ece"
+    },
+    {
+      "id": "mb-6e335887-60ba-38f0-95af-fae7774336bf",
+      "category": "music",
+      "title": "In Rainbows — Radiohead",
+      "summary": "Album by Radiohead, first released 2007-10-10.",
+      "quality": "verified",
+      "date": "2007-10-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Radiohead"
+        },
+        {
+          "label": "Released",
+          "value": "2007-10-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6e335887-60ba-38f0-95af-fae7774336bf",
+      "sources": [
+        {
+          "title": "In Rainbows – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6e335887-60ba-38f0-95af-fae7774336bf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q223295",
+          "url": "https://www.wikidata.org/wiki/Q223295",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5vkqYmiPBYLaalcmjujWxK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02de3c04b5fc750b68899b20a9"
+    },
+    {
+      "id": "mb-41980a0c-dac9-3436-87d1-eb420ffc3c9e",
+      "category": "music",
+      "title": "X — Kylie",
+      "summary": "Album by Kylie, first released 2007-11-05.",
+      "quality": "partial",
+      "date": "2007-11-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie"
+        },
+        {
+          "label": "Released",
+          "value": "2007-11-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/41980a0c-dac9-3436-87d1-eb420ffc3c9e",
+      "sources": [
+        {
+          "title": "X – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/41980a0c-dac9-3436-87d1-eb420ffc3c9e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q208332",
+          "url": "https://www.wikidata.org/wiki/Q208332",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5Y0DcJXYNRT0GOtchKvZdL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0237f56380785f06cf15a6b57e"
+    },
+    {
+      "id": "mb-d44c50ad-61fd-3fce-95fc-27024d7f1d30",
+      "category": "music",
+      "title": "Graduation — Kanye West",
+      "summary": "Album by Kanye West, first released 2007-09-05.",
+      "quality": "verified",
+      "date": "2007-09-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kanye West"
+        },
+        {
+          "label": "Released",
+          "value": "2007-09-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d44c50ad-61fd-3fce-95fc-27024d7f1d30",
+      "sources": [
+        {
+          "title": "Graduation – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d44c50ad-61fd-3fce-95fc-27024d7f1d30",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q1129439",
+          "url": "https://www.wikidata.org/wiki/Q1129439",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3SZr5Pco2oqKFORCP3WNj9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02675561f3defd1d5a551936a8"
+    },
+    {
+      "id": "mb-94672194-7f42-3965-a489-f2f3cdc1c79e",
+      "category": "music",
+      "title": "Avenged Sevenfold — Avenged Sevenfold",
+      "summary": "Album by Avenged Sevenfold, first released 2007-10-26.",
+      "quality": "verified",
+      "date": "2007-10-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Avenged Sevenfold"
+        },
+        {
+          "label": "Released",
+          "value": "2007-10-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/94672194-7f42-3965-a489-f2f3cdc1c79e",
+      "sources": [
+        {
+          "title": "Avenged Sevenfold – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/94672194-7f42-3965-a489-f2f3cdc1c79e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q1751359",
+          "url": "https://www.wikidata.org/wiki/Q1751359",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3Id3VUk9jSKBD1guNo1buF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0233c52ca8309741c6999ca742"
+    },
+    {
+      "id": "mb-9a03e252-6cff-48a7-b8c4-9581820a9030",
+      "category": "music",
+      "title": "Apologize — OneRepublic",
+      "summary": "Single by OneRepublic, first released 2007-10-01.",
+      "quality": "partial",
+      "date": "2007-10-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "OneRepublic"
+        },
+        {
+          "label": "Released",
+          "value": "2007-10-01"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9a03e252-6cff-48a7-b8c4-9581820a9030",
+      "sources": [
+        {
+          "title": "Apologize – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9a03e252-6cff-48a7-b8c4-9581820a9030",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q7468830",
+          "url": "https://www.wikidata.org/wiki/Q7468830",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7gM2EO0mfAqwdvOcin6Aky",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029285ac69ab79070483a52a8d"
+    },
+    {
+      "id": "mb-ebd19544-9af0-317a-a2d3-f0c57ddd79f7",
+      "category": "music",
+      "title": "RIOT! — Paramore",
+      "summary": "Album by Paramore, first released 2007-06-11.",
+      "quality": "partial",
+      "date": "2007-06-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Paramore"
+        },
+        {
+          "label": "Released",
+          "value": "2007-06-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ebd19544-9af0-317a-a2d3-f0c57ddd79f7",
+      "sources": [
+        {
+          "title": "RIOT! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ebd19544-9af0-317a-a2d3-f0c57ddd79f7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q1410765",
+          "url": "https://www.wikidata.org/wiki/Q1410765",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "71rziY9eLo1tA2dBMxrwhc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bee754528c08d5ff6799a1eb"
+    },
+    {
+      "id": "mb-0a8d9c8b-1447-43de-bcd0-4da5e0814a55",
+      "category": "music",
+      "title": "It Won’t Be Soon Before Long — Maroon 5",
+      "summary": "Album by Maroon 5, first released 2007-05-16.",
+      "quality": "verified",
+      "date": "2007-05-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Maroon 5"
+        },
+        {
+          "label": "Released",
+          "value": "2007-05-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0a8d9c8b-1447-43de-bcd0-4da5e0814a55",
+      "sources": [
+        {
+          "title": "It Won’t Be Soon Before Long – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0a8d9c8b-1447-43de-bcd0-4da5e0814a55",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:12:59.527Z"
+        },
+        {
+          "title": "Wikidata Q858834",
+          "url": "https://www.wikidata.org/wiki/Q858834",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2Zp8p8ZO12s6ThkT5DCJrb",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029c6ee81163060d7883de2dda"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1950,
+  "topic": "people",
+  "contentVersion": "f920163adcfc",
+  "generatedAt": "2026-11-07T19:11:41.023Z",
+  "artifacts": [
+    {
+      "id": "wd-q3335",
+      "category": "people",
+      "title": "George Orwell",
+      "summary": "Eric Arthur Blair (25 June 1903 – 21 January 1950) was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell. His work is characterised by lucid prose, social criticism, opposition to all totalitarianism (both authoritarian communism and fascism), and support of democratic socialism. Orwell is best known for his allegorical novella Animal Farm (1945) and the dystopian novel Nineteen Eighty-Four (1949), although his works also encompass literary criticism, poetry, fiction and polemical journalism.",
+      "quality": "verified",
+      "date": "1950-01-21",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-01-21"
+        },
+        {
+          "label": "Born",
+          "value": "1903"
+        },
+        {
+          "label": "Known as",
+          "value": "British writer and journalist (1903–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/George_Orwell_press_photo.jpg/960px-George_Orwell_press_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "George Orwell",
+          "rights": "Public domain · Branch of the National Union of Journalists (BNUJ).",
+          "source": {
+            "title": "File:George_Orwell_press_photo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeorge_Orwell_press_photo.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/George_Orwell",
+      "sources": [
+        {
+          "title": "Wikidata Q3335",
+          "url": "https://www.wikidata.org/wiki/Q3335",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "George Orwell – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Orwell",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q19185",
+      "category": "people",
+      "title": "George Bernard Shaw",
+      "summary": "George Bernard Shaw (26 July 1856 – 2 November 1950) was an Irish playwright, critic, polemicist and political activist. His influence on Western theatre, culture and politics extended from the 1880s to his death and beyond. He wrote more than sixty plays, including major works such as Man and Superman (1902), Pygmalion (1913) and Saint Joan (1923).",
+      "quality": "verified",
+      "date": "1950-11-02",
+      "country": "IE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-11-02"
+        },
+        {
+          "label": "Born",
+          "value": "1856"
+        },
+        {
+          "label": "Known as",
+          "value": "Irish playwright, critic, and polemicist (1856–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/Bernard-Shaw-ILN-1911-original.jpg/960px-Bernard-Shaw-ILN-1911-original.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "George Bernard Shaw",
+          "rights": "PD-US · Alvin Langdon Coburn",
+          "source": {
+            "title": "File:Bernard-Shaw-ILN-1911-original.jpg",
+            "url": "https://en.wikipedia.org/wiki/File%3ABernard-Shaw-ILN-1911-original.jpg",
+            "publisher": "Wikimedia",
+            "license": "PD-US"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+      "sources": [
+        {
+          "title": "Wikidata Q19185",
+          "url": "https://www.wikidata.org/wiki/Q19185",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "George Bernard Shaw – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q192207",
+      "category": "people",
+      "title": "Aurobindo Ghosh",
+      "summary": "Sri Aurobindo (born Aurobindo Ghosh; 15 August 1872 – 5 December 1950) was an Indian philosopher, yogi, and nationalist who is noted for his participation in the movement for India's independence from British rule; he advocated for complete autonomy through his writings and political activity. Following his imprisonment and acquittal, he withdrew to Pondicherry to devote himself to spiritual practice, eventually formulating the path of Integral Yoga. His extensive literary output includes the treatises The Life Divine and The Synthesis of Yoga and the epic poem Savitri.",
+      "quality": "verified",
+      "date": "1950-12-05",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-12-05"
+        },
+        {
+          "label": "Born",
+          "value": "1872"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian Bengali philosopher, yogi, maharishi, poet and nationalist (1872–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sri_aurobindo.jpg/960px-Sri_aurobindo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Sri Aurobindo",
+          "rights": "Public domain · Rudolf 1922",
+          "source": {
+            "title": "File:Sri_aurobindo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASri_aurobindo.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+      "sources": [
+        {
+          "title": "Wikidata Q192207",
+          "url": "https://www.wikidata.org/wiki/Q192207",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Sri Aurobindo – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q159552",
+      "category": "people",
+      "title": "Johannes V. Jensen",
+      "summary": "Johannes Vilhelm Jensen (20 January 1873 – 25 November 1950) was a Danish author, known as one of the great Danish writers of the first half of 20th century. He was awarded the 1944 Nobel Prize in Literature \"for the rare strength and fertility of his poetic imagination with which is combined an intellectual curiosity of wide scope and a bold, freshly creative style\". One of his sisters, Thit Jensen, was also a well-known writer and a very vocal, and occasionally controversial, early feminist.",
+      "quality": "verified",
+      "date": "1950-11-25",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-11-25"
+        },
+        {
+          "label": "Born",
+          "value": "1873"
+        },
+        {
+          "label": "Known as",
+          "value": "Danish author (1873-1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Johannes_Vilhelm_Jensen_1944.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Johannes V. Jensen",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Johannes_Vilhelm_Jensen_1944.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohannes_Vilhelm_Jensen_1944.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Johannes_V._Jensen",
+      "sources": [
+        {
+          "title": "Wikidata Q159552",
+          "url": "https://www.wikidata.org/wiki/Q159552",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Johannes V. Jensen – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johannes_V._Jensen",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q148234",
+      "category": "people",
+      "title": "Edgar Rice Burroughs",
+      "summary": "Edgar Rice Burroughs (September 1, 1875 – March 19, 1950) was an American writer, recognized for his prolific output in the adventure, science fiction, and fantasy genres. Best known for creating the characters Tarzan (who appeared in a series of twenty-four books by him) and John Carter (who was a recurring character in a series of eleven books), he also wrote the Pellucidar series, the Amtor series, and the Caspak trilogy. Tarzan was immediately popular, and Burroughs capitalized on it in every possible way, including a syndicated Tarzan comic strip, films, and merchandise.",
+      "quality": "verified",
+      "date": "1950-03-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-03-19"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer (1875–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BurroughsEdgarRice.jpg/960px-BurroughsEdgarRice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Edgar Rice Burroughs",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:BurroughsEdgarRice.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABurroughsEdgarRice.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Edgar_Rice_Burroughs",
+      "sources": [
+        {
+          "title": "Wikidata Q148234",
+          "url": "https://www.wikidata.org/wiki/Q148234",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Edgar Rice Burroughs – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edgar_Rice_Burroughs",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76480",
+      "category": "people",
+      "title": "Heinrich Mann",
+      "summary": "Luiz Heinrich Mann (March 27, 1871 – March 11, 1950), best known as simply Heinrich Mann, was a German-American writer known for his sociopolitical novels. From 1930 until 1933, he was president of the fine poetry division of the Prussian Academy of Arts. His fierce criticism of the growing Fascism and Nazism forced him to flee Germany after the Nazis came to power during 1933.",
+      "quality": "verified",
+      "date": "1950-03-11",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-03-11"
+        },
+        {
+          "label": "Born",
+          "value": "1871"
+        },
+        {
+          "label": "Known as",
+          "value": "German writer (1871–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Heinrich_Mann_in_seinen_M%C3%BCnchner_Jahren.png/960px-Heinrich_Mann_in_seinen_M%C3%BCnchner_Jahren.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Heinrich Mann",
+          "rights": "Public domain · Photographer not credited",
+          "source": {
+            "title": "File:Heinrich_Mann_in_seinen_Münchner_Jahren.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHeinrich_Mann_in_seinen_M%C3%BCnchner_Jahren.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Heinrich_Mann",
+      "sources": [
+        {
+          "title": "Wikidata Q76480",
+          "url": "https://www.wikidata.org/wiki/Q76480",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Heinrich Mann – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinrich_Mann",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q9455",
+      "category": "people",
+      "title": "Sardar Vallabhbhai Patel",
+      "summary": "Vallabhbhai Patel (31 October 1875 – 15 December 1950), commonly known as Sardar Patel, was an Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947 to 1950. He was a senior leader of the Indian National Congress, who played a significant role in the Indian independence movement and India's political integration. In India and elsewhere, he was often called Sardar meaning \"chief\".",
+      "quality": "verified",
+      "date": "1950-12-15",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-12-15"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian barrister, leader of the Indian National Congress and founding father of the Republic of India (1875-1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sardar_patel_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Vallabhbhai Patel",
+          "rights": "Public domain · Government of India work",
+          "source": {
+            "title": "File:Sardar_patel_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASardar_patel_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+      "sources": [
+        {
+          "title": "Wikidata Q9455",
+          "url": "https://www.wikidata.org/wiki/Q9455",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Vallabhbhai Patel – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q2022",
+      "category": "people",
+      "title": "Cesare Pavese",
+      "summary": "Cesare Pavese (9 September 1908 – 27 August 1950) was an Italian novelist, poet, short story writer, translator, literary critic, and essayist. He is often referred to as one of the most influential Italian writers of his time. Pavese was reportedly apolitical in the 1930s, but he was moving in antifascist circles.",
+      "quality": "verified",
+      "date": "1950-08-27",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-08-27"
+        },
+        {
+          "label": "Born",
+          "value": "1908"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian writer, literary critic, and translator (1908–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Cesare_Pavese_cropped.jpg/960px-Cesare_Pavese_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Cesare Pavese",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Cesare_Pavese_cropped.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACesare_Pavese_cropped.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cesare_Pavese",
+      "sources": [
+        {
+          "title": "Wikidata Q2022",
+          "url": "https://www.wikidata.org/wiki/Q2022",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Cesare Pavese – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cesare_Pavese",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q288441",
+      "category": "people",
+      "title": "Ramana Maharshi",
+      "summary": "Ramana Maharshi (30 December 1879 – 14 April 1950) was an Indian Hindu sage widely regarded by his followers and by \"most advocates of Advaita\" as a jivanmukta (liberated being). He was born Venkataraman Iyer, but is mostly known by the name Bhagavan Sri Ramana Maharshi. He was born in Tiruchuli, Tamil Nadu, India in 1879.",
+      "quality": "verified",
+      "date": "1950-04-14",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-04-14"
+        },
+        {
+          "label": "Born",
+          "value": "1879"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian spiritual teacher (1879–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ramana Maharshi",
+          "rights": "Public domain · G. G. Welling",
+          "source": {
+            "title": "File:Sri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ramana_Maharshi",
+      "sources": [
+        {
+          "title": "Wikidata Q288441",
+          "url": "https://www.wikidata.org/wiki/Q288441",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Ramana Maharshi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ramana_Maharshi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q18434",
+      "category": "people",
+      "title": "Léon Blum",
+      "summary": "André Léon Blum (9 April 1872 – 30 March 1950) was a French socialist politician and three-time Prime Minister of France. As a Jew, he was heavily influenced by the Dreyfus affair of the late 19th century. Blum was a disciple of socialist leader Jean Jaurès and became his successor after Jaurès' assassination in 1914.",
+      "quality": "verified",
+      "date": "1950-03-30",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-03-30"
+        },
+        {
+          "label": "Born",
+          "value": "1872"
+        },
+        {
+          "label": "Known as",
+          "value": "French politician (1872–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/L%C3%A9on_Blum_en_1936.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Léon Blum",
+          "rights": "Public domain · Bulletin municipal de la ville de Toulouse",
+          "source": {
+            "title": "File:Léon_Blum_en_1936.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AL%C3%A9on_Blum_en_1936.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/L%C3%A9on_Blum",
+      "sources": [
+        {
+          "title": "Wikidata Q18434",
+          "url": "https://www.wikidata.org/wiki/Q18434",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Léon Blum – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/L%C3%A9on_Blum",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q78477",
+      "category": "people",
+      "title": "Joseph Schumpeter",
+      "summary": "Joseph Alois Schumpeter (February 8, 1883 – January 8, 1950) was an Austrian political economist. He served briefly as Finance Minister of Austria in 1919. In 1932, he emigrated to the United States to become a professor at Harvard University, where he remained until the end of his career, and in 1939 obtained American citizenship.",
+      "quality": "verified",
+      "date": "1950-01-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-01-08"
+        },
+        {
+          "label": "Born",
+          "value": "1883"
+        },
+        {
+          "label": "Known as",
+          "value": "Austrian political economist (1883–1950)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Joseph_Schumpeter_1945_Bachrach_portrait.png/960px-Joseph_Schumpeter_1945_Bachrach_portrait.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Joseph Schumpeter",
+          "rights": "Public domain · Louis Fabian Bachrach",
+          "source": {
+            "title": "File:Joseph_Schumpeter_1945_Bachrach_portrait.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJoseph_Schumpeter_1945_Bachrach_portrait.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Joseph_Schumpeter",
+      "sources": [
+        {
+          "title": "Wikidata Q78477",
+          "url": "https://www.wikidata.org/wiki/Q78477",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Joseph Schumpeter – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Schumpeter",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q52890",
+      "category": "people",
+      "title": "Gustaf V of Sweden",
+      "summary": "Gustaf V (Oscar Gustaf Adolf; 16 June 1858 – 29 October 1950) was King of Sweden from 8 December 1907 until his death in 1950. He was the eldest son of King Oscar II and Sophia of Nassau, a half-sister of Adolphe, Grand Duke of Luxembourg. Reigning from the death of his father Oscar II in 1907 to his own death nearly 43 years later, he holds the record of being the oldest monarch of Sweden, dying at the age of 92.",
+      "quality": "verified",
+      "date": "1950-10-29",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1950-10-29"
+        },
+        {
+          "label": "Born",
+          "value": "1858"
+        },
+        {
+          "label": "Known as",
+          "value": "King of Sweden from 1907 to 1950"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gustaf_V_av_Sverige.jpg/960px-Gustaf_V_av_Sverige.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gustaf V",
+          "rights": "Public domain · Herrman Sylwander",
+          "source": {
+            "title": "File:Gustaf_V_av_Sverige.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGustaf_V_av_Sverige.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gustaf_V",
+      "sources": [
+        {
+          "title": "Wikidata Q52890",
+          "url": "https://www.wikidata.org/wiki/Q52890",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:11:51.507Z"
+        },
+        {
+          "title": "Gustaf V – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gustaf_V",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

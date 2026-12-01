@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1963,
+  "topic": "movies",
+  "contentVersion": "cc7d1c45752e",
+  "generatedAt": "2026-11-07T19:14:10.185Z",
+  "artifacts": [
+    {
+      "id": "tmdb-571",
+      "category": "movies",
+      "horror": true,
+      "title": "The Birds",
+      "summary": "Thousands of birds flock into a seaside town and terrorize the residents in a series of deadly attacks.",
+      "quality": "single-source",
+      "date": "1963-03-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-03-28"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Tippi Hedren, Rod Taylor, Jessica Tandy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ADoJaT1s9Jlcfx3Tw2MIZ1BMxo.jpg",
+          "alt": "Poster for The Birds",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Birds – TMDB",
+            "url": "https://www.themoviedb.org/movie/571",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/571",
+      "sources": [
+        {
+          "title": "The Birds – TMDB",
+          "url": "https://www.themoviedb.org/movie/571",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9078",
+      "category": "movies",
+      "title": "The Sword in the Stone",
+      "summary": "Wart is a young boy who aspires to be a knight's squire. On a hunting trip he falls in on Merlin, a powerful but amnesiac wizard who has plans for him beyond mere squiredom.",
+      "quality": "single-source",
+      "date": "1963-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Wolfgang Reitherman"
+        },
+        {
+          "label": "Starring",
+          "value": "Sebastian Cabot, Karl Swenson, Junius Matthews"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7lyeeuhGAJSNXYEW34S8mJ1bwI8.jpg",
+          "alt": "Poster for The Sword in the Stone",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Sword in the Stone – TMDB",
+            "url": "https://www.themoviedb.org/movie/9078",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9078",
+      "sources": [
+        {
+          "title": "The Sword in the Stone – TMDB",
+          "url": "https://www.themoviedb.org/movie/9078",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-657",
+      "category": "movies",
+      "title": "From Russia with Love",
+      "summary": "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE.",
+      "quality": "single-source",
+      "date": "1963-10-10",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-10-10"
+        },
+        {
+          "label": "Director",
+          "value": "Terence Young"
+        },
+        {
+          "label": "Starring",
+          "value": "Sean Connery, Daniela Bianchi, Pedro Armendáriz"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg",
+          "alt": "Poster for From Russia with Love",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "From Russia with Love – TMDB",
+            "url": "https://www.themoviedb.org/movie/657",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/657",
+      "sources": [
+        {
+          "title": "From Russia with Love – TMDB",
+          "url": "https://www.themoviedb.org/movie/657",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5925",
+      "category": "movies",
+      "title": "The Great Escape",
+      "summary": "The Nazis, exasperated at the number of escapes from their prison camps by a relatively small number of Allied prisoners, relocate them to a high-security 'escape-proof' camp to sit out the remainder of the war.",
+      "quality": "single-source",
+      "date": "1963-07-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-07-03"
+        },
+        {
+          "label": "Director",
+          "value": "John Sturges"
+        },
+        {
+          "label": "Starring",
+          "value": "Steve McQueen, James Garner, Richard Attenborough"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gBH4H8UMFxl139HaLz6lRuvsel8.jpg",
+          "alt": "Poster for The Great Escape",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Great Escape – TMDB",
+            "url": "https://www.themoviedb.org/movie/5925",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5925",
+      "sources": [
+        {
+          "title": "The Great Escape – TMDB",
+          "url": "https://www.themoviedb.org/movie/5925",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-422",
+      "category": "movies",
+      "title": "8½",
+      "summary": "Guido Anselmi, a film director, finds himself creatively barren at the peak of his career.",
+      "quality": "single-source",
+      "date": "1963-02-14",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-02-14"
+        },
+        {
+          "label": "Director",
+          "value": "Federico Fellini"
+        },
+        {
+          "label": "Starring",
+          "value": "Marcello Mastroianni, Claudia Cardinale, Anouk Aimée"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/23VIf7zNxAgaXwIlvzd3IvOd9sY.jpg",
+          "alt": "Poster for 8½",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "8½ – TMDB",
+            "url": "https://www.themoviedb.org/movie/422",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/422",
+      "sources": [
+        {
+          "title": "8½ – TMDB",
+          "url": "https://www.themoviedb.org/movie/422",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4808",
+      "category": "movies",
+      "title": "Charade",
+      "summary": "After Regina Lampert falls for the dashing Peter Joshua on a skiing holiday in the French Alps, she discovers upon her return to Paris that her husband has been murdered.",
+      "quality": "single-source",
+      "date": "1963-12-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-12-01"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Donen"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Grant, Audrey Hepburn, Walter Matthau"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qqaPjC5FQidtKY65jbAKZPiOTaS.jpg",
+          "alt": "Poster for Charade",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Charade – TMDB",
+            "url": "https://www.themoviedb.org/movie/4808",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4808",
+      "sources": [
+        {
+          "title": "Charade – TMDB",
+          "url": "https://www.themoviedb.org/movie/4808",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-936",
+      "category": "movies",
+      "title": "The Pink Panther",
+      "summary": "The trademark of The Phantom, a renowned jewel thief, is a glove left at the scene of the crime.",
+      "quality": "single-source",
+      "date": "1963-12-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Blake Edwards"
+        },
+        {
+          "label": "Starring",
+          "value": "David Niven, Peter Sellers, Claudia Cardinale"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/azIoCxiH9wIPCCGnqaDW8DJwCLl.jpg",
+          "alt": "Poster for The Pink Panther",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Pink Panther – TMDB",
+            "url": "https://www.themoviedb.org/movie/936",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/936",
+      "sources": [
+        {
+          "title": "The Pink Panther – TMDB",
+          "url": "https://www.themoviedb.org/movie/936",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12493",
+      "category": "movies",
+      "title": "High and Low",
+      "summary": "A Yokohama shoe executive faces a wrenching choice when kidnappers mistakenly seize his chauffeur’s son but demand the ransom anyway.",
+      "quality": "single-source",
+      "date": "1963-03-01",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-03-01"
+        },
+        {
+          "label": "Director",
+          "value": "Akira Kurosawa"
+        },
+        {
+          "label": "Starring",
+          "value": "Toshirō Mifune, Tatsuya Nakadai, Kyōko Kagawa"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tgNjemQPG96uIezpiUiXFcer5ga.jpg",
+          "alt": "Poster for High and Low",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "High and Low – TMDB",
+            "url": "https://www.themoviedb.org/movie/12493",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12493",
+      "sources": [
+        {
+          "title": "High and Low – TMDB",
+          "url": "https://www.themoviedb.org/movie/12493",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-266",
+      "category": "movies",
+      "title": "Contempt",
+      "summary": "Art film producer Jeremy Prokosch, unhappy with the work of his director, hires Fritz Lang (as himself) to direct an adaptation of The Odyssey, but when it seems that the legendary filmmaker is making a picture destined to bomb, he brings in a screenwriter to energise the script.",
+      "quality": "single-source",
+      "date": "1963-10-29",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-10-29"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Luc Godard"
+        },
+        {
+          "label": "Starring",
+          "value": "Brigitte Bardot, Michel Piccoli, Jack Palance"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kNElbRcp4Qz6wmJ9kH5vdY004Hq.jpg",
+          "alt": "Poster for Contempt",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Contempt – TMDB",
+            "url": "https://www.themoviedb.org/movie/266",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/266",
+      "sources": [
+        {
+          "title": "Contempt – TMDB",
+          "url": "https://www.themoviedb.org/movie/266",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1040",
+      "category": "movies",
+      "title": "The Leopard",
+      "summary": "As Garibaldi's troops begin the unification of Italy in the 1860s, an aristocratic Sicilian family grudgingly adapts to the sweeping social changes undermining their way of life.",
+      "quality": "single-source",
+      "date": "1963-03-27",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1963-03-27"
+        },
+        {
+          "label": "Director",
+          "value": "Luchino Visconti"
+        },
+        {
+          "label": "Starring",
+          "value": "Burt Lancaster, Claudia Cardinale, Alain Delon"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/riSUxwoK3xjkOgy6YJSvPhi7cO6.jpg",
+          "alt": "Poster for The Leopard",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Leopard – TMDB",
+            "url": "https://www.themoviedb.org/movie/1040",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:10.523Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1040",
+      "sources": [
+        {
+          "title": "The Leopard – TMDB",
+          "url": "https://www.themoviedb.org/movie/1040",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:10.523Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "year": 1977,
+  "topic": "events",
+  "contentVersion": "b3d7b7f24f54",
+  "generatedAt": "2026-11-07T19:18:07.208Z",
+  "artifacts": [
+    {
+      "id": "wp-1977-dcc93721d2",
+      "category": "events",
+      "title": "The first episode of Finnish children's TV show Pikku Kakkonen (\"Little Number Two\") is aired on Yle TV2.",
+      "summary": "The first episode of Finnish children's TV show Pikku Kakkonen (\"Little Number Two\") is aired on Yle TV2.",
+      "quality": "verified",
+      "date": "1977-01-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-01-11"
+        },
+        {
+          "label": "About",
+          "value": "Pikku Kakkonen"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pikku_Kakkonen",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q7193689",
+          "url": "https://www.wikidata.org/wiki/Q7193689",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-2dcebd548a",
+      "category": "events",
+      "title": "Star Wars is released in the United States by director George Lucas.",
+      "summary": "Star Wars is released in the United States by director George Lucas. It immediately became a major pop culture phenomenon, and became a major box office hit for the next 6 years.",
+      "quality": "single-source",
+      "date": "1977-05-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-05-25"
+        },
+        {
+          "label": "About",
+          "value": "Star Wars (film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-b2429931ca",
+      "category": "events",
+      "title": "The 1977 Rugby League World Cup culminates in Australia's 13–12 victory over Great Britain at the Sydney Cricket Ground…",
+      "summary": "The 1977 Rugby League World Cup culminates in Australia's 13–12 victory over Great Britain at the Sydney Cricket Ground before about 24,450 spectators.",
+      "quality": "verified",
+      "date": "1977-06-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-06-25"
+        },
+        {
+          "label": "About",
+          "value": "1977 Rugby League World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1977_Rugby_League_World_Cup",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        },
+        {
+          "title": "Wikidata Q3000711",
+          "url": "https://www.wikidata.org/wiki/Q3000711",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-30fb8ae1e9",
+      "category": "events",
+      "title": "Djibouti receives its independence from France.",
+      "summary": "Djibouti receives its independence from France.",
+      "quality": "single-source",
+      "date": "1977-06-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-06-27"
+        },
+        {
+          "label": "About",
+          "value": "Djibouti"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_Djibouti.svg/960px-Flag_of_Djibouti.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Djibouti",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Flag_of_Djibouti.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Djibouti.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Djibouti",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-cddf9f0bbf",
+      "category": "events",
+      "title": "The Championships, Wimbledon (tennis) – Virginia Wade wins the women's singles title in the centenary year of the tournament…",
+      "summary": "The Championships, Wimbledon (tennis) – Virginia Wade wins the women's singles title in the centenary year of the tournament, Wade's first and only Wimbledon title and her third and final Grand Slam title overall; she remains the last British woman to win the singles title at Wimbledon.",
+      "quality": "single-source",
+      "date": "1977-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-07-01"
+        },
+        {
+          "label": "About",
+          "value": "Virginia Wade"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Virginia_Wade",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-98a405e24d",
+      "category": "events",
+      "title": "The NASA Space Shuttle, named Enterprise, makes its first test free-flight from the back of a Boeing 747 Shuttle Carrier Aircraft.",
+      "summary": "The NASA Space Shuttle, named Enterprise, makes its first test free-flight from the back of a Boeing 747 Shuttle Carrier Aircraft.",
+      "quality": "single-source",
+      "date": "1977-08-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-08-12"
+        },
+        {
+          "label": "About",
+          "value": "Space Shuttle Enterprise"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Enterprise_free_flight.jpg/960px-Enterprise_free_flight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Space Shuttle Enterprise",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Enterprise_free_flight.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEnterprise_free_flight.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_Enterprise",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-40be648df7",
+      "category": "events",
+      "title": "Voyager program: The United States launches the Voyager 2 spacecraft.",
+      "summary": "Voyager program: The United States launches the Voyager 2 spacecraft.",
+      "quality": "single-source",
+      "date": "1977-08-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-08-20"
+        },
+        {
+          "label": "About",
+          "value": "Voyager 2"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Voyager_2",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-57fc0ac564",
+      "category": "events",
+      "title": "Voyager program: Voyager 1 is launched after a brief delay.",
+      "summary": "Voyager program: Voyager 1 is launched after a brief delay.",
+      "quality": "single-source",
+      "date": "1977-09-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-09-05"
+        },
+        {
+          "label": "About",
+          "value": "Voyager 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Voyager_1",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-0bc14d74d2",
+      "category": "events",
+      "title": "The Porsche 928 debuts at the Geneva Motor Show.",
+      "summary": "The Porsche 928 debuts at the Geneva Motor Show.",
+      "quality": "single-source",
+      "date": "1977-09-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-09-28"
+        },
+        {
+          "label": "About",
+          "value": "Porsche 928"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-e3d1db60c0",
+      "category": "events",
+      "title": "Energy Research and Development Administration combines with the Federal Energy Administration to form United States Department of Energy.",
+      "summary": "Energy Research and Development Administration combines with the Federal Energy Administration to form United States Department of Energy.",
+      "quality": "single-source",
+      "date": "1977-10-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-10-01"
+        },
+        {
+          "label": "About",
+          "value": "United States Department of Energy"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Seal_of_the_Department_of_Energy.svg/960px-Seal_of_the_Department_of_Energy.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "United States Department of Energy",
+          "rights": "Public domain · US DOE",
+          "source": {
+            "title": "File:Seal_of_the_Department_of_Energy.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASeal_of_the_Department_of_Energy.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States_Department_of_Energy",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-05eea43158",
+      "category": "events",
+      "title": "The Soviet Union adopts its third Constitution.",
+      "summary": "The Soviet Union adopts its third Constitution. The Soviet National Anthem's lyrics are returned after a 24-year period, with Joseph Stalin's name omitted.",
+      "quality": "single-source",
+      "date": "1977-10-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-10-07"
+        },
+        {
+          "label": "About",
+          "value": "1977 Constitution of the Soviet Union"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Coat_of_arms_of_the_Soviet_Union_%281956%E2%80%931991%29.svg/960px-Coat_of_arms_of_the_Soviet_Union_%281956%E2%80%931991%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1977 Constitution of the Soviet Union",
+          "rights": "Public domain · C records",
+          "source": {
+            "title": "File:Coat_of_arms_of_the_Soviet_Union_(1956–1991).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_the_Soviet_Union_(1956%E2%80%931991).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1977_Constitution_of_the_Soviet_Union",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1977-836e761dc8",
+      "category": "events",
+      "title": "South Africa grants independence to Bophuthatswana, although it is not recognized by any other country.",
+      "summary": "South Africa grants independence to Bophuthatswana, although it is not recognized by any other country.",
+      "quality": "single-source",
+      "date": "1977-12-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1977-12-06"
+        },
+        {
+          "label": "About",
+          "value": "Bophuthatswana"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Bophuthatswana_%281972%E2%80%931994%29.svg/960px-Flag_of_Bophuthatswana_%281972%E2%80%931994%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Bophuthatswana",
+          "rights": "Public domain · Washiucho",
+          "source": {
+            "title": "File:Flag_of_Bophuthatswana_(1972–1994).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Bophuthatswana_(1972%E2%80%931994).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bophuthatswana",
+      "sources": [
+        {
+          "title": "1977 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1977",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:18:08.215Z"
+        }
+      ]
+    }
+  ]
+}

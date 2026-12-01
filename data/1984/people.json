@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1984,
+  "topic": "people",
+  "contentVersion": "8455a7aca3d0",
+  "generatedAt": "2026-11-07T19:20:05.940Z",
+  "artifacts": [
+    {
+      "id": "wd-q1149",
+      "category": "people",
+      "title": "Indira Gandhi",
+      "summary": "Indira Priyadarshini Gandhi (née Nehru; 19 November 1917 – 31 October 1984) was an Indian stateswoman who twice served as the Prime Minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984. She was India's first and only female prime minister, and a central figure in Indian politics as the leader of the Indian National Congress (INC). Gandhi also served as chairperson of the Non-Aligned Movement (NAM) from 1983 to 1984, becoming the first Indian to hold the position.",
+      "quality": "verified",
+      "date": "1984-10-31",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-10-31"
+        },
+        {
+          "label": "Born",
+          "value": "1917"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime Minister of India (1966-1977; 1980-1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Indira_Gandhi_official_portrait.png/960px-Indira_Gandhi_official_portrait.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Indira Gandhi",
+          "rights": "GODL-India · Prime Minister's Office",
+          "source": {
+            "title": "File:Indira_Gandhi_official_portrait.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIndira_Gandhi_official_portrait.png",
+            "publisher": "Wikimedia",
+            "license": "GODL-India"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+      "sources": [
+        {
+          "title": "Wikidata Q1149",
+          "url": "https://www.wikidata.org/wiki/Q1149",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Indira Gandhi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q44272",
+      "category": "people",
+      "title": "Michel Foucault",
+      "summary": "Paul-Michel Foucault, known as Michel Foucault, (15 October 1926 – 25 June 1984) was a French philosopher, literary critic, and historian of ideas who analyzed the relationships between power, knowledge, and liberty, and how they are used as a form of social control through institutions. Sometimes called a structuralist or postmodernist, he rejected these labels and sought to critique authority without limiting himself. His thought has influenced academics in many areas of study, including anthropology, communication studies, criminology, cultural studies, feminism, literary theory, psychology, and sociology.",
+      "quality": "verified",
+      "date": "1984-06-25",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-06-25"
+        },
+        {
+          "label": "Born",
+          "value": "1926"
+        },
+        {
+          "label": "Known as",
+          "value": "French philosopher (1926–1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Photo_of_Michel_Foucault_on_1970_dustjacket_of_The_Order_of_Things.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Michel Foucault",
+          "rights": "Public domain · Jerry Bauer",
+          "source": {
+            "title": "File:Photo_of_Michel_Foucault_on_1970_dustjacket_of_The_Order_of_Things.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APhoto_of_Michel_Foucault_on_1970_dustjacket_of_The_Order_of_Things.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Michel_Foucault",
+      "sources": [
+        {
+          "title": "Wikidata Q44272",
+          "url": "https://www.wikidata.org/wiki/Q44272",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Michel Foucault – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michel_Foucault",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47480",
+      "category": "people",
+      "title": "Paul Dirac",
+      "summary": "Paul Adrien Maurice Dirac ( dih-RAK; 8 August 1902 – 20 October 1984) was an English theoretical physicist who was one of the founders of quantum mechanics. Dirac laid the foundations for quantum electrodynamics and quantum field theory. He was Lucasian Professor of Mathematics at the University of Cambridge from 1932 to 1969, and a professor of physics at Florida State University from 1970 to 1984.",
+      "quality": "verified",
+      "date": "1984-10-20",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-10-20"
+        },
+        {
+          "label": "Born",
+          "value": "1902"
+        },
+        {
+          "label": "Known as",
+          "value": "British theoretical physicist (1902–1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Paul_Dirac%2C_1933.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Paul Dirac",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Paul_Dirac,_1933.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APaul_Dirac%2C_1933.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Paul_Dirac",
+      "sources": [
+        {
+          "title": "Wikidata Q47480",
+          "url": "https://www.wikidata.org/wiki/Q47480",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Paul Dirac – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Dirac",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q42398",
+      "category": "people",
+      "title": "Mikhail Sholokhov",
+      "summary": "Mikhail Aleksandrovich Sholokhov (24 May [O.S. 11 May] 1905 – 21 February 1984) was a Russian novelist and winner of the 1965 Nobel Prize in Literature. He is known for writing about life and fate of Don Cossacks during the Russian Revolution, the civil war and the period of collectivization, primarily in his most famous novel, And Quiet Flows the Don.",
+      "quality": "verified",
+      "date": "1984-02-21",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-02-21"
+        },
+        {
+          "label": "Born",
+          "value": "1905"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet writer (1905-1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mikhail_Sholokhov_1960.jpg/960px-Mikhail_Sholokhov_1960.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mikhail Sholokhov",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Mikhail_Sholokhov_1960.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMikhail_Sholokhov_1960.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mikhail_Sholokhov",
+      "sources": [
+        {
+          "title": "Wikidata Q42398",
+          "url": "https://www.wikidata.org/wiki/Q42398",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Mikhail Sholokhov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Sholokhov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q44071",
+      "category": "people",
+      "title": "Yuri Andropov",
+      "summary": "Yuri Vladimirovich Andropov (15 June [O.S. 2 June] 1914 – 9 February 1984) was a Soviet politician who served as the general secretary of the Communist Party of the Soviet Union from late 1982 until his death in 1984. He previously served as the chairman of the KGB from 1967 until 1982. Earlier in his career, Andropov served as the Soviet ambassador to Hungary from 1954 to 1957.",
+      "quality": "verified",
+      "date": "1984-02-09",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-02-09"
+        },
+        {
+          "label": "Born",
+          "value": "1914"
+        },
+        {
+          "label": "Known as",
+          "value": "General Secretary of the Communist Party of the Soviet Union (1914–1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Yuri_Andropov_%28cropped%29.jpg/960px-Yuri_Andropov_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Yuri Andropov",
+          "rights": "Public domain · TASS",
+          "source": {
+            "title": "File:Yuri_Andropov_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AYuri_Andropov_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yuri_Andropov",
+      "sources": [
+        {
+          "title": "Wikidata Q44071",
+          "url": "https://www.wikidata.org/wiki/Q44071",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Yuri Andropov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yuri_Andropov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q134180",
+      "category": "people",
+      "title": "Truman Capote",
+      "summary": "Truman Garcia Capote ( kə-POH-tee; born Truman Streckfus Persons; September 30, 1924 – August 25, 1984) was an American novelist, screenwriter, and playwright. Several of his short stories, novels, and plays have been praised as literary classics, and he is regarded as one of the founders of New Journalism, along with Gay Talese, Hunter S. Thompson, Norman Mailer, Joan Didion, and Tom Wolfe. His work and his life story have been adapted into and have been the subject of more than 20 films and television productions.",
+      "quality": "verified",
+      "date": "1984-08-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-08-25"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer (1924-1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Truman_Capote_by_Jack_Mitchell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Truman Capote",
+          "rights": "CC BY-SA 4.0 · Jack Mitchell",
+          "source": {
+            "title": "File:Truman_Capote_by_Jack_Mitchell.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATruman_Capote_by_Jack_Mitchell.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Truman_Capote",
+      "sources": [
+        {
+          "title": "Wikidata Q134180",
+          "url": "https://www.wikidata.org/wiki/Q134180",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Truman Capote – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Truman_Capote",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q53002",
+      "category": "people",
+      "title": "François Truffaut",
+      "summary": "François Roland Truffaut (6 February 1932 – 21 October 1984) was a French filmmaker, actor, and critic. Widely regarded as one of the founders of the French New Wave, he came under the tutelage of film critic André Bazin as a young man and was hired to write for the latter's Cahiers du Cinéma, where Truffaut became a proponent of the auteur theory, which posits that a film's director is its true author. The 400 Blows (1959), starring Jean-Pierre Léaud as Truffaut's alter ego Antoine Doinel, was a defining film of the New Wave.",
+      "quality": "verified",
+      "date": "1984-10-21",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-10-21"
+        },
+        {
+          "label": "Born",
+          "value": "1932"
+        },
+        {
+          "label": "Known as",
+          "value": "French film director (1932–1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Fran%C3%A7ois_Truffaut_%281965%29.jpg/960px-Fran%C3%A7ois_Truffaut_%281965%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "François Truffaut",
+          "rights": "CC BY-SA 3.0 nl · Jack de Nijs for Anefo",
+          "source": {
+            "title": "File:François_Truffaut_(1965).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFran%C3%A7ois_Truffaut_(1965).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 nl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Truffaut",
+      "sources": [
+        {
+          "title": "Wikidata Q53002",
+          "url": "https://www.wikidata.org/wiki/Q53002",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "François Truffaut – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Truffaut",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q151973",
+      "category": "people",
+      "title": "Richard Burton",
+      "summary": "Richard Walter Burton (né Jenkins Jr.; 10 November 1925 – 5 August 1984) was a Welsh actor. Noted for his powerful presence and baritone voice, Burton had an expansive film and stage career. He made his feature film debut in the British drama The Last Days of Dolwyn in 1949 and gained attention for his role as Philip Ashley, the protagonist in the romantic mystery My Cousin Rachel earning his first Academy Award nomination for Best Supporting Actor.",
+      "quality": "verified",
+      "date": "1984-08-05",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-08-05"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "Welsh actor (1925–1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Richard_Burton_1956.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Richard Burton",
+          "rights": "Public domain · 20th Century Fox",
+          "source": {
+            "title": "File:Richard_Burton_1956.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARichard_Burton_1956.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Richard_Burton",
+      "sources": [
+        {
+          "title": "Wikidata Q151973",
+          "url": "https://www.wikidata.org/wiki/Q151973",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Richard Burton – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Richard_Burton",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q172844",
+      "category": "people",
+      "title": "Pyotr Kapitsa",
+      "summary": "Pyotr Leonidovich Kapitsa (9 July [O.S. 27 June] 1894 – 8 April 1984), also known as Peter Kapitza, was a Russian and Soviet physicist, whose research focused on low-temperature physics. He was awarded the Nobel Prize in Physics in 1978.",
+      "quality": "verified",
+      "date": "1984-04-08",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-04-08"
+        },
+        {
+          "label": "Born",
+          "value": "1894"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Pyotr_Kapitsa_1930s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pyotr Kapitsa",
+          "rights": "Public domain · Unknown (Mondadori Publishers)",
+          "source": {
+            "title": "File:Pyotr_Kapitsa_1930s.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APyotr_Kapitsa_1930s.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pyotr_Kapitsa",
+      "sources": [
+        {
+          "title": "Wikidata Q172844",
+          "url": "https://www.wikidata.org/wiki/Q172844",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Pyotr Kapitsa – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pyotr_Kapitsa",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q174210",
+      "category": "people",
+      "title": "Julio Cortázar",
+      "summary": "Julio Florencio Cortázar (26 August 1914 – 12 February 1984) was an Argentine and naturalised French novelist, short story writer, poet, essayist, and translator. Known as one of the founders of the Latin American Boom, Cortázar influenced an entire generation of Spanish-speaking readers and writers in America and Europe. Cortázar lived his childhood, adolescence, and incipient maturity in Argentina.",
+      "quality": "verified",
+      "date": "1984-02-12",
+      "country": "MX",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-02-12"
+        },
+        {
+          "label": "Born",
+          "value": "1914"
+        },
+        {
+          "label": "Known as",
+          "value": "Argentine writer and translator (1914–1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Cort%C3%A1zar.jpg/960px-Cort%C3%A1zar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Julio Cortázar",
+          "rights": "Public domain · Sara Facio",
+          "source": {
+            "title": "File:Cortázar.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACort%C3%A1zar.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Julio_Cort%C3%A1zar",
+      "sources": [
+        {
+          "title": "Wikidata Q174210",
+          "url": "https://www.wikidata.org/wiki/Q174210",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Julio Cortázar – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julio_Cort%C3%A1zar",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q134644",
+      "category": "people",
+      "title": "Vicente Aleixandre",
+      "summary": "Vicente Pío Marcelino Cirilo Aleixandre y Merlo (26 April 1898 – 14 December 1984) was a Spanish poet who was born in Seville. Aleixandre received the Nobel Prize for Literature in 1977 \"for a creative poetic writing which illuminates man's condition in the cosmos and in present-day society, at the same time representing the great renewal of the traditions of Spanish poetry between the wars\". He was part of the Generation of '27.",
+      "quality": "verified",
+      "date": "1984-12-14",
+      "country": "ES",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-12-14"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "Spanish poet (1898–1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Spaanse_dichter_en_nobelprijswinnaar_Vicente_Alexandre%2C_Bestanddeelnr_929-3851.jpg/960px-Spaanse_dichter_en_nobelprijswinnaar_Vicente_Alexandre%2C_Bestanddeelnr_929-3851.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Vicente Aleixandre",
+          "rights": "CC0 · Anefo",
+          "source": {
+            "title": "File:Spaanse_dichter_en_nobelprijswinnaar_Vicente_Alexandre,_Bestanddeelnr_929-3851.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASpaanse_dichter_en_nobelprijswinnaar_Vicente_Alexandre%2C_Bestanddeelnr_929-3851.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vicente_Aleixandre",
+      "sources": [
+        {
+          "title": "Wikidata Q134644",
+          "url": "https://www.wikidata.org/wiki/Q134644",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Vicente Aleixandre – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vicente_Aleixandre",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q189758",
+      "category": "people",
+      "title": "Marvin Gaye",
+      "summary": "Marvin Pentz Gaye Jr. (né Gay; April 2, 1939 – April 1, 1984) was an American R&B and soul singer, songwriter, musician, and record producer. Commonly referred to as the \"Prince of Motown\" and \"Prince of Soul\", he helped to shape the sound of Motown and soul music in the 1960s and 1970s.",
+      "quality": "verified",
+      "date": "1984-04-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1984-04-01"
+        },
+        {
+          "label": "Born",
+          "value": "1939"
+        },
+        {
+          "label": "Known as",
+          "value": "American R&B and soul singer (1939–1984)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Marvin_Gaye_in_1973.jpg/960px-Marvin_Gaye_in_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Marvin Gaye",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Marvin_Gaye_in_1973.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMarvin_Gaye_in_1973.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Marvin_Gaye",
+      "sources": [
+        {
+          "title": "Wikidata Q189758",
+          "url": "https://www.wikidata.org/wiki/Q189758",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:19.180Z"
+        },
+        {
+          "title": "Marvin Gaye – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marvin_Gaye",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

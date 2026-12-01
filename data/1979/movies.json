@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1979,
+  "topic": "movies",
+  "contentVersion": "d0fb4cb5a232",
+  "generatedAt": "2026-11-07T19:18:29.634Z",
+  "artifacts": [
+    {
+      "id": "tmdb-348",
+      "category": "movies",
+      "horror": true,
+      "title": "Alien",
+      "summary": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet.",
+      "quality": "single-source",
+      "date": "1979-05-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "Ridley Scott"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Skerritt, Sigourney Weaver, Veronica Cartwright"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+          "alt": "Poster for Alien",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Alien – TMDB",
+            "url": "https://www.themoviedb.org/movie/348",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/348",
+      "sources": [
+        {
+          "title": "Alien – TMDB",
+          "url": "https://www.themoviedb.org/movie/348",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-28",
+      "category": "movies",
+      "title": "Apocalypse Now",
+      "summary": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\"",
+      "quality": "single-source",
+      "date": "1979-05-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-05-19"
+        },
+        {
+          "label": "Director",
+          "value": "Francis Ford Coppola"
+        },
+        {
+          "label": "Starring",
+          "value": "Martin Sheen, Marlon Brando, Frederic Forrest"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
+          "alt": "Poster for Apocalypse Now",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Apocalypse Now – TMDB",
+            "url": "https://www.themoviedb.org/movie/28",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/28",
+      "sources": [
+        {
+          "title": "Apocalypse Now – TMDB",
+          "url": "https://www.themoviedb.org/movie/28",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9659",
+      "category": "movies",
+      "title": "Mad Max",
+      "summary": "In the ravaged near-future, a savage motorcycle gang rules the road.",
+      "quality": "single-source",
+      "date": "1979-04-12",
+      "country": "AU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-04-12"
+        },
+        {
+          "label": "Director",
+          "value": "George Miller"
+        },
+        {
+          "label": "Starring",
+          "value": "Mel Gibson, Joanne Samuel, Hugh Keays-Byrne"
+        },
+        {
+          "label": "Country",
+          "value": "AU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5LrI4GiCSrChgkdskVZiwv643Kg.jpg",
+          "alt": "Poster for Mad Max",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mad Max – TMDB",
+            "url": "https://www.themoviedb.org/movie/9659",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9659",
+      "sources": [
+        {
+          "title": "Mad Max – TMDB",
+          "url": "https://www.themoviedb.org/movie/9659",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-583",
+      "category": "movies",
+      "title": "Life of Brian",
+      "summary": "Brian Cohen is an average young Jewish man, but through a series of ridiculous events, he gains a reputation as the Messiah.",
+      "quality": "single-source",
+      "date": "1979-08-17",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-08-17"
+        },
+        {
+          "label": "Director",
+          "value": "Terry Jones"
+        },
+        {
+          "label": "Starring",
+          "value": "Graham Chapman, John Cleese, Terry Gilliam"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lSSA64WF0M0BXnjwr2quMh6shCl.jpg",
+          "alt": "Poster for Life of Brian",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Life of Brian – TMDB",
+            "url": "https://www.themoviedb.org/movie/583",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/583",
+      "sources": [
+        {
+          "title": "Life of Brian – TMDB",
+          "url": "https://www.themoviedb.org/movie/583",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1367",
+      "category": "movies",
+      "title": "Rocky II",
+      "summary": "After Rocky goes the distance with champ Apollo Creed, both try to put the fight behind them and move on.",
+      "quality": "single-source",
+      "date": "1979-06-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-06-15"
+        },
+        {
+          "label": "Director",
+          "value": "Sylvester Stallone"
+        },
+        {
+          "label": "Starring",
+          "value": "Sylvester Stallone, Talia Shire, Burt Young"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nMaiiu0CzT77U4JZkUYV7KqdAjK.jpg",
+          "alt": "Poster for Rocky II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rocky II – TMDB",
+            "url": "https://www.themoviedb.org/movie/1367",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1367",
+      "sources": [
+        {
+          "title": "Rocky II – TMDB",
+          "url": "https://www.themoviedb.org/movie/1367",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10734",
+      "category": "movies",
+      "title": "Escape from Alcatraz",
+      "summary": "San Francisco Bay, January 18, 1960. Frank Lee Morris is transferred to Alcatraz, a maximum security prison located on a rocky island.",
+      "quality": "single-source",
+      "date": "1979-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-06-22"
+        },
+        {
+          "label": "Director",
+          "value": "Don Siegel"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Patrick McGoohan, Roberts Blossom"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uORr2GXQnyqgBOg6tVsRCJD2qxc.jpg",
+          "alt": "Poster for Escape from Alcatraz",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Escape from Alcatraz – TMDB",
+            "url": "https://www.themoviedb.org/movie/10734",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10734",
+      "sources": [
+        {
+          "title": "Escape from Alcatraz – TMDB",
+          "url": "https://www.themoviedb.org/movie/10734",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-696",
+      "category": "movies",
+      "title": "Manhattan",
+      "summary": "Manhattan explores how the life of a middle-aged television writer dating a teenage girl is further complicated when he falls in love with his best friend's mistress.",
+      "quality": "single-source",
+      "date": "1979-04-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-04-25"
+        },
+        {
+          "label": "Director",
+          "value": "Woody Allen"
+        },
+        {
+          "label": "Starring",
+          "value": "Woody Allen, Diane Keaton, Michael Murphy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/k4eT3EvfxW1L9Wmt04UqJqCvCR6.jpg",
+          "alt": "Poster for Manhattan",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Manhattan – TMDB",
+            "url": "https://www.themoviedb.org/movie/696",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/696",
+      "sources": [
+        {
+          "title": "Manhattan – TMDB",
+          "url": "https://www.themoviedb.org/movie/696",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1398",
+      "category": "movies",
+      "title": "Stalker",
+      "summary": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies.",
+      "quality": "single-source",
+      "date": "1979-05-25",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "Andrei Tarkovsky"
+        },
+        {
+          "label": "Starring",
+          "value": "Alisa Freyndlikh, Aleksandr Kaydanovskiy, Anatoliy Solonitsyn"
+        },
+        {
+          "label": "Country",
+          "value": "SU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg",
+          "alt": "Poster for Stalker",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Stalker – TMDB",
+            "url": "https://www.themoviedb.org/movie/1398",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1398",
+      "sources": [
+        {
+          "title": "Stalker – TMDB",
+          "url": "https://www.themoviedb.org/movie/1398",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12102",
+      "category": "movies",
+      "title": "Kramer vs. Kramer",
+      "summary": "Ted Kramer is a career man for whom his work comes before his family.",
+      "quality": "single-source",
+      "date": "1979-12-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-12-07"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Benton"
+        },
+        {
+          "label": "Starring",
+          "value": "Dustin Hoffman, Meryl Streep, Jane Alexander"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3CUP5V5SWfHSK4qvkZF7lMNyugY.jpg",
+          "alt": "Poster for Kramer vs. Kramer",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Kramer vs. Kramer – TMDB",
+            "url": "https://www.themoviedb.org/movie/12102",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12102",
+      "sources": [
+        {
+          "title": "Kramer vs. Kramer – TMDB",
+          "url": "https://www.themoviedb.org/movie/12102",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11474",
+      "category": "movies",
+      "title": "The Warriors",
+      "summary": "Prominent gang leader Cyrus calls a meeting of New York's gangs to set aside their turf wars and take over the city.",
+      "quality": "single-source",
+      "date": "1979-02-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1979-02-01"
+        },
+        {
+          "label": "Director",
+          "value": "Walter Hill"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael Beck, James Remar, David Patrick Kelly"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/d6YZpBq4BhQr1K985J3CuL1cA8J.jpg",
+          "alt": "Poster for The Warriors",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Warriors – TMDB",
+            "url": "https://www.themoviedb.org/movie/11474",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:18:29.990Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11474",
+      "sources": [
+        {
+          "title": "The Warriors – TMDB",
+          "url": "https://www.themoviedb.org/movie/11474",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:18:29.990Z"
+        }
+      ]
+    }
+  ]
+}

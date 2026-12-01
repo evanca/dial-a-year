@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1995,
+  "topic": "movies",
+  "contentVersion": "900ed784d983",
+  "generatedAt": "2026-11-07T19:24:09.419Z",
+  "artifacts": [
+    {
+      "id": "tmdb-2654",
+      "category": "movies",
+      "horror": true,
+      "title": "In the Mouth of Madness",
+      "summary": "An insurance investigator visits a small town while looking into the strange disappearance of a popular horror novelist.",
+      "quality": "single-source",
+      "date": "1995-02-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-02-03"
+        },
+        {
+          "label": "Director",
+          "value": "John Carpenter"
+        },
+        {
+          "label": "Starring",
+          "value": "Sam Neill, Julie Carmen, Jürgen Prochnow"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/msh4tEUzbnEqlHcFOUH4O0Zti8r.jpg",
+          "alt": "Poster for In the Mouth of Madness",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "In the Mouth of Madness – TMDB",
+            "url": "https://www.themoviedb.org/movie/2654",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2654",
+      "sources": [
+        {
+          "title": "In the Mouth of Madness – TMDB",
+          "url": "https://www.themoviedb.org/movie/2654",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-807",
+      "category": "movies",
+      "title": "Se7en",
+      "summary": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next.",
+      "quality": "single-source",
+      "date": "1995-09-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-09-22"
+        },
+        {
+          "label": "Director",
+          "value": "David Fincher"
+        },
+        {
+          "label": "Starring",
+          "value": "Morgan Freeman, Brad Pitt, Gwyneth Paltrow"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+          "alt": "Poster for Se7en",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Se7en – TMDB",
+            "url": "https://www.themoviedb.org/movie/807",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/807",
+      "sources": [
+        {
+          "title": "Se7en – TMDB",
+          "url": "https://www.themoviedb.org/movie/807",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-862",
+      "category": "movies",
+      "title": "Toy Story",
+      "summary": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene.",
+      "quality": "single-source",
+      "date": "1995-11-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-11-22"
+        },
+        {
+          "label": "Director",
+          "value": "John Lasseter"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hanks, Tim Allen, Don Rickles"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+          "alt": "Poster for Toy Story",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Toy Story – TMDB",
+            "url": "https://www.themoviedb.org/movie/862",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/862",
+      "sources": [
+        {
+          "title": "Toy Story – TMDB",
+          "url": "https://www.themoviedb.org/movie/862",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-629",
+      "category": "movies",
+      "title": "The Usual Suspects",
+      "summary": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all.",
+      "quality": "single-source",
+      "date": "1995-07-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-07-19"
+        },
+        {
+          "label": "Director",
+          "value": "Bryan Singer"
+        },
+        {
+          "label": "Starring",
+          "value": "Stephen Baldwin, Gabriel Byrne, Benicio del Toro"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+          "alt": "Poster for The Usual Suspects",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Usual Suspects – TMDB",
+            "url": "https://www.themoviedb.org/movie/629",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/629",
+      "sources": [
+        {
+          "title": "The Usual Suspects – TMDB",
+          "url": "https://www.themoviedb.org/movie/629",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8844",
+      "category": "movies",
+      "title": "Jumanji",
+      "summary": "When siblings Judy and Peter discover an enchanted board game that opens the door to a magical world, they unwittingly invite Alan -- an adult who's been trapped inside the game for 26 years -- into their living room.",
+      "quality": "single-source",
+      "date": "1995-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-12-15"
+        },
+        {
+          "label": "Director",
+          "value": "Joe Johnston"
+        },
+        {
+          "label": "Starring",
+          "value": "Robin Williams, Kirsten Dunst, Bradley Pierce"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bdHG5Mo83VPobeZZdlSz0Y7HQHB.jpg",
+          "alt": "Poster for Jumanji",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Jumanji – TMDB",
+            "url": "https://www.themoviedb.org/movie/8844",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8844",
+      "sources": [
+        {
+          "title": "Jumanji – TMDB",
+          "url": "https://www.themoviedb.org/movie/8844",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-197",
+      "category": "movies",
+      "title": "Braveheart",
+      "summary": "Enraged at the slaughter of Murron, his new bride and childhood love, Scottish warrior William Wallace slays a platoon of the local English lord's soldiers.",
+      "quality": "single-source",
+      "date": "1995-05-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-05-24"
+        },
+        {
+          "label": "Director",
+          "value": "Mel Gibson"
+        },
+        {
+          "label": "Starring",
+          "value": "Mel Gibson, Catherine McCormack, Sophie Marceau"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/or1gBugydmjToAEq7OZY0owwFk.jpg",
+          "alt": "Poster for Braveheart",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Braveheart – TMDB",
+            "url": "https://www.themoviedb.org/movie/197",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/197",
+      "sources": [
+        {
+          "title": "Braveheart – TMDB",
+          "url": "https://www.themoviedb.org/movie/197",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-63",
+      "category": "movies",
+      "title": "Twelve Monkeys",
+      "summary": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities.",
+      "quality": "single-source",
+      "date": "1995-12-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-12-29"
+        },
+        {
+          "label": "Director",
+          "value": "Terry Gilliam"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Willis, Madeleine Stowe, Brad Pitt"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gt3iyguaCIw8DpQZI1LIN5TohM2.jpg",
+          "alt": "Poster for Twelve Monkeys",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Twelve Monkeys – TMDB",
+            "url": "https://www.themoviedb.org/movie/63",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/63",
+      "sources": [
+        {
+          "title": "Twelve Monkeys – TMDB",
+          "url": "https://www.themoviedb.org/movie/63",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-949",
+      "category": "movies",
+      "title": "Heat",
+      "summary": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest.",
+      "quality": "single-source",
+      "date": "1995-12-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-12-15"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Mann"
+        },
+        {
+          "label": "Starring",
+          "value": "Al Pacino, Robert De Niro, Val Kilmer"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+          "alt": "Poster for Heat",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Heat – TMDB",
+            "url": "https://www.themoviedb.org/movie/949",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/949",
+      "sources": [
+        {
+          "title": "Heat – TMDB",
+          "url": "https://www.themoviedb.org/movie/949",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9737",
+      "category": "movies",
+      "title": "Bad Boys",
+      "summary": "Marcus Burnett is a henpecked family man. Mike Lowrey is a footloose and fancy free ladies' man.",
+      "quality": "single-source",
+      "date": "1995-04-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-04-07"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Bay"
+        },
+        {
+          "label": "Starring",
+          "value": "Will Smith, Martin Lawrence, Téa Leoni"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/x1ygBecKHfXX4M2kRhmFKWfWbJc.jpg",
+          "alt": "Poster for Bad Boys",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bad Boys – TMDB",
+            "url": "https://www.themoviedb.org/movie/9737",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9737",
+      "sources": [
+        {
+          "title": "Bad Boys – TMDB",
+          "url": "https://www.themoviedb.org/movie/9737",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1572",
+      "category": "movies",
+      "title": "Die Hard: With a Vengeance",
+      "summary": "New York detective John McClane is back and kicking bad-guy butt in the third installment of this action-packed series, which finds him teaming with civilian Zeus Carver to prevent the loss of innocent lives.",
+      "quality": "single-source",
+      "date": "1995-05-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1995-05-19"
+        },
+        {
+          "label": "Director",
+          "value": "John McTiernan"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Willis, Jeremy Irons, Samuel L. Jackson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/buqmCdFQEWwEpL3agGgg2GVjN2d.jpg",
+          "alt": "Poster for Die Hard: With a Vengeance",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Die Hard: With a Vengeance – TMDB",
+            "url": "https://www.themoviedb.org/movie/1572",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:09.684Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1572",
+      "sources": [
+        {
+          "title": "Die Hard: With a Vengeance – TMDB",
+          "url": "https://www.themoviedb.org/movie/1572",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:09.684Z"
+        }
+      ]
+    }
+  ]
+}

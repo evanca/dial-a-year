@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2013,
+  "topic": "people",
+  "contentVersion": "a2badcc85794",
+  "generatedAt": "2026-11-07T19:29:03.893Z",
+  "artifacts": [
+    {
+      "id": "wd-q8023",
+      "category": "people",
+      "title": "Nelson Mandela",
+      "summary": "Nelson Rolihlahla Mandela (18 July 1918 – 5 December 2013) was a South African anti-apartheid revolutionary, politician, and philanthropist, who served as President of South Africa from 1994 to 1999. He was the country's first black head of state and the first elected in a fully representative democratic election. His government focused on dismantling the legacy of apartheid by tackling institutionalised racism and fostering racial reconciliation.",
+      "quality": "verified",
+      "date": "2013-12-05",
+      "country": "ZA",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-12-05"
+        },
+        {
+          "label": "Born",
+          "value": "1918"
+        },
+        {
+          "label": "Known as",
+          "value": "President of South Africa and anti-apartheid activist (1918–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/960px-Nelson_Mandela_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Nelson Mandela",
+          "rights": "CC BY-SA 2.0 · Kingkongphoto www.celebrity-photos.com from Laurel",
+          "source": {
+            "title": "File:Nelson_Mandela_1994.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANelson_Mandela_1994.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+      "sources": [
+        {
+          "title": "Wikidata Q8023",
+          "url": "https://www.wikidata.org/wiki/Q8023",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Nelson Mandela – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q7416",
+      "category": "people",
+      "title": "Margaret Thatcher",
+      "summary": "Margaret Hilda Thatcher, Baroness Thatcher (née Roberts; 13 October 1925 – 8 April 2013) was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990. She was the longest-serving British prime minister of the 20th century and the first woman to hold the office. As prime minister, she implemented policies that came to be known as Thatcherism.",
+      "quality": "verified",
+      "date": "2013-04-08",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-04-08"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime Minister of the United Kingdom from 1979 to 1990"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Margaret_Thatcher_stock_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Margaret Thatcher",
+          "rights": "Copyrighted free use · derivative work by Begoon",
+          "source": {
+            "title": "File:Margaret_Thatcher_stock_portrait_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMargaret_Thatcher_stock_portrait_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Copyrighted free use"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+      "sources": [
+        {
+          "title": "Wikidata Q7416",
+          "url": "https://www.wikidata.org/wiki/Q7416",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Margaret Thatcher – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q8440",
+      "category": "people",
+      "title": "Hugo Chávez",
+      "summary": "Hugo Rafael Chávez Frías (28 July 1954 – 5 March 2013) was a Venezuelan politician, revolutionary, and military officer who was the president of Venezuela from 1999 until his death in 2013. Chávez changed the country's name from the Republic of Venezuela to the Bolivarian Republic of Venezuela, creating the fifth republic in Venezuelan history and led the Bolivarian Revolution. Chávez was the leader of the Fifth Republic Movement political party from its foundation in 1997 until it merged with several other parties to form the United Socialist Party of Venezuela (PSUV), the ruling party of Venezuela since 2007.",
+      "quality": "verified",
+      "date": "2013-03-05",
+      "country": "VE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-03-05"
+        },
+        {
+          "label": "Born",
+          "value": "1954"
+        },
+        {
+          "label": "Known as",
+          "value": "president of Venezuela (1999–2013); revolutionary and military officer"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Hugo Chávez",
+          "rights": "CC BY-SA 2.0 · Roberto Stuckert Filho",
+          "source": {
+            "title": "File:Hugo_Chávez_in_Brasília_2011_(3x4_cropped)_(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_(3x4_cropped)_(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hugo_Ch%C3%A1vez",
+      "sources": [
+        {
+          "title": "Wikidata Q8440",
+          "url": "https://www.wikidata.org/wiki/Q8440",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Hugo Chávez – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hugo_Ch%C3%A1vez",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q4688112",
+      "category": "people",
+      "title": "Sung Jae-gi",
+      "summary": "Sung Jae-gi (September 11, 1967 – July 26, 2013) was a South Korean men's rights activist. Sung was the leader of various masculinist and anti-feminist organizations, including the Association of Anti-Feminism and Male Liberation, Association for the Abolition of the Ministry of Women, and Man of Korea. Sung also ran a shelter for homeless men, male victims of violent crime, teenage runaways, and gay and transgender men.",
+      "quality": "verified",
+      "date": "2013-07-26",
+      "country": "KR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-07-26"
+        },
+        {
+          "label": "Born",
+          "value": "1967"
+        },
+        {
+          "label": "Known as",
+          "value": "South Korean masculism activist (1967-2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Sungjaegi2013.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Sung Jae-gi",
+          "rights": "CC BY 3.0 · 채널A",
+          "source": {
+            "title": "File:Sungjaegi2013.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASungjaegi2013.png",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sung_Jae-gi",
+      "sources": [
+        {
+          "title": "Wikidata Q4688112",
+          "url": "https://www.wikidata.org/wiki/Q4688112",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Sung Jae-gi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sung_Jae-gi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q40874",
+      "category": "people",
+      "title": "Doris Lessing",
+      "summary": "Doris May Lessing (née Tayler; 22 October 1919 – 17 November 2013) was a Rhodesian-British author and winner of the Nobel Prize in Literature in 2007. Lessing was born to British parents in Iran, where she lived until she was 6 in 1925. Her family then moved to Southern Rhodesia (now Zimbabwe), where she remained until moving to London, England, in 1949.",
+      "quality": "verified",
+      "date": "2013-11-17",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-11-17"
+        },
+        {
+          "label": "Born",
+          "value": "1919"
+        },
+        {
+          "label": "Known as",
+          "value": "British novelist, poet, playwright, librettist, biographer, and short story writer (1919–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Doris_Lessing_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Doris Lessing",
+          "rights": "CC BY-SA 3.0 · Doris_lessing_20060312_(jha).jpg : Elke Wetzig ( elya ) derivative work: PRA ( talk )",
+          "source": {
+            "title": "File:Doris_Lessing_3.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADoris_Lessing_3.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Doris_Lessing",
+      "sources": [
+        {
+          "title": "Wikidata Q40874",
+          "url": "https://www.wikidata.org/wiki/Q40874",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Doris Lessing – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Doris_Lessing",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q93356",
+      "category": "people",
+      "title": "Seamus Heaney",
+      "summary": "Seamus Justin Heaney (13 April 1939 – 30 August 2013) was an Irish poet, playwright and translator. He received the 1995 Nobel Prize in Literature. Among his best-known works is Death of a Naturalist (1966), his first major published volume.",
+      "quality": "verified",
+      "date": "2013-08-30",
+      "country": "IE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-08-30"
+        },
+        {
+          "label": "Born",
+          "value": "1939"
+        },
+        {
+          "label": "Known as",
+          "value": "Irish poet, playwright, translator, lecturer (1939–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Seamus_Heaney%2C_Irish_poet%2C_brightened_%28cropped%29.jpg/960px-Seamus_Heaney%2C_Irish_poet%2C_brightened_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Seamus Heaney",
+          "rights": "Public domain · Gotfryd, Bernard, photographer",
+          "source": {
+            "title": "File:Seamus_Heaney,_Irish_poet,_brightened_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASeamus_Heaney%2C_Irish_poet%2C_brightened_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Seamus_Heaney",
+      "sources": [
+        {
+          "title": "Wikidata Q93356",
+          "url": "https://www.wikidata.org/wiki/Q93356",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Seamus Heaney – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seamus_Heaney",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q155845",
+      "category": "people",
+      "title": "Chinua Achebe",
+      "summary": "Chinua Achebe (born Albert Chinụalụmọgụ Achebe; 16 November 1930 – 21 March 2013) was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature. His first novel and magnum opus, Things Fall Apart (1958), occupies a pivotal place in African literature and remains the most widely studied, translated, and read African novel. Along with Things Fall Apart, his No Longer at Ease (1960) and Arrow of God (1964) complete the \"African Trilogy\".",
+      "quality": "verified",
+      "date": "2013-03-21",
+      "country": "NG",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-03-21"
+        },
+        {
+          "label": "Born",
+          "value": "1930"
+        },
+        {
+          "label": "Known as",
+          "value": "Nigerian novelist, poet, professor, and critic (1930-2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Chinua_Achebe%2C_1966.jpg/960px-Chinua_Achebe%2C_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Chinua Achebe",
+          "rights": "Public domain · Carlo Bavagnoli",
+          "source": {
+            "title": "File:Chinua_Achebe,_1966.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AChinua_Achebe%2C_1966.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+      "sources": [
+        {
+          "title": "Wikidata Q155845",
+          "url": "https://www.wikidata.org/wiki/Q155845",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Chinua Achebe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q103876",
+      "category": "people",
+      "title": "Peter O'Toole",
+      "summary": "Peter James O'Toole (2 August 1932 – 14 December 2013) was an English and Irish actor. Known for his work on stage and screen, he received various accolades, including an Academy Honorary Award, a BAFTA Award, a Primetime Emmy Award, and four Golden Globe Awards, in addition to nominations for a Grammy Award and a Laurence Olivier Award. O'Toole started his training at the Royal Academy of Dramatic Art (RADA) in London and began working in the theatre, gaining recognition as a Shakespearean actor at the Bristol Old Vic and with the English Stage Company.",
+      "quality": "verified",
+      "date": "2013-12-14",
+      "country": "IE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-12-14"
+        },
+        {
+          "label": "Born",
+          "value": "1932"
+        },
+        {
+          "label": "Known as",
+          "value": "British-Irish actor (1932–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/David_di_Donatello_1970_Loren_O%27Toole_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Peter O'Toole",
+          "rights": "Public domain · unknown",
+          "source": {
+            "title": "File:David_di_Donatello_1970_Loren_O'Toole_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADavid_di_Donatello_1970_Loren_O'Toole_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Peter_O'Toole",
+      "sources": [
+        {
+          "title": "Wikidata Q103876",
+          "url": "https://www.wikidata.org/wiki/Q103876",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Peter O'Toole – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peter_O'Toole",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q212173",
+      "category": "people",
+      "title": "Roger Ebert",
+      "summary": "Roger Joseph Ebert ( EE-bərt; June 18, 1942 – April 4, 2013) was an American film critic, film historian, essayist, screenwriter, journalist, and author. He wrote for the Chicago Sun-Times from 1967 until his death in 2013. Ebert was known for his intimate writing style and critical views informed by values of populism and humanism.",
+      "quality": "verified",
+      "date": "2013-04-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-04-04"
+        },
+        {
+          "label": "Born",
+          "value": "1942"
+        },
+        {
+          "label": "Known as",
+          "value": "American film critic and author (1942–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ebert_in_1982_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Roger Ebert",
+          "rights": "Public domain · Tribune Productions, Inc.",
+          "source": {
+            "title": "File:Ebert_in_1982_(cropped_2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEbert_in_1982_(cropped_2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Roger_Ebert",
+      "sources": [
+        {
+          "title": "Wikidata Q212173",
+          "url": "https://www.wikidata.org/wiki/Q212173",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Roger Ebert – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roger_Ebert",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q213864",
+      "category": "people",
+      "title": "Paul Walker",
+      "summary": "Paul William Walker IV (September 12, 1973 – November 30, 2013) was an American actor. He was best known for his role as Brian O'Conner in the Fast & Furious franchise (2001–2015). Paul Walker began his career as a child actor in the 1980s, gaining recognition in the 1990s after appearing in the television soap opera The Young and the Restless; he received praise for his performances in the teen comedy She's All That and the comedy-drama Varsity Blues (both 1999), and rose to international fame by starring in The Fast and the Furious (2001).",
+      "quality": "verified",
+      "date": "2013-11-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-11-30"
+        },
+        {
+          "label": "Born",
+          "value": "1973"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1973–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/PaulWalkerEdit-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Paul Walker",
+          "rights": "CC BY-SA 3.0 · Andre Luis",
+          "source": {
+            "title": "File:PaulWalkerEdit-1.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APaulWalkerEdit-1.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Paul_Walker",
+      "sources": [
+        {
+          "title": "Wikidata Q213864",
+          "url": "https://www.wikidata.org/wiki/Q213864",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Paul Walker – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Walker",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q167573",
+      "category": "people",
+      "title": "Mikhail Kalashnikov",
+      "summary": "Mikhail Timofeyevich Kalashnikov (10 November 1919 – 23 December 2013) was a Soviet and Russian lieutenant general, inventor, military engineer, writer, and small arms designer. He is most famous for developing the AK-47 assault rifle and its improvements, the AKM and AK-74, as well as the RPK light machine gun and PK machine gun. Kalashnikov was, according to himself, a self-taught tinkerer who combined innate mechanical skills with the study of weaponry to design arms that achieved battlefield ubiquity.",
+      "quality": "verified",
+      "date": "2013-12-23",
+      "country": "RU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-12-23"
+        },
+        {
+          "label": "Born",
+          "value": "1919"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet and Russian small arms designer (1919–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Kalashnikov_Mikhail_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mikhail Kalashnikov",
+          "rights": "CC BY 4.0 · Министерство обороны Российской Федерации",
+          "source": {
+            "title": "File:Kalashnikov_Mikhail_(1).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKalashnikov_Mikhail_(1).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mikhail_Kalashnikov",
+      "sources": [
+        {
+          "title": "Wikidata Q167573",
+          "url": "https://www.wikidata.org/wiki/Q167573",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "Mikhail Kalashnikov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Kalashnikov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q308722",
+      "category": "people",
+      "title": "James Gandolfini",
+      "summary": "James John Gandolfini (September 18, 1961 – June 19, 2013) was an American actor. He was best known for his portrayal of Tony Soprano, the Italian-American mafia crime boss in HBO's television series The Sopranos (1999–2007). For this role, he won three Primetime Emmy Awards, five Actor Awards, and one Golden Globe Award.",
+      "quality": "verified",
+      "date": "2013-06-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2013-06-19"
+        },
+        {
+          "label": "Born",
+          "value": "1961"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1961–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/James_Gandolfini_%40_Toronto_International_Film_Festival_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "James Gandolfini",
+          "rights": "CC BY-SA 2.0 · gdcgraphics",
+          "source": {
+            "title": "File:James_Gandolfini_@_Toronto_International_Film_Festival_2011.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJames_Gandolfini_%40_Toronto_International_Film_Festival_2011.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/James_Gandolfini",
+      "sources": [
+        {
+          "title": "Wikidata Q308722",
+          "url": "https://www.wikidata.org/wiki/Q308722",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:29:25.039Z"
+        },
+        {
+          "title": "James Gandolfini – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Gandolfini",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

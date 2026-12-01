@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "year": 1943,
+  "topic": "events",
+  "contentVersion": "da91e56f0c14",
+  "generatedAt": "2026-11-07T19:09:01.226Z",
+  "artifacts": [
+    {
+      "id": "wp-1943-314ab901bd",
+      "category": "events",
+      "title": "Disney in the United States releases the anti -Nazi…",
+      "summary": "Disney in the United States releases the anti -Nazi and -Axis propaganda short animated movie Der Fuehrer's Face featuring Donald Duck which later wins Academy Award for Best Animated Short Film.",
+      "quality": "single-source",
+      "date": "1943-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Der Fuehrer's Face"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Der_Fuehrer's_Face",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-0a9db75974",
+      "category": "events",
+      "title": "The Parícutin volcano begins to appear in a cornfield in Mexico.",
+      "summary": "The Parícutin volcano begins to appear in a cornfield in Mexico.",
+      "quality": "single-source",
+      "date": "1943-02-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-02-20"
+        },
+        {
+          "label": "About",
+          "value": "Parícutin"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Par%C3%ADcutin",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-94397d7013",
+      "category": "events",
+      "title": "The 15th Academy Awards ceremony is held in Los Angeles. Mrs. Miniver wins the Best Picture Award.",
+      "summary": "The 15th Academy Awards ceremony is held in Los Angeles. Mrs. Miniver wins the Best Picture Award.",
+      "quality": "verified",
+      "date": "1943-03-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-03-04"
+        },
+        {
+          "label": "About",
+          "value": "15th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/15th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        },
+        {
+          "title": "Wikidata Q508528",
+          "url": "https://www.wikidata.org/wiki/Q508528",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-70c35f9149",
+      "category": "events",
+      "title": "Aaron Copland's Fanfare for the Common Man is premiered by the Cincinnati Symphony Orchestra.",
+      "summary": "Aaron Copland's Fanfare for the Common Man is premiered by the Cincinnati Symphony Orchestra.",
+      "quality": "single-source",
+      "date": "1943-03-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-03-12"
+        },
+        {
+          "label": "About",
+          "value": "Fanfare for the Common Man"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fanfare_for_the_Common_Man",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-96a68cdb43",
+      "category": "events",
+      "title": "Norman Rockwell's illustration of 'Rosie the Riveter' first appears, on the cover of The Saturday Evening Post.",
+      "summary": "Norman Rockwell's illustration of 'Rosie the Riveter' first appears, on the cover of The Saturday Evening Post.",
+      "quality": "single-source",
+      "date": "1943-05-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-05-29"
+        },
+        {
+          "label": "About",
+          "value": "Rosie the Riveter"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rosie_the_Riveter_%28Vultee%29_DS.jpg/960px-Rosie_the_Riveter_%28Vultee%29_DS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Rosie the Riveter",
+          "rights": "Public domain · Alfred T. Palmer",
+          "source": {
+            "title": "File:Rosie_the_Riveter_(Vultee)_DS.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARosie_the_Riveter_(Vultee)_DS.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rosie_the_Riveter",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-8dfbaec21e",
+      "category": "events",
+      "title": "Nazi Germany commences Operation Citadel. It will eventually lead to the Battle of Kursk, the largest tank battle in history.",
+      "summary": "Nazi Germany commences Operation Citadel. It will eventually lead to the Battle of Kursk, the largest tank battle in history.",
+      "quality": "verified",
+      "date": "1943-07-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-07-05"
+        },
+        {
+          "label": "About",
+          "value": "Battle of Kursk"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bundesarchiv_Bild_101I-022-2924-27%2C_Russland%2C_Gesch%C3%BCtz_hinter_Halbkettenfahrzeug.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Operation Citadel",
+          "rights": "CC BY-SA 3.0 de · Kipper",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_101I-022-2924-27,_Russland,_Geschütz_hinter_Halbkettenfahrzeug.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_101I-022-2924-27%2C_Russland%2C_Gesch%C3%BCtz_hinter_Halbkettenfahrzeug.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Battle_of_Kursk",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        },
+        {
+          "title": "Wikidata Q130861",
+          "url": "https://www.wikidata.org/wiki/Q130861",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-be03e1dd47",
+      "category": "events",
+      "title": "WWII: Gran Sasso raid – German paratroopers rescue Mussolini from imprisonment, in Unternehmen Eiche (\"Operation Oak\").",
+      "summary": "WWII: Gran Sasso raid – German paratroopers rescue Mussolini from imprisonment, in Unternehmen Eiche (\"Operation Oak\").",
+      "quality": "verified",
+      "date": "1943-09-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-09-12"
+        },
+        {
+          "label": "About",
+          "value": "Gran Sasso raid"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bundesarchiv_Bild_101I-567-1503A-07%2C_Gran_Sasso%2C_Mussolini_mit_deutschen_Fallschirmj%C3%A4gern.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Gran Sasso raid",
+          "rights": "CC BY-SA 3.0 de · Toni Schneiders",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_101I-567-1503A-07,_Gran_Sasso,_Mussolini_mit_deutschen_Fallschirmjägern.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_101I-567-1503A-07%2C_Gran_Sasso%2C_Mussolini_mit_deutschen_Fallschirmj%C3%A4gern.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gran_Sasso_raid",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        },
+        {
+          "title": "Wikidata Q698778",
+          "url": "https://www.wikidata.org/wiki/Q698778",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-b799f54934",
+      "category": "events",
+      "title": "José P. Laurel takes the oath of office as President of the Philippines (Second Philippine Republic).",
+      "summary": "José P. Laurel takes the oath of office as President of the Philippines (Second Philippine Republic).",
+      "quality": "single-source",
+      "date": "1943-10-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-10-14"
+        },
+        {
+          "label": "About",
+          "value": "Second Philippine Republic"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Flag_of_the_Philippines_%281943%E2%80%931945%29.svg/960px-Flag_of_the_Philippines_%281943%E2%80%931945%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Second Philippine Republic",
+          "rights": "Public domain · User 50",
+          "source": {
+            "title": "File:Flag_of_the_Philippines_(1943–1945).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Philippines_(1943%E2%80%931945).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Second_Philippine_Republic",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-3a431fbd52",
+      "category": "events",
+      "title": "The Merrie Melodies animated cartoon Falling Hare, one of the only shorts with Bugs Bunny getting out-smarted…",
+      "summary": "The Merrie Melodies animated cartoon Falling Hare, one of the only shorts with Bugs Bunny getting out-smarted, is released in the United States.",
+      "quality": "single-source",
+      "date": "1943-10-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-10-30"
+        },
+        {
+          "label": "About",
+          "value": "Falling Hare"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Falling_hare_title_card.jpg/960px-Falling_hare_title_card.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Falling Hare",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Falling_hare_title_card.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFalling_hare_title_card.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Falling_Hare",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-261f1a9316",
+      "category": "events",
+      "title": "Leonard Bernstein, substituting at the last minute for ailing principal conductor Bruno Walter, directs the New York Philharmonic…",
+      "summary": "Leonard Bernstein, substituting at the last minute for ailing principal conductor Bruno Walter, directs the New York Philharmonic in its regular Sunday afternoon broadcast concert, over CBS Radio. The event receives front-page coverage in The New York Times the following day.",
+      "quality": "single-source",
+      "date": "1943-11-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-11-14"
+        },
+        {
+          "label": "About",
+          "value": "CBS"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/CBS",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-5979ee98d8",
+      "category": "events",
+      "title": "Lebanon gains independence, upon the ending of the French Mandate.",
+      "summary": "Lebanon gains independence, upon the ending of the French Mandate.",
+      "quality": "single-source",
+      "date": "1943-11-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-11-22"
+        },
+        {
+          "label": "About",
+          "value": "Lebanon"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/960px-Flag_of_Lebanon.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Lebanon",
+          "rights": "Public domain · Henri Pharaon",
+          "source": {
+            "title": "File:Flag_of_Lebanon.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Lebanon.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lebanon",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1943-ec6cc55078",
+      "category": "events",
+      "title": "Chiara Lubich starts the humanitarian Focolare Movement in Trento, Italy.",
+      "summary": "Chiara Lubich starts the humanitarian Focolare Movement in Trento, Italy.",
+      "quality": "single-source",
+      "date": "1943-12-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1943-12-07"
+        },
+        {
+          "label": "About",
+          "value": "Focolare Movement"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Focolare_Movement",
+      "sources": [
+        {
+          "title": "1943 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1943",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:09:02.351Z"
+        }
+      ]
+    }
+  ]
+}

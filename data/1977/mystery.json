@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "year": 1977,
+  "topic": "mystery",
+  "contentVersion": "43a009ef2866",
+  "generatedAt": "2026-11-06T07:17:01.854Z",
+  "artifacts": [
+    {
+      "id": "mystery-wow-signal",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Wow! signal",
+      "summary": "The Wow! signal was a strong narrowband radio signal detected on August 15, 1977, by Ohio State University's Big Ear radio telescope in the United States, then used to support the search for extraterrestrial intelligence. The signal appeared to come from the direction of the constellation Sagittarius and bore expected hallmarks of extraterrestrial origin.",
+      "quality": "single-source",
+      "date": "1977-08-15",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1977-08-15"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wow_signal.jpg/960px-Wow_signal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Wow! signal",
+          "rights": "Public domain · Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO).",
+          "source": {
+            "title": "File:Wow_signal.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWow_signal.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wow!_signal",
+      "sources": [
+        {
+          "title": "Wow! signal – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wow!_signal",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:36.872Z"
+        },
+        {
+          "title": "Wikidata Q33297",
+          "url": "https://www.wikidata.org/wiki/Q33297",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    },
+    {
+      "id": "mystery-dover-demon",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Dover Demon",
+      "summary": "The Dover Demon is a cryptid reportedly sighted on April 21–22, 1977, in Dover, Massachusetts, a town approximately 15 miles (24 km) southwest of Boston. Police said that the descriptions provided by the teenagers were \"probably nothing more than a school vacation hoax\", while researchers have suggested the possible misidentification of local fauna.",
+      "quality": "partial",
+      "date": "1977",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1977"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dover_Demon",
+      "sources": [
+        {
+          "title": "Dover Demon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dover_Demon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:40.896Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-petrozavodsk-phenomenon",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Petrozavodsk phenomenon",
+      "summary": "Residents of Petrozavodsk reported a giant glowing \"jellyfish\" of light (visible for over ten minutes) looming in the early morning sky. The light was seen and photographed in several Baltic Sea countries.",
+      "quality": "single-source",
+      "date": "1977-09-20",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1977-09-20"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Soviet Union, Finland, Lithuania, and Denmark"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Petrozavodsk_phenomenon",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Petrozavodsk phenomenon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Petrozavodsk_phenomenon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mystery-southern-television-broadcast-interruption",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Southern Television broadcast interruption",
+      "summary": "The Southern Television broadcast interruption was a broadcast signal intrusion, or pirate broadcast, that occurred on 26 November 1977 in parts of southern England in the United Kingdom. The audio of a Southern Television broadcast was replaced by a voice claiming to represent the \"Ashtar Galactic Command\", delivering a message instructing humanity to abandon its weapons and live in peace with one another so it could participate in a \"future awakening\" and \"achieve a higher state of evolution\".",
+      "quality": "single-source",
+      "date": "1977-11-26",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1977-11-26"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Southern_Television_broadcast_interruption",
+      "sources": [
+        {
+          "title": "Southern Television broadcast interruption – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Southern_Television_broadcast_interruption",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:13:21.600Z"
+        },
+        {
+          "title": "Wikidata Q7570540",
+          "url": "https://www.wikidata.org/wiki/Q7570540",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "year": 1955,
+  "topic": "music",
+  "contentVersion": "ba0b7d25ae0e",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-5a5d9938-38a9-3f32-b03b-8f14f62b880a",
+      "category": "music",
+      "title": "In the Wee Small Hours — Frank Sinatra",
+      "summary": "Album by Frank Sinatra, first released 1955-04-25.",
+      "quality": "verified",
+      "date": "1955-04-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra"
+        },
+        {
+          "label": "Released",
+          "value": "1955-04-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5a5d9938-38a9-3f32-b03b-8f14f62b880a",
+      "sources": [
+        {
+          "title": "In the Wee Small Hours – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5a5d9938-38a9-3f32-b03b-8f14f62b880a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q221573",
+          "url": "https://www.wikidata.org/wiki/Q221573",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3GmwKB1tgPZgXeRJZSm9WX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d4f8a582c0c3a3d67f395c6d"
+    },
+    {
+      "id": "mb-230ac1d5-47ee-3a8e-88af-8968c071e761",
+      "category": "music",
+      "title": "Maybellene / Wee Wee Hours — Chuck Berry & His Combo",
+      "summary": "Single by Chuck Berry & His Combo, first released 1955-07.",
+      "quality": "verified",
+      "date": "1955-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chuck Berry & His Combo"
+        },
+        {
+          "label": "Released",
+          "value": "1955-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/230ac1d5-47ee-3a8e-88af-8968c071e761",
+      "sources": [
+        {
+          "title": "Maybellene / Wee Wee Hours – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/230ac1d5-47ee-3a8e-88af-8968c071e761",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q2080355",
+          "url": "https://www.wikidata.org/wiki/Q2080355",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1Hkss6WnrQJclJdU2sMi0n",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f7ab5fdf568fe1263dae814c"
+    },
+    {
+      "id": "mb-f52e30a8-1ab2-40c9-957a-97ad6649c6a9",
+      "category": "music",
+      "title": "Manish Boy / Young Fashioned Ways — Muddy Waters",
+      "summary": "Single by Muddy Waters, first released 1955-06.",
+      "quality": "verified",
+      "date": "1955-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muddy Waters"
+        },
+        {
+          "label": "Released",
+          "value": "1955-06"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f52e30a8-1ab2-40c9-957a-97ad6649c6a9",
+      "sources": [
+        {
+          "title": "Manish Boy / Young Fashioned Ways – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f52e30a8-1ab2-40c9-957a-97ad6649c6a9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q1142455",
+          "url": "https://www.wikidata.org/wiki/Q1142455",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-cdd584cb-f2ad-4e2c-bbaa-ebd6fef96d35",
+      "category": "music",
+      "title": "Lullabies of Birdland — Ella Fitzgerald",
+      "summary": "Album by Ella Fitzgerald, first released 1955.",
+      "quality": "verified",
+      "date": "1955",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ella Fitzgerald"
+        },
+        {
+          "label": "Released",
+          "value": "1955"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cdd584cb-f2ad-4e2c-bbaa-ebd6fef96d35",
+      "sources": [
+        {
+          "title": "Lullabies of Birdland – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cdd584cb-f2ad-4e2c-bbaa-ebd6fef96d35",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q964176",
+          "url": "https://www.wikidata.org/wiki/Q964176",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "03Bd4HBqi4p3pRHsFWacwD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022ff257e5486f6b9f0eee69b9"
+    },
+    {
+      "id": "mb-39402cf4-888f-3af0-9d0c-0dc7e80baa35",
+      "category": "music",
+      "title": "Blue Moods — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1955.",
+      "quality": "verified",
+      "date": "1955",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1955"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/39402cf4-888f-3af0-9d0c-0dc7e80baa35",
+      "sources": [
+        {
+          "title": "Blue Moods – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/39402cf4-888f-3af0-9d0c-0dc7e80baa35",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q885776",
+          "url": "https://www.wikidata.org/wiki/Q885776",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6QNUsyQxf8merg8Sv696aI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02694e9db0a8c0076951f16289"
+    },
+    {
+      "id": "mb-8bcacecc-7fa4-4604-ac5f-d7493ff24741",
+      "category": "music",
+      "title": "Music for Torching — Billie Holiday",
+      "summary": "Album by Billie Holiday, first released 1955-10.",
+      "quality": "verified",
+      "date": "1955-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Billie Holiday"
+        },
+        {
+          "label": "Released",
+          "value": "1955-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8bcacecc-7fa4-4604-ac5f-d7493ff24741",
+      "sources": [
+        {
+          "title": "Music for Torching – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8bcacecc-7fa4-4604-ac5f-d7493ff24741",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q1954919",
+          "url": "https://www.wikidata.org/wiki/Q1954919",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "127Jwx8NAD3DPnLDDucazY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0244c05536d7cf0319f761a944"
+    },
+    {
+      "id": "mb-29cd2950-3d0f-3367-a2a7-25acf89ca2cf",
+      "category": "music",
+      "title": "Sarah Vaughan — Sarah Vaughan",
+      "summary": "Album by Sarah Vaughan, first released 1955-04.",
+      "quality": "verified",
+      "date": "1955-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Sarah Vaughan"
+        },
+        {
+          "label": "Released",
+          "value": "1955-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/29cd2950-3d0f-3367-a2a7-25acf89ca2cf",
+      "sources": [
+        {
+          "title": "Sarah Vaughan – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/29cd2950-3d0f-3367-a2a7-25acf89ca2cf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q3950356",
+          "url": "https://www.wikidata.org/wiki/Q3950356",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-b8b3ba23-f96c-4a66-8f52-ec206adb6221",
+      "category": "music",
+      "title": "Jazz at Ann Arbor — Chet Baker Quartet",
+      "summary": "Album by Chet Baker Quartet, first released 1955.",
+      "quality": "verified",
+      "date": "1955",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chet Baker Quartet"
+        },
+        {
+          "label": "Released",
+          "value": "1955"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b8b3ba23-f96c-4a66-8f52-ec206adb6221",
+      "sources": [
+        {
+          "title": "Jazz at Ann Arbor – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b8b3ba23-f96c-4a66-8f52-ec206adb6221",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q17015295",
+          "url": "https://www.wikidata.org/wiki/Q17015295",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-a6493143-fe53-31e7-b48a-ad9f4a7059e3",
+      "category": "music",
+      "title": "Afro-Cuban — Kenny Dorham",
+      "summary": "Album by Kenny Dorham, first released 1955-10.",
+      "quality": "verified",
+      "date": "1955-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kenny Dorham"
+        },
+        {
+          "label": "Released",
+          "value": "1955-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a6493143-fe53-31e7-b48a-ad9f4a7059e3",
+      "sources": [
+        {
+          "title": "Afro-Cuban – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a6493143-fe53-31e7-b48a-ad9f4a7059e3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q2521381",
+          "url": "https://www.wikidata.org/wiki/Q2521381",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7hPFS8GU0hBHZGR01y74mI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02259e4b6b4b9dfa057f00e4b5"
+    },
+    {
+      "id": "mb-c2ee4be6-8e36-3fe3-80fe-e207ea88cdc4",
+      "category": "music",
+      "title": "Julie Is Her Name — Julie London",
+      "summary": "Album by Julie London, first released 1955-12.",
+      "quality": "verified",
+      "date": "1955-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Julie London"
+        },
+        {
+          "label": "Released",
+          "value": "1955-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c2ee4be6-8e36-3fe3-80fe-e207ea88cdc4",
+      "sources": [
+        {
+          "title": "Julie Is Her Name – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c2ee4be6-8e36-3fe3-80fe-e207ea88cdc4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q6308277",
+          "url": "https://www.wikidata.org/wiki/Q6308277",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6hDZjN3iWJ95RIXnxbiG1P",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02320b023f0b74149959eb8069"
+    },
+    {
+      "id": "mb-96242a84-f45f-351c-8396-fe38fe5ab060",
+      "category": "music",
+      "title": "Nica’s Tempo — Gigi Gryce",
+      "summary": "Album by Gigi Gryce, first released 1955.",
+      "quality": "verified",
+      "date": "1955",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Gigi Gryce"
+        },
+        {
+          "label": "Released",
+          "value": "1955"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/96242a84-f45f-351c-8396-fe38fe5ab060",
+      "sources": [
+        {
+          "title": "Nica’s Tempo – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/96242a84-f45f-351c-8396-fe38fe5ab060",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q1649640",
+          "url": "https://www.wikidata.org/wiki/Q1649640",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4bGLP3RYYu2qsWiw0MYmLy",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023bc16385bfceb8ce3a1f1357"
+    },
+    {
+      "id": "mb-c7a0e784-4dfc-4720-8f0b-8c2712157c74",
+      "category": "music",
+      "title": "Shake, Rattle and Roll — Bill Haley and His Comets",
+      "summary": "Album by Bill Haley and His Comets, first released 1955-05-23.",
+      "quality": "verified",
+      "date": "1955-05-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bill Haley and His Comets"
+        },
+        {
+          "label": "Released",
+          "value": "1955-05-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c7a0e784-4dfc-4720-8f0b-8c2712157c74",
+      "sources": [
+        {
+          "title": "Shake, Rattle and Roll – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c7a0e784-4dfc-4720-8f0b-8c2712157c74",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:09.588Z"
+        },
+        {
+          "title": "Wikidata Q1954203",
+          "url": "https://www.wikidata.org/wiki/Q1954203",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1jGc2KpGWj9L38d7GOmMqH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bfcebff21a0c2f13e4a7ab29"
+    }
+  ]
+}

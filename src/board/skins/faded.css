@@ -1,0 +1,32 @@
+/* Skin "faded" (1940s–50s): an older cork, brass
+   drawing pins, twine, typed title strips under yellowed tape, a manila
+   year card and an onionskin slip. Only rules under [data-skin="faded"]. */
+.yb [data-skin="faded"] {
+  /* Dark: a drawer opened at night; the lamp barely reaches it. */
+  --cork-lamp: 0.2;
+  --cork-vignette: rgba(14, 7, 0, 0.7);
+  --lamp-light: 0.26;
+  & .cork::before {
+    content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background: #9a7650; mix-blend-mode: color; opacity: 0.6;
+  }
+  & .thread path { stroke: #c9b48c; stroke-width: 1.3; }
+
+  & .slot > .tack {
+    width: 20px; height: 20px; top: -10px; left: calc(50% - 10px);
+    background: radial-gradient(circle at 38% 34%, #f4dc9a 0 10%, #b8913a 40%, #7a5a1e 100%);
+    box-shadow: 1px 2px 2px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(60, 40, 10, 0.5);
+  }
+
+  & .tag {
+    padding: 5px 12px 4px; background: #efe4c4; color: #2b1f17; rotate: -1.5deg;
+    font: 400 16px/1.25 var(--font-ui); letter-spacing: 0.02em; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+  }
+  & .tag::before {
+    content: ""; position: absolute; left: -10px; top: 50%; width: 30px; height: 15px; translate: 0 -50%; rotate: -38deg;
+    background: rgba(226, 196, 120, 0.55); box-shadow: 0 0 0 1px rgba(160, 120, 50, 0.18);
+  }
+
+  & .year { background: linear-gradient(170deg, #e8d6a6, #d7c08a); }
+  & .year h1 { color: #2b1f17; }
+}

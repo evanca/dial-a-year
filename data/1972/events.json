@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "year": 1972,
+  "topic": "events",
+  "contentVersion": "0ff4e09f5a0c",
+  "generatedAt": "2026-11-07T19:16:33.053Z",
+  "artifacts": [
+    {
+      "id": "wp-1972-bf29c7a729",
+      "category": "events",
+      "title": "Tripura, part of the former independent Twipra Kingdom, becomes a full state of India.",
+      "summary": "Tripura, part of the former independent Twipra Kingdom, becomes a full state of India.",
+      "quality": "single-source",
+      "date": "1972-01-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-01-21"
+        },
+        {
+          "label": "About",
+          "value": "Tripura"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tripura",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-ef3506cdb4",
+      "category": "events",
+      "title": "The 1972 Winter Olympics are held in Sapporo, Japan.",
+      "summary": "The 1972 Winter Olympics are held in Sapporo, Japan.",
+      "quality": "verified",
+      "date": "1972-02-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-02-03"
+        },
+        {
+          "label": "About",
+          "value": "1972 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1972_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q9646",
+          "url": "https://www.wikidata.org/wiki/Q9646",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-a964837cbd",
+      "category": "events",
+      "title": "\"Après toi\" sung by Vicky Leandros (music by Klaus Munro & Mario Panas, lyric by Klaus Munro & Yves Dessca) wins the Eurovision Song…",
+      "summary": "\"Après toi\" sung by Vicky Leandros (music by Klaus Munro & Mario Panas, lyric by Klaus Munro & Yves Dessca) wins the Eurovision Song Contest 1972 (staged in Edinburgh) for Luxembourg.",
+      "quality": "verified",
+      "date": "1972-03-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-03-25"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1972"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1972",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q211942",
+          "url": "https://www.wikidata.org/wiki/Q211942",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-3fcca32b7e",
+      "category": "events",
+      "title": "The fourth anniversary of the Broadway musical Hair is celebrated with a free concert at a Central Park bandshell…",
+      "summary": "The fourth anniversary of the Broadway musical Hair is celebrated with a free concert at a Central Park bandshell, followed by dinner at the Four Seasons. There, 13 Black Panther protesters and the show's co-author, Jim Rado, are arrested for disturbing the peace and for using marijuana.",
+      "quality": "single-source",
+      "date": "1972-04-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-04-29"
+        },
+        {
+          "label": "About",
+          "value": "Black Panther Party"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Black_Panther_Party_%28emblem%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Black Panther Party",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Black_Panther_Party_(emblem).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABlack_Panther_Party_(emblem).png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Black_Panther_Party",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-0b526b7a7e",
+      "category": "events",
+      "title": "The Dominion of Ceylon becomes the republic of Sri Lanka under prime minister Sirimavo Bandaranaike, when its new constitution is ratified.",
+      "summary": "The Dominion of Ceylon becomes the republic of Sri Lanka under prime minister Sirimavo Bandaranaike, when its new constitution is ratified.",
+      "quality": "single-source",
+      "date": "1972-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-05-22"
+        },
+        {
+          "label": "About",
+          "value": "Sri Lanka"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/960px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Sri Lanka",
+          "rights": "Public domain · Original: Sri Lanka Vectorization: Zscout370, Mike Rohsopht",
+          "source": {
+            "title": "File:Flag_of_Sri_Lanka.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Sri_Lanka.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sri_Lanka",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-61be6f8521",
+      "category": "events",
+      "title": "Watergate scandal: Five White House operatives are arrested for burgling the offices of the Democratic National Committee.",
+      "summary": "Watergate scandal: Five White House operatives are arrested for burgling the offices of the Democratic National Committee.",
+      "quality": "verified",
+      "date": "1972-06-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-06-17"
+        },
+        {
+          "label": "About",
+          "value": "Watergate scandal"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Watergate_complex.jpg/960px-Watergate_complex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Watergate scandal",
+          "rights": "Public domain · U.S. District Court for the District of Columbia",
+          "source": {
+            "title": "File:Watergate_complex.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWatergate_complex.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Watergate_scandal",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q42761",
+          "url": "https://www.wikidata.org/wiki/Q42761",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-84a2e1173e",
+      "category": "events",
+      "title": "The International Time Bureau adds the first leap second (23:59:60) of this year to Coordinated Universal Time (UTC).",
+      "summary": "The International Time Bureau adds the first leap second (23:59:60) of this year to Coordinated Universal Time (UTC).",
+      "quality": "verified",
+      "date": "1972-06-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-06-30"
+        },
+        {
+          "label": "About",
+          "value": "Leap second"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Leap_second",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q194230",
+          "url": "https://www.wikidata.org/wiki/Q194230",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-274aef4cb1",
+      "category": "events",
+      "title": "The McDonnell Douglas F-15 Eagle fighter aircraft makes its first flight in the United States.",
+      "summary": "The McDonnell Douglas F-15 Eagle fighter aircraft makes its first flight in the United States.",
+      "quality": "single-source",
+      "date": "1972-07-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-07-27"
+        },
+        {
+          "label": "About",
+          "value": "McDonnell Douglas F-15 Eagle"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-bf32dea731",
+      "category": "events",
+      "title": "Rhodesia is expelled by the International Olympic Committee for its racist policies.",
+      "summary": "Rhodesia is expelled by the International Olympic Committee for its racist policies.",
+      "quality": "single-source",
+      "date": "1972-08-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-08-22"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Flag_of_Rhodesia_%281968%E2%80%931979%29.svg/960px-Flag_of_Rhodesia_%281968%E2%80%931979%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Rhodesia",
+          "rights": "Public domain · Actarux (original)",
+          "source": {
+            "title": "File:Flag_of_Rhodesia_(1968–1979).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Rhodesia_(1968%E2%80%931979).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-02ea8ec1f9",
+      "category": "events",
+      "title": "The 1972 Summer Olympics are held in Munich, West Germany.",
+      "summary": "The 1972 Summer Olympics are held in Munich, West Germany.",
+      "quality": "verified",
+      "date": "1972-08-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-08-26"
+        },
+        {
+          "label": "About",
+          "value": "1972 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1972_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q8438",
+          "url": "https://www.wikidata.org/wiki/Q8438",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-5b0d55cea9",
+      "category": "events",
+      "title": "Atari in the United States release the production version of Pong…",
+      "summary": "Atari in the United States release the production version of Pong, one of the first video games to achieve widespread popularity in both the arcade and home console markets, devised by Nolan Bushnell and Allan Alcorn.",
+      "quality": "single-source",
+      "date": "1972-11-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-11-29"
+        },
+        {
+          "label": "About",
+          "value": "Pong"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pong",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1972-049cb1085e",
+      "category": "events",
+      "title": "Apollo 17 (Gene Cernan, Ronald Evans, Harrison Schmitt), the last crewed mission beyond low Earth orbit until the Artemis II lunar flyby…",
+      "summary": "Apollo 17 (Gene Cernan, Ronald Evans, Harrison Schmitt), the last crewed mission beyond low Earth orbit until the Artemis II lunar flyby in 2026, is launched to the Moon and The Blue Marble photograph of the Earth is taken. The mission also includes five mice.",
+      "quality": "single-source",
+      "date": "1972-12-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-12-07"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 17"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg/960px-Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Apollo 17",
+          "rights": "Public domain · Harrison Schmitt / Apollo 17",
+          "source": {
+            "title": "File:Eugene_Cernan_at_the_LM,_Apollo_17,_AS17-134-20378.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_17",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    }
+  ]
+}

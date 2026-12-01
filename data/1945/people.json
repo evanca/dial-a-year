@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "year": 1945,
+  "topic": "people",
+  "contentVersion": "87ff3e7250cc",
+  "generatedAt": "2026-11-07T19:10:03.618Z",
+  "artifacts": [
+    {
+      "id": "wd-q8007",
+      "category": "people",
+      "title": "Franklin Delano Roosevelt",
+      "summary": "Franklin Delano Roosevelt (January 30, 1882 – April 12, 1945), also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945. He is the longest-serving US president and the only one to have served more than two terms. His first two terms centered on combating the Great Depression, while his third and fourth focused on US involvement in World War II. A member of the Democratic Party, Roosevelt served in the New York State Senate from 1911 to 1913 and as the 44th governor of New York from 1929 to 1932.",
+      "quality": "verified",
+      "date": "1945-04-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-04-12"
+        },
+        {
+          "label": "Born",
+          "value": "1882"
+        },
+        {
+          "label": "Known as",
+          "value": "president of the United States from 1933 to 1945 (1882–1945)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/960px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Franklin D. Roosevelt",
+          "rights": "CC BY 2.0 · Leon Perskie",
+          "source": {
+            "title": "File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFDR-1944-Campaign-Portrait_(3x4_retouched%2C_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+      "sources": [
+        {
+          "title": "Wikidata Q8007",
+          "url": "https://www.wikidata.org/wiki/Q8007",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Franklin D. Roosevelt – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q23559",
+      "category": "people",
+      "title": "Benito Mussolini",
+      "summary": "Benito Amilcare Andrea Mussolini (29 July 1883 – 28 April 1945) was a fascist dictator who was the prime minister of Italy from 1922 until his deposition in 1943. Known as Il Duce during his rule, he established a totalitarian dictatorship led by the National Fascist Party (PNF) in the Kingdom of Italy. Born in Predappio, Mussolini worked as a journalist for the Italian Socialist Party (PSI) newspaper Avanti!.",
+      "quality": "verified",
+      "date": "1945-04-28",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-04-28"
+        },
+        {
+          "label": "Born",
+          "value": "1883"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime minister of Italy from 1922 to 1943"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Benito Mussolini",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Mussolini_mezzobusto.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMussolini_mezzobusto.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+      "sources": [
+        {
+          "title": "Wikidata Q23559",
+          "url": "https://www.wikidata.org/wiki/Q23559",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Benito Mussolini – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q4583",
+      "category": "people",
+      "title": "Anne Frank",
+      "summary": "Annelies Marie Frank (12 June 1929 – c. February or March 1945) was a German-born Jewish diarist and Holocaust victim. She gained worldwide notability posthumously for keeping a diary documenting her life in hiding during the German occupation of the Netherlands. In the diary, she regularly described her family's everyday life in their hiding place in a secret annex in Amsterdam from 1942 until their arrest in 1944.",
+      "quality": "partial",
+      "date": "1945-02",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-02"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "German-born Dutch Jewish diarist and Holocaust victim (1929–1945)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg/960px-Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Anne Frank",
+          "rights": "Public domain · Unknown photographer",
+          "source": {
+            "title": "File:Anne_Frank_passport_photo,_May_1942_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnne_Frank_passport_photo%2C_May_1942_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anne_Frank",
+      "sources": [
+        {
+          "title": "Wikidata Q4583",
+          "url": "https://www.wikidata.org/wiki/Q4583",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Anne Frank – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q41749",
+      "category": "people",
+      "title": "Joseph Goebbels",
+      "summary": "Paul Joseph Goebbels (29 October 1897 – 1 May 1945) was a German politician and philologist who was the Gauleiter (district leader) of Berlin, chief propagandist for the Nazi Party, and then Reich Minister of Propaganda from 1933 until his suicide in 1945. He was one of Adolf Hitler's closest and most devoted followers and was known for his skills in public speaking and his extreme antisemitism which was evident in his publicly voiced views. He advocated progressively harsher discrimination, including the extermination of Jews and other groups in the Holocaust.",
+      "quality": "verified",
+      "date": "1945-05-01",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-05-01"
+        },
+        {
+          "label": "Born",
+          "value": "1897"
+        },
+        {
+          "label": "Known as",
+          "value": "Nazi politician and Propaganda Minister (1897–1945)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bundesarchiv_Bild_146-1968-101-20A%2C_Joseph_Goebbels_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Joseph Goebbels",
+          "rights": "CC BY-SA 3.0 de · Heinrich Hoffmann",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels_(cropped)(b).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1968-101-20A%2C_Joseph_Goebbels_(cropped)(b).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Joseph_Goebbels",
+      "sources": [
+        {
+          "title": "Wikidata Q41749",
+          "url": "https://www.wikidata.org/wiki/Q41749",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Joseph Goebbels – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Goebbels",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q43067",
+      "category": "people",
+      "title": "Heinrich Himmler",
+      "summary": "Heinrich Luitpold Himmler (7 October 1900 – 23 May 1945) was a German Nazi politician, police administrator, and military leader. He was the fourth and longest-serving Reichsführer of the Schutzstaffel (Protection Squadron; SS), serving from 1929 to 1945. He was a leading member of the Nazi Party and one of the most powerful figures in Nazi Germany.",
+      "quality": "verified",
+      "date": "1945-05-23",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-05-23"
+        },
+        {
+          "label": "Born",
+          "value": "1900"
+        },
+        {
+          "label": "Known as",
+          "value": "German Nazi politician; leader of the German SS & main architect of the Holocaust (1900-1945)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Heinrich_Himmler_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Heinrich Himmler",
+          "rights": "CC BY-SA 3.0 de · Friedrich Franz Bauer",
+          "source": {
+            "title": "File:Heinrich_Himmler_(3x4_cropped)_(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHeinrich_Himmler_(3x4_cropped)_(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Heinrich_Himmler",
+      "sources": [
+        {
+          "title": "Wikidata Q43067",
+          "url": "https://www.wikidata.org/wiki/Q43067",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Heinrich Himmler – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinrich_Himmler",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q134982",
+      "category": "people",
+      "title": "David Lloyd George",
+      "summary": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor (17 January 1863 – 26 March 1945), was Prime Minister of the United Kingdom from 1916 to 1922. A Liberal Party politician from Wales, he was known for leading the United Kingdom during the First World War, for social-reform policies, for his role in the Paris Peace Conference, and for negotiating the establishment of the Irish Free State. Born in Chorlton-on-Medlock, Manchester, and raised in Llanystumdwy, Lloyd George gained a reputation as an orator and proponent of a Welsh blend of radical Liberal ideas that included support for Welsh devolution, the disestablishment of the Church of England in Wales, equality for labourers and tenant farmers, and reform of land ownership.",
+      "quality": "verified",
+      "date": "1945-03-26",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-03-26"
+        },
+        {
+          "label": "Born",
+          "value": "1863"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime Minister of the United Kingdom from 1916 to 1922"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/David_Lloyd_George.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "David Lloyd George",
+          "rights": "Public domain · Harris Ewing",
+          "source": {
+            "title": "File:David_Lloyd_George.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADavid_Lloyd_George.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+      "sources": [
+        {
+          "title": "Wikidata Q134982",
+          "url": "https://www.wikidata.org/wiki/Q134982",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "David Lloyd George – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83326",
+      "category": "people",
+      "title": "Béla Bartók",
+      "summary": "Béla Viktor János Bartók (25 March 1881 – 26 September 1945) was a Hungarian composer, pianist and ethnomusicologist. He is considered one of the most important composers of the 20th century; he and Franz Liszt are regarded as Hungary's greatest composers. Among his notable works are the opera Bluebeard's Castle, the ballet The Miraculous Mandarin, Music for Strings, Percussion and Celesta, the Concerto for Orchestra and six string quartets.",
+      "quality": "verified",
+      "date": "1945-09-26",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-09-26"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "Hungarian composer and pianist (1881–1945)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bart%C3%B3k_B%C3%A9la_1927.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Béla Bartók",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Bartók_Béla_1927.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABart%C3%B3k_B%C3%A9la_1927.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k",
+      "sources": [
+        {
+          "title": "Wikidata Q83326",
+          "url": "https://www.wikidata.org/wiki/Q83326",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Béla Bartók – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q200639",
+      "category": "people",
+      "title": "Paul Valéry",
+      "summary": "Ambroise Paul Toussaint Jules Valéry (30 October 1871 – 20 July 1945) was a French poet, essayist, and philosopher. In addition to his poetry and fiction (drama and dialogues), his interests included aphorisms on art, history, letters, music, and current events. Valéry was nominated for the Nobel Prize in Literature in 12 different years.",
+      "quality": "verified",
+      "date": "1945-07-20",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-07-20"
+        },
+        {
+          "label": "Born",
+          "value": "1871"
+        },
+        {
+          "label": "Known as",
+          "value": "French poet, essayist, and philosopher (1871–1945)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Paul_Val%C3%A9ry_-_photo_Henri_Manuel.jpg/960px-Paul_Val%C3%A9ry_-_photo_Henri_Manuel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Paul Valéry",
+          "rights": "Public domain · Henri Manuel",
+          "source": {
+            "title": "File:Paul_Valéry_-_photo_Henri_Manuel.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APaul_Val%C3%A9ry_-_photo_Henri_Manuel.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Paul_Val%C3%A9ry",
+      "sources": [
+        {
+          "title": "Wikidata Q200639",
+          "url": "https://www.wikidata.org/wiki/Q200639",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Paul Valéry – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Val%C3%A9ry",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76433",
+      "category": "people",
+      "title": "Eva Braun",
+      "summary": "Eva Anna Paula Hitler (née Braun; 6 February 1912 – 30 April 1945) was a German photographer who was Adolf Hitler's longtime companion, and, briefly, his wife — they had been married for just under two days before they both committed suicide. Braun, then age 17, met Hitler, who was 40, in Munich in 1929. She was an assistant and model for Hitler's personal photographer, Heinrich Hoffmann.",
+      "quality": "verified",
+      "date": "1945-04-30",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-04-30"
+        },
+        {
+          "label": "Born",
+          "value": "1912"
+        },
+        {
+          "label": "Known as",
+          "value": "photographer, longtime companion and later wife of Adolf Hitler (1912–1945)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Eva_Braun_portrait_-_1_of_3_%28242-EB-26-01%29.jpg/960px-Eva_Braun_portrait_-_1_of_3_%28242-EB-26-01%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eva Braun",
+          "rights": "Public domain · Studio of Heinrich Hoffmann",
+          "source": {
+            "title": "File:Eva_Braun_portrait_-_1_of_3_(242-EB-26-01).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEva_Braun_portrait_-_1_of_3_(242-EB-26-01).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eva_Braun",
+      "sources": [
+        {
+          "title": "Wikidata Q76433",
+          "url": "https://www.wikidata.org/wiki/Q76433",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Eva Braun – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eva_Braun",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q186492",
+      "category": "people",
+      "title": "George S. Patton",
+      "summary": "George Smith Patton Jr. (11 November 1885 – 21 December 1945) was a general in the United States Army who commanded the Seventh Army in the Mediterranean Theater of World War II, then the Third Army in France and Germany after the Allied invasion of Normandy in June 1944. Born in 1885, Patton attended the Virginia Military Institute and the United States Military Academy at West Point.",
+      "quality": "verified",
+      "date": "1945-12-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-12-21"
+        },
+        {
+          "label": "Born",
+          "value": "1885"
+        },
+        {
+          "label": "Known as",
+          "value": "United States Army general (1885–1945)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/General_George_Patton_by_Robert_F._Cranston%2C_Lee_Elkins%2C_and_Harry_Warnecke%2C_1945%2C_color_carbro_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "George S. Patton",
+          "rights": "CC0 · Robert F. Cranston / Harry Warnecke",
+          "source": {
+            "title": "File:General_George_Patton_by_Robert_F._Cranston,_Lee_Elkins,_and_Harry_Warnecke,_1945,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeneral_George_Patton_by_Robert_F._Cranston%2C_Lee_Elkins%2C_and_Harry_Warnecke%2C_1945%2C_color_carbro_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/George_S._Patton",
+      "sources": [
+        {
+          "title": "Wikidata Q186492",
+          "url": "https://www.wikidata.org/wiki/Q186492",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "George S. Patton – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_S._Patton",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q182546",
+      "category": "people",
+      "title": "Robert H. Goddard",
+      "summary": "Robert Hutchings Goddard (October 5, 1882 – August 10, 1945) was an American physicist, inventor, and engineer credited with creating and building the world's first liquid-fueled rocket, which was successfully launched on March 16, 1926. By 1915 his pioneering work had dramatically improved the efficiency of the solid-fueled rocket, signaling the era of the modern rocket and innovation. He and his team launched 34 rockets between 1926 and 1941, achieving altitudes as high as 2.6 km (1.6 mi) and speeds as fast as 885 km/h (550 mph).",
+      "quality": "verified",
+      "date": "1945-08-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-08-10"
+        },
+        {
+          "label": "Born",
+          "value": "1882"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dr._Robert_H._Goddard_-_GPN-2002-000131.jpg/960px-Dr._Robert_H._Goddard_-_GPN-2002-000131.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Robert H. Goddard",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Dr._Robert_H._Goddard_-_GPN-2002-000131.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADr._Robert_H._Goddard_-_GPN-2002-000131.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Robert_H._Goddard",
+      "sources": [
+        {
+          "title": "Wikidata Q182546",
+          "url": "https://www.wikidata.org/wiki/Q182546",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Robert H. Goddard – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_H._Goddard",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q192111",
+      "category": "people",
+      "title": "Yun Ch'iho",
+      "summary": "Yun Ch'iho (23 January 1865 – 6 December 1945) was a Korean politician. His name is sometimes spelled Yun Tchi-Ho, his art name was Chwaong (좌옹), and his courtesy name was Sŏnghŭm (성흠). Yun was born a member of a prominent aristocratic (yangban) family.",
+      "quality": "verified",
+      "date": "1945-12-06",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1945-12-06"
+        },
+        {
+          "label": "Born",
+          "value": "1865"
+        },
+        {
+          "label": "Known as",
+          "value": "Korean independence activist (1864-1945)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yun_Ch'iho",
+      "sources": [
+        {
+          "title": "Wikidata Q192111",
+          "url": "https://www.wikidata.org/wiki/Q192111",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:24.821Z"
+        },
+        {
+          "title": "Yun Ch'iho – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yun_Ch'iho",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

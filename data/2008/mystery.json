@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 2008,
+  "topic": "mystery",
+  "contentVersion": "f8ed809d82bc",
+  "generatedAt": "2026-11-06T07:17:11.816Z",
+  "artifacts": [
+    {
+      "id": "ufo-ufo-sightings-in-the-united-kingdom",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Wales UFO sightings",
+      "summary": "Over the Bristol Channel, a South Wales Police helicopter took evasive actions to avoid what the crew described as a saucer-shaped UFO.",
+      "quality": "single-source",
+      "date": "2008-06-20",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2008-06-20"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United Kingdom; Various cities, Wales"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UFO_sightings_in_the_United_Kingdom",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "UFO sightings in the United Kingdom – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_the_United_Kingdom",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

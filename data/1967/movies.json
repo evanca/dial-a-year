@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1967,
+  "topic": "movies",
+  "contentVersion": "7291968674b4",
+  "generatedAt": "2026-11-07T19:15:06.952Z",
+  "artifacts": [
+    {
+      "id": "tmdb-41035",
+      "category": "movies",
+      "horror": true,
+      "title": "Torture Garden",
+      "summary": "A special sideshow torture exhibit has the power, according to showman Dr Diabolo, to warn people of foreseeable evil.",
+      "quality": "single-source",
+      "date": "1967-11-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-11-01"
+        },
+        {
+          "label": "Director",
+          "value": "Freddie Francis"
+        },
+        {
+          "label": "Starring",
+          "value": "Burgess Meredith, Jack Palance, Beverly Adams"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9DkIKppS5D7s2dgCegKl4ApAuxa.jpg",
+          "alt": "Poster for Torture Garden",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Torture Garden – TMDB",
+            "url": "https://www.themoviedb.org/movie/41035",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/41035",
+      "sources": [
+        {
+          "title": "Torture Garden – TMDB",
+          "url": "https://www.themoviedb.org/movie/41035",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9325",
+      "category": "movies",
+      "title": "The Jungle Book",
+      "summary": "The boy Mowgli makes his way to the man-village with Bagheera, the wise panther.",
+      "quality": "single-source",
+      "date": "1967-10-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-10-18"
+        },
+        {
+          "label": "Director",
+          "value": "Wolfgang Reitherman"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Reitherman, Phil Harris, Sebastian Cabot"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yN1kuupnPTLUprgfvC5WapgrxG4.jpg",
+          "alt": "Poster for The Jungle Book",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Jungle Book – TMDB",
+            "url": "https://www.themoviedb.org/movie/9325",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9325",
+      "sources": [
+        {
+          "title": "The Jungle Book – TMDB",
+          "url": "https://www.themoviedb.org/movie/9325",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-37247",
+      "category": "movies",
+      "title": "The Graduate",
+      "summary": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
+      "quality": "single-source",
+      "date": "1967-12-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-12-21"
+        },
+        {
+          "label": "Director",
+          "value": "Mike Nichols"
+        },
+        {
+          "label": "Starring",
+          "value": "Dustin Hoffman, Anne Bancroft, Katharine Ross"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8XaDpF0COV1MLsDirJMnxmYc1Wp.jpg",
+          "alt": "Poster for The Graduate",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Graduate – TMDB",
+            "url": "https://www.themoviedb.org/movie/37247",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/37247",
+      "sources": [
+        {
+          "title": "The Graduate – TMDB",
+          "url": "https://www.themoviedb.org/movie/37247",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-667",
+      "category": "movies",
+      "title": "You Only Live Twice",
+      "summary": "A mysterious spacecraft captures Russian and American space capsules and brings the two superpowers to the brink of war.",
+      "quality": "single-source",
+      "date": "1967-06-13",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-06-13"
+        },
+        {
+          "label": "Director",
+          "value": "Lewis Gilbert"
+        },
+        {
+          "label": "Starring",
+          "value": "Sean Connery, Akiko Wakabayashi, Mie Hama"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gIhS0VC7YzI8pj6zfS3KxsxV0dS.jpg",
+          "alt": "Poster for You Only Live Twice",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "You Only Live Twice – TMDB",
+            "url": "https://www.themoviedb.org/movie/667",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/667",
+      "sources": [
+        {
+          "title": "You Only Live Twice – TMDB",
+          "url": "https://www.themoviedb.org/movie/667",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-475",
+      "category": "movies",
+      "title": "Bonnie and Clyde",
+      "summary": "In the 1930s, bored waitress Bonnie Parker falls in love with an ex-con named Clyde Barrow, and together they start a violent crime spree throughout the country, stealing cars and robbing banks.",
+      "quality": "single-source",
+      "date": "1967-08-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-08-13"
+        },
+        {
+          "label": "Director",
+          "value": "Arthur Penn"
+        },
+        {
+          "label": "Starring",
+          "value": "Warren Beatty, Faye Dunaway, Michael J. Pollard"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sCSQFK9kMsprT4jgWqgw82dT6WI.jpg",
+          "alt": "Poster for Bonnie and Clyde",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bonnie and Clyde – TMDB",
+            "url": "https://www.themoviedb.org/movie/475",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/475",
+      "sources": [
+        {
+          "title": "Bonnie and Clyde – TMDB",
+          "url": "https://www.themoviedb.org/movie/475",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-903",
+      "category": "movies",
+      "title": "Cool Hand Luke",
+      "summary": "When petty criminal Luke Jackson is sentenced to two years in a Florida prison farm, he doesn't play by the rules of either the sadistic warden or the yard's resident heavy, Dragline, who ends up admiring the new guy's unbreakable will.",
+      "quality": "single-source",
+      "date": "1967-11-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-11-01"
+        },
+        {
+          "label": "Director",
+          "value": "Stuart Rosenberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Paul Newman, George Kennedy, Luke Askew"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4ykzTiHKLamh3eZJ8orVICtU2Jp.jpg",
+          "alt": "Poster for Cool Hand Luke",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cool Hand Luke – TMDB",
+            "url": "https://www.themoviedb.org/movie/903",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/903",
+      "sources": [
+        {
+          "title": "Cool Hand Luke – TMDB",
+          "url": "https://www.themoviedb.org/movie/903",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1654",
+      "category": "movies",
+      "title": "The Dirty Dozen",
+      "summary": "12 American military prisoners in World War II are ordered to infiltrate a well-guarded enemy château and kill the Nazi officers vacationing there.",
+      "quality": "single-source",
+      "date": "1967-06-15",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-06-15"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Aldrich"
+        },
+        {
+          "label": "Starring",
+          "value": "Lee Marvin, Ernest Borgnine, Charles Bronson"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tFWWsuhp22zJ6OG6QepJIiPUfeF.jpg",
+          "alt": "Poster for The Dirty Dozen",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Dirty Dozen – TMDB",
+            "url": "https://www.themoviedb.org/movie/1654",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1654",
+      "sources": [
+        {
+          "title": "The Dirty Dozen – TMDB",
+          "url": "https://www.themoviedb.org/movie/1654",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5511",
+      "category": "movies",
+      "title": "Le Samouraï",
+      "summary": "After carrying out a flawlessly planned hit, Jef Costello, a contract killer with samurai instincts, finds himself caught between a persistent police investigator and a ruthless employer, and not even his armor of fedora and trench coat can protect him.",
+      "quality": "single-source",
+      "date": "1967-10-25",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-10-25"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Pierre Melville"
+        },
+        {
+          "label": "Starring",
+          "value": "Alain Delon, François Périer, Nathalie Delon"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5Fa6o5nfUPEatQ9b3OwEvdEdR7T.jpg",
+          "alt": "Poster for Le Samouraï",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Le Samouraï – TMDB",
+            "url": "https://www.themoviedb.org/movie/5511",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5511",
+      "sources": [
+        {
+          "title": "Le Samouraï – TMDB",
+          "url": "https://www.themoviedb.org/movie/5511",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10633",
+      "category": "movies",
+      "title": "In the Heat of the Night",
+      "summary": "African-American Philadelphia police detective Virgil Tibbs is arrested on suspicion of murder by Bill Gillespie, the racist police chief of tiny Sparta, Mississippi.",
+      "quality": "single-source",
+      "date": "1967-08-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-08-02"
+        },
+        {
+          "label": "Director",
+          "value": "Norman Jewison"
+        },
+        {
+          "label": "Starring",
+          "value": "Sidney Poitier, Rod Steiger, Warren Oates"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qFpfALhprXmOAbA5upTNupZw8rq.jpg",
+          "alt": "Poster for In the Heat of the Night",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "In the Heat of the Night – TMDB",
+            "url": "https://www.themoviedb.org/movie/10633",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10633",
+      "sources": [
+        {
+          "title": "In the Heat of the Night – TMDB",
+          "url": "https://www.themoviedb.org/movie/10633",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1879",
+      "category": "movies",
+      "title": "Guess Who's Coming to Dinner",
+      "summary": "A couple's attitudes are challenged when their daughter brings home a fiancé who is black.",
+      "quality": "single-source",
+      "date": "1967-12-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1967-12-11"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kramer"
+        },
+        {
+          "label": "Starring",
+          "value": "Spencer Tracy, Sidney Poitier, Katharine Hepburn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fkHeYWahNbhxhuLefaAg553lYo5.jpg",
+          "alt": "Poster for Guess Who's Coming to Dinner",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Guess Who's Coming to Dinner – TMDB",
+            "url": "https://www.themoviedb.org/movie/1879",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:07.258Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1879",
+      "sources": [
+        {
+          "title": "Guess Who's Coming to Dinner – TMDB",
+          "url": "https://www.themoviedb.org/movie/1879",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:07.258Z"
+        }
+      ]
+    }
+  ]
+}

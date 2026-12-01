@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1972,
+  "topic": "movies",
+  "contentVersion": "a0c932da45b3",
+  "generatedAt": "2026-11-07T19:16:33.053Z",
+  "artifacts": [
+    {
+      "id": "tmdb-30566",
+      "category": "movies",
+      "horror": true,
+      "title": "Blacula",
+      "summary": "An 18th century African prince is turned into a vampire while visiting Transylvania.",
+      "quality": "single-source",
+      "date": "1972-08-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-08-25"
+        },
+        {
+          "label": "Director",
+          "value": "William Crain"
+        },
+        {
+          "label": "Starring",
+          "value": "William Marshall, Vonetta McGee, Denise Nicholas"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yLqtFeZfRPoUUzzro3ogCdobB6q.jpg",
+          "alt": "Poster for Blacula",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Blacula – TMDB",
+            "url": "https://www.themoviedb.org/movie/30566",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/30566",
+      "sources": [
+        {
+          "title": "Blacula – TMDB",
+          "url": "https://www.themoviedb.org/movie/30566",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-238",
+      "category": "movies",
+      "title": "The Godfather",
+      "summary": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family.",
+      "quality": "single-source",
+      "date": "1972-03-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-03-14"
+        },
+        {
+          "label": "Director",
+          "value": "Francis Ford Coppola"
+        },
+        {
+          "label": "Starring",
+          "value": "Marlon Brando, Al Pacino, James Caan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+          "alt": "Poster for The Godfather",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Godfather – TMDB",
+            "url": "https://www.themoviedb.org/movie/238",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/238",
+      "sources": [
+        {
+          "title": "The Godfather – TMDB",
+          "url": "https://www.themoviedb.org/movie/238",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-593",
+      "category": "movies",
+      "title": "Solaris",
+      "summary": "A psychologist is sent to a space station orbiting a planet called Solaris to investigate the death of a doctor and the mental problems of cosmonauts on the station.",
+      "quality": "single-source",
+      "date": "1972-03-20",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-03-20"
+        },
+        {
+          "label": "Director",
+          "value": "Andrei Tarkovsky"
+        },
+        {
+          "label": "Starring",
+          "value": "Natalya Bondarchuk, Donatas Banionis, Jüri Järvet"
+        },
+        {
+          "label": "Country",
+          "value": "SU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pgqj7QoBPWFLLKtLEpPmFYFRMgB.jpg",
+          "alt": "Poster for Solaris",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Solaris – TMDB",
+            "url": "https://www.themoviedb.org/movie/593",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/593",
+      "sources": [
+        {
+          "title": "Solaris – TMDB",
+          "url": "https://www.themoviedb.org/movie/593",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10669",
+      "category": "movies",
+      "title": "Deliverance",
+      "summary": "Intent on seeing the Cahulawassee River before it's turned into one huge lake, outdoor fanatic Lewis Medlock takes his friends on a river-rafting trip they'll never forget into the dangerous American back-country.",
+      "quality": "single-source",
+      "date": "1972-08-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-08-18"
+        },
+        {
+          "label": "Director",
+          "value": "John Boorman"
+        },
+        {
+          "label": "Starring",
+          "value": "Jon Voight, Burt Reynolds, Ned Beatty"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2TrAzNJlHyNYYSkQf6asg3rs2Xr.jpg",
+          "alt": "Poster for Deliverance",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Deliverance – TMDB",
+            "url": "https://www.themoviedb.org/movie/10669",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10669",
+      "sources": [
+        {
+          "title": "Deliverance – TMDB",
+          "url": "https://www.themoviedb.org/movie/10669",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9462",
+      "category": "movies",
+      "title": "The Way of the Dragon",
+      "summary": "After a Chinese restaurant in Rome is threatened by the mafia, who will stop at nothing to acquire the property, the owner recruits a family friend in Hong Kong, kung fu expert Tang Lung, to help them defend their business.",
+      "quality": "single-source",
+      "date": "1972-12-30",
+      "country": "HK",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-12-30"
+        },
+        {
+          "label": "Director",
+          "value": "Bruce Lee"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Lee, Nora Miao, Chuck Norris"
+        },
+        {
+          "label": "Country",
+          "value": "HK"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/m7AIITQ624sfldI4SsX4htXPH1f.jpg",
+          "alt": "Poster for The Way of the Dragon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Way of the Dragon – TMDB",
+            "url": "https://www.themoviedb.org/movie/9462",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9462",
+      "sources": [
+        {
+          "title": "The Way of the Dragon – TMDB",
+          "url": "https://www.themoviedb.org/movie/9462",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2000",
+      "category": "movies",
+      "title": "Aguirre, the Wrath of God",
+      "summary": "A few decades after the destruction of the Inca Empire, a Spanish expedition led by the infamous Aguirre leaves the mountains of Peru and goes down the Amazon River in search of the lost city of El Dorado.",
+      "quality": "single-source",
+      "date": "1972-12-29",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-12-29"
+        },
+        {
+          "label": "Director",
+          "value": "Werner Herzog"
+        },
+        {
+          "label": "Starring",
+          "value": "Klaus Kinski, Helena Rojo, Del Negro"
+        },
+        {
+          "label": "Country",
+          "value": "DE"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zU1FLiGJw3m3iFrakwA0SzFvIPV.jpg",
+          "alt": "Poster for Aguirre, the Wrath of God",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Aguirre, the Wrath of God – TMDB",
+            "url": "https://www.themoviedb.org/movie/2000",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2000",
+      "sources": [
+        {
+          "title": "Aguirre, the Wrath of God – TMDB",
+          "url": "https://www.themoviedb.org/movie/2000",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1688",
+      "category": "movies",
+      "title": "Conquest of the Planet of the Apes",
+      "summary": "In a futuristic world that has embraced ape slavery, a chimpanzee named Caesar resurfaces after almost twenty years of hiding from the authorities, and prepares for a revolt against humanity.",
+      "quality": "single-source",
+      "date": "1972-06-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-06-29"
+        },
+        {
+          "label": "Director",
+          "value": "J. Lee Thompson"
+        },
+        {
+          "label": "Starring",
+          "value": "Roddy McDowall, Don Murray, Ricardo Montalban"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tzKZRY2opw5MruSkevffgT5ocun.jpg",
+          "alt": "Poster for Conquest of the Planet of the Apes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Conquest of the Planet of the Apes – TMDB",
+            "url": "https://www.themoviedb.org/movie/1688",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1688",
+      "sources": [
+        {
+          "title": "Conquest of the Planet of the Apes – TMDB",
+          "url": "https://www.themoviedb.org/movie/1688",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11713",
+      "category": "movies",
+      "title": "Fist of Fury",
+      "summary": "During the Japanese occupation of Shanghai, Chen Zhen, the star pupil of a recently-deceased martial arts teacher battles a Japanese dojo which seeks the demise of his fighting school.",
+      "quality": "single-source",
+      "date": "1972-03-22",
+      "country": "HK",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-03-22"
+        },
+        {
+          "label": "Director",
+          "value": "Lo Wei"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Lee, Nora Miao, Maria Yi"
+        },
+        {
+          "label": "Country",
+          "value": "HK"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lWvugPXx0fuVRoNRq96q1PiMnbP.jpg",
+          "alt": "Poster for Fist of Fury",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fist of Fury – TMDB",
+            "url": "https://www.themoviedb.org/movie/11713",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11713",
+      "sources": [
+        {
+          "title": "Fist of Fury – TMDB",
+          "url": "https://www.themoviedb.org/movie/11713",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-551",
+      "category": "movies",
+      "title": "The Poseidon Adventure",
+      "summary": "When their ocean liner capsizes, a group of passengers struggle to survive and escape.",
+      "quality": "single-source",
+      "date": "1972-12-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-12-01"
+        },
+        {
+          "label": "Director",
+          "value": "Ronald Neame"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Hackman, Ernest Borgnine, Stella Stevens"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rKLuf43xJyLZ0eg57yKKXomMEr1.jpg",
+          "alt": "Poster for The Poseidon Adventure",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Poseidon Adventure – TMDB",
+            "url": "https://www.themoviedb.org/movie/551",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/551",
+      "sources": [
+        {
+          "title": "The Poseidon Adventure – TMDB",
+          "url": "https://www.themoviedb.org/movie/551",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10784",
+      "category": "movies",
+      "title": "Cabaret",
+      "summary": "Inside the Kit Kat Club of 1931 Berlin, starry-eyed singer Sally Bowles and an impish emcee sound the clarion call to decadent fun, while outside a certain political party grows into a brutal force.",
+      "quality": "single-source",
+      "date": "1972-02-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1972-02-13"
+        },
+        {
+          "label": "Director",
+          "value": "Bob Fosse"
+        },
+        {
+          "label": "Starring",
+          "value": "Liza Minnelli, Michael York, Helmut Griem"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fMhOeJ2TvuY46iYGmsowhgRXfnr.jpg",
+          "alt": "Poster for Cabaret",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cabaret – TMDB",
+            "url": "https://www.themoviedb.org/movie/10784",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:33.380Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10784",
+      "sources": [
+        {
+          "title": "Cabaret – TMDB",
+          "url": "https://www.themoviedb.org/movie/10784",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:33.380Z"
+        }
+      ]
+    }
+  ]
+}

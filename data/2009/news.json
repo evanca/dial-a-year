@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "year": 2009,
+  "topic": "news",
+  "contentVersion": "0679d96a0cf9",
+  "generatedAt": "2026-11-07T19:27:51.315Z",
+  "artifacts": [
+    {
+      "id": "hl-2009-71448ad3bc",
+      "category": "news",
+      "title": "Annular Solar Eclipse Takes Place over the Indian Ocean",
+      "summary": "An annular solar eclipse takes place over the Indian Ocean, the 50th solar eclipse of Saros cycle 131.",
+      "quality": "verified",
+      "date": "2009-01-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-01-26"
+        },
+        {
+          "label": "Byline",
+          "value": "January 26, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "Solar eclipse of January 26, 2009"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Solar_eclipse_of_January_26%2C_2009",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        },
+        {
+          "title": "Wikidata Q1556090",
+          "url": "https://www.wikidata.org/wiki/Q1556090",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-8f401e35ba",
+      "category": "news",
+      "title": "Jóhanna Sigurðardóttir Appointed as the New Prime Minister of Iceland",
+      "summary": "Jóhanna Sigurðardóttir is appointed as the new Prime Minister of Iceland, becoming the world's first openly lesbian head of government.",
+      "quality": "single-source",
+      "date": "2009-02-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-02-01"
+        },
+        {
+          "label": "Byline",
+          "value": "February 1, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "Lesbian"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lesbian",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-157685d039",
+      "category": "news",
+      "title": "Rachel Crandall Crocker Founds the International Transgender Day of Visibility",
+      "summary": "Rachel Crandall Crocker founds the International Transgender Day of Visibility.",
+      "quality": "single-source",
+      "date": "2009-03-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-03-31"
+        },
+        {
+          "label": "Byline",
+          "value": "March 31, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "International Transgender Day of Visibility"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Transgender_Day_of_Visibility",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-25a07b2ca1",
+      "category": "news",
+      "title": "North Korea Launches a Rocket",
+      "summary": "North Korea launches a rocket from its Tonghae Satellite Launching Ground, which it says is carrying the Kwangmyŏngsŏng-2 satellite, prompting an emergency meeting of the United Nations Security Council.",
+      "quality": "single-source",
+      "date": "2009-04-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-04-05"
+        },
+        {
+          "label": "Byline",
+          "value": "April 5, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "Kwangmyŏngsŏng-2"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-2",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-f8a621bd1a",
+      "category": "news",
+      "title": "AT&T Stadium, Home of the NFL’s Dallas Cowboys, Opens to the Public",
+      "summary": "AT&T Stadium, home of the NFL’s Dallas Cowboys, opens to the public",
+      "quality": "single-source",
+      "date": "2009-05-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-05-27"
+        },
+        {
+          "label": "Byline",
+          "value": "May 27, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "AT&T Stadium"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/AT%26T_Stadium",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-ff781f3bb4",
+      "category": "news",
+      "title": "NASA Launches the Lunar Reconnaissance Orbiter / LCROSS Probes to the Moon",
+      "summary": "NASA launches the Lunar Reconnaissance Orbiter / LCROSS probes to the Moon, the first American lunar mission since Lunar Prospector in 1998.",
+      "quality": "single-source",
+      "date": "2009-06-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-06-18"
+        },
+        {
+          "label": "Byline",
+          "value": "June 18, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "Lunar Reconnaissance Orbiter"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-9ee0c91e81",
+      "category": "news",
+      "title": "Public Memorial Service for Michael Jackson Held at Staples Center",
+      "summary": "A public memorial service for Michael Jackson is held at Staples Center. It is watched by over 2.5 billion people worldwide.",
+      "quality": "verified",
+      "date": "2009-07-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-07-07"
+        },
+        {
+          "label": "Byline",
+          "value": "July 7, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "Michael Jackson memorial service"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Michael_Jackson_memorial_service",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        },
+        {
+          "title": "Wikidata Q3315914",
+          "url": "https://www.wikidata.org/wiki/Q3315914",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-388f5174d3",
+      "category": "news",
+      "title": "The United Kingdom Imposes Direct Rule on the Turks and Caicos Islands",
+      "summary": "The United Kingdom imposes direct rule on the Turks and Caicos Islands after an inquiry that found evidence of government corruption.",
+      "quality": "single-source",
+      "date": "2009-08-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-08-14"
+        },
+        {
+          "label": "Byline",
+          "value": "August 14, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "Political corruption"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Political_corruption",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-b935f28a82",
+      "category": "news",
+      "title": "WikiLeaks Exposes the Contents of Kaupthing Bank's Internal Documents Prior",
+      "summary": "WikiLeaks exposes the contents of Kaupthing Bank's internal documents prior to the Icelandic Financial Crisis. These documents showed suspicious amounts of money were loaned to bank owners, and debts being written off.",
+      "quality": "single-source",
+      "date": "2009-09-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-09-22"
+        },
+        {
+          "label": "Byline",
+          "value": "September 22, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "WikiLeaks"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/WikiLeaks",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2009-cd2a36abbf",
+      "category": "news",
+      "title": "British Racing Driver Jenson Button Won His First Formula One World Championship",
+      "summary": "British racing driver Jenson Button won his first Formula One World Championship, driving for Brawn GP at the Brazilian Grand Prix.",
+      "quality": "single-source",
+      "date": "2009-10-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2009-10-18"
+        },
+        {
+          "label": "Byline",
+          "value": "October 18, 2009 · Wikipedia, events of 2009"
+        },
+        {
+          "label": "About",
+          "value": "Brawn GP"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Brawn_GP",
+      "sources": [
+        {
+          "title": "2009 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2009",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:52.345Z"
+        }
+      ]
+    }
+  ]
+}

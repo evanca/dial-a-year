@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1992,
+  "topic": "people",
+  "contentVersion": "1e144aeea47b",
+  "generatedAt": "2026-11-07T19:23:17.221Z",
+  "artifacts": [
+    {
+      "id": "wd-q4612",
+      "category": "people",
+      "title": "Marlene Dietrich",
+      "summary": "Marie Magdalene \"Marlene\" Dietrich (27 December 1901 – 6 May 1992) was a German and American actress and singer whose career spanned nearly seven decades. In 1920s Berlin, she performed on the stage and in silent films. Her performance as Lola Lola in Josef von Sternberg's The Blue Angel (1930) brought her international acclaim and a contract with Paramount Pictures.",
+      "quality": "verified",
+      "date": "1992-05-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-05-06"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "German and American actress and singer (1901–1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Marlene_Dietrich_in_No_Highway_%281951%29_%28Cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Marlene Dietrich",
+          "rights": "Public domain · Marlene_Dietrich_in_No_Highway_(1951).jpg : Twentieth Century Fox derivative work: TonyPolar ( talk )",
+          "source": {
+            "title": "File:Marlene_Dietrich_in_No_Highway_(1951)_(Cropped).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMarlene_Dietrich_in_No_Highway_(1951)_(Cropped).png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Marlene_Dietrich",
+      "sources": [
+        {
+          "title": "Wikidata Q4612",
+          "url": "https://www.wikidata.org/wiki/Q4612",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Marlene Dietrich – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marlene_Dietrich",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q34981",
+      "category": "people",
+      "title": "Isaac Asimov",
+      "summary": "Isaac Asimov ( AZ-im-ov; c. January 2, 1920 – April 6, 1992) was an American writer and professor of biochemistry at Boston University. During his lifetime, Asimov was considered one of the \"Big Three\" science fiction writers, along with Robert A. Heinlein and Arthur C. Clarke.",
+      "quality": "verified",
+      "date": "1992-04-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-04-06"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer and biochemist (1920–1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/960px-Isaac.Asimov01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Isaac Asimov",
+          "rights": "Public domain · Phillip Leonian [ 1 ] from New York World-Telegram Sun. [ 2 ]",
+          "source": {
+            "title": "File:Isaac.Asimov01.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIsaac.Asimov01.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Isaac_Asimov",
+      "sources": [
+        {
+          "title": "Wikidata Q34981",
+          "url": "https://www.wikidata.org/wiki/Q34981",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Isaac Asimov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isaac_Asimov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q8873",
+      "category": "people",
+      "title": "Satyajit Ray",
+      "summary": "Satyajit Ray (2 May 1921 – 23 April 1992) was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer. He is widely considered to be one of the greatest and most influential film directors in the history of cinema. He is celebrated for works including The Apu Trilogy (1955–1959), The Music Room (1958), The Big City (1963), Charulata (1964), and the Goopy–Bagha trilogy (1969–1992).",
+      "quality": "verified",
+      "date": "1992-04-23",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-04-23"
+        },
+        {
+          "label": "Born",
+          "value": "1921"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian filmmaker and writer (1921–1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Satyajit_Ray_in_New_York_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Satyajit Ray",
+          "rights": "CC BY-SA 4.0 · Dinu Alam Newyork",
+          "source": {
+            "title": "File:Satyajit_Ray_in_New_York_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASatyajit_Ray_in_New_York_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+      "sources": [
+        {
+          "title": "Wikidata Q8873",
+          "url": "https://www.wikidata.org/wiki/Q8873",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Satyajit Ray – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q2514",
+      "category": "people",
+      "title": "Willy Brandt",
+      "summary": "Willy Brandt (born Herbert Ernst Karl Frahm; 18 December 1913 – 8 October 1992) was a German politician and statesman who was leader of the Social Democratic Party of Germany (SPD) from 1964 to 1987 and concurrently served as the chancellor of West Germany from 1969 to 1974. He was awarded the Nobel Peace Prize in 1971 for his efforts to strengthen cooperation in Western Europe through the EEC and to achieve reconciliation between West Germany and the countries of Eastern Europe. He was the first Social Democratic chancellor since 1930.",
+      "quality": "verified",
+      "date": "1992-10-08",
+      "country": "NO",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-10-08"
+        },
+        {
+          "label": "Born",
+          "value": "1913"
+        },
+        {
+          "label": "Known as",
+          "value": "German politician (SPD), chancellor of West Germany (1969–1974) and Nobel Peace Prize laureate"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Willy Brandt",
+          "rights": "CC BY-SA 3.0 de · Engelbert Reineke",
+          "source": {
+            "title": "File:Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Willy_Brandt",
+      "sources": [
+        {
+          "title": "Wikidata Q2514",
+          "url": "https://www.wikidata.org/wiki/Q2514",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Willy Brandt – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Willy_Brandt",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1325",
+      "category": "people",
+      "title": "Friedrich Hayek",
+      "summary": "Friedrich August von Hayek (8 May 1899 – 23 March 1992) was an Austrian economist and philosopher. He is known for his contributions to political economy, political philosophy and intellectual history. Hayek shared the 1974 Nobel Memorial Prize in Economic Sciences with Gunnar Myrdal for work on money and economic fluctuations, and the interdependence of economic, social and institutional phenomena.",
+      "quality": "verified",
+      "date": "1992-03-23",
+      "country": "AT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-03-23"
+        },
+        {
+          "label": "Born",
+          "value": "1899"
+        },
+        {
+          "label": "Known as",
+          "value": "Austrian and British economist (1899–1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Friedrich_Hayek_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Friedrich Hayek",
+          "rights": "CC BY-SA 3.0 · The original uploader was DickClarkMises at English Wikipedia .",
+          "source": {
+            "title": "File:Friedrich_Hayek_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFriedrich_Hayek_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Friedrich_Hayek",
+      "sources": [
+        {
+          "title": "Wikidata Q1325",
+          "url": "https://www.wikidata.org/wiki/Q1325",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Friedrich Hayek – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Friedrich_Hayek",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q130873",
+      "category": "people",
+      "title": "Menachem Begin",
+      "summary": "Menachem Begin (16 August 1913 – 9 March 1992) was an Israeli politician who founded the political parties Herut and Likud and served as prime minister of Israel from 1977 to 1983. Before the creation of the state of Israel, Begin was the leader of the Zionist militant group Irgun, the Revisionist breakaway from the larger Jewish paramilitary organization Haganah. He proclaimed a revolt, on 1 February 1944, against the British mandatory government, which was opposed by the Jewish Agency.",
+      "quality": "verified",
+      "date": "1992-03-09",
+      "country": "PL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-03-09"
+        },
+        {
+          "label": "Born",
+          "value": "1913"
+        },
+        {
+          "label": "Known as",
+          "value": "Israeli politician and former Prime Minister (1913–1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Menachem_Begin_and_Cyrus_R._Vance_%28cropped%29_%282%29.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Menachem Begin",
+          "rights": "Public domain · MSGT DENHAM",
+          "source": {
+            "title": "File:Menachem_Begin_and_Cyrus_R._Vance_(cropped)_(2).JPEG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMenachem_Begin_and_Cyrus_R._Vance_(cropped)_(2).JPEG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Menachem_Begin",
+      "sources": [
+        {
+          "title": "Wikidata Q130873",
+          "url": "https://www.wikidata.org/wiki/Q130873",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Menachem Begin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Menachem_Begin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q199654",
+      "category": "people",
+      "title": "Barbara McClintock",
+      "summary": "Barbara McClintock (June 16, 1902 – September 2, 1992) was an American cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927. There, she started her career as the leader of the development of maize cytogenetics, the focus of her research for the rest of her life.",
+      "quality": "verified",
+      "date": "1992-09-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-09-02"
+        },
+        {
+          "label": "Born",
+          "value": "1902"
+        },
+        {
+          "label": "Known as",
+          "value": "American scientist and cytogeneticist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Barbara_McClintock_%281902-1992%29_shown_in_her_laboratory_in_1947.jpg/960px-Barbara_McClintock_%281902-1992%29_shown_in_her_laboratory_in_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Barbara McClintock",
+          "rights": "Public domain · Smithsonian Institution /Science Service; Restored by Adam Cuerden",
+          "source": {
+            "title": "File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABarbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+      "sources": [
+        {
+          "title": "Wikidata Q199654",
+          "url": "https://www.wikidata.org/wiki/Q199654",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Barbara McClintock – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q561147",
+      "category": "people",
+      "title": "Joan Fuster",
+      "summary": "Joan Fuster i Ortells (23 November 1922 – 21 June 1992) was an influential Catalan writer. He is considered a major writer in the Valencian language, and his work contributed to reinvigorate left-wing, pro-Catalan nationalism in Valencia during the Spanish transition to democracy. In his influential political essay Nosaltres, els valencians (1962) he coined the term Països Catalans (Catalan Countries) to refer to the Catalan-speaking territories.",
+      "quality": "verified",
+      "date": "1992-06-21",
+      "country": "ES",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-06-21"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "Spanish writer (1922–1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Joanfuster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Joan Fuster",
+          "rights": "CC BY-SA 3.0 · Manuel Boix",
+          "source": {
+            "title": "File:Joanfuster.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJoanfuster.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Joan_Fuster",
+      "sources": [
+        {
+          "title": "Wikidata Q561147",
+          "url": "https://www.wikidata.org/wiki/Q561147",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Joan Fuster – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joan_Fuster",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q150543",
+      "category": "people",
+      "title": "Alexander Dubček",
+      "summary": "Alexander Dubček (27 November 1921 – 7 November 1992) was a Slovak statesman who served as the First Secretary of the Presidium of the Central Committee of the Communist Party of Czechoslovakia (KSČ) (de facto leader of Czechoslovakia) from January 1968 to April 1969 and as Chairman of the Federal Assembly from 1989 to 1992 following the Velvet Revolution. He oversaw significant reforms to the communist system during a period that became known as the Prague Spring, but his reforms were reversed and he was eventually sidelined following the Warsaw Pact invasion in August 1968. Best known by the slogan \"Socialism with a human face\", Dubček led a process that accelerated cultural and economic liberalization in Czechoslovakia.",
+      "quality": "verified",
+      "date": "1992-11-07",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-11-07"
+        },
+        {
+          "label": "Born",
+          "value": "1921"
+        },
+        {
+          "label": "Known as",
+          "value": "first Secretary of the Czechoslovak Communist Party (1921-1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Portrait_of_Alexander_Dubcek_in_August_23rd%2C_1968_%28cropped%29.jpg/960px-Portrait_of_Alexander_Dubcek_in_August_23rd%2C_1968_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Alexander Dubček",
+          "rights": "CC0 · CTK",
+          "source": {
+            "title": "File:Portrait_of_Alexander_Dubcek_in_August_23rd,_1968_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Alexander_Dubcek_in_August_23rd%2C_1968_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alexander_Dub%C4%8Dek",
+      "sources": [
+        {
+          "title": "Wikidata Q150543",
+          "url": "https://www.wikidata.org/wiki/Q150543",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Alexander Dubček – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Dub%C4%8Dek",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q11641",
+      "category": "people",
+      "title": "Grace Hopper",
+      "summary": "Grace Brewster Hopper (née Murray; December 9, 1906 – January 1, 1992) was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming. Hopper was the first to devise the theory of machine-independent programming languages, and used this theory to develop the FLOW-MATIC programming language, which was a major influence on COBOL, an early high-level programming language still in use today.",
+      "quality": "verified",
+      "date": "1992-01-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-01-01"
+        },
+        {
+          "label": "Born",
+          "value": "1906"
+        },
+        {
+          "label": "Known as",
+          "value": "American computer scientist and United States Navy officer (1906–1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg/960px-Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Grace Hopper",
+          "rights": "Public domain · James S. Davis",
+          "source": {
+            "title": "File:Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACommodore_Grace_M._Hopper%2C_USN_(covered)_head_and_shoulders_crop.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Grace_Hopper",
+      "sources": [
+        {
+          "title": "Wikidata Q11641",
+          "url": "https://www.wikidata.org/wiki/Q11641",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Grace Hopper – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Grace_Hopper",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q6583188",
+      "category": "people",
+      "title": "Pumpuang Duangjan",
+      "summary": "Ramphueng Chithan (4 August 1961 – 13 June 1992), known professionally as Pumpuang Duangjan, was a Thai singer and actress. Honored as the \"Queen of Luk Thung\", she is one of the most celebrated luk thung vocalists in Thailand.",
+      "quality": "verified",
+      "date": "1992-06-13",
+      "country": "TH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-06-13"
+        },
+        {
+          "label": "Born",
+          "value": "1961"
+        },
+        {
+          "label": "Known as",
+          "value": "Thai female singer"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Signature_of_Pumpuang_Duangjan.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pumpuang Duangjan",
+          "rights": "Public domain · Ramphueng Chithan (1961–1992)",
+          "source": {
+            "title": "File:Signature_of_Pumpuang_Duangjan.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASignature_of_Pumpuang_Duangjan.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pumpuang_Duangjan",
+      "sources": [
+        {
+          "title": "Wikidata Q6583188",
+          "url": "https://www.wikidata.org/wiki/Q6583188",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Pumpuang Duangjan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pumpuang_Duangjan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q102664",
+      "category": "people",
+      "title": "Mikhail Tal",
+      "summary": "Mikhail Tal (9 November 1936 – 28 June 1992) was a Soviet Latvian chess grandmaster and the eighth World Chess Champion. He is considered a creative genius and is widely regarded as one of the most influential players in chess history. Tal played in an attacking and combinatorial style.",
+      "quality": "partial",
+      "date": "1992-06-27",
+      "country": "LV",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1992-06-27"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet-Latvian chess player (1936-1992)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mikhail_Tal_1962.jpg/960px-Mikhail_Tal_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mikhail Tal",
+          "rights": "CC BY-SA 3.0 nl · Harry Pot for Anefo ]]",
+          "source": {
+            "title": "File:Mikhail_Tal_1962.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMikhail_Tal_1962.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 nl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mikhail_Tal",
+      "sources": [
+        {
+          "title": "Wikidata Q102664",
+          "url": "https://www.wikidata.org/wiki/Q102664",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:29.294Z"
+        },
+        {
+          "title": "Mikhail Tal – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Tal",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

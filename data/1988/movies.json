@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1988,
+  "topic": "movies",
+  "contentVersion": "4cb6f075f50d",
+  "generatedAt": "2026-11-07T19:20:57.770Z",
+  "artifacts": [
+    {
+      "id": "tmdb-10585",
+      "category": "movies",
+      "horror": true,
+      "title": "Child's Play",
+      "summary": "After being shot in a toy store, a serial killer transfers his soul into a Good Guy doll.",
+      "quality": "single-source",
+      "date": "1988-11-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-11-09"
+        },
+        {
+          "label": "Director",
+          "value": "Tom Holland"
+        },
+        {
+          "label": "Starring",
+          "value": "Alex Vincent, Catherine Hicks, Brad Dourif"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wvpgvcWNkF2HLuTEMIM7K83MvZ.jpg",
+          "alt": "Poster for Child's Play",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Child's Play – TMDB",
+            "url": "https://www.themoviedb.org/movie/10585",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10585",
+      "sources": [
+        {
+          "title": "Child's Play – TMDB",
+          "url": "https://www.themoviedb.org/movie/10585",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-562",
+      "category": "movies",
+      "title": "Die Hard",
+      "summary": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war.",
+      "quality": "single-source",
+      "date": "1988-07-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-07-15"
+        },
+        {
+          "label": "Director",
+          "value": "John McTiernan"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Willis, Alan Rickman, Alexander Godunov"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+          "alt": "Poster for Die Hard",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Die Hard – TMDB",
+            "url": "https://www.themoviedb.org/movie/562",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/562",
+      "sources": [
+        {
+          "title": "Die Hard – TMDB",
+          "url": "https://www.themoviedb.org/movie/562",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8392",
+      "category": "movies",
+      "title": "My Neighbor Totoro",
+      "summary": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest.",
+      "quality": "single-source",
+      "date": "1988-04-16",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-04-16"
+        },
+        {
+          "label": "Director",
+          "value": "Hayao Miyazaki"
+        },
+        {
+          "label": "Starring",
+          "value": "Noriko Hidaka, Chika Sakamoto, Hitoshi Takagi"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+          "alt": "Poster for My Neighbor Totoro",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "My Neighbor Totoro – TMDB",
+            "url": "https://www.themoviedb.org/movie/8392",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8392",
+      "sources": [
+        {
+          "title": "My Neighbor Totoro – TMDB",
+          "url": "https://www.themoviedb.org/movie/8392",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4011",
+      "category": "movies",
+      "title": "Beetlejuice",
+      "summary": "A newly dead New England couple seeks help from a deranged demon exorcist to scare an affluent New York family out of their home.",
+      "quality": "single-source",
+      "date": "1988-03-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-03-30"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Alec Baldwin, Geena Davis, Winona Ryder"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nnl6OWkyPpuMm595hmAxNW3rZFn.jpg",
+          "alt": "Poster for Beetlejuice",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Beetlejuice – TMDB",
+            "url": "https://www.themoviedb.org/movie/4011",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4011",
+      "sources": [
+        {
+          "title": "Beetlejuice – TMDB",
+          "url": "https://www.themoviedb.org/movie/4011",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-380",
+      "category": "movies",
+      "title": "Rain Man",
+      "summary": "When car dealer Charlie Babbitt learns that his estranged father has died, he returns home to Cincinnati, where he discovers that he has a savant older brother named Raymond and that his father's $3 million fortune is being left to the mental institution in which Raymond lives.",
+      "quality": "single-source",
+      "date": "1988-12-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-12-12"
+        },
+        {
+          "label": "Director",
+          "value": "Barry Levinson"
+        },
+        {
+          "label": "Starring",
+          "value": "Dustin Hoffman, Tom Cruise, Valeria Golino"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iTNHwO896WKkaoPtpMMS74d8VNi.jpg",
+          "alt": "Poster for Rain Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rain Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/380",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/380",
+      "sources": [
+        {
+          "title": "Rain Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/380",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-856",
+      "category": "movies",
+      "title": "Who Framed Roger Rabbit",
+      "summary": "Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her.",
+      "quality": "single-source",
+      "date": "1988-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-06-22"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Zemeckis"
+        },
+        {
+          "label": "Starring",
+          "value": "Bob Hoskins, Christopher Lloyd, Joanna Cassidy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lYfRc57Kx9VgLZ48iulu0HKnM15.jpg",
+          "alt": "Poster for Who Framed Roger Rabbit",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Who Framed Roger Rabbit – TMDB",
+            "url": "https://www.themoviedb.org/movie/856",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/856",
+      "sources": [
+        {
+          "title": "Who Framed Roger Rabbit – TMDB",
+          "url": "https://www.themoviedb.org/movie/856",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-149",
+      "category": "movies",
+      "title": "Akira",
+      "summary": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop.",
+      "quality": "single-source",
+      "date": "1988-07-16",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-07-16"
+        },
+        {
+          "label": "Director",
+          "value": "Katsuhiro Otomo"
+        },
+        {
+          "label": "Starring",
+          "value": "Mitsuo Iwata, Nozomu Sasaki, Mami Koyama"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/neZ0ykEsPqxamsX6o5QNUFILQrz.jpg",
+          "alt": "Poster for Akira",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Akira – TMDB",
+            "url": "https://www.themoviedb.org/movie/149",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/149",
+      "sources": [
+        {
+          "title": "Akira – TMDB",
+          "url": "https://www.themoviedb.org/movie/149",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11216",
+      "category": "movies",
+      "title": "Cinema Paradiso",
+      "summary": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist.",
+      "quality": "single-source",
+      "date": "1988-11-17",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-11-17"
+        },
+        {
+          "label": "Director",
+          "value": "Giuseppe Tornatore"
+        },
+        {
+          "label": "Starring",
+          "value": "Philippe Noiret, Jacques Perrin, Marco Leonardi"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+          "alt": "Poster for Cinema Paradiso",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cinema Paradiso – TMDB",
+            "url": "https://www.themoviedb.org/movie/11216",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11216",
+      "sources": [
+        {
+          "title": "Cinema Paradiso – TMDB",
+          "url": "https://www.themoviedb.org/movie/11216",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9602",
+      "category": "movies",
+      "title": "Coming to America",
+      "summary": "An African prince decides it’s time for him to find a princess... and his mission leads him and his most loyal friend to Queens, New York.",
+      "quality": "single-source",
+      "date": "1988-06-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-06-29"
+        },
+        {
+          "label": "Director",
+          "value": "John Landis"
+        },
+        {
+          "label": "Starring",
+          "value": "Eddie Murphy, Shari Headley, Arsenio Hall"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/djRAvxyvvN2yqlJKDbT3uy4vOBw.jpg",
+          "alt": "Poster for Coming to America",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Coming to America – TMDB",
+            "url": "https://www.themoviedb.org/movie/9602",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9602",
+      "sources": [
+        {
+          "title": "Coming to America – TMDB",
+          "url": "https://www.themoviedb.org/movie/9602",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-37136",
+      "category": "movies",
+      "title": "The Naked Gun: From the Files of Police Squad!",
+      "summary": "When the bumbling Lieutenant Frank Drebin investigates events following the shooting of his partner, he stumbles upon an attempt to assassinate Queen Elizabeth II.",
+      "quality": "single-source",
+      "date": "1988-12-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1988-12-02"
+        },
+        {
+          "label": "Director",
+          "value": "David Zucker"
+        },
+        {
+          "label": "Starring",
+          "value": "Leslie Nielsen, Priscilla Presley, Ricardo Montalban"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zT0mhZqZQJE1gSY5Eg9qcGP4NYo.jpg",
+          "alt": "Poster for The Naked Gun: From the Files of Police Squad!",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Naked Gun: From the Files of Police Squad! – TMDB",
+            "url": "https://www.themoviedb.org/movie/37136",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:20:58.065Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/37136",
+      "sources": [
+        {
+          "title": "The Naked Gun: From the Files of Police Squad! – TMDB",
+          "url": "https://www.themoviedb.org/movie/37136",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:20:58.065Z"
+        }
+      ]
+    }
+  ]
+}

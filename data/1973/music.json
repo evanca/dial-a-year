@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "year": 1973,
+  "topic": "music",
+  "contentVersion": "eade77b8c277",
+  "generatedAt": "2026-11-06T18:46:05.186Z",
+  "artifacts": [
+    {
+      "id": "mb-f5093c06-23e3-404f-aeaa-40f72885ee3a",
+      "category": "music",
+      "title": "The Dark Side of the Moon — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1973-03-24.",
+      "quality": "partial",
+      "date": "1973-03-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1973-03-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f5093c06-23e3-404f-aeaa-40f72885ee3a",
+      "sources": [
+        {
+          "title": "The Dark Side of the Moon – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f5093c06-23e3-404f-aeaa-40f72885ee3a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q150901",
+          "url": "https://www.wikidata.org/wiki/Q150901",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2WT1pbYjLJciAR26yMebkH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d3709135d1005baa36939d80"
+    },
+    {
+      "id": "mb-810068af-2b3c-3e9c-b2ab-68a3f3e3787d",
+      "category": "music",
+      "title": "Queen — Queen",
+      "summary": "Album by Queen, first released 1973-07-13.",
+      "quality": "verified",
+      "date": "1973-07-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1973-07-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/810068af-2b3c-3e9c-b2ab-68a3f3e3787d",
+      "sources": [
+        {
+          "title": "Queen – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/810068af-2b3c-3e9c-b2ab-68a3f3e3787d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q193490",
+          "url": "https://www.wikidata.org/wiki/Q193490",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2hZTdsWsAqlgrYG6Nd6Egg",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021de3187680d052813e7fd4d0"
+    },
+    {
+      "id": "mb-9b5006e5-b276-3a05-bcdd-8d986842320b",
+      "category": "music",
+      "title": "Houses of the Holy — Led Zeppelin",
+      "summary": "Album by Led Zeppelin, first released 1973-03-28.",
+      "quality": "verified",
+      "date": "1973-03-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Led Zeppelin"
+        },
+        {
+          "label": "Released",
+          "value": "1973-03-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9b5006e5-b276-3a05-bcdd-8d986842320b",
+      "sources": [
+        {
+          "title": "Houses of the Holy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9b5006e5-b276-3a05-bcdd-8d986842320b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q211413",
+          "url": "https://www.wikidata.org/wiki/Q211413",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0GqpoHJREPp0iuXK3HzrHk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54"
+    },
+    {
+      "id": "mb-06b064b9-01e7-32d8-b585-86404584e795",
+      "category": "music",
+      "title": "Music & Me — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 1973-04-13.",
+      "quality": "verified",
+      "date": "1973-04-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1973-04-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/06b064b9-01e7-32d8-b585-86404584e795",
+      "sources": [
+        {
+          "title": "Music & Me – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/06b064b9-01e7-32d8-b585-86404584e795",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q44209",
+          "url": "https://www.wikidata.org/wiki/Q44209",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "19vhLDr0Fw8Lja1I8xVV09",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027c48b55eccb177de6b5d94b4"
+    },
+    {
+      "id": "mb-506764b9-89d4-357a-8c66-a9d0bf526fd1",
+      "category": "music",
+      "title": "Ring Ring — Björn, Benny & Agnetha, Frida",
+      "summary": "Album by Björn, Benny & Agnetha, Frida, first released 1973-03-26.",
+      "quality": "verified",
+      "date": "1973-03-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Björn, Benny & Agnetha, Frida"
+        },
+        {
+          "label": "Released",
+          "value": "1973-03-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/506764b9-89d4-357a-8c66-a9d0bf526fd1",
+      "sources": [
+        {
+          "title": "Ring Ring – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/506764b9-89d4-357a-8c66-a9d0bf526fd1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q656525",
+          "url": "https://www.wikidata.org/wiki/Q656525",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5fmvZgUFuUq1SnzT3S6y4o",
+      "spotifyAlbumId": "3Il2ad1NGO9zoY1FIVBuHD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02344de893922b3605a638d40f"
+    },
+    {
+      "id": "mb-d3f057b4-7e89-3018-9f84-9835ed9b4732",
+      "category": "music",
+      "title": "Tubular Bells — Mike Oldfield",
+      "summary": "Album by Mike Oldfield, first released 1973-05-25.",
+      "quality": "verified",
+      "date": "1973-05-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mike Oldfield"
+        },
+        {
+          "label": "Released",
+          "value": "1973-05-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d3f057b4-7e89-3018-9f84-9835ed9b4732",
+      "sources": [
+        {
+          "title": "Tubular Bells – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d3f057b4-7e89-3018-9f84-9835ed9b4732",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q826224",
+          "url": "https://www.wikidata.org/wiki/Q826224",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0a3YQpBnRzJzNktOjb6Dum",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02631093c9071b1211de4be4c1"
+    },
+    {
+      "id": "mb-e82ba8db-3712-3de0-bbe5-0311b89db7e2",
+      "category": "music",
+      "title": "Goats Head Soup — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1973-08-31.",
+      "quality": "verified",
+      "date": "1973-08-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1973-08-31"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e82ba8db-3712-3de0-bbe5-0311b89db7e2",
+      "sources": [
+        {
+          "title": "Goats Head Soup – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e82ba8db-3712-3de0-bbe5-0311b89db7e2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q938642",
+          "url": "https://www.wikidata.org/wiki/Q938642",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5EyVkVEXAvDKv1MNnO106a",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02664f6721f7bfbee82c8f9dad"
+    },
+    {
+      "id": "mb-8a58cc1a-be0d-3b1b-8d0d-aa8f467a59da",
+      "category": "music",
+      "title": "Aerosmith — Aerosmith",
+      "summary": "Album by Aerosmith, first released 1973-01-05.",
+      "quality": "verified",
+      "date": "1973-01-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Aerosmith"
+        },
+        {
+          "label": "Released",
+          "value": "1973-01-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8a58cc1a-be0d-3b1b-8d0d-aa8f467a59da",
+      "sources": [
+        {
+          "title": "Aerosmith – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8a58cc1a-be0d-3b1b-8d0d-aa8f467a59da",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q281133",
+          "url": "https://www.wikidata.org/wiki/Q281133",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "19lEZSnCCbVEkKchoPQWDZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b11078ee23dcd99e085ac33e"
+    },
+    {
+      "id": "mb-80df0f1b-4ce7-348a-aa1b-0d31ebff111a",
+      "category": "music",
+      "title": "Goodbye Yellow Brick Road — Elton John",
+      "summary": "Album by Elton John, first released 1973-10-05.",
+      "quality": "verified",
+      "date": "1973-10-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elton John"
+        },
+        {
+          "label": "Released",
+          "value": "1973-10-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/80df0f1b-4ce7-348a-aa1b-0d31ebff111a",
+      "sources": [
+        {
+          "title": "Goodbye Yellow Brick Road – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/80df0f1b-4ce7-348a-aa1b-0d31ebff111a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q827363",
+          "url": "https://www.wikidata.org/wiki/Q827363",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5WupqgR68HfuHt3BMJtgun",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f72f1e38e9bd48f18a17ed9b"
+    },
+    {
+      "id": "mb-dd9bd473-0232-3a12-b51e-742de1aca5ca",
+      "category": "music",
+      "title": "Sabbath Bloody Sabbath — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1973-11.",
+      "quality": "partial",
+      "date": "1973-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1973-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/dd9bd473-0232-3a12-b51e-742de1aca5ca",
+      "sources": [
+        {
+          "title": "Sabbath Bloody Sabbath – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/dd9bd473-0232-3a12-b51e-742de1aca5ca",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q756135",
+          "url": "https://www.wikidata.org/wiki/Q756135",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2CzKVfVA9U7OKbIpAVPZOk",
+      "spotifyAlbumId": "7pXZhgtCuH1tXM8lXOqsen",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027afd4edd2784b1fb773973ab"
+    },
+    {
+      "id": "mb-edba2b6f-8f50-3bc9-b2ac-1df8bdb51daa",
+      "category": "music",
+      "title": "Who Do We Think We Are — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1973-01-26.",
+      "quality": "verified",
+      "date": "1973-01-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1973-01-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/edba2b6f-8f50-3bc9-b2ac-1df8bdb51daa",
+      "sources": [
+        {
+          "title": "Who Do We Think We Are – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/edba2b6f-8f50-3bc9-b2ac-1df8bdb51daa",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q614833",
+          "url": "https://www.wikidata.org/wiki/Q614833",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4xTuiyvyE5Df9JwgXjIY2y",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ac66f3d2ffa0775b5bcdc073"
+    },
+    {
+      "id": "mb-6d655093-4a0b-32ca-8d0e-b497d6ac781d",
+      "category": "music",
+      "title": "Larks’ Tongues in Aspic — King Crimson",
+      "summary": "Album by King Crimson, first released 1973-03-23.",
+      "quality": "verified",
+      "date": "1973-03-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "King Crimson"
+        },
+        {
+          "label": "Released",
+          "value": "1973-03-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6d655093-4a0b-32ca-8d0e-b497d6ac781d",
+      "sources": [
+        {
+          "title": "Larks’ Tongues in Aspic – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6d655093-4a0b-32ca-8d0e-b497d6ac781d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:08.491Z"
+        },
+        {
+          "title": "Wikidata Q725114",
+          "url": "https://www.wikidata.org/wiki/Q725114",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4VKzYj7REUxkP1VXTdvSoV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a3580595cf9ef6ef46ba1566"
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "year": 2023,
+  "topic": "prices",
+  "contentVersion": "edd070cc284a",
+  "generatedAt": "2026-11-02T14:44:56.420Z",
+  "reference": {
+    "year": 2026,
+    "through": "2026-09",
+    "months": 9,
+    "source": {
+      "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, Jan–Sep 2026 average",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "license": "Public domain (U.S. government work)"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "bls-cpi-2023",
+      "category": "prices",
+      "title": "$1 in 2023 = $1.09 in 2026",
+      "summary": "By the US consumer price index (CPI-U, US city average, all items), what cost $1 in 2023 cost $1.09 in 2026. This is inflation equivalence in US dollars, not the price of any one thing.",
+      "quality": "single-source",
+      "date": "2023",
+      "country": "US",
+      "facts": [
+        {
+          "label": "CPI-U 2023 average",
+          "value": "304.7"
+        },
+        {
+          "label": "CPI-U 2026 average",
+          "value": "332.2"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "CUUR0000SA0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS CUUR0000SA0: CPI-U, US city average, all items, not seasonally adjusted",
+          "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-eggs-2023",
+      "category": "prices",
+      "title": "A dozen eggs: $2.80",
+      "summary": "The average US price of a dozen grade A large eggs in 2023, from BLS monthly price surveys; in 2026 it was $2.30.",
+      "quality": "single-source",
+      "date": "2023",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2023 average",
+          "value": "$2.80"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$3.05"
+        },
+        {
+          "label": "2026 average",
+          "value": "$2.30"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000708111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000708111: average price, a dozen grade A large eggs, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000708111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bread-2023",
+      "category": "prices",
+      "title": "A pound of white bread: $1.96",
+      "summary": "The average US price of a pound of white bread in 2023, from BLS monthly price surveys; in 2026 it was $1.83.",
+      "quality": "single-source",
+      "date": "2023",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2023 average",
+          "value": "$1.96"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$2.14"
+        },
+        {
+          "label": "2026 average",
+          "value": "$1.83"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000702111"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000702111: average price, a pound of white bread, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000702111",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-milk-2023",
+      "category": "prices",
+      "title": "A gallon of milk: $4.03",
+      "summary": "The average US price of a gallon of whole milk in 2023, from BLS monthly price surveys; in 2026 it was $4.17.",
+      "quality": "single-source",
+      "date": "2023",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2023 average",
+          "value": "$4.03"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$4.39"
+        },
+        {
+          "label": "2026 average",
+          "value": "$4.17"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000709112"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000709112: average price, a gallon of whole milk, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000709112",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-gas-2023",
+      "category": "prices",
+      "title": "A gallon of gas: $3.66",
+      "summary": "The average US price of a gallon of unleaded regular gasoline in 2023, from BLS monthly price surveys; in 2026 it was $3.97.",
+      "quality": "single-source",
+      "date": "2023",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2023 average",
+          "value": "$3.66"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$3.99"
+        },
+        {
+          "label": "2026 average",
+          "value": "$3.97"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU000074714"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU000074714: average price, a gallon of unleaded regular gasoline, US city average",
+          "url": "https://data.bls.gov/timeseries/APU000074714",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-coffee-2023",
+      "category": "prices",
+      "title": "A pound of coffee: $6.16",
+      "summary": "The average US price of a pound of ground coffee in 2023, from BLS monthly price surveys; in 2026 it was $9.45.",
+      "quality": "single-source",
+      "date": "2023",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2023 average",
+          "value": "$6.16"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$6.71"
+        },
+        {
+          "label": "2026 average",
+          "value": "$9.45"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000717311"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000717311: average price, a pound of ground coffee, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000717311",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bls-bananas-2023",
+      "category": "prices",
+      "title": "A pound of bananas: $0.63",
+      "summary": "The average US price of a pound of bananas in 2023, from BLS monthly price surveys; in 2026 it was $0.65.",
+      "quality": "single-source",
+      "date": "2023",
+      "country": "US",
+      "facts": [
+        {
+          "label": "2023 average",
+          "value": "$0.63"
+        },
+        {
+          "label": "In 2026 dollars (CPI)",
+          "value": "$0.69"
+        },
+        {
+          "label": "2026 average",
+          "value": "$0.65"
+        },
+        {
+          "label": "Area",
+          "value": "US city average"
+        },
+        {
+          "label": "Series",
+          "value": "APU0000711211"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BLS APU0000711211: average price, a pound of bananas, US city average",
+          "url": "https://data.bls.gov/timeseries/APU0000711211",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "license": "Public domain (U.S. government work)",
+          "retrievedAt": "2026-11-02T14:44:56.384Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-usa-2023-07-01",
+      "category": "prices",
+      "title": "Big Mac in the United States: $5.58",
+      "summary": "A Big Mac cost 5.58 USD in the United States in The Economist's July 2023 Big Mac index survey.",
+      "quality": "single-source",
+      "date": "2023-07-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "5.58 USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2023-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "United States"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-euz-2023-07-01",
+      "category": "prices",
+      "title": "Big Mac in the Euro area: 5.28 EUR ($5.82)",
+      "summary": "A Big Mac cost 5.28 EUR in the Euro area in The Economist's July 2023 Big Mac index survey, about $5.82 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2023-07-01",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "5.28 EUR"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$5.82"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "0.9070 EUR per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2023-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "Euro area"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-gbr-2023-07-01",
+      "category": "prices",
+      "title": "Big Mac in Britain: 4.19 GBP ($5.39)",
+      "summary": "A Big Mac cost 4.19 GBP in Britain in The Economist's July 2023 Big Mac index survey, about $5.39 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2023-07-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "4.19 GBP"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$5.39"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "0.7772 GBP per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2023-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "Britain"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-jpn-2023-07-01",
+      "category": "prices",
+      "title": "Big Mac in Japan: 450 JPY ($3.17)",
+      "summary": "A Big Mac cost 450 JPY in Japan in The Economist's July 2023 Big Mac index survey, about $3.17 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2023-07-01",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "450 JPY"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$3.17"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "142.1 JPY per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2023-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "Japan"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-chn-2023-07-01",
+      "category": "prices",
+      "title": "Big Mac in China: 25 CNY ($3.50)",
+      "summary": "A Big Mac cost 25 CNY in China in The Economist's July 2023 Big Mac index survey, about $3.50 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2023-07-01",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "25 CNY"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$3.50"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "7.144 CNY per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2023-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "China"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    },
+    {
+      "id": "bigmac-bra-2023-07-01",
+      "category": "prices",
+      "title": "Big Mac in Brazil: 22.90 BRL ($4.81)",
+      "summary": "A Big Mac cost 22.90 BRL in Brazil in The Economist's July 2023 Big Mac index survey, about $4.81 at that day's exchange rate.",
+      "quality": "single-source",
+      "date": "2023-07-01",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Local price",
+          "value": "22.90 BRL"
+        },
+        {
+          "label": "In US dollars",
+          "value": "$4.81"
+        },
+        {
+          "label": "Dollar rate",
+          "value": "4.757 BRL per USD"
+        },
+        {
+          "label": "Survey date",
+          "value": "2023-07-01"
+        },
+        {
+          "label": "Country",
+          "value": "Brazil"
+        }
+      ],
+      "externalUrl": "https://github.com/TheEconomist/big-mac-data",
+      "sources": [
+        {
+          "title": "The Economist Big Mac index, source data",
+          "url": "https://github.com/TheEconomist/big-mac-data",
+          "publisher": "The Economist",
+          "license": "Creative Commons Attribution 4.0 International License (data generated by The Economist)",
+          "retrievedAt": "2026-11-02T14:44:50.835Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1970,
+  "topic": "people",
+  "contentVersion": "e340dd7c5ef9",
+  "generatedAt": "2026-11-07T19:15:45.163Z",
+  "artifacts": [
+    {
+      "id": "wd-q2042",
+      "category": "people",
+      "title": "Charles de Gaulle",
+      "summary": "Charles André Joseph Marie de Gaulle (22 November 1890 – 9 November 1970) was a French general and statesman who led the Free French Forces against Nazi Germany and its puppet state of Vichy France in World War II and chaired the Provisional Government of the French Republic from 1944 to 1946 to restore democracy in France. Following the 1958 Algiers putsch, he came out of retirement at the request of President René Coty, who appointed him Prime Minister. He commissioned a new 1958 French constitution which was approved by voters in a swift majority, during a referendum, establishing the French Fifth Republic.",
+      "quality": "verified",
+      "date": "1970-11-09",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-11-09"
+        },
+        {
+          "label": "Born",
+          "value": "1890"
+        },
+        {
+          "label": "Known as",
+          "value": "French general and statesman (1890–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/De_Gaulle-OWI_%28cropped%29_%28c%29%282%29.jpg/960px-De_Gaulle-OWI_%28cropped%29_%28c%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Charles de Gaulle",
+          "rights": "Public domain · Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here .",
+          "source": {
+            "title": "File:De_Gaulle-OWI_(cropped)_(c)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADe_Gaulle-OWI_(cropped)_(c)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+      "sources": [
+        {
+          "title": "Wikidata Q2042",
+          "url": "https://www.wikidata.org/wiki/Q2042",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Charles de Gaulle – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q33760",
+      "category": "people",
+      "title": "Bertrand Russell",
+      "summary": "Bertrand Arthur William Russell, 3rd Earl Russell (18 May 1872 – 2 February 1970), was an English mathematician and philosopher. A founder of analytic philosophy, he was a leading philosopher of the 20th century who produced pioneering work in logic, set theory, and philosophy of language. Russell popularised philosophy to the general public and was a controversial figure for his outspoken atheism, pacifism, and opposition to nuclear weapons.",
+      "quality": "verified",
+      "date": "1970-02-02",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-02-02"
+        },
+        {
+          "label": "Born",
+          "value": "1872"
+        },
+        {
+          "label": "Known as",
+          "value": "British philosopher and logician (1872–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bertrand_Russell_in_1936.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Bertrand Russell",
+          "rights": "Public domain · Bassano Ltd",
+          "source": {
+            "title": "File:Bertrand_Russell_in_1936.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABertrand_Russell_in_1936.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+      "sources": [
+        {
+          "title": "Wikidata Q33760",
+          "url": "https://www.wikidata.org/wiki/Q33760",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Bertrand Russell – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q5928",
+      "category": "people",
+      "title": "Jimi Hendrix",
+      "summary": "James Marshall \"Jimi\" Hendrix (born Johnny Allen Hendrix; November 27, 1942 – September 18, 1970) was an American guitarist and singer-songwriter. He is widely regarded as one of the greatest and most influential guitarists of all time. He was inducted into the Rock and Roll Hall of Fame in 1992 as a part of his band, the Jimi Hendrix Experience; the institution describes him as \"arguably the greatest instrumentalist in the history of rock music\".",
+      "quality": "verified",
+      "date": "1970-09-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-09-18"
+        },
+        {
+          "label": "Born",
+          "value": "1942"
+        },
+        {
+          "label": "Known as",
+          "value": "American guitarist (1942–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jimi_Hendrix_%281967%29_%28cropped%29.jpg/960px-Jimi_Hendrix_%281967%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jimi Hendrix",
+          "rights": "Public domain · Original photographer unknown",
+          "source": {
+            "title": "File:Jimi_Hendrix_(1967)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJimi_Hendrix_(1967)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+      "sources": [
+        {
+          "title": "Wikidata Q5928",
+          "url": "https://www.wikidata.org/wiki/Q5928",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Jimi Hendrix – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76127",
+      "category": "people",
+      "title": "Sukarno",
+      "summary": "Sukarno (born Koesno Sosrodihardjo; 6 June 1901 – 21 June 1970) was an Indonesian statesman, activist, and revolutionary who served as the first president of Indonesia from 1945 to 1967. Sukarno was the leader of the Indonesian struggle for independence from the Dutch colonialists. He was a prominent leader of Indonesia's nationalist movement during the colonial period and spent over a decade under Dutch detention until released by the invading Japanese forces in World War II. Sukarno and his fellow nationalists collaborated to garner support for the Japanese war effort from the population, in exchange for Japanese aid in spreading nationalist ideas.",
+      "quality": "verified",
+      "date": "1970-06-21",
+      "country": "ID",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-06-21"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "1st President of Indonesia (1901—1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Presiden_Sukarno.jpg/960px-Presiden_Sukarno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Sukarno",
+          "rights": "Public domain · Onbekend /Anonymous",
+          "source": {
+            "title": "File:Presiden_Sukarno.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APresiden_Sukarno.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sukarno",
+      "sources": [
+        {
+          "title": "Wikidata Q76127",
+          "url": "https://www.wikidata.org/wiki/Q76127",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Sukarno – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sukarno",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q39524",
+      "category": "people",
+      "title": "Gamal Abdel Nasser",
+      "summary": "Gamal Abdel Nasser Hussein (15 January 1918 – 28 September 1970) was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970. Nasser led the Egyptian revolution of 1952 and introduced far-reaching land reforms the following year. Following a 1954 assassination attempt by a Muslim Brotherhood member, he cracked down on the organization, put President Mohamed Naguib under house arrest and assumed executive office.",
+      "quality": "verified",
+      "date": "1970-09-28",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-09-28"
+        },
+        {
+          "label": "Born",
+          "value": "1918"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Egypt from 1956 to 1970"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Stevan_Kragujevic%2C_Gamal_Abdel_Naser_u_Beogradu%2C_1962_%28cropped%29.jpg/960px-Stevan_Kragujevic%2C_Gamal_Abdel_Naser_u_Beogradu%2C_1962_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gamal Abdel Nasser",
+          "rights": "CC BY-SA 3.0 · Stevan Kragujević",
+          "source": {
+            "title": "File:Stevan_Kragujevic,_Gamal_Abdel_Naser_u_Beogradu,_1962_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStevan_Kragujevic%2C_Gamal_Abdel_Naser_u_Beogradu%2C_1962_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+      "sources": [
+        {
+          "title": "Wikidata Q39524",
+          "url": "https://www.wikidata.org/wiki/Q39524",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Gamal Abdel Nasser – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47293",
+      "category": "people",
+      "title": "Erich Maria Remarque",
+      "summary": "Erich Maria Remarque (born Erich Paul Remark; 22 June 1898 – 25 September 1970) was a German novelist. His 1928 landmark novel All Quiet on the Western Front, which was based on his experience in the Imperial German Army during World War I, was an international bestseller which created a new literary genre of veterans writing about conflict. The book was adapted to film several times.",
+      "quality": "verified",
+      "date": "1970-09-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-09-25"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "German-born novelist (1898–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bundesarchiv_Bild_183-R04034%2C_Erich_Maria_Remarque_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Erich Maria Remarque",
+          "rights": "CC BY-SA 3.0 de · Unknown author Unknown author",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-R04034%2C_Erich_Maria_Remarque_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Erich_Maria_Remarque",
+      "sources": [
+        {
+          "title": "Wikidata Q47293",
+          "url": "https://www.wikidata.org/wiki/Q47293",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Erich Maria Remarque – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Erich_Maria_Remarque",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q58978",
+      "category": "people",
+      "title": "Max Born",
+      "summary": "Max Born (11 December 1882 – 5 January 1970) was a German–British theoretical physicist who was instrumental in the development of quantum mechanics. He also made contributions to solid-state physics and optics, and supervised the work of a number of notable physicists in the 1920s and 1930s. He shared the 1954 Nobel Prize in Physics with Walther Bothe \"for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction.\" Born entered the University of Göttingen in 1904, where he met the three renowned mathematicians Felix Klein, David Hilbert, and Hermann Minkowski.",
+      "quality": "verified",
+      "date": "1970-01-05",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-01-05"
+        },
+        {
+          "label": "Born",
+          "value": "1882"
+        },
+        {
+          "label": "Known as",
+          "value": "German-Jewish physicist and mathematician (1882–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Max_Born.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Max Born",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Max_Born.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMax_Born.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Max_Born",
+      "sources": [
+        {
+          "title": "Wikidata Q58978",
+          "url": "https://www.wikidata.org/wiki/Q58978",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Max Born – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Born",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q81685",
+      "category": "people",
+      "title": "François Mauriac",
+      "summary": "François Charles Mauriac (French: [fʁɑ̃swa ʃaʁl(ə) moʁjak]; Occitan: Francés Carles Mauriac; 11 October 1885 – 1 September 1970) was a French novelist, dramatist, critic, poet, and journalist, a member of the Académie française (from 1933), and laureate of the Nobel Prize in Literature (1952). He was awarded the Grand Cross of the Légion d'honneur in 1958.",
+      "quality": "verified",
+      "date": "1970-09-01",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-09-01"
+        },
+        {
+          "label": "Born",
+          "value": "1885"
+        },
+        {
+          "label": "Known as",
+          "value": "French writer (1885-1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fran%C3%A7ois_Mauriac_redux.jpg/960px-Fran%C3%A7ois_Mauriac_redux.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "François Mauriac",
+          "rights": "Public domain · Agence de presse Meurisse",
+          "source": {
+            "title": "File:François_Mauriac_redux.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFran%C3%A7ois_Mauriac_redux.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Mauriac",
+      "sources": [
+        {
+          "title": "Wikidata Q81685",
+          "url": "https://www.wikidata.org/wiki/Q81685",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "François Mauriac – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Mauriac",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q60429",
+      "category": "people",
+      "title": "Chandrasekhara Venkata Raman",
+      "summary": "Chandrasekhara Venkata Raman (RAH-muhn; 7 November 1888 – 21 November 1970) was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S. Krishnan discovered that when light traverses a transparent material, the deflected light changes its wavelength. This phenomenon, a hitherto unknown type of scattering of light they called modified scattering, was subsequently termed the Raman effect or Raman scattering.",
+      "quality": "verified",
+      "date": "1970-11-21",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-11-21"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian physicist (1888–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sir_CV_Raman.JPG/960px-Sir_CV_Raman.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "C. V. Raman",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Sir_CV_Raman.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASir_CV_Raman.JPG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/C._V._Raman",
+      "sources": [
+        {
+          "title": "Wikidata Q60429",
+          "url": "https://www.wikidata.org/wiki/Q60429",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "C. V. Raman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/C._V._Raman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q134456",
+      "category": "people",
+      "title": "Yukio Mishima",
+      "summary": "Kimitake Hiraoka (平岡 公威, Hiraoka Kimitake; 14 January 1925 – 25 November 1970), known by his pen name Yukio Mishima (三島 由紀夫, Mishima Yukio), was a Japanese novelist, playwright, short story writer, actor, martial artist, model, and the leader of an attempted coup d'état that culminated in his seppuku. He is considered one of the most important postwar stylists of the Japanese language. Mishima was nominated for the Nobel Prize in Literature five times in the 1960s—including in 1968 when the award went to his countryman and benefactor Yasunari Kawabata.",
+      "quality": "verified",
+      "date": "1970-11-25",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-11-25"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "Japanese author (1925–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Yukio_Mishima%2C_1955_%28cropped_850%C3%97950_px%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Yukio Mishima",
+          "rights": "Public domain · Ken Domon",
+          "source": {
+            "title": "File:Yukio_Mishima,_1955_(cropped_850×950_px).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AYukio_Mishima%2C_1955_(cropped_850%C3%97950_px).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+      "sources": [
+        {
+          "title": "Wikidata Q134456",
+          "url": "https://www.wikidata.org/wiki/Q134456",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Yukio Mishima – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57074",
+      "category": "people",
+      "title": "Nelly Sachs",
+      "summary": "Nelly Sachs (10 December 1891 – 12 May 1970) was a German–Swedish poet and playwright. Her experiences resulting from the rise of the Nazis in World War II Europe transformed her into a poignant spokesperson for the grief and yearnings of her fellow Jews. Her best-known play is Eli: Ein Mysterienspiel vom Leiden Israels (1950) (lit: Eli: A Mystery Play of Israel's Suffering); other works include the poems \"Zeichen im Sand\" (1962), \"Verzauberung\" (1970), and the collections of poetry In den Wohnungen des Todes (1947), Flucht und Verwandlung (1959), Fahrt ins Staublose (1961), and Suche nach Lebenden (1971).",
+      "quality": "verified",
+      "date": "1970-05-12",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-05-12"
+        },
+        {
+          "label": "Born",
+          "value": "1891"
+        },
+        {
+          "label": "Known as",
+          "value": "Jewish German poet and playwright (1891-1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nelly_Sachs_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Nelly Sachs",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Nelly_Sachs_1966.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANelly_Sachs_1966.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nelly_Sachs",
+      "sources": [
+        {
+          "title": "Wikidata Q57074",
+          "url": "https://www.wikidata.org/wiki/Q57074",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Nelly Sachs – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nelly_Sachs",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1514",
+      "category": "people",
+      "title": "Janis Joplin",
+      "summary": "Janis Lyn Joplin (January 19, 1943 – October 4, 1970) was an American singer-songwriter and musician. One of the most iconic and successful rock performers of her era, she was noted for her powerful mezzo-soprano vocals and her stage presence. In 1967, she rose to prominence following an appearance at the Monterey International Pop Festival in Monterey, California, where she was the lead singer of the then little-known San Francisco psychedelic rock band Big Brother and the Holding Company.",
+      "quality": "verified",
+      "date": "1970-10-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1970-10-04"
+        },
+        {
+          "label": "Born",
+          "value": "1943"
+        },
+        {
+          "label": "Known as",
+          "value": "American singer (1943–1970)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Janis_Joplin_1970.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Janis Joplin",
+          "rights": "Public domain · Grossman Glotzer Management Corporation",
+          "source": {
+            "title": "File:Janis_Joplin_1970.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJanis_Joplin_1970.JPG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Janis_Joplin",
+      "sources": [
+        {
+          "title": "Wikidata Q1514",
+          "url": "https://www.wikidata.org/wiki/Q1514",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:15:55.572Z"
+        },
+        {
+          "title": "Janis Joplin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Janis_Joplin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

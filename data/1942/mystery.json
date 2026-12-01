@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "year": 1942,
+  "topic": "mystery",
+  "contentVersion": "d74edd9095d2",
+  "generatedAt": "2026-11-06T07:16:47.360Z",
+  "artifacts": [
+    {
+      "id": "mystery-l-8",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "L-8",
+      "summary": "L-8, later renamed America and popularly known as the \"Ghost Blimp\", was a United States Navy L-class airship whose two crewmen disappeared over the Pacific Ocean on August 16, 1942. At 11:15 a.m., several hours after the airship lifted off from Treasure Island, San Francisco, California, L-8 reappeared off the shore of Ocean Beach near Fort Funston.",
+      "quality": "partial",
+      "date": "1942",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1942"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Ghost_Blimp_L-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "L-8",
+          "rights": "Public domain · U.S. National Archives",
+          "source": {
+            "title": "File:Ghost_Blimp_L-8.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGhost_Blimp_L-8.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/L-8",
+      "sources": [
+        {
+          "title": "L-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/L-8",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:45.150Z"
+        }
+      ]
+    }
+  ]
+}

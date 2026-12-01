@@ -1,0 +1,20 @@
+{
+  "name": "dial-a-year",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "test:share": "node --test \"tests/share/*.test.js\"",
+    "test:browser": "node tools/browser-tests.mjs",
+    "test:browser:hosts": "node tools/browser-tests.mjs --hosts-blocked",
+    "data": "node tools/data.mjs",
+    "check:data": "node tools/check-data.mjs",
+    "check:security": "npm audit --audit-level=high && node --test \"tests/security/*.test.js\" tests/site/build.test.js tests/site/key-scan.test.js tests/vendor/three.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

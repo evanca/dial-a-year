@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 2008,
+  "topic": "music",
+  "contentVersion": "6c4ba4384a52",
+  "generatedAt": "2026-11-06T19:13:19.040Z",
+  "artifacts": [
+    {
+      "id": "mb-e5495719-b3ad-3eea-a533-fb70af43c23d",
+      "category": "music",
+      "title": "The Fame — Lady Gaga",
+      "summary": "Album by Lady Gaga, first released 2008-08-19.",
+      "quality": "verified",
+      "date": "2008-08-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2008-08-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e5495719-b3ad-3eea-a533-fb70af43c23d",
+      "sources": [
+        {
+          "title": "The Fame – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e5495719-b3ad-3eea-a533-fb70af43c23d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q131182",
+          "url": "https://www.wikidata.org/wiki/Q131182",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1orWJSHmbn7JttLxOYr1R5",
+      "spotifyAlbumId": "1qwlxZTNLe1jq3b0iidlue",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e691217483df8798445c82e2"
+    },
+    {
+      "id": "mb-8160f309-f93b-31f3-86da-248aeff39c1f",
+      "category": "music",
+      "title": "Hard Candy — Madonna",
+      "summary": "Album by Madonna, first released 2008-04-19.",
+      "quality": "partial",
+      "date": "2008-04-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "2008-04-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8160f309-f93b-31f3-86da-248aeff39c1f",
+      "sources": [
+        {
+          "title": "Hard Candy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8160f309-f93b-31f3-86da-248aeff39c1f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q483778",
+          "url": "https://www.wikidata.org/wiki/Q483778",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1Ms3J8LcSCMH29tG5bSKLu",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ca17b707a24b6ccae72e3a15"
+    },
+    {
+      "id": "mb-6f8e8119-de1b-39f0-85ca-b5252cb9211d",
+      "category": "music",
+      "title": "I Am… Sasha Fierce — Beyoncé",
+      "summary": "Album by Beyoncé, first released 2008-11-12.",
+      "quality": "verified",
+      "date": "2008-11-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2008-11-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6f8e8119-de1b-39f0-85ca-b5252cb9211d",
+      "sources": [
+        {
+          "title": "I Am… Sasha Fierce – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6f8e8119-de1b-39f0-85ca-b5252cb9211d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q147006",
+          "url": "https://www.wikidata.org/wiki/Q147006",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1mLK9n3KBlgsRgPX3nlSwf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0274397614a8642d957d5d78cc"
+    },
+    {
+      "id": "mb-72744301-c9a1-3a32-901e-44f666e07796",
+      "category": "music",
+      "title": "Deadache — Lordi",
+      "summary": "Album by Lordi, first released 2008-10-24.",
+      "quality": "partial",
+      "date": "2008-10-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lordi"
+        },
+        {
+          "label": "Released",
+          "value": "2008-10-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/72744301-c9a1-3a32-901e-44f666e07796",
+      "sources": [
+        {
+          "title": "Deadache – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/72744301-c9a1-3a32-901e-44f666e07796",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q240828",
+          "url": "https://www.wikidata.org/wiki/Q240828",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1nB4EPcTobTDJqECCQDzEy",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c11e93e0fbf31e126ea8b839"
+    },
+    {
+      "id": "mb-63eba062-847c-3b73-8b0f-6baf27bba6fa",
+      "category": "music",
+      "title": "Fearless — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2008-11-11.",
+      "quality": "partial",
+      "date": "2008-11-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2008-11-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/63eba062-847c-3b73-8b0f-6baf27bba6fa",
+      "sources": [
+        {
+          "title": "Fearless – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/63eba062-847c-3b73-8b0f-6baf27bba6fa",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q842214",
+          "url": "https://www.wikidata.org/wiki/Q842214",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "15PRxID4aGtOncbffzgZXI",
+      "spotifyAlbumId": "2s9WRNoIFC7gxnorPhbQQA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025a3d178b9b8ba58ac8ccfd0c"
+    },
+    {
+      "id": "mb-5c8a25bf-4764-3cce-8f37-30af79d3b101",
+      "category": "music",
+      "title": "Death Magnetic — Metallica",
+      "summary": "Album by Metallica, first released 2008-09-06.",
+      "quality": "partial",
+      "date": "2008-09-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "2008-09-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5c8a25bf-4764-3cce-8f37-30af79d3b101",
+      "sources": [
+        {
+          "title": "Death Magnetic – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5c8a25bf-4764-3cce-8f37-30af79d3b101",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q151657",
+          "url": "https://www.wikidata.org/wiki/Q151657",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3wAdN3V06Btox7NjFfBKRC",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0208b71692cde48ccddf36737a"
+    },
+    {
+      "id": "mb-1e5f92e0-913c-3202-a72c-b068b9f34ce1",
+      "category": "music",
+      "title": "Circus — Britney Spears",
+      "summary": "Album by Britney Spears, first released 2008-11-26.",
+      "quality": "partial",
+      "date": "2008-11-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "2008-11-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1e5f92e0-913c-3202-a72c-b068b9f34ce1",
+      "sources": [
+        {
+          "title": "Circus – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1e5f92e0-913c-3202-a72c-b068b9f34ce1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q19345",
+          "url": "https://www.wikidata.org/wiki/Q19345",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4noKhLGCaAcebCozw1v12X",
+      "spotifyAlbumId": "6vAjySa6CZLX1BpVXeFHo9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f3a189e0db490e1e0a7ebfa3"
+    },
+    {
+      "id": "mb-a1084754-8bb5-3ebc-bbd2-6a27d48e798a",
+      "category": "music",
+      "title": "Viva la Vida or Death and All His Friends — Coldplay",
+      "summary": "Album by Coldplay, first released 2008-05-26.",
+      "quality": "partial",
+      "date": "2008-05-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2008-05-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a1084754-8bb5-3ebc-bbd2-6a27d48e798a",
+      "sources": [
+        {
+          "title": "Viva la Vida or Death and All His Friends – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a1084754-8bb5-3ebc-bbd2-6a27d48e798a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q158740",
+          "url": "https://www.wikidata.org/wiki/Q158740",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1CEODgTmTwLyabvwd7HBty",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e21cc1db05580b6f2d2a3b6e"
+    },
+    {
+      "id": "mb-54eb90f2-b71a-3b3e-8fcf-65f7bd7ffdfb",
+      "category": "music",
+      "title": "Now You’re Gone – The Album — Basshunter",
+      "summary": "Album by Basshunter, first released 2008-01-15.",
+      "quality": "partial",
+      "date": "2008-01-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Basshunter"
+        },
+        {
+          "label": "Released",
+          "value": "2008-01-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/54eb90f2-b71a-3b3e-8fcf-65f7bd7ffdfb",
+      "sources": [
+        {
+          "title": "Now You’re Gone – The Album – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/54eb90f2-b71a-3b3e-8fcf-65f7bd7ffdfb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q1507697",
+          "url": "https://www.wikidata.org/wiki/Q1507697",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1UjziXy5WUcJkEkmHJKLDZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0267ba84c79a28e584194c42d9"
+    },
+    {
+      "id": "mb-9796da06-2d59-3176-8598-2105f31ee54a",
+      "category": "music",
+      "title": "19 — Adele",
+      "summary": "Album by Adele, first released 2008-01-27.",
+      "quality": "partial",
+      "date": "2008-01-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Adele"
+        },
+        {
+          "label": "Released",
+          "value": "2008-01-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9796da06-2d59-3176-8598-2105f31ee54a",
+      "sources": [
+        {
+          "title": "19 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9796da06-2d59-3176-8598-2105f31ee54a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q208902",
+          "url": "https://www.wikidata.org/wiki/Q208902",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "53Abz0nslwIN4WAvUzuI0E",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dbe51dabae45b8a1d04a2e42"
+    },
+    {
+      "id": "mb-e31bf349-d257-31e6-852a-401c0c221cbe",
+      "category": "music",
+      "title": "I Kissed a Girl — Katy Perry",
+      "summary": "Single by Katy Perry, first released 2008-04-29.",
+      "quality": "partial",
+      "date": "2008-04-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Katy Perry"
+        },
+        {
+          "label": "Released",
+          "value": "2008-04-29"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e31bf349-d257-31e6-852a-401c0c221cbe",
+      "sources": [
+        {
+          "title": "I Kissed a Girl – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e31bf349-d257-31e6-852a-401c0c221cbe",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q155512",
+          "url": "https://www.wikidata.org/wiki/Q155512",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "14iN3o8ptQ8cFVZTEmyQRV",
+      "spotifyAlbumId": "4I0m4cCVE6jE6BEdXgoX3V",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020d4f0b12797b626a0d3a3ad2"
+    },
+    {
+      "id": "mb-1c1b50ec-828b-3d7c-9b1b-54cb1fe97d55",
+      "category": "music",
+      "title": "808s & Heartbreak — Kanye West",
+      "summary": "Album by Kanye West, first released 2008-11-21.",
+      "quality": "partial",
+      "date": "2008-11-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kanye West"
+        },
+        {
+          "label": "Released",
+          "value": "2008-11-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1c1b50ec-828b-3d7c-9b1b-54cb1fe97d55",
+      "sources": [
+        {
+          "title": "808s & Heartbreak – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1c1b50ec-828b-3d7c-9b1b-54cb1fe97d55",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:13:34.244Z"
+        },
+        {
+          "title": "Wikidata Q271308",
+          "url": "https://www.wikidata.org/wiki/Q271308",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3WFTGIO6E3Xh4paEOBY9OU",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02346d77e155d854735410ed18"
+    }
+  ]
+}

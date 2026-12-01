@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1999,
+  "topic": "movies",
+  "contentVersion": "4a91bf99c9c0",
+  "generatedAt": "2026-11-07T19:06:02.434Z",
+  "artifacts": [
+    {
+      "id": "tmdb-2667",
+      "category": "movies",
+      "horror": true,
+      "title": "The Blair Witch Project",
+      "summary": "In October of 1994 three student filmmakers disappeared in the woods near Burkittsville, Maryland, while shooting a documentary.",
+      "quality": "single-source",
+      "date": "1999-07-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-07-14"
+        },
+        {
+          "label": "Director",
+          "value": "Daniel Myrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Heather Donahue, Joshua Leonard, Michael C. Williams"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9050VGrYjYrEjpOvDZVAngLbg1f.jpg",
+          "alt": "Poster for The Blair Witch Project",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Blair Witch Project – TMDB",
+            "url": "https://www.themoviedb.org/movie/2667",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2667",
+      "sources": [
+        {
+          "title": "The Blair Witch Project – TMDB",
+          "url": "https://www.themoviedb.org/movie/2667",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-550",
+      "category": "movies",
+      "title": "Fight Club",
+      "summary": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy.",
+      "quality": "single-source",
+      "date": "1999-10-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-10-15"
+        },
+        {
+          "label": "Director",
+          "value": "David Fincher"
+        },
+        {
+          "label": "Starring",
+          "value": "Edward Norton, Brad Pitt, Helena Bonham Carter"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+          "alt": "Poster for Fight Club",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fight Club – TMDB",
+            "url": "https://www.themoviedb.org/movie/550",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/550",
+      "sources": [
+        {
+          "title": "Fight Club – TMDB",
+          "url": "https://www.themoviedb.org/movie/550",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-603",
+      "category": "movies",
+      "title": "The Matrix",
+      "summary": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+      "quality": "single-source",
+      "date": "1999-03-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-03-31"
+        },
+        {
+          "label": "Director",
+          "value": "Lana Wachowski"
+        },
+        {
+          "label": "Starring",
+          "value": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+          "alt": "Poster for The Matrix",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Matrix – TMDB",
+            "url": "https://www.themoviedb.org/movie/603",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/603",
+      "sources": [
+        {
+          "title": "The Matrix – TMDB",
+          "url": "https://www.themoviedb.org/movie/603",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-497",
+      "category": "movies",
+      "title": "The Green Mile",
+      "summary": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments.",
+      "quality": "single-source",
+      "date": "1999-12-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-12-10"
+        },
+        {
+          "label": "Director",
+          "value": "Frank Darabont"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hanks, David Morse, Bonnie Hunt"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+          "alt": "Poster for The Green Mile",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Green Mile – TMDB",
+            "url": "https://www.themoviedb.org/movie/497",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/497",
+      "sources": [
+        {
+          "title": "The Green Mile – TMDB",
+          "url": "https://www.themoviedb.org/movie/497",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1893",
+      "category": "movies",
+      "title": "Star Wars: Episode I - The Phantom Menace",
+      "summary": "Anakin Skywalker, a young slave strong with the Force, is discovered on Tatooine.",
+      "quality": "single-source",
+      "date": "1999-05-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-05-19"
+        },
+        {
+          "label": "Director",
+          "value": "George Lucas"
+        },
+        {
+          "label": "Starring",
+          "value": "Liam Neeson, Ewan McGregor, Natalie Portman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6wkfovpn7Eq8dYNKaG5PY3q2oq6.jpg",
+          "alt": "Poster for Star Wars: Episode I - The Phantom Menace",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Star Wars: Episode I - The Phantom Menace – TMDB",
+            "url": "https://www.themoviedb.org/movie/1893",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1893",
+      "sources": [
+        {
+          "title": "Star Wars: Episode I - The Phantom Menace – TMDB",
+          "url": "https://www.themoviedb.org/movie/1893",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-863",
+      "category": "movies",
+      "title": "Toy Story 2",
+      "summary": "Andy heads off to Cowboy Camp, leaving his toys to their own devices.",
+      "quality": "single-source",
+      "date": "1999-10-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-10-30"
+        },
+        {
+          "label": "Director",
+          "value": "John Lasseter"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hanks, Tim Allen, Joan Cusack"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+          "alt": "Poster for Toy Story 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Toy Story 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/863",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/863",
+      "sources": [
+        {
+          "title": "Toy Story 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/863",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-745",
+      "category": "movies",
+      "title": "The Sixth Sense",
+      "summary": "Following an unexpected tragedy, child psychologist Malcolm Crowe meets a nine year old boy named Cole Sear, who is hiding a dark secret.",
+      "quality": "single-source",
+      "date": "1999-08-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-08-06"
+        },
+        {
+          "label": "Director",
+          "value": "M. Night Shyamalan"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Willis, Haley Joel Osment, Toni Collette"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
+          "alt": "Poster for The Sixth Sense",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Sixth Sense – TMDB",
+            "url": "https://www.themoviedb.org/movie/745",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/745",
+      "sources": [
+        {
+          "title": "The Sixth Sense – TMDB",
+          "url": "https://www.themoviedb.org/movie/745",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-564",
+      "category": "movies",
+      "title": "The Mummy",
+      "summary": "Dashing legionnaire Rick O'Connell stumbles upon the hidden ruins of Hamunaptra while in the midst of a battle to claim the area in 1920s Egypt.",
+      "quality": "single-source",
+      "date": "1999-04-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-04-16"
+        },
+        {
+          "label": "Director",
+          "value": "Stephen Sommers"
+        },
+        {
+          "label": "Starring",
+          "value": "Brendan Fraser, Rachel Weisz, John Hannah"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yhIsVvcUm7QxzLfT6HW2wLf5ajY.jpg",
+          "alt": "Poster for The Mummy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Mummy – TMDB",
+            "url": "https://www.themoviedb.org/movie/564",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/564",
+      "sources": [
+        {
+          "title": "The Mummy – TMDB",
+          "url": "https://www.themoviedb.org/movie/564",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4951",
+      "category": "movies",
+      "title": "10 Things I Hate About You",
+      "summary": "After discovering his high school crush can't date until her brash older sister does, a lovesick teen enlists a bad-boy classmate to woo her.",
+      "quality": "single-source",
+      "date": "1999-03-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-03-30"
+        },
+        {
+          "label": "Director",
+          "value": "Gil Junger"
+        },
+        {
+          "label": "Starring",
+          "value": "Heath Ledger, Julia Stiles, Joseph Gordon-Levitt"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ujERk3aKABXU3NDXOAxEQYTHe9A.jpg",
+          "alt": "Poster for 10 Things I Hate About You",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "10 Things I Hate About You – TMDB",
+            "url": "https://www.themoviedb.org/movie/4951",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4951",
+      "sources": [
+        {
+          "title": "10 Things I Hate About You – TMDB",
+          "url": "https://www.themoviedb.org/movie/4951",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2668",
+      "category": "movies",
+      "title": "Sleepy Hollow",
+      "summary": "Skeptical young detective Ichabod Crane gets transferred to the hamlet of Sleepy Hollow, New York, where he is tasked with investigating the decapitations of three people – murders the townsfolk attribute to a legendary specter, The Headless Horseman.",
+      "quality": "single-source",
+      "date": "1999-11-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1999-11-19"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Christina Ricci, Miranda Richardson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1GuK965FLJxqUw9fd1pmvjbFAlv.jpg",
+          "alt": "Poster for Sleepy Hollow",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Sleepy Hollow – TMDB",
+            "url": "https://www.themoviedb.org/movie/2668",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:06:02.883Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2668",
+      "sources": [
+        {
+          "title": "Sleepy Hollow – TMDB",
+          "url": "https://www.themoviedb.org/movie/2668",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:06:02.883Z"
+        }
+      ]
+    }
+  ]
+}

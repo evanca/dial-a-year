@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "year": 1993,
+  "topic": "events",
+  "contentVersion": "7b866761375f",
+  "generatedAt": "2026-11-07T19:23:32.073Z",
+  "artifacts": [
+    {
+      "id": "wp-1993-b7e2a05dbe",
+      "category": "events",
+      "title": "Czechoslovakia ceases to exist, as the Czech Republic and Slovakia separate in the Dissolution of Czechoslovakia.",
+      "summary": "Czechoslovakia ceases to exist, as the Czech Republic and Slovakia separate in the Dissolution of Czechoslovakia.",
+      "quality": "single-source",
+      "date": "1993-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Czech Republic"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Czech_Republic",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-eef2bacc65",
+      "category": "events",
+      "title": "WWE introduce their television program, Monday Night Raw.",
+      "summary": "WWE introduce their television program, Monday Night Raw.",
+      "quality": "verified",
+      "date": "1993-01-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-01-11"
+        },
+        {
+          "label": "About",
+          "value": "WWE Raw"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/WWE_Raw",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q18754",
+          "url": "https://www.wikidata.org/wiki/Q18754",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-4ea2243b92",
+      "category": "events",
+      "title": "Eritreans vote overwhelmingly for independence from Ethiopia in a United Nations-monitored referendum, the 1993 Eritrean independence…",
+      "summary": "Eritreans vote overwhelmingly for independence from Ethiopia in a United Nations-monitored referendum, the 1993 Eritrean independence referendum.",
+      "quality": "single-source",
+      "date": "1993-04-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-04-23"
+        },
+        {
+          "label": "About",
+          "value": "Eritrea"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eritrea",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-b5a17d7923",
+      "category": "events",
+      "title": "Oscar Luigi Scalfaro appoints Carlo Azeglio Ciampi Prime Minister of Italy.",
+      "summary": "Oscar Luigi Scalfaro appoints Carlo Azeglio Ciampi Prime Minister of Italy.",
+      "quality": "single-source",
+      "date": "1993-04-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-04-26"
+        },
+        {
+          "label": "About",
+          "value": "Carlo Azeglio Ciampi"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Oscar_Luigi_Scalfaro_portrait.jpg/960px-Oscar_Luigi_Scalfaro_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Oscar Luigi Scalfaro",
+          "rights": "Attribution · Unknown author Unknown author",
+          "source": {
+            "title": "File:Oscar_Luigi_Scalfaro_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOscar_Luigi_Scalfaro_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Attribution"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Carlo_Azeglio_Ciampi",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-d2f53fe33c",
+      "category": "events",
+      "title": "Niamh Kavanagh wins the Eurovision Song Contest for Ireland with In Your Eyes.",
+      "summary": "Niamh Kavanagh wins the Eurovision Song Contest for Ireland with In Your Eyes.",
+      "quality": "verified",
+      "date": "1993-05-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-05-15"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1993"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1993",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q208243",
+          "url": "https://www.wikidata.org/wiki/Q208243",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-5e625a35dc",
+      "category": "events",
+      "title": "The first Power Rangers series, Mighty Morphin Power Rangers (an adaptation of Kyōryū Sentai Zyuranger), premieres in the United States.",
+      "summary": "The first Power Rangers series, Mighty Morphin Power Rangers (an adaptation of Kyōryū Sentai Zyuranger), premieres in the United States.",
+      "quality": "verified",
+      "date": "1993-08-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-08-28"
+        },
+        {
+          "label": "About",
+          "value": "Power Rangers"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Power_Rangers",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q333156",
+          "url": "https://www.wikidata.org/wiki/Q333156",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-045f5a8d21",
+      "category": "events",
+      "title": "The International Olympic Committee selects Sydney, Australia, to host the 2000 Summer Olympics.",
+      "summary": "The International Olympic Committee selects Sydney, Australia, to host the 2000 Summer Olympics.",
+      "quality": "single-source",
+      "date": "1993-09-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-09-23"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-d14106ee8d",
+      "category": "events",
+      "title": "The Russian constitutional crisis culminates with Russian military and security forces…",
+      "summary": "The Russian constitutional crisis culminates with Russian military and security forces, using tanks and clearing the White House of Russia Parliament building by force, quashing a mass uprising against President Boris Yeltsin.",
+      "quality": "verified",
+      "date": "1993-10-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-10-04"
+        },
+        {
+          "label": "About",
+          "value": "1993 Russian constitutional crisis"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E3%83%99%E3%83%BC%E3%83%AB%E3%82%A4%E3%83%89%E3%83%BC%E3%83%A0.jpg/960px-%E3%83%99%E3%83%BC%E3%83%AB%E3%82%A4%E3%83%89%E3%83%BC%E3%83%A0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1993 Russian constitutional crisis",
+          "rights": "CC BY 3.0 · Bergmann at Japanese Wikipedia",
+          "source": {
+            "title": "File:ベールイドーム.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%E3%83%99%E3%83%BC%E3%83%AB%E3%82%A4%E3%83%89%E3%83%BC%E3%83%A0.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1993_Russian_constitutional_crisis",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        },
+        {
+          "title": "Wikidata Q862099",
+          "url": "https://www.wikidata.org/wiki/Q862099",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-05f5b0ec26",
+      "category": "events",
+      "title": "The Toronto Blue Jays repeat as World Series champions, becoming the first team to win back-to-back titles since the 1977–1978 New York…",
+      "summary": "The Toronto Blue Jays repeat as World Series champions, becoming the first team to win back-to-back titles since the 1977–1978 New York Yankees.",
+      "quality": "single-source",
+      "date": "1993-10-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-10-23"
+        },
+        {
+          "label": "About",
+          "value": "New York Yankees"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/New_York_Yankees",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-597b3c54c2",
+      "category": "events",
+      "title": "The Maastricht Treaty takes effect, formally establishing the European Union.",
+      "summary": "The Maastricht Treaty takes effect, formally establishing the European Union.",
+      "quality": "single-source",
+      "date": "1993-11-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-11-01"
+        },
+        {
+          "label": "About",
+          "value": "European Union"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/960px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "European Union",
+          "rights": "Public domain · User:Verdy p , User:-xfi- , User:Paddu , User:Nightstallion , User:Funakoshi , User:Jeltz , User:Dbenbenn , User:Zscout370",
+          "source": {
+            "title": "File:Flag_of_Europe.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Europe.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/European_Union",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-6efa6509ce",
+      "category": "events",
+      "title": "id Software releases the first-person shooter game Doom.",
+      "summary": "id Software releases the first-person shooter game Doom.",
+      "quality": "single-source",
+      "date": "1993-12-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-12-10"
+        },
+        {
+          "label": "About",
+          "value": "Doom (1993 video game)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1993-3c81b5f435",
+      "category": "events",
+      "title": "The United Nations General Assembly votes to appoint a U.N. High Commissioner for Human Rights.",
+      "summary": "The United Nations General Assembly votes to appoint a U.N. High Commissioner for Human Rights.",
+      "quality": "single-source",
+      "date": "1993-12-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1993-12-20"
+        },
+        {
+          "label": "About",
+          "value": "Office of the United Nations High Commissioner for Human Rights"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Office_of_the_United_Nations_High_Commissioner_for_Human_Rights",
+      "sources": [
+        {
+          "title": "1993 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1993",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:33.208Z"
+        }
+      ]
+    }
+  ]
+}

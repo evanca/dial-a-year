@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "year": 1984,
+  "topic": "events",
+  "contentVersion": "24086e6587cc",
+  "generatedAt": "2026-11-07T19:20:05.940Z",
+  "artifacts": [
+    {
+      "id": "wp-1984-f501330827",
+      "category": "events",
+      "title": "Steve Jobs launches the Macintosh personal computer in the United States.",
+      "summary": "Steve Jobs launches the Macintosh personal computer in the United States.",
+      "quality": "single-source",
+      "date": "1984-01-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-01-24"
+        },
+        {
+          "label": "About",
+          "value": "Macintosh 128K"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg/960px-Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Macintosh 128K",
+          "rights": "CC BY 3.0 · Sailko",
+          "source": {
+            "title": "File:Computer_macintosh_128k,_1984_(all_about_Apple_onlus).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AComputer_macintosh_128k%2C_1984_(all_about_Apple_onlus).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Macintosh_128K",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-672050fc6e",
+      "category": "events",
+      "title": "The 1984 Winter Olympics are held in Sarajevo, Yugoslavia.",
+      "summary": "The 1984 Winter Olympics are held in Sarajevo, Yugoslavia.",
+      "quality": "verified",
+      "date": "1984-02-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-02-08"
+        },
+        {
+          "label": "About",
+          "value": "1984 Winter Olympics"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flag_of_Yugoslavia_%281946-1992%29.svg/960px-Flag_of_Yugoslavia_%281946-1992%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Socialist Federal Republic of Yugoslavia",
+          "rights": "Public domain · Flag designed by Đorđe Andrejević-Kun [3] SVG coding: Zscout370",
+          "source": {
+            "title": "File:Flag_of_Yugoslavia_(1946-1992).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Yugoslavia_(1946-1992).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q9657",
+          "url": "https://www.wikidata.org/wiki/Q9657",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-8e78044749",
+      "category": "events",
+      "title": "The first World Youth Day gathering is held in Rome, Italy.",
+      "summary": "The first World Youth Day gathering is held in Rome, Italy.",
+      "quality": "single-source",
+      "date": "1984-04-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-04-15"
+        },
+        {
+          "label": "About",
+          "value": "World Youth Day"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/World_Youth_Day",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-13a784ff9f",
+      "category": "events",
+      "title": "The Herreys' song \"Diggi-Loo Diggi-Ley\" wins the Eurovision Song Contest for Sweden in Luxembourg.",
+      "summary": "The Herreys' song \"Diggi-Loo Diggi-Ley\" wins the Eurovision Song Contest for Sweden in Luxembourg. It subsequently becomes a top-ten hit in five European countries.",
+      "quality": "verified",
+      "date": "1984-05-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-05-05"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1984"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Eurovision_Song_Contest_1984.svg/960px-Eurovision_Song_Contest_1984.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 1984",
+          "rights": "Public domain · Original Unknown Vector: Imalipusram and Perhelion",
+          "source": {
+            "title": "File:Eurovision_Song_Contest_1984.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEurovision_Song_Contest_1984.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1984",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q209846",
+          "url": "https://www.wikidata.org/wiki/Q209846",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-7db33acb13",
+      "category": "events",
+      "title": "The Soviet Union announces that it will boycott the 1984 Summer Olympics in Los Angeles.",
+      "summary": "The Soviet Union announces that it will boycott the 1984 Summer Olympics in Los Angeles.",
+      "quality": "partial",
+      "date": "1984-05-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-05-08"
+        },
+        {
+          "label": "About",
+          "value": "1984 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q8456",
+          "url": "https://www.wikidata.org/wiki/Q8456",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-76ee92bf2e",
+      "category": "events",
+      "title": "Virgin Atlantic makes its inaugural flight.",
+      "summary": "Virgin Atlantic makes its inaugural flight.",
+      "quality": "single-source",
+      "date": "1984-06-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-06-22"
+        },
+        {
+          "label": "About",
+          "value": "Virgin Atlantic"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Virgin_Atlantic",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-4da2db8ac5",
+      "category": "events",
+      "title": "France beats Spain 2–0 to win Euro 84.",
+      "summary": "France beats Spain 2–0 to win Euro 84.",
+      "quality": "verified",
+      "date": "1984-06-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-06-27"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 1984"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_1984",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q182770",
+          "url": "https://www.wikidata.org/wiki/Q182770",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-52e45798e5",
+      "category": "events",
+      "title": "Barefoot South African runner Zola Budd and Mary Decker of the U.S. collide in the Olympic 3000 meters final…",
+      "summary": "Barefoot South African runner Zola Budd and Mary Decker of the U.S. collide in the Olympic 3000 meters final, neither finishing as medallists.",
+      "quality": "single-source",
+      "date": "1984-08-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-08-11"
+        },
+        {
+          "label": "About",
+          "value": "Zola Budd"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zola_Budd",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-809a4a0cf1",
+      "category": "events",
+      "title": "STS-41-D: the Space Shuttle Discovery takes off on its maiden voyage.",
+      "summary": "STS-41-D: the Space Shuttle Discovery takes off on its maiden voyage.",
+      "quality": "single-source",
+      "date": "1984-08-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-08-30"
+        },
+        {
+          "label": "About",
+          "value": "Space Shuttle Discovery"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/STS41D-01-021.jpg/960px-STS41D-01-021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "STS-41-D",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:STS41D-01-021.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASTS41D-01-021.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_Discovery",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-14755100bc",
+      "category": "events",
+      "title": "Thomas the Tank Engine & Friends by Britt Allcroft broadcasts its first two episodes in the United Kingdom.",
+      "summary": "Thomas the Tank Engine & Friends by Britt Allcroft broadcasts its first two episodes in the United Kingdom.",
+      "quality": "verified",
+      "date": "1984-10-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-10-09"
+        },
+        {
+          "label": "About",
+          "value": "Thomas & Friends"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Thomas_%26_Friends",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q501663",
+          "url": "https://www.wikidata.org/wiki/Q501663",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-0867879eb3",
+      "category": "events",
+      "title": "The science fiction action film The Terminator premieres.",
+      "summary": "The science fiction action film The Terminator premieres. It is the third film directed by James Cameron, and stars Arnold Schwarzenegger, Linda Hamilton, and Michael Biehn.",
+      "quality": "single-source",
+      "date": "1984-10-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-10-26"
+        },
+        {
+          "label": "About",
+          "value": "James Cameron"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/James_Cameron",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1984-041e4d472c",
+      "category": "events",
+      "title": "1984 United States presidential election: Republican President Ronald Reagan defeats Democratic former Vice President Walter F. Mondale…",
+      "summary": "1984 United States presidential election: Republican President Ronald Reagan defeats Democratic former Vice President Walter F. Mondale with 59% of the popular vote, the highest since Richard Nixon's 61% popular vote victory in 1972. Reagan carries 49 states in the electoral College; Mondale wins only his home state of Minnesota (by a mere 3,761 vote margin) and the District of Columbia.",
+      "quality": "verified",
+      "date": "1984-11-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-11-06"
+        },
+        {
+          "label": "About",
+          "value": "1984 United States presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q699744",
+          "url": "https://www.wikidata.org/wiki/Q699744",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

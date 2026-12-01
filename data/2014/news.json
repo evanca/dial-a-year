@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "topic": "news",
+  "contentVersion": "b68d19ced227",
+  "generatedAt": "2026-11-07T19:29:28.308Z",
+  "artifacts": [
+    {
+      "id": "hl-2014-2dd0c10c2f",
+      "category": "news",
+      "title": "Latvia Adopts the Euro",
+      "summary": "Latvia adopts the euro as its currency and becomes the 18th member of the Eurozone.",
+      "quality": "single-source",
+      "date": "2014-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-01-01"
+        },
+        {
+          "label": "Byline",
+          "value": "January 1, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "Euro"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Euro",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-bac7f60ae4",
+      "category": "news",
+      "title": "The McDonnell Douglas DC-10 Operates Its Last Passenger Flight",
+      "summary": "The McDonnell Douglas DC-10 operates its last passenger flight, signaling the end to a bygone era of aviation.",
+      "quality": "single-source",
+      "date": "2014-02-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-02-24"
+        },
+        {
+          "label": "Byline",
+          "value": "February 24, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "Aviation"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aviation",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-3a5e4c574d",
+      "category": "news",
+      "title": "Disputed Referendum on the Status of the Crimean Peninsula Held",
+      "summary": "2014 Crimean status referendum: A disputed referendum on the status of the Crimean Peninsula is held.",
+      "quality": "verified",
+      "date": "2014-03-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-03-16"
+        },
+        {
+          "label": "Byline",
+          "value": "March 16, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "2014 Crimean status referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2014_Crimean_status_referendum",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        },
+        {
+          "title": "Wikidata Q15838763",
+          "url": "https://www.wikidata.org/wiki/Q15838763",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-8ff6f35071",
+      "category": "news",
+      "title": "The Catholic Church Simultaneously Canonizes Popes John XXIII and John Paul II",
+      "summary": "The Catholic Church simultaneously canonizes Popes John XXIII and John Paul II.",
+      "quality": "single-source",
+      "date": "2014-04-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-04-27"
+        },
+        {
+          "label": "Byline",
+          "value": "April 27, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "Pope John Paul II"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-6b0e711fd2",
+      "category": "news",
+      "title": "The Royal Thai Army Overthrows the Caretaker Government of Niwatthamrong Boonsongpaisan",
+      "summary": "2014 Thai coup d'état: The Royal Thai Army overthrows the caretaker government of Niwatthamrong Boonsongpaisan after a failure to resolve the political unrest in Thailand.",
+      "quality": "verified",
+      "date": "2014-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-05-22"
+        },
+        {
+          "label": "Byline",
+          "value": "May 22, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "2014 Thai coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2014_Thai_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        },
+        {
+          "title": "Wikidata Q16914766",
+          "url": "https://www.wikidata.org/wiki/Q16914766",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-4db22ba5fd",
+      "category": "news",
+      "title": "The Catholic Church Removes Restrictions on Clerical Marriage",
+      "summary": "The Catholic Church removes restrictions on clerical marriage in the Eastern Catholic Churches' diaspora.",
+      "quality": "single-source",
+      "date": "2014-06-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-06-14"
+        },
+        {
+          "label": "Byline",
+          "value": "June 14, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "Catholic Church"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Catholic_Church",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-c0a19280fe",
+      "category": "news",
+      "title": "Monty Python Live Closes in London",
+      "summary": "Monty Python Live (Mostly) closes in London, ending the famous British comedy group Monty Python, active since 1969.",
+      "quality": "single-source",
+      "date": "2014-07-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-07-20"
+        },
+        {
+          "label": "Byline",
+          "value": "July 20, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "Monty Python Live (Mostly)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Monty_Python_Live_(Mostly)",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-a0c91874bb",
+      "category": "news",
+      "title": "The Mars Orbiter Mission, Popularly Known as Mangalyaan Reached Martian Orbit",
+      "summary": "The Mars Orbiter Mission, popularly known as Mangalyaan, which was launched on 5 November 2013 by the Indian Space Research Organisation, reached Martian orbit, making India the first Asian country to successfully reach Mars.",
+      "quality": "single-source",
+      "date": "2014-09-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-09-24"
+        },
+        {
+          "label": "Byline",
+          "value": "September 24, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "Mars"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-5fc4762830",
+      "category": "news",
+      "title": "Stefan Löfven Replaces Fredrik Reinfeldt as Prime Minister of Sweden",
+      "summary": "Stefan Löfven replaces Fredrik Reinfeldt as Prime Minister of Sweden.",
+      "quality": "single-source",
+      "date": "2014-10-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-10-03"
+        },
+        {
+          "label": "Byline",
+          "value": "October 3, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "Stefan Löfven"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Stefan_L%C3%B6fven",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2014-a64932e697",
+      "category": "news",
+      "title": "Uncrewed Rosetta Spacecraft's Philae Probe Successfully Lands on Comet 67P",
+      "summary": "The uncrewed Rosetta spacecraft's Philae probe successfully lands on Comet 67P, the first time in history that a spacecraft has landed on such an object.",
+      "quality": "single-source",
+      "date": "2014-11-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2014-11-12"
+        },
+        {
+          "label": "Byline",
+          "value": "November 12, 2014 · Wikipedia, events of 2014"
+        },
+        {
+          "label": "About",
+          "value": "Rosetta (spacecraft)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rosetta_(spacecraft)",
+      "sources": [
+        {
+          "title": "2014 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:29.084Z"
+        }
+      ]
+    }
+  ]
+}

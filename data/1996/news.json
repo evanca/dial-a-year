@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 1996,
+  "topic": "news",
+  "contentVersion": "bb4dfac3cc4a",
+  "generatedAt": "2026-11-07T19:24:20.117Z",
+  "artifacts": [
+    {
+      "id": "hl-1996-6d4c8c26d1",
+      "category": "news",
+      "title": "Yasser Arafat Is Re-Elected President of the Palestinian Authority",
+      "summary": "Yasser Arafat is re-elected president of the Palestinian Authority.",
+      "quality": "single-source",
+      "date": "1996-01-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-01-20"
+        },
+        {
+          "label": "Byline",
+          "value": "January 20, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "Yasser Arafat"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yasser_Arafat",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-ab3e9c84c5",
+      "category": "news",
+      "title": "Disney Formally Finalizes Its $19 Billion Acquisition of the ABC Parent",
+      "summary": "Disney formally finalizes its $19 billion acquisition of the ABC parent, Capital Cities/ABC Inc.",
+      "quality": "single-source",
+      "date": "1996-02-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-02-09"
+        },
+        {
+          "label": "Byline",
+          "value": "February 9, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "The Walt Disney Company"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-1f31991c6d",
+      "category": "news",
+      "title": "The International Monetary Fund Approves a $10.2 Billion Loan to Russia",
+      "summary": "The International Monetary Fund approves a $10.2 billion loan to Russia for economic reform.",
+      "quality": "single-source",
+      "date": "1996-03-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-03-26"
+        },
+        {
+          "label": "Byline",
+          "value": "March 26, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "International Monetary Fund"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Monetary_Fund",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-60f34c9e9d",
+      "category": "news",
+      "title": "The Likud Party Wins a Narrow Victory in the Israeli General Election",
+      "summary": "The Likud Party, led by Benjamin Netanyahu, wins a narrow victory in the Israeli general election.",
+      "quality": "partial",
+      "date": "1996-05-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-05-30"
+        },
+        {
+          "label": "Byline",
+          "value": "May 30, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "1996 Israeli general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1996_Israeli_general_election",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q2917048",
+          "url": "https://www.wikidata.org/wiki/Q2917048",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-867fbab926",
+      "category": "news",
+      "title": "The Constitution of Ukraine Signed into Law",
+      "summary": "The Constitution of Ukraine is signed into law.",
+      "quality": "single-source",
+      "date": "1996-06-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-06-28"
+        },
+        {
+          "label": "Byline",
+          "value": "June 28, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "Constitution of Ukraine"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Constitution_of_Ukraine",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-e95958c105",
+      "category": "news",
+      "title": "Boris Yeltsin Is Re-Elected as President of Russia",
+      "summary": "Boris Yeltsin is re-elected as President of Russia after the second round of elections.",
+      "quality": "partial",
+      "date": "1996-07-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-07-03"
+        },
+        {
+          "label": "Byline",
+          "value": "July 3, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "1996 Russian presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1996_Russian_presidential_election",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q1298358",
+          "url": "https://www.wikidata.org/wiki/Q1298358",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-690b1c8fa7",
+      "category": "news",
+      "title": "NASA Announces that the Allan Hills 84001 Meteorite",
+      "summary": "NASA announces that the Allan Hills 84001 meteorite, thought to originate from Mars, may contain evidence of primitive lifeforms; further tests are inconclusive.",
+      "quality": "single-source",
+      "date": "1996-08-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-08-06"
+        },
+        {
+          "label": "Byline",
+          "value": "August 6, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "Mars"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-c18d84d5a1",
+      "category": "news",
+      "title": "Alija Izetbegović Elected President of Bosnia and Herzegovina",
+      "summary": "Alija Izetbegović is elected President of Bosnia and Herzegovina in the country's first election since the Bosnian War.",
+      "quality": "partial",
+      "date": "1996-09-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-09-13"
+        },
+        {
+          "label": "Byline",
+          "value": "September 13, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "1996 Bosnian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1996_Bosnian_general_election",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q3553866",
+          "url": "https://www.wikidata.org/wiki/Q3553866",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-7f6e0059b0",
+      "category": "news",
+      "title": "Saudi Arabian Airlines Boeing 747 Collides in Mid-Air",
+      "summary": "Saudi Arabian Airlines Boeing 747 collides in mid-air with Kazakhstan Airlines Il-76 in New Delhi, India, resulting in the loss of 349 lives.",
+      "quality": "verified",
+      "date": "1996-11-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-11-12"
+        },
+        {
+          "label": "Byline",
+          "value": "November 12, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "1996 Charkhi Dadri mid-air collision"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1996_Charkhi_Dadri_mid-air_collision",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q118373",
+          "url": "https://www.wikidata.org/wiki/Q118373",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1996-a16978e2a9",
+      "category": "news",
+      "title": "Jerry Rawlings Is Re-Elected as President of Ghana",
+      "summary": "Jerry Rawlings is re-elected as President of Ghana.",
+      "quality": "partial",
+      "date": "1996-12-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-12-09"
+        },
+        {
+          "label": "Byline",
+          "value": "December 9, 1996 · Wikipedia, events of 1996"
+        },
+        {
+          "label": "About",
+          "value": "1996 Ghanaian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1996_Ghanaian_general_election",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q1641358",
+          "url": "https://www.wikidata.org/wiki/Q1641358",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

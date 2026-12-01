@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "year": 2006,
+  "topic": "events",
+  "contentVersion": "4f32f585a03b",
+  "generatedAt": "2026-11-07T19:26:46.202Z",
+  "artifacts": [
+    {
+      "id": "wp-2006-8a01936358",
+      "category": "events",
+      "title": "NASA launches the first interplanetary space probe to Pluto, the New Horizons.",
+      "summary": "NASA launches the first interplanetary space probe to Pluto, the New Horizons.",
+      "quality": "single-source",
+      "date": "2006-01-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-01-19"
+        },
+        {
+          "label": "About",
+          "value": "New Horizons"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/New_Horizons",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-3f10385b7a",
+      "category": "events",
+      "title": "The 2006 Winter Olympics are held in Turin, Italy.",
+      "summary": "The 2006 Winter Olympics are held in Turin, Italy.",
+      "quality": "verified",
+      "date": "2006-02-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-02-10"
+        },
+        {
+          "label": "About",
+          "value": "2006 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_Winter_Olympics",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q9672",
+          "url": "https://www.wikidata.org/wiki/Q9672",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-6ab5825567",
+      "category": "events",
+      "title": "The United Nations General Assembly votes overwhelmingly to establish the United Nations Human Rights Council.",
+      "summary": "The United Nations General Assembly votes overwhelmingly to establish the United Nations Human Rights Council.",
+      "quality": "single-source",
+      "date": "2006-03-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-03-15"
+        },
+        {
+          "label": "About",
+          "value": "United Nations Human Rights Council"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/UN_General_Assembly_hall.jpg/960px-UN_General_Assembly_hall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "United Nations General Assembly",
+          "rights": "CC BY-SA 2.0 · Patrick Gruban , cropped and downsampled by Pine",
+          "source": {
+            "title": "File:UN_General_Assembly_hall.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUN_General_Assembly_hall.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations_Human_Rights_Council",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-d3d38f56f3",
+      "category": "events",
+      "title": "Microblogging and social networking service website Twitter(now known as X) was launched.",
+      "summary": "Microblogging and social networking service website Twitter(now known as X) was launched.",
+      "quality": "single-source",
+      "date": "2006-03-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-03-21"
+        },
+        {
+          "label": "About",
+          "value": "X (social network)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/X_(social_network)",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-3c2d348727",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2006 takes place in Athens, Greece, and is won by Finnish band entrant Lordi…",
+      "summary": "The Eurovision Song Contest 2006 takes place in Athens, Greece, and is won by Finnish band entrant Lordi with the song \"Hard Rock Hallelujah\".",
+      "quality": "verified",
+      "date": "2006-05-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-05-18"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2006"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2006",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q10152",
+          "url": "https://www.wikidata.org/wiki/Q10152",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-1613c36752",
+      "category": "events",
+      "title": "Montenegro declares its independence from Serbia and Montenegro after a May 21 referendum and becomes a sovereign state.",
+      "summary": "Montenegro declares its independence from Serbia and Montenegro after a May 21 referendum and becomes a sovereign state. Two days later, the State Union of Serbia and Montenegro officially disbands after Serbia declares its independence as well, ending an 88-year union between the two countries and leaving Serbia as the successor country to the union.",
+      "quality": "partial",
+      "date": "2006-06-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-06-03"
+        },
+        {
+          "label": "About",
+          "value": "2006 Montenegrin independence referendum"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Montenegro_referendum_2006.svg/960px-Montenegro_referendum_2006.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2006 Montenegrin independence referendum",
+          "rights": "CC BY-SA 4.0 · Furfur",
+          "source": {
+            "title": "File:Montenegro_referendum_2006.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMontenegro_referendum_2006.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_Montenegrin_independence_referendum",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q1131784",
+          "url": "https://www.wikidata.org/wiki/Q1131784",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-93dae14aa8",
+      "category": "events",
+      "title": "The 2006 FIFA World Cup takes place in Germany; Italy defeats France in the final.",
+      "summary": "The 2006 FIFA World Cup takes place in Germany; Italy defeats France in the final.",
+      "quality": "verified",
+      "date": "2006-06-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-06-09"
+        },
+        {
+          "label": "About",
+          "value": "2006 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q37285",
+          "url": "https://www.wikidata.org/wiki/Q37285",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-1e9c819095",
+      "category": "events",
+      "title": "The International Astronomical Union defines 'planet' at its 26th General Assembly…",
+      "summary": "The International Astronomical Union defines 'planet' at its 26th General Assembly, removing Pluto's status as a planet and reclassifying it as a dwarf planet 76 years after its discovery. Ironically, this was in the same year when NASA sent its first probe to the celestial body.",
+      "quality": "single-source",
+      "date": "2006-08-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-08-24"
+        },
+        {
+          "label": "About",
+          "value": "IAU definition of planet"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/IAU_definition_of_planet",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-afdabc6ab3",
+      "category": "events",
+      "title": "The Royal Thai Army overthrows the government of Prime Minister Thaksin Shinawatra in a coup.",
+      "summary": "The Royal Thai Army overthrows the government of Prime Minister Thaksin Shinawatra in a coup.",
+      "quality": "verified",
+      "date": "2006-09-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-09-19"
+        },
+        {
+          "label": "About",
+          "value": "2006 Thai coup d'état"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/247783721_10e33ed8c9_o.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "2006 Thai coup d'état",
+          "rights": "CC BY-SA 2.0 · goshen42",
+          "source": {
+            "title": "File:247783721_10e33ed8c9_o.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A247783721_10e33ed8c9_o.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_Thai_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        },
+        {
+          "title": "Wikidata Q860423",
+          "url": "https://www.wikidata.org/wiki/Q860423",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-34a0f042e8",
+      "category": "events",
+      "title": "Sony releases the PlayStation 3.",
+      "summary": "Sony releases the PlayStation 3.",
+      "quality": "single-source",
+      "date": "2006-11-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-11-11"
+        },
+        {
+          "label": "About",
+          "value": "PlayStation 3"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/PlayStation_3",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-58c6a41a21",
+      "category": "events",
+      "title": "Nintendo releases the Wii.",
+      "summary": "Nintendo releases the Wii.",
+      "quality": "single-source",
+      "date": "2006-11-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-11-19"
+        },
+        {
+          "label": "About",
+          "value": "Wii"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wii",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2006-8e3e717a05",
+      "category": "events",
+      "title": "WikiLeaks leaks Hassan Dahir Aweys' conspiracy to assassinate Somali government officials.",
+      "summary": "WikiLeaks leaks Hassan Dahir Aweys' conspiracy to assassinate Somali government officials.",
+      "quality": "single-source",
+      "date": "2006-12-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2006-12-01"
+        },
+        {
+          "label": "About",
+          "value": "WikiLeaks"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/WikiLeaks",
+      "sources": [
+        {
+          "title": "2006 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:46.949Z"
+        }
+      ]
+    }
+  ]
+}

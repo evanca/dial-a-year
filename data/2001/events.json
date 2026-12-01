@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "year": 2001,
+  "topic": "events",
+  "contentVersion": "2e0a7de89fb5",
+  "generatedAt": "2026-11-07T19:25:15.738Z",
+  "artifacts": [
+    {
+      "id": "wp-2001-95156620ac",
+      "category": "events",
+      "title": "Apple Inc. launches iTunes, a software program that acts as a media player and media library.",
+      "summary": "Apple Inc. launches iTunes, a software program that acts as a media player and media library.",
+      "quality": "single-source",
+      "date": "2001-01-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-01-09"
+        },
+        {
+          "label": "About",
+          "value": "ITunes"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/ITunes",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-9245597704",
+      "category": "events",
+      "title": "Wikipedia, which became the world's largest encyclopedia, is launched.",
+      "summary": "Wikipedia, which became the world's largest encyclopedia, is launched.",
+      "quality": "single-source",
+      "date": "2001-01-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-01-15"
+        },
+        {
+          "label": "About",
+          "value": "Wikipedia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wikipedia",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-df905828fa",
+      "category": "events",
+      "title": "Apple Inc. released the Mac OS X operating system for Mac computers.",
+      "summary": "Apple Inc. released the Mac OS X operating system for Mac computers.",
+      "quality": "single-source",
+      "date": "2001-03-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-03-24"
+        },
+        {
+          "label": "About",
+          "value": "MacOS"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/MacOS",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-220244112a",
+      "category": "events",
+      "title": "The NASA orbiter 2001 Mars Odyssey launches on a Delta II rocket.",
+      "summary": "The NASA orbiter 2001 Mars Odyssey launches on a Delta II rocket.",
+      "quality": "single-source",
+      "date": "2001-04-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-04-07"
+        },
+        {
+          "label": "About",
+          "value": "2001 Mars Odyssey"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-c9e14f493b",
+      "category": "events",
+      "title": "Australia's football team wins against American Samoa in a record 31–0 victory…",
+      "summary": "Australia's football team wins against American Samoa in a record 31–0 victory, just two days after setting the record with a 0–22 victory against Tonga.",
+      "quality": "verified",
+      "date": "2001-04-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-04-11"
+        },
+        {
+          "label": "About",
+          "value": "Australia 31–0 American Samoa"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Australia_31%E2%80%930_American_Samoa",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        },
+        {
+          "title": "Wikidata Q83863",
+          "url": "https://www.wikidata.org/wiki/Q83863",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-a5cdbdf078",
+      "category": "events",
+      "title": "The House of Freedoms coalition led by Silvio Berlusconi wins the Italian general election.",
+      "summary": "The House of Freedoms coalition led by Silvio Berlusconi wins the Italian general election.",
+      "quality": "verified",
+      "date": "2001-05-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-05-13"
+        },
+        {
+          "label": "About",
+          "value": "2001 Italian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        },
+        {
+          "title": "Wikidata Q600309",
+          "url": "https://www.wikidata.org/wiki/Q600309",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-d95988872b",
+      "category": "events",
+      "title": "2001 United Kingdom general election: Tony Blair and the Labour Party win a second landslide victory.",
+      "summary": "2001 United Kingdom general election: Tony Blair and the Labour Party win a second landslide victory.",
+      "quality": "verified",
+      "date": "2001-06-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-06-07"
+        },
+        {
+          "label": "About",
+          "value": "2001 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2001_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        },
+        {
+          "title": "Wikidata Q590740",
+          "url": "https://www.wikidata.org/wiki/Q590740",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-4142d0671a",
+      "category": "events",
+      "title": "The International Olympic Committee chooses Beijing to host the 2008 Summer Olympics.",
+      "summary": "The International Olympic Committee chooses Beijing to host the 2008 Summer Olympics.",
+      "quality": "single-source",
+      "date": "2001-07-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-07-13"
+        },
+        {
+          "label": "About",
+          "value": "2008 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2008_Summer_Olympics",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-429a4c388a",
+      "category": "events",
+      "title": "The Genesis probe is launched from Cape Canaveral Space Launch Complex 17.",
+      "summary": "The Genesis probe is launched from Cape Canaveral Space Launch Complex 17.",
+      "quality": "single-source",
+      "date": "2001-08-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-08-08"
+        },
+        {
+          "label": "About",
+          "value": "Genesis (spacecraft)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/GenSC_collection2_150dpi.jpg/960px-GenSC_collection2_150dpi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Genesis (spacecraft)",
+          "rights": "Public domain · NASA/JPL",
+          "source": {
+            "title": "File:GenSC_collection2_150dpi.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGenSC_collection2_150dpi.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Genesis_(spacecraft)",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-642abddc49",
+      "category": "events",
+      "title": "Apple Inc. introduces the iPod, a portable media player and multi-purpose mobile device.",
+      "summary": "Apple Inc. introduces the iPod, a portable media player and multi-purpose mobile device. The company will sell an estimated 450 million iPod products by May 2022.",
+      "quality": "single-source",
+      "date": "2001-10-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-10-23"
+        },
+        {
+          "label": "About",
+          "value": "IPod"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/IPod",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-5c234aa88b",
+      "category": "events",
+      "title": "Microsoft releases the Windows XP operating system to retail.",
+      "summary": "Microsoft releases the Windows XP operating system to retail.",
+      "quality": "single-source",
+      "date": "2001-10-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-10-25"
+        },
+        {
+          "label": "About",
+          "value": "Windows XP"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_XP",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2001-6c768fab79",
+      "category": "events",
+      "title": "Fall of Mazar-i-Sharif: American and Northern Alliance forces take Mazar-i-Sharif in the first major offensive of the War in Afghanistan.",
+      "summary": "Fall of Mazar-i-Sharif: American and Northern Alliance forces take Mazar-i-Sharif in the first major offensive of the War in Afghanistan.",
+      "quality": "partial",
+      "date": "2001-11-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2001-11-10"
+        },
+        {
+          "label": "About",
+          "value": "War in Afghanistan (2001–2021)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Special_Forces_at_the_Fall_of_Mazar_i_Sharif.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Fall of Mazar-i-Sharif",
+          "rights": "Public domain · Army Special Forces",
+          "source": {
+            "title": "File:Special_Forces_at_the_Fall_of_Mazar_i_Sharif.PNG",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASpecial_Forces_at_the_Fall_of_Mazar_i_Sharif.PNG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/War_in_Afghanistan_(2001%E2%80%932021)",
+      "sources": [
+        {
+          "title": "2001 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:25:16.897Z"
+        },
+        {
+          "title": "Wikidata Q182865",
+          "url": "https://www.wikidata.org/wiki/Q182865",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

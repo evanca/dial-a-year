@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 2018,
+  "topic": "music",
+  "contentVersion": "522520b476d9",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-58afd5f5-a3cb-43c4-a0dc-fd15fbfe33bf",
+      "category": "music",
+      "title": "Sweetener — Ariana Grande",
+      "summary": "Album by Ariana Grande, first released 2018-08-17.",
+      "quality": "partial",
+      "date": "2018-08-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ariana Grande"
+        },
+        {
+          "label": "Released",
+          "value": "2018-08-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/58afd5f5-a3cb-43c4-a0dc-fd15fbfe33bf",
+      "sources": [
+        {
+          "title": "Sweetener – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/58afd5f5-a3cb-43c4-a0dc-fd15fbfe33bf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q52477911",
+          "url": "https://www.wikidata.org/wiki/Q52477911",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3tx8gQqWbGwqIGZHqDNrGe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394"
+    },
+    {
+      "id": "mb-a8dbba8b-0c37-4352-8e88-0c5a01e1fe0c",
+      "category": "music",
+      "title": "Shallow — Lady Gaga & Bradley Cooper",
+      "summary": "Single by Lady Gaga & Bradley Cooper, first released 2018-09-27.",
+      "quality": "verified",
+      "date": "2018-09-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga & Bradley Cooper"
+        },
+        {
+          "label": "Released",
+          "value": "2018-09-27"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a8dbba8b-0c37-4352-8e88-0c5a01e1fe0c",
+      "sources": [
+        {
+          "title": "Shallow – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a8dbba8b-0c37-4352-8e88-0c5a01e1fe0c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q56770393",
+          "url": "https://www.wikidata.org/wiki/Q56770393",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "708nDu1WADpksUOEGQ4Qny",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e2d156fdc691f57900134342",
+      "spotifyTrackId": "2VxeLyX666F8uXCJ0dZF8B"
+    },
+    {
+      "id": "mb-802d62ee-65c3-4666-8f47-44844321a6a0",
+      "category": "music",
+      "title": "Kamikaze — Eminem",
+      "summary": "Album by Eminem, first released 2018-08-31.",
+      "quality": "verified",
+      "date": "2018-08-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eminem"
+        },
+        {
+          "label": "Released",
+          "value": "2018-08-31"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/802d62ee-65c3-4666-8f47-44844321a6a0",
+      "sources": [
+        {
+          "title": "Kamikaze – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/802d62ee-65c3-4666-8f47-44844321a6a0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q56394963",
+          "url": "https://www.wikidata.org/wiki/Q56394963",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3HNnxK7NgLXbDoxRZxNWiR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e4073def0c03a91e3fceaf73"
+    },
+    {
+      "id": "mb-e774d274-e3ee-434a-a5c0-4a113b3b5d8f",
+      "category": "music",
+      "title": "Camila — Camila Cabello",
+      "summary": "Album by Camila Cabello, first released 2018-01-12.",
+      "quality": "verified",
+      "date": "2018-01-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Camila Cabello"
+        },
+        {
+          "label": "Released",
+          "value": "2018-01-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e774d274-e3ee-434a-a5c0-4a113b3b5d8f",
+      "sources": [
+        {
+          "title": "Camila – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e774d274-e3ee-434a-a5c0-4a113b3b5d8f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q30005084",
+          "url": "https://www.wikidata.org/wiki/Q30005084",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2vD3zSQr8hNlg0obNel4TE",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02652c9f55dfbf3cfe1800daea"
+    },
+    {
+      "id": "mb-9bef25bc-d7f9-4448-b6ad-40ef6209ce91",
+      "category": "music",
+      "title": "Old Town Road — Lil Nas X",
+      "summary": "Single by Lil Nas X, first released 2018-12-03.",
+      "quality": "verified",
+      "date": "2018-12-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lil Nas X"
+        },
+        {
+          "label": "Released",
+          "value": "2018-12-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9bef25bc-d7f9-4448-b6ad-40ef6209ce91",
+      "sources": [
+        {
+          "title": "Old Town Road – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9bef25bc-d7f9-4448-b6ad-40ef6209ce91",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q62587323",
+          "url": "https://www.wikidata.org/wiki/Q62587323",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0F7FA14euOIX8KcbEturGH",
+      "spotifyAlbumId": "38kpkGLuPr1nNfD3iEyOlJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bc5839eea68e7ff7f1010f93"
+    },
+    {
+      "id": "mb-311ae629-ee9e-443e-9c38-d7a5c97679d5",
+      "category": "music",
+      "title": "? — XXXTENTACION",
+      "summary": "Album by XXXTENTACION, first released 2018-03-16.",
+      "quality": "verified",
+      "date": "2018-03-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "XXXTENTACION"
+        },
+        {
+          "label": "Released",
+          "value": "2018-03-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/311ae629-ee9e-443e-9c38-d7a5c97679d5",
+      "sources": [
+        {
+          "title": "? – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/311ae629-ee9e-443e-9c38-d7a5c97679d5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q50602832",
+          "url": "https://www.wikidata.org/wiki/Q50602832",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2Ti79nwTsont5ZHfdxIzAm",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02806c160566580d6335d1f16c"
+    },
+    {
+      "id": "mb-6448381d-9d98-4f84-b99d-733b6acde906",
+      "category": "music",
+      "title": "ye — Kanye West",
+      "summary": "Album by Kanye West, first released 2018-06-01.",
+      "quality": "verified",
+      "date": "2018-06-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kanye West"
+        },
+        {
+          "label": "Released",
+          "value": "2018-06-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6448381d-9d98-4f84-b99d-733b6acde906",
+      "sources": [
+        {
+          "title": "ye – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6448381d-9d98-4f84-b99d-733b6acde906",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q54632750",
+          "url": "https://www.wikidata.org/wiki/Q54632750",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2Ek1q2haOnxVqhvVKqMvJe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020cd942c1a864afa4e92d04f2"
+    },
+    {
+      "id": "mb-eda0fd8e-c281-4173-9bed-8e505184d399",
+      "category": "music",
+      "title": "Queen — Nicki Minaj",
+      "summary": "Album by Nicki Minaj, first released 2018-08-10.",
+      "quality": "verified",
+      "date": "2018-08-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nicki Minaj"
+        },
+        {
+          "label": "Released",
+          "value": "2018-08-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/eda0fd8e-c281-4173-9bed-8e505184d399",
+      "sources": [
+        {
+          "title": "Queen – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/eda0fd8e-c281-4173-9bed-8e505184d399",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q52866322",
+          "url": "https://www.wikidata.org/wiki/Q52866322",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2acDkDTWdNFie1HjcFa4Ny",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02540ab7c149079184e8724dc4"
+    },
+    {
+      "id": "mb-3b404d0c-bd49-4536-a3ce-45643ed7d744",
+      "category": "music",
+      "title": "Sweet but Psycho — Ava Max",
+      "summary": "Single by Ava Max, first released 2018-08-17.",
+      "quality": "verified",
+      "date": "2018-08-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ava Max"
+        },
+        {
+          "label": "Released",
+          "value": "2018-08-17"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3b404d0c-bd49-4536-a3ce-45643ed7d744",
+      "sources": [
+        {
+          "title": "Sweet but Psycho – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3b404d0c-bd49-4536-a3ce-45643ed7d744",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q57550171",
+          "url": "https://www.wikidata.org/wiki/Q57550171",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3tNE4i6TBqMdyTZxHDAn9B",
+      "spotifyAlbumId": "7CdLU3GgPy1PH5FVsrPlyA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c5015d2a9270865a5979f56b"
+    },
+    {
+      "id": "mb-b2460e22-8948-441a-b894-f031b57d4231",
+      "category": "music",
+      "title": "Trench — twenty one pilots",
+      "summary": "Album by twenty one pilots, first released 2018-10-05.",
+      "quality": "verified",
+      "date": "2018-10-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "twenty one pilots"
+        },
+        {
+          "label": "Released",
+          "value": "2018-10-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b2460e22-8948-441a-b894-f031b57d4231",
+      "sources": [
+        {
+          "title": "Trench – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b2460e22-8948-441a-b894-f031b57d4231",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q55455247",
+          "url": "https://www.wikidata.org/wiki/Q55455247",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "621cXqrTSSJi1WqDMSLmbL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d1d301e737da4324479c6660"
+    },
+    {
+      "id": "mb-53430344-fd40-42bc-97d5-be8420bc447e",
+      "category": "music",
+      "title": "Golden — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 2018-04-06.",
+      "quality": "verified",
+      "date": "2018-04-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "2018-04-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/53430344-fd40-42bc-97d5-be8420bc447e",
+      "sources": [
+        {
+          "title": "Golden – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/53430344-fd40-42bc-97d5-be8420bc447e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q47459695",
+          "url": "https://www.wikidata.org/wiki/Q47459695",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "55khqtC0aVEUkIAefNjklD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ced647f73ecadbc650420a8f"
+    },
+    {
+      "id": "mb-bdc4aa4d-bfba-4ef1-b3b6-ffc68055877e",
+      "category": "music",
+      "title": "LOVE YOURSELF 轉 ‘Tear’ — BTS",
+      "summary": "Album by BTS, first released 2018-05-18.",
+      "quality": "verified",
+      "date": "2018-05-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "BTS"
+        },
+        {
+          "label": "Released",
+          "value": "2018-05-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bdc4aa4d-bfba-4ef1-b3b6-ffc68055877e",
+      "sources": [
+        {
+          "title": "LOVE YOURSELF 轉 ‘Tear’ – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bdc4aa4d-bfba-4ef1-b3b6-ffc68055877e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:49.132Z"
+        },
+        {
+          "title": "Wikidata Q52063223",
+          "url": "https://www.wikidata.org/wiki/Q52063223",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2jJfnAZE6IG3oYnUv2eCj4",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0221108e396b83d171cc5c2692"
+    }
+  ]
+}

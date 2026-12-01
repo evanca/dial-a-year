@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1987,
+  "topic": "people",
+  "contentVersion": "1b9420b945e8",
+  "generatedAt": "2026-11-07T19:20:40.487Z",
+  "artifacts": [
+    {
+      "id": "wd-q5603",
+      "category": "people",
+      "title": "Andy Warhol",
+      "summary": "Andy Warhol (born Andrew Warhola Jr.; August 6, 1928 – February 22, 1987) was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting, filmmaking, photography, publishing, and performance art. A leading figure in the pop art movement, his work explores the relationship between advertising, consumerism, mass media, and celebrity culture.",
+      "quality": "verified",
+      "date": "1987-02-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-02-22"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "American artist, film director, and producer (1928–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Andy_Warhol_by_Bernard_Gotfryd_1980.png/960px-Andy_Warhol_by_Bernard_Gotfryd_1980.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Andy Warhol",
+          "rights": "Public domain · Bernard Gotfryd",
+          "source": {
+            "title": "File:Andy_Warhol_by_Bernard_Gotfryd_1980.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAndy_Warhol_by_Bernard_Gotfryd_1980.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Andy_Warhol",
+      "sources": [
+        {
+          "title": "Wikidata Q5603",
+          "url": "https://www.wikidata.org/wiki/Q5603",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Andy Warhol – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andy_Warhol",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q42745",
+      "category": "people",
+      "title": "Rita Hayworth",
+      "summary": "Rita Hayworth (born Margarita Carmen Cansino; October 17, 1918 – May 14, 1987) was an American actress, dancer and pin-up girl. She achieved fame in the 1940s as one of the top stars of the Golden Age of Hollywood, and appeared in 61 films over 38 years. The press nicknamed her \"The Love Goddess\" during the peak of her fame in the 1940s.",
+      "quality": "verified",
+      "date": "1987-05-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-05-14"
+        },
+        {
+          "label": "Born",
+          "value": "1918"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress (1918–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hayworth-Gilda-1946-Color.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Rita Hayworth",
+          "rights": "Public domain · Robert Coburn",
+          "source": {
+            "title": "File:Hayworth-Gilda-1946-Color.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHayworth-Gilda-1946-Color.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rita_Hayworth",
+      "sources": [
+        {
+          "title": "Wikidata Q42745",
+          "url": "https://www.wikidata.org/wiki/Q42745",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Rita Hayworth – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rita_Hayworth",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q100937",
+      "category": "people",
+      "title": "Fred Astaire",
+      "summary": "Fred Astaire (born Frederick Austerlitz; May 10, 1899 – June 22, 1987) was an American dancer, actor, singer, musician, choreographer, and presenter, whose career in stage, film, and television spanned 76 years. He is widely regarded as the \"greatest popular-music dancer of all time\". His accolades include an Honorary Academy Award, as well as three Golden Globe Awards, three Emmy Awards, a BAFTA Award, and a Grammy Award.",
+      "quality": "verified",
+      "date": "1987-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-06-22"
+        },
+        {
+          "label": "Born",
+          "value": "1899"
+        },
+        {
+          "label": "Known as",
+          "value": "American dancer, choreographer, actor, and singer (1899–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Astaire%2C_Fred_-_Never_Get_Rich.jpg/960px-Astaire%2C_Fred_-_Never_Get_Rich.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Fred Astaire",
+          "rights": "Public domain · Studio publicity still",
+          "source": {
+            "title": "File:Astaire,_Fred_-_Never_Get_Rich.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAstaire%2C_Fred_-_Never_Get_Rich.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fred_Astaire",
+      "sources": [
+        {
+          "title": "Wikidata Q100937",
+          "url": "https://www.wikidata.org/wiki/Q100937",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Fred Astaire – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fred_Astaire",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83331",
+      "category": "people",
+      "title": "Louis de Broglie",
+      "summary": "Louis Victor Pierre Raymond, 7th Duc de Broglie (15 August 1892 – 19 March 1987) was a French theoretical physicist and aristocrat known for his contributions to quantum theory. In his 1924 Ph.D. thesis, he postulated the wave nature of electrons and suggested that all matter has wave properties. This concept is known as the de Broglie hypothesis, an example of wave–particle duality, and forms a central part of the theory of quantum mechanics.",
+      "quality": "verified",
+      "date": "1987-03-19",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-03-19"
+        },
+        {
+          "label": "Born",
+          "value": "1892"
+        },
+        {
+          "label": "Known as",
+          "value": "Nobel laureate credited to pioneer the discovery of wave character of matter (1892–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Broglie_Big.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Louis de Broglie",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Broglie_Big.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABroglie_Big.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Louis_de_Broglie",
+      "sources": [
+        {
+          "title": "Wikidata Q83331",
+          "url": "https://www.wikidata.org/wiki/Q83331",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Louis de Broglie – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Louis_de_Broglie",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q202155",
+      "category": "people",
+      "title": "Thomas Sankara",
+      "summary": "Thomas Isidore Noël Sankara (21 December 1949 – 15 October 1987) was a Burkinabé military officer, politician, Marxist and pan-Africanist revolutionary who served as the first president of Burkina Faso from 1983 until his assassination in 1987. Sankara previously served as the fifth prime minister of Upper Volta from January to May 1983. After Sankara was appointed Prime Minister of the Republic of Upper Volta in 1983, he disputed with the sitting government and was placed under house arrest, during which a group of revolutionaries seized power on his behalf in a popular coup later that year.",
+      "quality": "verified",
+      "date": "1987-10-15",
+      "country": "BF",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-10-15"
+        },
+        {
+          "label": "Born",
+          "value": "1949"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Burkina Faso from 1983 to 1987"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Thomas_Sankara_in_Harlem_%281984%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Thomas Sankara",
+          "rights": "Public domain · The Militant/ Ernest Harsch",
+          "source": {
+            "title": "File:Thomas_Sankara_in_Harlem_(1984).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThomas_Sankara_in_Harlem_(1984).png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Thomas_Sankara",
+      "sources": [
+        {
+          "title": "Wikidata Q202155",
+          "url": "https://www.wikidata.org/wiki/Q202155",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Thomas Sankara – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Sankara",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q153670",
+      "category": "people",
+      "title": "Primo Levi",
+      "summary": "Primo Michele Levi (31 July 1919 – 11 April 1987) was a Jewish Italian chemist, partisan, Holocaust survivor and writer. He was the author of several books, collections of short stories, essays, poems and one novel. His best-known works include: If This Is a Man (Se questo è un uomo, 1947, published as Survival in Auschwitz in the United States), his account of the year he spent as a prisoner in the Auschwitz concentration camp in Nazi-occupied Poland; and The Periodic Table (1975), a collection of mostly autobiographical short stories, each named after a chemical element which plays a role in each story, which the Royal Institution named the best science book ever written.",
+      "quality": "verified",
+      "date": "1987-04-11",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-04-11"
+        },
+        {
+          "label": "Born",
+          "value": "1919"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian chemist, partisan, Holocaust survivor, and writer (1919–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Primo_Levi_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Primo Levi",
+          "rights": "CC BY-SA 4.0 · Monozigote",
+          "source": {
+            "title": "File:Primo_Levi_artwork.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APrimo_Levi_artwork.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Primo_Levi",
+      "sources": [
+        {
+          "title": "Wikidata Q153670",
+          "url": "https://www.wikidata.org/wiki/Q153670",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Primo Levi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Primo_Levi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q163118",
+      "category": "people",
+      "title": "Marguerite Yourcenar",
+      "summary": "Marguerite Yourcenar (UK: , US: ; French: [maʁɡ(ə)ʁit juʁsənaʁ] ; born Marguerite Antoinette Jeanne Marie Ghislaine Cleenewerck de Crayencour; 8 June 1903 – December 1987) was a Belgian-born French novelist and essayist who became a US citizen in 1947. Winner of the Prix Femina and the Erasmus Prize, she was the first woman elected to the Académie Française, in 1980. In 1965, she was nominated for the Nobel Prize in Literature.",
+      "quality": "verified",
+      "date": "1987-12-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-12-17"
+        },
+        {
+          "label": "Born",
+          "value": "1903"
+        },
+        {
+          "label": "Known as",
+          "value": "French novelist and essayist (1903-1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Marguerite_Yourcenar-Bailleul-1982.10.04.Bernhard_De_Grendel_%289%29.jpg/960px-Marguerite_Yourcenar-Bailleul-1982.10.04.Bernhard_De_Grendel_%289%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Marguerite Yourcenar",
+          "rights": "CC BY-SA 4.0 · Bernhard De Grendel",
+          "source": {
+            "title": "File:Marguerite_Yourcenar-Bailleul-1982.10.04.Bernhard_De_Grendel_(9).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMarguerite_Yourcenar-Bailleul-1982.10.04.Bernhard_De_Grendel_(9).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Marguerite_Yourcenar",
+      "sources": [
+        {
+          "title": "Wikidata Q163118",
+          "url": "https://www.wikidata.org/wiki/Q163118",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Marguerite Yourcenar – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marguerite_Yourcenar",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q75866",
+      "category": "people",
+      "title": "Rudolf Hess",
+      "summary": "Rudolf Walter Richard Hess (Heß in German; 26 April 1894 – 17 August 1987) was a German politician, a leading member of the Nazi Party in Germany, and a convicted criminal of World War II. Appointed Deputy to the Führer (Stellvertreter des Führers) in 1933, Hess held that position until 1941, when he flew solo to Scotland in an attempt to negotiate the United Kingdom's exit from the Second World War. He was taken prisoner and eventually convicted of crimes against peace and conspiracy. He was still serving his life sentence at age 93 when he committed suicide in 1987.",
+      "quality": "verified",
+      "date": "1987-08-17",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-08-17"
+        },
+        {
+          "label": "Born",
+          "value": "1894"
+        },
+        {
+          "label": "Known as",
+          "value": "German Nazi leader and Reich Minister without Portfolio (1894–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bundesarchiv_Bild_183-1987-0313-507%2C_Rudolf_Hess_%28cropped%29%28b%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Rudolf Hess",
+          "rights": "CC BY-SA 3.0 de · Unknown author Unknown author",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_183-1987-0313-507,_Rudolf_Hess_(cropped)(b)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-1987-0313-507%2C_Rudolf_Hess_(cropped)(b)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rudolf_Hess",
+      "sources": [
+        {
+          "title": "Wikidata Q75866",
+          "url": "https://www.wikidata.org/wiki/Q75866",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Rudolf Hess – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rudolf_Hess",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q273210",
+      "category": "people",
+      "title": "James Baldwin",
+      "summary": "James Arthur Baldwin (né Jones; August 2, 1924 – December 1, 1987) was an American writer and civil rights activist who garnered acclaim for his essays, novels, plays, and poems. His 1953 novel Go Tell It on the Mountain has been ranked by Time magazine as one of the top 100 English-language novels. His 1955 essay collection Notes of a Native Son helped establish his reputation as a voice for human equality.",
+      "quality": "verified",
+      "date": "1987-12-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-12-01"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer (1924–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/James_Baldwin_37_Allan_Warren_%28cropped%29.jpg/960px-James_Baldwin_37_Allan_Warren_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "James Baldwin",
+          "rights": "CC BY-SA 3.0 · Allan warren",
+          "source": {
+            "title": "File:James_Baldwin_37_Allan_Warren_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJames_Baldwin_37_Allan_Warren_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/James_Baldwin",
+      "sources": [
+        {
+          "title": "Wikidata Q273210",
+          "url": "https://www.wikidata.org/wiki/Q273210",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "James Baldwin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Baldwin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q152452",
+      "category": "people",
+      "title": "Gunnar Myrdal",
+      "summary": "Karl Gunnar Myrdal (MUR-dahl, MEER-; 6 December 1898 – 17 May 1987) was a Swedish economist and sociologist. In 1974, he received the Nobel Memorial Prize in Economic Sciences along with Friedrich Hayek for \"their pioneering work in the theory of money and economic fluctuations and for their penetrating analysis of the interdependence of economic, social and institutional phenomena.\" When his wife, Alva Myrdal, received the Nobel Peace Prize in 1982, they became the fourth married couple to have won Nobel Prizes, and the first and only to win independent of each other (versus a shared Nobel Prize by scientist spouses). Myrdal is best known in the United States for his study of race relations, which culminated in his 1944 book An American Dilemma: The Negro Problem and Modern Democracy.",
+      "quality": "verified",
+      "date": "1987-05-17",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-05-17"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "Swedish economist (1898–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gunnar_Myrdal_1964_002_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Gunnar Myrdal",
+          "rights": "Public domain · Uppsala-Bild / Upplandsmuseet",
+          "source": {
+            "title": "File:Gunnar_Myrdal_1964_002_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGunnar_Myrdal_1964_002_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gunnar_Myrdal",
+      "sources": [
+        {
+          "title": "Wikidata Q152452",
+          "url": "https://www.wikidata.org/wiki/Q152452",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Gunnar Myrdal – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gunnar_Myrdal",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q184577",
+      "category": "people",
+      "title": "Walter Houser Brattain",
+      "summary": "Walter Houser Brattain ( BRAT-n; February 10, 1902 – October 13, 1987) was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor. Brattain devoted much of his life to research on surface states.",
+      "quality": "verified",
+      "date": "1987-10-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-10-13"
+        },
+        {
+          "label": "Born",
+          "value": "1902"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist (1902–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Brattain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Walter Brattain",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Brattain.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABrattain.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Walter_Brattain",
+      "sources": [
+        {
+          "title": "Wikidata Q184577",
+          "url": "https://www.wikidata.org/wiki/Q184577",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Walter Brattain – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Walter_Brattain",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q153224",
+      "category": "people",
+      "title": "Andrey Kolmogorov",
+      "summary": "Andrey Nikolaevich Kolmogorov was a Soviet mathematician who played a central role in the creation of modern probability theory. He also gave fundamental contributions to the mathematics of topology, intuitionistic logic, turbulence, classical mechanics, functional analysis, algorithmic information theory and computational complexity.",
+      "quality": "single-source",
+      "date": "1987-10-20",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1987-10-20"
+        },
+        {
+          "label": "Born",
+          "value": "1903"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian mathematician (1903–1987)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Andrej_Nikolajewitsch_Kolmogorov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Andrey Kolmogorov",
+          "rights": "CC BY-SA 2.0 de · Konrad Jacobs",
+          "source": {
+            "title": "File:Andrej_Nikolajewitsch_Kolmogorov.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAndrej_Nikolajewitsch_Kolmogorov.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Andrey_Kolmogorov",
+      "sources": [
+        {
+          "title": "Wikidata Q153224",
+          "url": "https://www.wikidata.org/wiki/Q153224",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:20:43.833Z"
+        },
+        {
+          "title": "Andrey Kolmogorov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andrey_Kolmogorov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1997,
+  "topic": "music",
+  "contentVersion": "fb6461764ffc",
+  "generatedAt": "2026-11-06T19:07:31.669Z",
+  "artifacts": [
+    {
+      "id": "mb-b1392450-e666-3926-a536-22c65f834433",
+      "category": "music",
+      "title": "OK Computer — Radiohead",
+      "summary": "Album by Radiohead, first released 1997-05-21.",
+      "quality": "verified",
+      "date": "1997-05-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Radiohead"
+        },
+        {
+          "label": "Released",
+          "value": "1997-05-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b1392450-e666-3926-a536-22c65f834433",
+      "sources": [
+        {
+          "title": "OK Computer – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b1392450-e666-3926-a536-22c65f834433",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q202996",
+          "url": "https://www.wikidata.org/wiki/Q202996",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2fGCAYUMssLKiUAoNdxGLx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b6afdcb8dfa71a2995969ea1"
+    },
+    {
+      "id": "mb-8fd32554-02a7-3788-a761-7012e0e75e55",
+      "category": "music",
+      "title": "Reload — Metallica",
+      "summary": "Album by Metallica, first released 1997-11-15.",
+      "quality": "verified",
+      "date": "1997-11-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "1997-11-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8fd32554-02a7-3788-a761-7012e0e75e55",
+      "sources": [
+        {
+          "title": "Reload – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8fd32554-02a7-3788-a761-7012e0e75e55",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q715465",
+          "url": "https://www.wikidata.org/wiki/Q715465",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0Ip2GlQPoAIgdkqCO2YkMa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0206cb74d39d123ebe1b3c6631"
+    },
+    {
+      "id": "mb-60691bed-fdd7-32f9-92dc-b151aac9e271",
+      "category": "music",
+      "title": "Blood on the Dance Floor: HIStory in the Mix — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 1997-05-05.",
+      "quality": "partial",
+      "date": "1997-05-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1997-05-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/60691bed-fdd7-32f9-92dc-b151aac9e271",
+      "sources": [
+        {
+          "title": "Blood on the Dance Floor: HIStory in the Mix – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/60691bed-fdd7-32f9-92dc-b151aac9e271",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q223743",
+          "url": "https://www.wikidata.org/wiki/Q223743",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0RNsFWWdiz1rrdLI1pwbvJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02777230e2062652ea3818f1d4"
+    },
+    {
+      "id": "mb-2bc7b2b4-7210-38a6-b2b0-be73e17ed9fe",
+      "category": "music",
+      "title": "Angels Fall First — Nightwish",
+      "summary": "Album by Nightwish, first released 1997-09-30.",
+      "quality": "partial",
+      "date": "1997-09-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nightwish"
+        },
+        {
+          "label": "Released",
+          "value": "1997-09-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2bc7b2b4-7210-38a6-b2b0-be73e17ed9fe",
+      "sources": [
+        {
+          "title": "Angels Fall First – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2bc7b2b4-7210-38a6-b2b0-be73e17ed9fe",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q57184",
+          "url": "https://www.wikidata.org/wiki/Q57184",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "05CoMg207WNFad9T6WNZw4",
+      "spotifyAlbumId": "3jrCGFKHl1N4f7U3xljLNX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023c3181bd4eba1fd85a6be053"
+    },
+    {
+      "id": "mb-2a323740-b615-35bc-9f58-1d2e6a5d9289",
+      "category": "music",
+      "title": "Sehnsucht — Rammstein",
+      "summary": "Album by Rammstein, first released 1997-08-22.",
+      "quality": "partial",
+      "date": "1997-08-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "1997-08-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2a323740-b615-35bc-9f58-1d2e6a5d9289",
+      "sources": [
+        {
+          "title": "Sehnsucht – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2a323740-b615-35bc-9f58-1d2e6a5d9289",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q213578",
+          "url": "https://www.wikidata.org/wiki/Q213578",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3oWFQPp5lL5x907hCcCRa9",
+      "spotifyAlbumId": "0C9p8YMtbdOkcXPPlEmZvY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0297ea8cd106d06260c2c76cd6"
+    },
+    {
+      "id": "mb-a40c7843-979b-38a6-926a-efa31476c51c",
+      "category": "music",
+      "title": "Ultra — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 1997-04-10.",
+      "quality": "partial",
+      "date": "1997-04-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "1997-04-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a40c7843-979b-38a6-926a-efa31476c51c",
+      "sources": [
+        {
+          "title": "Ultra – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a40c7843-979b-38a6-926a-efa31476c51c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q724698",
+          "url": "https://www.wikidata.org/wiki/Q724698",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2bqI7Xg6XPU41VZksdcYKr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02817c9fcb1835fd60e697810b"
+    },
+    {
+      "id": "mb-4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332",
+      "category": "music",
+      "title": "nimrod. — Green Day",
+      "summary": "Album by Green Day, first released 1997-10-10.",
+      "quality": "partial",
+      "date": "1997-10-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Green Day"
+        },
+        {
+          "label": "Released",
+          "value": "1997-10-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332",
+      "sources": [
+        {
+          "title": "nimrod. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q217018",
+          "url": "https://www.wikidata.org/wiki/Q217018",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3x2uer6Xh0d5rF8toWpRDA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02da4f6706ae0f2501c61ce776"
+    },
+    {
+      "id": "mb-5eca5ea6-841b-3835-b368-94fb71d8f932",
+      "category": "music",
+      "title": "Pop — U2",
+      "summary": "Album by U2, first released 1997-02-26.",
+      "quality": "partial",
+      "date": "1997-02-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "U2"
+        },
+        {
+          "label": "Released",
+          "value": "1997-02-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5eca5ea6-841b-3835-b368-94fb71d8f932",
+      "sources": [
+        {
+          "title": "Pop – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5eca5ea6-841b-3835-b368-94fb71d8f932",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q731908",
+          "url": "https://www.wikidata.org/wiki/Q731908",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "67Q70XtbXmJ4nlAyTcn0dA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f30f1f299c8783a79db55e8d"
+    },
+    {
+      "id": "mb-ac9138ce-6331-3f8d-86d7-69f13e4ab4f4",
+      "category": "music",
+      "title": "The Fat of the Land — Prodigy",
+      "summary": "Album by Prodigy, first released 1997-06-30.",
+      "quality": "partial",
+      "date": "1997-06-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Prodigy"
+        },
+        {
+          "label": "Released",
+          "value": "1997-06-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ac9138ce-6331-3f8d-86d7-69f13e4ab4f4",
+      "sources": [
+        {
+          "title": "The Fat of the Land – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ac9138ce-6331-3f8d-86d7-69f13e4ab4f4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q753593",
+          "url": "https://www.wikidata.org/wiki/Q753593",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5ruKe5L3QJcvnQCT5RHKVr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0292a579d57a628a2dc78b14b6"
+    },
+    {
+      "id": "mb-c58894f6-ff01-3bbd-afa5-4eb54aec6dab",
+      "category": "music",
+      "title": "Impossible Princess — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 1997-03-23.",
+      "quality": "partial",
+      "date": "1997-03-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "1997-03-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c58894f6-ff01-3bbd-afa5-4eb54aec6dab",
+      "sources": [
+        {
+          "title": "Impossible Princess – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c58894f6-ff01-3bbd-afa5-4eb54aec6dab",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q834397",
+          "url": "https://www.wikidata.org/wiki/Q834397",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "08bEulqC4lsoYUaNn642ct",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0268b7fcb1d8848410709afd11"
+    },
+    {
+      "id": "mb-4f3f4ca2-d468-390a-a38b-996237aae506",
+      "category": "music",
+      "title": "Queen Rocks — Queen",
+      "summary": "Album by Queen, first released 1997-11-03.",
+      "quality": "verified",
+      "date": "1997-11-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1997-11-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4f3f4ca2-d468-390a-a38b-996237aae506",
+      "sources": [
+        {
+          "title": "Queen Rocks – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4f3f4ca2-d468-390a-a38b-996237aae506",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q836669",
+          "url": "https://www.wikidata.org/wiki/Q836669",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-d012ca8c-f29e-3bf1-a32e-1ce3f7afeba0",
+      "category": "music",
+      "title": "Song 2 — Blur",
+      "summary": "Single by Blur, first released 1997-01.",
+      "quality": "partial",
+      "date": "1997-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Blur"
+        },
+        {
+          "label": "Released",
+          "value": "1997-01"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d012ca8c-f29e-3bf1-a32e-1ce3f7afeba0",
+      "sources": [
+        {
+          "title": "Song 2 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d012ca8c-f29e-3bf1-a32e-1ce3f7afeba0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:07:39.821Z"
+        },
+        {
+          "title": "Wikidata Q85357",
+          "url": "https://www.wikidata.org/wiki/Q85357",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1id6H6vcwSB9GGv9NXh5cl",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024baa9746d93e7cc8b3beca61"
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "year": 1988,
+  "topic": "events",
+  "contentVersion": "f7065440348e",
+  "generatedAt": "2026-11-07T19:20:57.770Z",
+  "artifacts": [
+    {
+      "id": "wp-1988-39d422f25e",
+      "category": "events",
+      "title": "In the Soviet-Afghan War, 39 men of the Soviet Airborne Troops from the 345th Independent Guards Airborne Regiment fight off an attack…",
+      "summary": "In the Soviet-Afghan War, 39 men of the Soviet Airborne Troops from the 345th Independent Guards Airborne Regiment fight off an attack by 200 to 250 Mujahideen in the Battle for Hill 3234, later dramatized in the Russian film The 9th Company.",
+      "quality": "single-source",
+      "date": "1988-01-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-01-07"
+        },
+        {
+          "label": "About",
+          "value": "Soviet–Afghan War"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-ae6e95ffce",
+      "category": "events",
+      "title": "The 1988 Winter Olympics are held in Calgary, Alberta, Canada.",
+      "summary": "The 1988 Winter Olympics are held in Calgary, Alberta, Canada.",
+      "quality": "verified",
+      "date": "1988-02-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-02-13"
+        },
+        {
+          "label": "About",
+          "value": "1988 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1988_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        },
+        {
+          "title": "Wikidata Q9658",
+          "url": "https://www.wikidata.org/wiki/Q9658",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-7b4c2bf0fd",
+      "category": "events",
+      "title": "The first McDonald's restaurant in a country run by a Communist party opens in Belgrade, Yugoslavia.",
+      "summary": "The first McDonald's restaurant in a country run by a Communist party opens in Belgrade, Yugoslavia. It was later followed by one in Budapest, and in 1990 in Moscow, and Shenzhen, China.",
+      "quality": "single-source",
+      "date": "1988-03-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-03-24"
+        },
+        {
+          "label": "About",
+          "value": "McDonald's"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/McDonald's",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-7f82b92864",
+      "category": "events",
+      "title": "West Germany hosts the UEFA Euro 1988 football tournament, which is won by the Netherlands.",
+      "summary": "West Germany hosts the UEFA Euro 1988 football tournament, which is won by the Netherlands.",
+      "quality": "verified",
+      "date": "1988-06-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-06-10"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 1988"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_1988",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        },
+        {
+          "title": "Wikidata Q151867",
+          "url": "https://www.wikidata.org/wiki/Q151867",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-290ab5106d",
+      "category": "events",
+      "title": "The Fatih Sultan Mehmet Bridge in Istanbul, Turkey, is completed, providing the second connection between the continents of Europe…",
+      "summary": "The Fatih Sultan Mehmet Bridge in Istanbul, Turkey, is completed, providing the second connection between the continents of Europe and Asia over the Bosphorus.",
+      "quality": "single-source",
+      "date": "1988-07-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-07-03"
+        },
+        {
+          "label": "About",
+          "value": "Fatih Sultan Mehmet Bridge"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fatih_Sultan_Mehmet_Bridge",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-a42c624cd7",
+      "category": "events",
+      "title": "The International Olympic Committee awards Lillehammer the right to host the 1994 Winter Olympics.",
+      "summary": "The International Olympic Committee awards Lillehammer the right to host the 1994 Winter Olympics.",
+      "quality": "single-source",
+      "date": "1988-09-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-09-15"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-51055179ec",
+      "category": "events",
+      "title": "The 1988 Summer Olympics are held in Seoul, South Korea.",
+      "summary": "The 1988 Summer Olympics are held in Seoul, South Korea.",
+      "quality": "verified",
+      "date": "1988-09-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-09-17"
+        },
+        {
+          "label": "About",
+          "value": "1988 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1988_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        },
+        {
+          "title": "Wikidata Q8470",
+          "url": "https://www.wikidata.org/wiki/Q8470",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-5f118a8a94",
+      "category": "events",
+      "title": "Promulgation of the 1988 Constitution of the Federative Republic of Brazil.",
+      "summary": "Promulgation of the 1988 Constitution of the Federative Republic of Brazil.",
+      "quality": "single-source",
+      "date": "1988-10-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-10-05"
+        },
+        {
+          "label": "About",
+          "value": "Constitution of Brazil"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Constitui%C3%A7%C3%A3o_1988_%28Capa%29_01.tiff/lossy-page1-960px-Constitui%C3%A7%C3%A3o_1988_%28Capa%29_01.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Constitution of Brazil",
+          "rights": "Public domain · Assembleia Nacional Constituinte 1987/1988",
+          "source": {
+            "title": "File:Constituição_1988_(Capa)_01.tiff",
+            "url": "https://commons.wikimedia.org/wiki/File%3AConstitui%C3%A7%C3%A3o_1988_(Capa)_01.tiff",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Constitution_of_Brazil",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-d1893c7419",
+      "category": "events",
+      "title": "The Los Angeles Dodgers won 4 games to 1 in the 1988 World Series against the Oakland Athletics.",
+      "summary": "The Los Angeles Dodgers won 4 games to 1 in the 1988 World Series against the Oakland Athletics.",
+      "quality": "verified",
+      "date": "1988-10-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-10-20"
+        },
+        {
+          "label": "About",
+          "value": "1988 World Series"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1988_World_Series",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        },
+        {
+          "title": "Wikidata Q1526568",
+          "url": "https://www.wikidata.org/wiki/Q1526568",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-54fc5c9469",
+      "category": "events",
+      "title": "In the Soviet Union, the uncrewed Shuttle Buran is launched by an Energia rocket on its maiden orbital spaceflight…",
+      "summary": "In the Soviet Union, the uncrewed Shuttle Buran is launched by an Energia rocket on its maiden orbital spaceflight (the first and last space flight for the shuttle).",
+      "quality": "single-source",
+      "date": "1988-11-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-11-15"
+        },
+        {
+          "label": "About",
+          "value": "Buran (spacecraft)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Buran_(spacecraft)",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-90ecf8a9c9",
+      "category": "events",
+      "title": "Israeli–Palestinian conflict: An independent State of Palestine is proclaimed at the Palestinian National Council meeting in Algiers…",
+      "summary": "Israeli–Palestinian conflict: An independent State of Palestine is proclaimed at the Palestinian National Council meeting in Algiers, by a vote of 253–46.",
+      "quality": "single-source",
+      "date": "1988-11-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-11-15"
+        },
+        {
+          "label": "About",
+          "value": "Palestine"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Palestine",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1988-453876e3d2",
+      "category": "events",
+      "title": "The first World AIDS Day is held.",
+      "summary": "The first World AIDS Day is held.",
+      "quality": "single-source",
+      "date": "1988-12-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1988-12-01"
+        },
+        {
+          "label": "About",
+          "value": "World AIDS Day"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/World_AIDS_Day",
+      "sources": [
+        {
+          "title": "1988 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1988",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:58.730Z"
+        }
+      ]
+    }
+  ]
+}

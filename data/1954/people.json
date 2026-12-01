@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1954,
+  "topic": "people",
+  "contentVersion": "a8c061b77370",
+  "generatedAt": "2026-11-07T19:12:39.058Z",
+  "artifacts": [
+    {
+      "id": "wd-q5588",
+      "category": "people",
+      "title": "Frida Kahlo",
+      "summary": "Magdalena Carmen Frida Kahlo y Calderón (6 July 1907 – 13 July 1954) was a Mexican painter known for her many portraits, self-portraits, and works inspired by the nature and artifacts of Mexico. Inspired by the country's popular culture, she employed a naïve folk art style to explore questions of identity, postcolonialism, gender, class, and race in Mexican society. Her paintings often had strong autobiographical elements and mixed realism with fantasy.",
+      "quality": "verified",
+      "date": "1954-07-13",
+      "country": "MX",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-07-13"
+        },
+        {
+          "label": "Born",
+          "value": "1907"
+        },
+        {
+          "label": "Known as",
+          "value": "Mexican painter (1907–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg/960px-Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Frida Kahlo",
+          "rights": "Public domain · Guillermo Kahlo",
+          "source": {
+            "title": "File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFrida_Kahlo%2C_by_Guillermo_Kahlo.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+      "sources": [
+        {
+          "title": "Wikidata Q5588",
+          "url": "https://www.wikidata.org/wiki/Q5588",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Frida Kahlo – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q7251",
+      "category": "people",
+      "title": "Alan Turing",
+      "summary": "Alan Mathison Turing (23 June 1912 – 7 June 1954) was an English mathematician and logician widely regarded as the father of theoretical computer science. He formalised the concepts of algorithm and computation with the Turing machine, a model of a general-purpose computer, and his contributions to cryptanalysis helped the Allies of World War II decipher messages encrypted by the German Enigma machine. He also contributed the Turing test to philosophy of artificial intelligence and the Turing pattern concept to mathematical and theoretical biology.",
+      "quality": "verified",
+      "date": "1954-06-07",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-06-07"
+        },
+        {
+          "label": "Born",
+          "value": "1912"
+        },
+        {
+          "label": "Known as",
+          "value": "English computer scientist (1912–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Alan Turing",
+          "rights": "Public domain · Elliott Fry",
+          "source": {
+            "title": "File:Alan_turing_header.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlan_turing_header.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "sources": [
+        {
+          "title": "Wikidata Q7251",
+          "url": "https://www.wikidata.org/wiki/Q7251",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Alan Turing – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q5589",
+      "category": "people",
+      "title": "Henri Matisse",
+      "summary": "Henri Émile Benoît Matisse (31 December 1869 – 3 November 1954) was a French visual artist, known for both his use of colour and his fluid and original draughtsmanship. He was a draughtsman, printmaker, and sculptor, but is known primarily as a painter. Matisse is commonly regarded, along with Pablo Picasso, as one of the artists who best helped to define the revolutionary developments in the visual arts throughout the opening decades of the twentieth century, responsible for significant developments in painting and sculpture.",
+      "quality": "verified",
+      "date": "1954-11-03",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-11-03"
+        },
+        {
+          "label": "Born",
+          "value": "1869"
+        },
+        {
+          "label": "Known as",
+          "value": "French artist (1869–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Henri_Matisse%2C_1913%2C_photograph_by_Alvin_Langdon_Coburn.jpg/960px-Henri_Matisse%2C_1913%2C_photograph_by_Alvin_Langdon_Coburn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Henri Matisse",
+          "rights": "Public domain · Alvin Langdon Coburn",
+          "source": {
+            "title": "File:Henri_Matisse,_1913,_photograph_by_Alvin_Langdon_Coburn.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHenri_Matisse%2C_1913%2C_photograph_by_Alvin_Langdon_Coburn.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Henri_Matisse",
+      "sources": [
+        {
+          "title": "Wikidata Q5589",
+          "url": "https://www.wikidata.org/wiki/Q5589",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Henri Matisse – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Henri_Matisse",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q8753",
+      "category": "people",
+      "title": "Enrico Fermi",
+      "summary": "Enrico Fermi (29 September 1901 – 28 November 1954) was an Italian and naturalized-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project. He won the 1938 Nobel Prize in Physics \"for his demonstrations of the existence of new radioactive elements produced by neutron irradiation, and for his related discovery of nuclear reactions brought about by slow neutrons\". He has been called the \"architect of the nuclear age\" and the \"architect of the atomic bomb\".",
+      "quality": "verified",
+      "date": "1954-11-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-11-28"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian–American physicist (1901–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Enrico_Fermi_1943-49.jpg/960px-Enrico_Fermi_1943-49.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Enrico Fermi",
+          "rights": "Public domain · Department of Energy-Office of Public Affairs, restored by Yann",
+          "source": {
+            "title": "File:Enrico_Fermi_1943-49.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEnrico_Fermi_1943-49.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+      "sources": [
+        {
+          "title": "Wikidata Q8753",
+          "url": "https://www.wikidata.org/wiki/Q8753",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Enrico Fermi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83184",
+      "category": "people",
+      "title": "Jacinto Benavente",
+      "summary": "Jacinto Benavente y Martínez (12 August 1866 – 14 July 1954) was one of the foremost Spanish dramatists of the 20th century. He was awarded the 1922 Nobel Prize in Literature \"for the happy manner in which he has continued the illustrious traditions of the Spanish drama\".",
+      "quality": "verified",
+      "date": "1954-07-14",
+      "country": "ES",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-07-14"
+        },
+        {
+          "label": "Born",
+          "value": "1866"
+        },
+        {
+          "label": "Known as",
+          "value": "Spanish writer (1866-1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Jacinto_Benavente_y_Martinez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jacinto Benavente",
+          "rights": "Public domain · Photoprint by Bain News Service",
+          "source": {
+            "title": "File:Jacinto_Benavente_y_Martinez.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJacinto_Benavente_y_Martinez.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jacinto_Benavente",
+      "sources": [
+        {
+          "title": "Wikidata Q83184",
+          "url": "https://www.wikidata.org/wiki/Q83184",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Jacinto Benavente – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jacinto_Benavente",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q218679",
+      "category": "people",
+      "title": "Colette",
+      "summary": "Sidonie-Gabrielle Colette (28 January 1873 – 3 August 1954), known mononymously as Colette or as Colette Willy, was a French author and woman of letters. She was also a mime, actress, and journalist. Colette is best known in the English-speaking world for her 1944 novella Gigi, which was the basis for the 1958 film and the 1973 stage production of the same name.",
+      "quality": "verified",
+      "date": "1954-08-03",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-08-03"
+        },
+        {
+          "label": "Born",
+          "value": "1873"
+        },
+        {
+          "label": "Known as",
+          "value": "French novelist (1873–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Colette_-_photo_Henri_Manuel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Colette",
+          "rights": "Public domain · Henri Manuel",
+          "source": {
+            "title": "File:Colette_-_photo_Henri_Manuel.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AColette_-_photo_Henri_Manuel.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Colette",
+      "sources": [
+        {
+          "title": "Wikidata Q218679",
+          "url": "https://www.wikidata.org/wiki/Q218679",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Colette – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Colette",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q156844",
+      "category": "people",
+      "title": "Getúlio Vargas",
+      "summary": "Getúlio Dornelles Vargas (19 April 1882 – 24 August 1954) was a Brazilian military officer, lawyer, and politician who served as the 14th and 17th president of Brazil, from 1930 to 1945 and from 1951 until his suicide in 1954. Due to his long and controversial tenure as Brazil's provisional, constitutional, dictatorial and democratic leader, he is considered by historians as the most influential Brazilian politician of the 20th century. Born on 19 April 1882 in São Borja, Rio Grande do Sul, to a powerful local family, Vargas had a short stint in the Brazilian Army before entering law school.",
+      "quality": "verified",
+      "date": "1954-08-24",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-08-24"
+        },
+        {
+          "label": "Born",
+          "value": "1882"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Brazil (1930–1945; 1951–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Getulio_Vargas_%281930%29.jpg/960px-Getulio_Vargas_%281930%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Getúlio Vargas",
+          "rights": "Public domain · Governo do Brasil",
+          "source": {
+            "title": "File:Getulio_Vargas_(1930).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGetulio_Vargas_(1930).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Get%C3%BAlio_Vargas",
+      "sources": [
+        {
+          "title": "Wikidata Q156844",
+          "url": "https://www.wikidata.org/wiki/Q156844",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Getúlio Vargas – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Get%C3%BAlio_Vargas",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q153832",
+      "category": "people",
+      "title": "Alcide De Gasperi",
+      "summary": "Alcide Amedeo Francesco De Gasperi (3 April 1881 – 19 August 1954) was an Italian politician and statesman who founded the Christian Democracy party and served as prime minister of Italy in eight successive coalition governments from 1945 to 1953. De Gasperi was the last prime minister of the Kingdom of Italy, serving under both Victor Emmanuel III and Umberto II. He was also the first prime minister of the Italian Republic, and also briefly served as provisional head of state after the Italian people voted to end the monarchy and establish a republic. His eight-year term in office remains a landmark of political longevity for a leader in modern Italian politics.",
+      "quality": "verified",
+      "date": "1954-08-19",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-08-19"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian politician and founder of the Christian Democratic Party (1881-1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alcide_de_Gasperi_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Alcide De Gasperi",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Alcide_de_Gasperi_2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlcide_de_Gasperi_2.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alcide_De_Gasperi",
+      "sources": [
+        {
+          "title": "Wikidata Q153832",
+          "url": "https://www.wikidata.org/wiki/Q153832",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Alcide De Gasperi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alcide_De_Gasperi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q70560",
+      "category": "people",
+      "title": "Heinz Guderian",
+      "summary": "Heinz Wilhelm Guderian (17 June 1888 – 14 May 1954) was a German army general and military theorist. A pioneer and advocate of what would come to be called the \"blitzkrieg\" approach, he played a central role in the development of the panzer division concept and tank warfare more broadly. In 1936, after serving in the military since leaving school, including in World War I, he was promoted to Heer Generalmajor (Major General) and became the Inspector of Motorized Troops.",
+      "quality": "verified",
+      "date": "1954-05-14",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-05-14"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "German general (1888–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Heinz_Guderian_portrait_%28cropped%29.jpg/960px-Heinz_Guderian_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Heinz Guderian",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Heinz_Guderian_portrait_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHeinz_Guderian_portrait_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Heinz_Guderian",
+      "sources": [
+        {
+          "title": "Wikidata Q70560",
+          "url": "https://www.wikidata.org/wiki/Q70560",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Heinz Guderian – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heinz_Guderian",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76616",
+      "category": "people",
+      "title": "Otto Diels",
+      "summary": "Otto Paul Hermann Diels (23 January 1876 – 7 March 1954) was a German chemist. His most notable work was done with Kurt Alder on the Diels–Alder reaction, a method for cyclohexene synthesis. The pair was awarded the Nobel Prize in Chemistry in 1950 for their work.",
+      "quality": "verified",
+      "date": "1954-03-07",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-03-07"
+        },
+        {
+          "label": "Born",
+          "value": "1876"
+        },
+        {
+          "label": "Known as",
+          "value": "German chemist (1876–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Otto_Paul_Hermann_Diels.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Otto Diels",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Otto_Paul_Hermann_Diels.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOtto_Paul_Hermann_Diels.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Otto_Diels",
+      "sources": [
+        {
+          "title": "Wikidata Q76616",
+          "url": "https://www.wikidata.org/wiki/Q76616",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Otto Diels – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otto_Diels",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q152524",
+      "category": "people",
+      "title": "Robert Capa",
+      "summary": "Robert Capa (October 22, 1913 – May 25, 1954) was a Hungarian-American war photographer and photojournalist. He is considered by some to be the greatest combat and adventure photographer in history. Friedman fled political repression in Hungary when he was a teenager.",
+      "quality": "verified",
+      "date": "1954-05-25",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-05-25"
+        },
+        {
+          "label": "Born",
+          "value": "1913"
+        },
+        {
+          "label": "Known as",
+          "value": "American photographer (1913–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/RobertCapabyGerdaTaro.jpg/960px-RobertCapabyGerdaTaro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Robert Capa",
+          "rights": "Public domain · Gerda Taro",
+          "source": {
+            "title": "File:RobertCapabyGerdaTaro.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARobertCapabyGerdaTaro.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Robert_Capa",
+      "sources": [
+        {
+          "title": "Wikidata Q152524",
+          "url": "https://www.wikidata.org/wiki/Q152524",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Robert Capa – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Capa",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q295593",
+      "category": "people",
+      "title": "Lionel Barrymore",
+      "summary": "Lionel Barrymore (born Lionel Herbert Blyth; April 28, 1878 – November 15, 1954) was an American actor of stage, screen and radio as well as a film director. He won an Academy Award for Best Actor for his performance in A Free Soul (1931) and is known to modern audiences for the role of villainous Mr. Potter in Frank Capra's 1946 film It's a Wonderful Life.",
+      "quality": "verified",
+      "date": "1954-11-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1954-11-15"
+        },
+        {
+          "label": "Born",
+          "value": "1878"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor, director and screenwriter (1878–1954)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Lionel_Barrymore_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Lionel Barrymore",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Lionel_Barrymore_2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALionel_Barrymore_2.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lionel_Barrymore",
+      "sources": [
+        {
+          "title": "Wikidata Q295593",
+          "url": "https://www.wikidata.org/wiki/Q295593",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:12:49.538Z"
+        },
+        {
+          "title": "Lionel Barrymore – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lionel_Barrymore",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

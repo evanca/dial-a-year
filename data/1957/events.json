@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "year": 1957,
+  "topic": "events",
+  "contentVersion": "bcaa19841ac4",
+  "generatedAt": "2026-11-07T19:13:01.131Z",
+  "artifacts": [
+    {
+      "id": "wp-1957-91f001607f",
+      "category": "events",
+      "title": "The first nuclear-powered submarine,, logs its 60,000th nautical mile…",
+      "summary": "The first nuclear-powered submarine,, logs its 60,000th nautical mile, matching the endurance of the fictional Nautilus described in Jules Verne's 1870 novel Twenty Thousand Leagues Under the Seas. It is decommissioned on March 3, 1980.",
+      "quality": "single-source",
+      "date": "1957-02-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-02-04"
+        },
+        {
+          "label": "About",
+          "value": "Jules Verne"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jules_Verne",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-4e1f80724f",
+      "category": "events",
+      "title": "Ingmar Bergman's film The Seventh Seal opens at cinemas in Sweden.",
+      "summary": "Ingmar Bergman's film The Seventh Seal opens at cinemas in Sweden.",
+      "quality": "single-source",
+      "date": "1957-02-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-02-16"
+        },
+        {
+          "label": "About",
+          "value": "Ingmar Bergman"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ingmar_Bergman",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-9787f82e10",
+      "category": "events",
+      "title": "Net als toen, sung by Corry Brokken (music by Guus Jansen, lyrics by Willy van Hemert)…",
+      "summary": "Net als toen, sung by Corry Brokken (music by Guus Jansen, lyrics by Willy van Hemert), wins the Eurovision Song Contest 1957 (held at Frankfurt), for the Netherlands.",
+      "quality": "verified",
+      "date": "1957-03-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-03-03"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1957"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1957",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        },
+        {
+          "title": "Wikidata Q154846",
+          "url": "https://www.wikidata.org/wiki/Q154846",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-5cd7ffee65",
+      "category": "events",
+      "title": "The 29th Academy Awards Ceremony is held in Hollywood. Around the World in 80 Days wins Best Picture.",
+      "summary": "The 29th Academy Awards Ceremony is held in Hollywood. Around the World in 80 Days wins Best Picture.",
+      "quality": "verified",
+      "date": "1957-03-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-03-27"
+        },
+        {
+          "label": "About",
+          "value": "29th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/29th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        },
+        {
+          "title": "Wikidata Q787207",
+          "url": "https://www.wikidata.org/wiki/Q787207",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-fde2d23d0c",
+      "category": "events",
+      "title": "IBM sells the first compiler for the Fortran scientific programming language.",
+      "summary": "IBM sells the first compiler for the Fortran scientific programming language.",
+      "quality": "partial",
+      "date": "1957-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-04"
+        },
+        {
+          "label": "About",
+          "value": "Fortran"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fortran",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-354a9347b9",
+      "category": "events",
+      "title": "White Rock secedes from Surrey, British Columbia, following a referendum.",
+      "summary": "White Rock secedes from Surrey, British Columbia, following a referendum.",
+      "quality": "single-source",
+      "date": "1957-04-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-04-15"
+        },
+        {
+          "label": "About",
+          "value": "White Rock, British Columbia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/White_Rock%2C_British_Columbia",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-a93666fa2f",
+      "category": "events",
+      "title": "The 6th World Festival of Youth and Students, a high point of the Khrushchev Thaw, opens in Moscow.",
+      "summary": "The 6th World Festival of Youth and Students, a high point of the Khrushchev Thaw, opens in Moscow.",
+      "quality": "verified",
+      "date": "1957-07-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-07-28"
+        },
+        {
+          "label": "About",
+          "value": "6th World Festival of Youth and Students"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Fmje-6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "6th World Festival of Youth and Students",
+          "rights": "CC BY-SA 3.0 · FMJE / FMJD",
+          "source": {
+            "title": "File:Fmje-6.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFmje-6.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/6th_World_Festival_of_Youth_and_Students",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        },
+        {
+          "title": "Wikidata Q2635715",
+          "url": "https://www.wikidata.org/wiki/Q2635715",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-0baa049741",
+      "category": "events",
+      "title": "West Side Story, a new musical by Leonard Bernstein with lyrics by Stephen Sondheim, opens on Broadway in New York City.",
+      "summary": "West Side Story, a new musical by Leonard Bernstein with lyrics by Stephen Sondheim, opens on Broadway in New York City.",
+      "quality": "single-source",
+      "date": "1957-09-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-09-26"
+        },
+        {
+          "label": "About",
+          "value": "West Side Story"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/West_Side_Story",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-a273e8fefc",
+      "category": "events",
+      "title": "The Kyshtym disaster occurs at the Mayak nuclear reprocessing plant in Russia.",
+      "summary": "The Kyshtym disaster occurs at the Mayak nuclear reprocessing plant in Russia.",
+      "quality": "verified",
+      "date": "1957-09-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-09-29"
+        },
+        {
+          "label": "About",
+          "value": "Kyshtym disaster"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kyshtym_disaster",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        },
+        {
+          "title": "Wikidata Q1349539",
+          "url": "https://www.wikidata.org/wiki/Q1349539",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-d3f38afd31",
+      "category": "events",
+      "title": "Space Age – Sputnik program: The Soviet Union launches Sputnik 1, the first artificial satellite to orbit the Earth.",
+      "summary": "Space Age – Sputnik program: The Soviet Union launches Sputnik 1, the first artificial satellite to orbit the Earth.",
+      "quality": "single-source",
+      "date": "1957-10-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-10-04"
+        },
+        {
+          "label": "About",
+          "value": "Sputnik 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sputnik_1",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-f43cce25a8",
+      "category": "events",
+      "title": "Sputnik program: The Soviet Union launches Sputnik 2, with the first animal to orbit the Earth, a dog named Laika, on board.",
+      "summary": "Sputnik program: The Soviet Union launches Sputnik 2, with the first animal to orbit the Earth, a dog named Laika, on board. There is no technology available to return her to Earth.",
+      "quality": "single-source",
+      "date": "1957-11-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-11-03"
+        },
+        {
+          "label": "About",
+          "value": "Sputnik 2"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sputnik_2",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1957-c8434f9d4e",
+      "category": "events",
+      "title": "The Boeing 707 airliner flies for the first time.",
+      "summary": "The Boeing 707 airliner flies for the first time.",
+      "quality": "single-source",
+      "date": "1957-12-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1957-12-20"
+        },
+        {
+          "label": "About",
+          "value": "Boeing 707"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Boeing_707",
+      "sources": [
+        {
+          "title": "1957 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1957",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:02.181Z"
+        }
+      ]
+    }
+  ]
+}

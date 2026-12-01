@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1980,
+  "topic": "people",
+  "contentVersion": "740acf3692d0",
+  "generatedAt": "2026-11-07T19:18:49.862Z",
+  "artifacts": [
+    {
+      "id": "wd-q9364",
+      "category": "people",
+      "title": "Jean-Paul Sartre",
+      "summary": "Jean-Paul Charles Aymard Sartre (, US also; 21 June 1905 – 15 April 1980) was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism. Sartre was one of the key figures in the philosophy of existentialism (and phenomenology) and was a proponent of Libertarian Marxism. His work has influenced sociology, critical theory, post-colonial theory, and literary studies.",
+      "quality": "verified",
+      "date": "1980-04-15",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-04-15"
+        },
+        {
+          "label": "Born",
+          "value": "1905"
+        },
+        {
+          "label": "Known as",
+          "value": "French existentialist philosopher (1905–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Jean_Paul_Sartre_1965.jpg/960px-Jean_Paul_Sartre_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jean-Paul Sartre",
+          "rights": "CC BY-SA 3.0 nl · Unknown author Unknown author",
+          "source": {
+            "title": "File:Jean_Paul_Sartre_1965.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJean_Paul_Sartre_1965.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 nl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+      "sources": [
+        {
+          "title": "Wikidata Q9364",
+          "url": "https://www.wikidata.org/wiki/Q9364",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Jean-Paul Sartre – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q7374",
+      "category": "people",
+      "title": "Alfred Hitchcock",
+      "summary": "Sir Alfred Joseph Hitchcock (13 August 1899 – 29 April 1980) was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema. In a career spanning six decades, he directed over 50 feature films, many of which are still widely watched and studied today.",
+      "quality": "verified",
+      "date": "1980-04-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-04-29"
+        },
+        {
+          "label": "Born",
+          "value": "1899"
+        },
+        {
+          "label": "Known as",
+          "value": "British filmmaker (1899–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hitchcock%2C_Alfred_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Alfred Hitchcock",
+          "rights": "Public domain · Ante Brkan",
+          "source": {
+            "title": "File:Hitchcock,_Alfred_02.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHitchcock%2C_Alfred_02.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+      "sources": [
+        {
+          "title": "Wikidata Q7374",
+          "url": "https://www.wikidata.org/wiki/Q7374",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Alfred Hitchcock – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1203",
+      "category": "people",
+      "title": "John Lennon",
+      "summary": "John Winston Ono Lennon (born John Winston Lennon; 9 October 1940 – 8 December 1980) was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history.",
+      "quality": "verified",
+      "date": "1980-12-08",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-12-08"
+        },
+        {
+          "label": "Born",
+          "value": "1940"
+        },
+        {
+          "label": "Known as",
+          "value": "British musician (1940–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg/960px-John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "John Lennon",
+          "rights": "Public domain · Bob Gruen; Distributed by Capitol Records",
+          "source": {
+            "title": "File:John_Lennon_\"Walls_and_Bridges\"_1974_press_photo_2_(color)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_(color)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_Lennon",
+      "sources": [
+        {
+          "title": "Wikidata Q1203",
+          "url": "https://www.wikidata.org/wiki/Q1203",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "John Lennon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Lennon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q9161",
+      "category": "people",
+      "title": "Josip Broz Tito",
+      "summary": "Josip Broz (7 May 1892 – 4 May 1980), commonly known as Tito, was a Yugoslav communist revolutionary and politician who led Yugoslavia as prime minister from 1943 to 1963 and as president from 1953 until his death in 1980. He was the longtime leader of the League of Communists of Yugoslavia, supreme commander of the Yugoslav Partisans during World War II, and one of the founders of the Non-Aligned Movement. The political ideology and policies associated with his rule are known as Titoism.",
+      "quality": "verified",
+      "date": "1980-05-04",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-05-04"
+        },
+        {
+          "label": "Born",
+          "value": "1892"
+        },
+        {
+          "label": "Known as",
+          "value": "Yugoslav revolutionary and statesman (1892−1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Josip_Broz_Tito_uniform_portrait.jpg/960px-Josip_Broz_Tito_uniform_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Josip Broz Tito",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Josip_Broz_Tito_uniform_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJosip_Broz_Tito_uniform_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Josip_Broz_Tito",
+      "sources": [
+        {
+          "title": "Wikidata Q9161",
+          "url": "https://www.wikidata.org/wiki/Q9161",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Josip Broz Tito – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Josip_Broz_Tito",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q512",
+      "category": "people",
+      "title": "Vladimir Vysotsky",
+      "summary": "Vladimir Semyonovich Vysotsky (25 January 1938 – 25 July 1980) was a Soviet singer, songwriter, poet and actor who had an immense and enduring effect on Soviet culture. He became widely known for his unique singing style and for his lyrics, which featured social and political commentary in often-humorous street jargon. He was also a prominent stage and screen actor.",
+      "quality": "verified",
+      "date": "1980-07-25",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-07-25"
+        },
+        {
+          "label": "Born",
+          "value": "1938"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet singer-songwriter and actor (1938–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D1%8B%D1%81%D0%BE%D1%86%D0%BA%D0%B8%D0%B9_-_%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Vladimir Vysotsky",
+          "rights": "CC BY 4.0 · Unknown author Unknown author",
+          "source": {
+            "title": "File:Владимир_Высоцкий_-_портрет_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D1%8B%D1%81%D0%BE%D1%86%D0%BA%D0%B8%D0%B9_-_%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vladimir_Vysotsky",
+      "sources": [
+        {
+          "title": "Wikidata Q512",
+          "url": "https://www.wikidata.org/wiki/Q512",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Vladimir Vysotsky – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Vysotsky",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q128245",
+      "category": "people",
+      "title": "Mohammad Reza I of Iran",
+      "summary": "Mohammad Reza Pahlavi (26 October 1919 – 27 July 1980) was the last Shah of Iran, reigning from 1941 to 1979 as the second monarch of the Pahlavi dynasty. He succeeded his father, Reza Shah, and ruled the Imperial State of Iran until his overthrow in the Islamic Revolution, which abolished the nearly 2,500-year-old Iranian monarchy. During his reign, he assumed the title Shahanshah (lit. 'King of Kings'), and held several other titles, including Aryamehr (lit. 'Light of the Aryans') and Bozorg Arteshtaran (lit. 'Grand Army Commander').",
+      "quality": "verified",
+      "date": "1980-07-27",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-07-27"
+        },
+        {
+          "label": "Born",
+          "value": "1919"
+        },
+        {
+          "label": "Known as",
+          "value": "Shah of Iran from 1941 to 1979"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mohammad_Reza_Pahlavi_1973_portrait_%284x5_cropped%29.jpg/960px-Mohammad_Reza_Pahlavi_1973_portrait_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mohammad Reza Pahlavi",
+          "rights": "Public domain · Ghazarians",
+          "source": {
+            "title": "File:Mohammad_Reza_Pahlavi_1973_portrait_(4x5_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMohammad_Reza_Pahlavi_1973_portrait_(4x5_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mohammad_Reza_Pahlavi",
+      "sources": [
+        {
+          "title": "Wikidata Q128245",
+          "url": "https://www.wikidata.org/wiki/Q128245",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Mohammad Reza Pahlavi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohammad_Reza_Pahlavi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q202878",
+      "category": "people",
+      "title": "Mae West",
+      "summary": "Mary Jane West (August 17, 1893 – November 22, 1980), known as Mae West, was an American actress, singer, comedian, screenwriter, and playwright. Recognized as a prominent sex symbol of her time, she was known for portraying sexually confident characters and for her use of double entendres, often delivering her lines in a distinctive contralto voice. With a career spanning more than seven decades, she was frequently associated with controversies over censorship and once stated, \"I believe in censorship.",
+      "quality": "verified",
+      "date": "1980-11-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-11-22"
+        },
+        {
+          "label": "Born",
+          "value": "1893"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress, singer, screenwriter, and writer (1893–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mae_West_LAT.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mae West",
+          "rights": "Public domain · Unknown journalist photographer",
+          "source": {
+            "title": "File:Mae_West_LAT.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMae_West_LAT.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mae_West",
+      "sources": [
+        {
+          "title": "Wikidata Q202878",
+          "url": "https://www.wikidata.org/wiki/Q202878",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Mae West – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mae_West",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q123190",
+      "category": "people",
+      "title": "Jean Piaget",
+      "summary": "Jean William Fritz Piaget (9 August 1896 – 16 September 1980) was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology. Piaget placed great importance on the education of children.",
+      "quality": "verified",
+      "date": "1980-09-16",
+      "country": "CH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-09-16"
+        },
+        {
+          "label": "Born",
+          "value": "1896"
+        },
+        {
+          "label": "Known as",
+          "value": "Swiss psychologist, biologist, logician, philosopher and academic (1896–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Jean_Piaget_in_Ann_Arbor_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jean Piaget",
+          "rights": "Public domain · Unidentified (Ensian published by University of Michigan)",
+          "source": {
+            "title": "File:Jean_Piaget_in_Ann_Arbor_(cropped).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJean_Piaget_in_Ann_Arbor_(cropped).png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jean_Piaget",
+      "sources": [
+        {
+          "title": "Wikidata Q123190",
+          "url": "https://www.wikidata.org/wiki/Q123190",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Jean Piaget – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean_Piaget",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57085",
+      "category": "people",
+      "title": "Erick Fromm",
+      "summary": "Erich Seligmann Fromm (March 23, 1900 – March 18, 1980) was a German-American social psychologist, psychoanalyst, sociologist, humanistic philosopher, and democratic socialist. He was a German Jew who fled the Nazi regime and settled in the United States. He was one of the founders of the William Alanson White Institute of Psychiatry, Psychoanalysis and Psychology in New York City and was associated with the Frankfurt School of critical theory.",
+      "quality": "verified",
+      "date": "1980-03-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-03-18"
+        },
+        {
+          "label": "Born",
+          "value": "1900"
+        },
+        {
+          "label": "Known as",
+          "value": "German-American sociologist and psychoanalyst (1900–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Erich_Fromm_1974.jpg/960px-Erich_Fromm_1974.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Erich Fromm",
+          "rights": "CC BY-SA 3.0 de · Müller-May",
+          "source": {
+            "title": "File:Erich_Fromm_1974.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AErich_Fromm_1974.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Erich_Fromm",
+      "sources": [
+        {
+          "title": "Wikidata Q57085",
+          "url": "https://www.wikidata.org/wiki/Q57085",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Erich Fromm – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Erich_Fromm",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q52651",
+      "category": "people",
+      "title": "Jesse Owens",
+      "summary": "James Cleveland \"Jesse\" Owens (September 12, 1913 – March 31, 1980) was an American track and field athlete. He made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus another as a member of the 400-meter relay. He is widely regarded as one of the greatest athletes in track and field history.",
+      "quality": "verified",
+      "date": "1980-03-31",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-03-31"
+        },
+        {
+          "label": "Born",
+          "value": "1913"
+        },
+        {
+          "label": "Known as",
+          "value": "American track and field athlete (1913–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Jesse_Owens_1936.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jesse Owens",
+          "rights": "Public domain · Acme News Photos",
+          "source": {
+            "title": "File:Jesse_Owens_1936.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJesse_Owens_1936.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jesse_Owens",
+      "sources": [
+        {
+          "title": "Wikidata Q52651",
+          "url": "https://www.wikidata.org/wiki/Q52651",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Jesse Owens – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jesse_Owens",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q187765",
+      "category": "people",
+      "title": "Henry Miller",
+      "summary": "Henry Valentine Miller (December 26, 1891 – June 7, 1980) was an American novelist, short story writer and essayist. He broke with existing literary forms and developed a new type of semi-autobiographical novel that blends character study, social criticism, philosophical reflection, stream of consciousness, explicit language, sex, surrealist free association, and mysticism. His most characteristic works of this kind are Tropic of Cancer, Black Spring, Tropic of Capricorn, and the trilogy The Rosy Crucifixion, which are based on his experiences in New York City and Paris, and all of which were banned in the United States until 1961.",
+      "quality": "verified",
+      "date": "1980-06-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-06-07"
+        },
+        {
+          "label": "Born",
+          "value": "1891"
+        },
+        {
+          "label": "Known as",
+          "value": "American novelist (1891–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Henry_Miller_1940.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Henry Miller",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Henry_Miller_1940.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHenry_Miller_1940.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Henry_Miller",
+      "sources": [
+        {
+          "title": "Wikidata Q187765",
+          "url": "https://www.wikidata.org/wiki/Q187765",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Henry Miller – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Henry_Miller",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q177984",
+      "category": "people",
+      "title": "Peter Sellers",
+      "summary": "Peter Sellers (born Richard Henry Sellers; 8 September 1925 – 24 July 1980) was an English actor and comedian. He first came to prominence with his performances on the BBC Radio comedy series The Goon Show. Sellers was featured on a number of hit comic songs and became internationally acclaimed for his film roles, most notably as Chief Inspector Clouseau in The Pink Panther series.",
+      "quality": "verified",
+      "date": "1980-07-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1980-07-24"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "British actor and comedian (1925–1980)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Peter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg/960px-Peter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Peter Sellers",
+          "rights": "CC BY-SA 3.0 · Photograph by Allan Warren Derivative by Keraunoscopia",
+          "source": {
+            "title": "File:Peter_Sellers_at_home_in_Belgravia,_London,_1973.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APeter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Peter_Sellers",
+      "sources": [
+        {
+          "title": "Wikidata Q177984",
+          "url": "https://www.wikidata.org/wiki/Q177984",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:19:02.284Z"
+        },
+        {
+          "title": "Peter Sellers – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peter_Sellers",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1992,
+  "topic": "movies",
+  "contentVersion": "179080d54731",
+  "generatedAt": "2026-11-07T19:23:17.221Z",
+  "artifacts": [
+    {
+      "id": "tmdb-11569",
+      "category": "movies",
+      "horror": true,
+      "title": "Hellraiser III: Hell on Earth",
+      "summary": "Pinhead is set loose on the sinful streets of New York City to create chaos with a fresh cadre of Cenobitic kin.",
+      "quality": "single-source",
+      "date": "1992-09-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-09-11"
+        },
+        {
+          "label": "Director",
+          "value": "Anthony Hickox"
+        },
+        {
+          "label": "Starring",
+          "value": "Terry Farrell, Doug Bradley, Kevin Bernhardt"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qnXEJp6KP6aIGWhNrg1fOKza4kp.jpg",
+          "alt": "Poster for Hellraiser III: Hell on Earth",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Hellraiser III: Hell on Earth – TMDB",
+            "url": "https://www.themoviedb.org/movie/11569",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11569",
+      "sources": [
+        {
+          "title": "Hellraiser III: Hell on Earth – TMDB",
+          "url": "https://www.themoviedb.org/movie/11569",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-500",
+      "category": "movies",
+      "title": "Reservoir Dogs",
+      "summary": "A botched robbery indicates a police informant, and the pressure mounts in the aftermath at a warehouse.",
+      "quality": "single-source",
+      "date": "1992-09-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-09-02"
+        },
+        {
+          "label": "Director",
+          "value": "Quentin Tarantino"
+        },
+        {
+          "label": "Starring",
+          "value": "Harvey Keitel, Tim Roth, Michael Madsen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xi8Iu6qyTfyZVDVy60raIOYJJmk.jpg",
+          "alt": "Poster for Reservoir Dogs",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Reservoir Dogs – TMDB",
+            "url": "https://www.themoviedb.org/movie/500",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/500",
+      "sources": [
+        {
+          "title": "Reservoir Dogs – TMDB",
+          "url": "https://www.themoviedb.org/movie/500",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-812",
+      "category": "movies",
+      "title": "Aladdin",
+      "summary": "In the boorish city of Agrabah, kind-hearted street urchin Aladdin and Princess Jasmine fall in love, although she can only marry a prince.",
+      "quality": "single-source",
+      "date": "1992-11-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-11-25"
+        },
+        {
+          "label": "Director",
+          "value": "John Musker"
+        },
+        {
+          "label": "Starring",
+          "value": "Scott Weinger, Robin Williams, Linda Larkin"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
+          "alt": "Poster for Aladdin",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Aladdin – TMDB",
+            "url": "https://www.themoviedb.org/movie/812",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/812",
+      "sources": [
+        {
+          "title": "Aladdin – TMDB",
+          "url": "https://www.themoviedb.org/movie/812",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-772",
+      "category": "movies",
+      "title": "Home Alone 2: Lost in New York",
+      "summary": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy.",
+      "quality": "single-source",
+      "date": "1992-11-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-11-15"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Columbus"
+        },
+        {
+          "label": "Starring",
+          "value": "Macaulay Culkin, Joe Pesci, Daniel Stern"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+          "alt": "Poster for Home Alone 2: Lost in New York",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Home Alone 2: Lost in New York – TMDB",
+            "url": "https://www.themoviedb.org/movie/772",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/772",
+      "sources": [
+        {
+          "title": "Home Alone 2: Lost in New York – TMDB",
+          "url": "https://www.themoviedb.org/movie/772",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-364",
+      "category": "movies",
+      "title": "Batman Returns",
+      "summary": "The monstrous Penguin, who dwells in the sewers beneath Gotham, joins up with corrupt mayoral candidate Max Shreck to topple the Batman once and for all.",
+      "quality": "single-source",
+      "date": "1992-06-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-06-19"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael Keaton, Danny DeVito, Michelle Pfeiffer"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
+          "alt": "Poster for Batman Returns",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Batman Returns – TMDB",
+            "url": "https://www.themoviedb.org/movie/364",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/364",
+      "sources": [
+        {
+          "title": "Batman Returns – TMDB",
+          "url": "https://www.themoviedb.org/movie/364",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8077",
+      "category": "movies",
+      "title": "Alien³",
+      "summary": "After escaping with Newt and Hicks from the alien planet, Ripley crash lands on Fiorina 161, a prison planet and host to a correctional facility.",
+      "quality": "single-source",
+      "date": "1992-05-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-05-22"
+        },
+        {
+          "label": "Director",
+          "value": "David Fincher"
+        },
+        {
+          "label": "Starring",
+          "value": "Sigourney Weaver, Charles S. Dutton, Charles Dance"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+          "alt": "Poster for Alien³",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Alien³ – TMDB",
+            "url": "https://www.themoviedb.org/movie/8077",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8077",
+      "sources": [
+        {
+          "title": "Alien³ – TMDB",
+          "url": "https://www.themoviedb.org/movie/8077",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-6114",
+      "category": "movies",
+      "title": "Bram Stoker's Dracula",
+      "summary": "Count Dracula, a 15th-century prince, is condemned to live off the blood of the living for eternity.",
+      "quality": "single-source",
+      "date": "1992-11-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-11-13"
+        },
+        {
+          "label": "Director",
+          "value": "Francis Ford Coppola"
+        },
+        {
+          "label": "Starring",
+          "value": "Gary Oldman, Winona Ryder, Anthony Hopkins"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wpRrdm6g8zWtJnzVqME5QwSKkn7.jpg",
+          "alt": "Poster for Bram Stoker's Dracula",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bram Stoker's Dracula – TMDB",
+            "url": "https://www.themoviedb.org/movie/6114",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/6114",
+      "sources": [
+        {
+          "title": "Bram Stoker's Dracula – TMDB",
+          "url": "https://www.themoviedb.org/movie/6114",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-33",
+      "category": "movies",
+      "title": "Unforgiven",
+      "summary": "William Munny is a retired, once-ruthless killer turned gentle widower and hog farmer.",
+      "quality": "single-source",
+      "date": "1992-08-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-08-07"
+        },
+        {
+          "label": "Director",
+          "value": "Clint Eastwood"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Gene Hackman, Morgan Freeman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/54roTwbX9fltg85zjsmrooXAs12.jpg",
+          "alt": "Poster for Unforgiven",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Unforgiven – TMDB",
+            "url": "https://www.themoviedb.org/movie/33",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/33",
+      "sources": [
+        {
+          "title": "Unforgiven – TMDB",
+          "url": "https://www.themoviedb.org/movie/33",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-881",
+      "category": "movies",
+      "title": "A Few Good Men",
+      "summary": "When cocky military lawyer Lt. Daniel Kaffee and his co-counsel, Lt. Cmdr.",
+      "quality": "single-source",
+      "date": "1992-12-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-12-11"
+        },
+        {
+          "label": "Director",
+          "value": "Rob Reiner"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Cruise, Jack Nicholson, Demi Moore"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rLOk4z9zL1tTukIYV56P94aZXKk.jpg",
+          "alt": "Poster for A Few Good Men",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Few Good Men – TMDB",
+            "url": "https://www.themoviedb.org/movie/881",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/881",
+      "sources": [
+        {
+          "title": "A Few Good Men – TMDB",
+          "url": "https://www.themoviedb.org/movie/881",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9475",
+      "category": "movies",
+      "title": "Scent of a Woman",
+      "summary": "Charlie Simms is a student at a private preparatory school who comes from a poor family.",
+      "quality": "single-source",
+      "date": "1992-12-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1992-12-23"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Brest"
+        },
+        {
+          "label": "Starring",
+          "value": "Al Pacino, Chris O'Donnell, James Rebhorn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4adI7IaveWb7EidYXfLb3MK3CgO.jpg",
+          "alt": "Poster for Scent of a Woman",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Scent of a Woman – TMDB",
+            "url": "https://www.themoviedb.org/movie/9475",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:23:17.565Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9475",
+      "sources": [
+        {
+          "title": "Scent of a Woman – TMDB",
+          "url": "https://www.themoviedb.org/movie/9475",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:23:17.565Z"
+        }
+      ]
+    }
+  ]
+}

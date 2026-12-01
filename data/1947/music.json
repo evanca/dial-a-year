@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "year": 1947,
+  "topic": "music",
+  "contentVersion": "ff184a7d3f0b",
+  "generatedAt": "2026-11-06T18:35:02.908Z",
+  "artifacts": [
+    {
+      "id": "mb-35fb03e4-2344-3c48-aa93-ea80e9870d8a",
+      "category": "music",
+      "title": "Songs by Sinatra — Frank Sinatra",
+      "summary": "Album by Frank Sinatra, first released 1947-04.",
+      "quality": "verified",
+      "date": "1947-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra"
+        },
+        {
+          "label": "Released",
+          "value": "1947-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/35fb03e4-2344-3c48-aa93-ea80e9870d8a",
+      "sources": [
+        {
+          "title": "Songs by Sinatra – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/35fb03e4-2344-3c48-aa93-ea80e9870d8a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q1408648",
+          "url": "https://www.wikidata.org/wiki/Q1408648",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-9d43fb9b-715f-3575-994b-669f9956ec23",
+      "category": "music",
+      "title": "Music Out of the Moon — Harry Revel, Les Baxter & Dr. Samuel J. Hoffman",
+      "summary": "Album by Harry Revel, Les Baxter & Dr. Samuel J. Hoffman, first released 1947.",
+      "quality": "verified",
+      "date": "1947",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Harry Revel, Les Baxter & Dr. Samuel J. Hoffman"
+        },
+        {
+          "label": "Released",
+          "value": "1947"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9d43fb9b-715f-3575-994b-669f9956ec23",
+      "sources": [
+        {
+          "title": "Music Out of the Moon – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9d43fb9b-715f-3575-994b-669f9956ec23",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q1954912",
+          "url": "https://www.wikidata.org/wiki/Q1954912",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-20fa201d-1996-3296-a1ff-5c1aa9ca7886",
+      "category": "music",
+      "title": "Folk Songs of the Hills — Merle Travis",
+      "summary": "Album by Merle Travis, first released 1947.",
+      "quality": "verified",
+      "date": "1947",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Merle Travis"
+        },
+        {
+          "label": "Released",
+          "value": "1947"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/20fa201d-1996-3296-a1ff-5c1aa9ca7886",
+      "sources": [
+        {
+          "title": "Folk Songs of the Hills – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/20fa201d-1996-3296-a1ff-5c1aa9ca7886",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q5464439",
+          "url": "https://www.wikidata.org/wiki/Q5464439",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2eldyZjuzvTbr59RSMH2sk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0225516ef2eaf4a414baca8d23"
+    },
+    {
+      "id": "mb-ec3e078c-467c-409f-b60e-bee6a11f8389",
+      "category": "music",
+      "title": "King Cole Trio, Volume 3 — King Cole Trio",
+      "summary": "Album by King Cole Trio, first released 1947.",
+      "quality": "verified",
+      "date": "1947",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "King Cole Trio"
+        },
+        {
+          "label": "Released",
+          "value": "1947"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ec3e078c-467c-409f-b60e-bee6a11f8389",
+      "sources": [
+        {
+          "title": "King Cole Trio, Volume 3 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ec3e078c-467c-409f-b60e-bee6a11f8389",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q56681896",
+          "url": "https://www.wikidata.org/wiki/Q56681896",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-9a9814ee-99f4-4cd6-bbd9-e823bfab658c",
+      "category": "music",
+      "title": "Till the Clouds Roll By — Jerome Kern; Judy Garland, June Allyson, Kathryn Grayson, Lena Horne, Tony Martin, Virginia O’Brien, Caleb…",
+      "summary": "Album by Jerome Kern; Judy Garland, June Allyson, Kathryn Grayson, Lena Horne, Tony Martin, Virginia O’Brien, Caleb Peterson, M‐G‐M Studio Orchestra and Chorus conducted by Lennie Hayton, first released 1947.",
+      "quality": "verified",
+      "date": "1947",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jerome Kern; Judy Garland, June Allyson, Kathryn Grayson, Lena Horne, Tony Martin, Virginia O’Brien, Caleb Peterson, M‐G‐M Studio Orchestra and Chorus conducted by Lennie Hayton"
+        },
+        {
+          "label": "Released",
+          "value": "1947"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9a9814ee-99f4-4cd6-bbd9-e823bfab658c",
+      "sources": [
+        {
+          "title": "Till the Clouds Roll By – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9a9814ee-99f4-4cd6-bbd9-e823bfab658c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q82516126",
+          "url": "https://www.wikidata.org/wiki/Q82516126",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1jcQSwn7CPTPFxnTVj97s4",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027c3c7939476797da0c13f55a"
+    },
+    {
+      "id": "mb-52f57330-2a98-44e4-b4d0-c8459bfeb60e",
+      "category": "music",
+      "title": "Open the Door, Richard! / Me and the Blues — Count Basie and His Orchestra",
+      "summary": "Single by Count Basie and His Orchestra, first released 1947-01.",
+      "quality": "partial",
+      "date": "1947-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Count Basie and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1947-01"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/52f57330-2a98-44e4-b4d0-c8459bfeb60e",
+      "sources": [
+        {
+          "title": "Open the Door, Richard! / Me and the Blues – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/52f57330-2a98-44e4-b4d0-c8459bfeb60e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q110461266",
+          "url": "https://www.wikidata.org/wiki/Q110461266",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-10bd3763-4003-350a-ba8f-ad8946457737",
+      "category": "music",
+      "title": "Crudup’s After Hours / That’s All Right — Arthur “Big Boy” Crudup",
+      "summary": "Single by Arthur “Big Boy” Crudup, first released 1947-03.",
+      "quality": "verified",
+      "date": "1947-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Arthur “Big Boy” Crudup"
+        },
+        {
+          "label": "Released",
+          "value": "1947-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/10bd3763-4003-350a-ba8f-ad8946457737",
+      "sources": [
+        {
+          "title": "Crudup’s After Hours / That’s All Right – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/10bd3763-4003-350a-ba8f-ad8946457737",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q66693833",
+          "url": "https://www.wikidata.org/wiki/Q66693833",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1WjkhoPMzxl0k4JSpTLvnN",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c3361686a6af9e41bf23600f"
+    },
+    {
+      "id": "mb-920ba681-7311-473a-b737-cd011250e4cc",
+      "category": "music",
+      "title": "Guilty / Sentimental Journey — Ella Fitzgerald and Eddie Heywood and His Orchestra",
+      "summary": "Single by Ella Fitzgerald and Eddie Heywood and His Orchestra, first released 1947-03.",
+      "quality": "verified",
+      "date": "1947-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ella Fitzgerald and Eddie Heywood and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1947-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/920ba681-7311-473a-b737-cd011250e4cc",
+      "sources": [
+        {
+          "title": "Guilty / Sentimental Journey – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/920ba681-7311-473a-b737-cd011250e4cc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q96979771",
+          "url": "https://www.wikidata.org/wiki/Q96979771",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5EDH5fI2xcnSCUS8CgOo2A",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0266bae52922e8fd343db9978e"
+    },
+    {
+      "id": "mb-004110b1-e634-40f4-9db2-9528bf3dc9f1",
+      "category": "music",
+      "title": "Fool That I Am / Harlem Breakdown — Floyd Hunt Quartette",
+      "summary": "Single by Floyd Hunt Quartette, first released 1947-05.",
+      "quality": "verified",
+      "date": "1947-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Floyd Hunt Quartette"
+        },
+        {
+          "label": "Released",
+          "value": "1947-05"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/004110b1-e634-40f4-9db2-9528bf3dc9f1",
+      "sources": [
+        {
+          "title": "Fool That I Am / Harlem Breakdown – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/004110b1-e634-40f4-9db2-9528bf3dc9f1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q57821889",
+          "url": "https://www.wikidata.org/wiki/Q57821889",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-c5d901fc-09bd-471a-968d-20192d641a91",
+      "category": "music",
+      "title": "Pan American / Honky Tonkin’ — Hank Williams and His Drifting Cowboys",
+      "summary": "Single by Hank Williams and His Drifting Cowboys, first released 1947-05.",
+      "quality": "verified",
+      "date": "1947-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Hank Williams and His Drifting Cowboys"
+        },
+        {
+          "label": "Released",
+          "value": "1947-05"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c5d901fc-09bd-471a-968d-20192d641a91",
+      "sources": [
+        {
+          "title": "Pan American / Honky Tonkin’ – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c5d901fc-09bd-471a-968d-20192d641a91",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q110847069",
+          "url": "https://www.wikidata.org/wiki/Q110847069",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0fg5cNcZlz9vYvpjSIroMq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e0054014b34850a286b0b6e1"
+    },
+    {
+      "id": "mb-0f0c77ce-bb9c-35f4-b41d-ea61287c54a9",
+      "category": "music",
+      "title": "Merry Christmas, Baby / Lost in the Night — Johnny Moore’s Three Blazers",
+      "summary": "Single by Johnny Moore’s Three Blazers, first released 1947-11.",
+      "quality": "verified",
+      "date": "1947-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Johnny Moore’s Three Blazers"
+        },
+        {
+          "label": "Released",
+          "value": "1947-11"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0f0c77ce-bb9c-35f4-b41d-ea61287c54a9",
+      "sources": [
+        {
+          "title": "Merry Christmas, Baby / Lost in the Night – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0f0c77ce-bb9c-35f4-b41d-ea61287c54a9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:35:07.962Z"
+        },
+        {
+          "title": "Wikidata Q72724599",
+          "url": "https://www.wikidata.org/wiki/Q72724599",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

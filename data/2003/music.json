@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "year": 2003,
+  "topic": "music",
+  "contentVersion": "6281515f769c",
+  "generatedAt": "2026-11-06T19:10:35.576Z",
+  "artifacts": [
+    {
+      "id": "mb-09474d62-17dd-3a4f-98fb-04c65f38a479",
+      "category": "music",
+      "title": "Meteora — Linkin Park",
+      "summary": "Album by Linkin Park, first released 2003-03-24.",
+      "quality": "partial",
+      "date": "2003-03-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2003-03-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/09474d62-17dd-3a4f-98fb-04c65f38a479",
+      "sources": [
+        {
+          "title": "Meteora – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/09474d62-17dd-3a4f-98fb-04c65f38a479",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q19858",
+          "url": "https://www.wikidata.org/wiki/Q19858",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0f7R0jf0pcTb6K6IVVPcMD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028b5b6fa1326d996181e71dd7"
+    },
+    {
+      "id": "mb-f639ba46-b371-3262-b494-5f2dbee36f5c",
+      "category": "music",
+      "title": "Dangerously in Love — Beyoncé",
+      "summary": "Album by Beyoncé, first released 2003-03-10.",
+      "quality": "partial",
+      "date": "2003-03-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Beyoncé"
+        },
+        {
+          "label": "Released",
+          "value": "2003-03-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f639ba46-b371-3262-b494-5f2dbee36f5c",
+      "sources": [
+        {
+          "title": "Dangerously in Love – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f639ba46-b371-3262-b494-5f2dbee36f5c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q127503",
+          "url": "https://www.wikidata.org/wiki/Q127503",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "06v9eHnqhMK2tbM2Iz3p0Y",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a9fd4a0405945cd51e8de130"
+    },
+    {
+      "id": "mb-8f1cc89b-7e80-3e1c-b571-8cf2b98db347",
+      "category": "music",
+      "title": "St. Anger — Metallica",
+      "summary": "Album by Metallica, first released 2003-06-04.",
+      "quality": "partial",
+      "date": "2003-06-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Metallica"
+        },
+        {
+          "label": "Released",
+          "value": "2003-06-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8f1cc89b-7e80-3e1c-b571-8cf2b98db347",
+      "sources": [
+        {
+          "title": "St. Anger – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8f1cc89b-7e80-3e1c-b571-8cf2b98db347",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q154111",
+          "url": "https://www.wikidata.org/wiki/Q154111",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4kwN2OnnrwY2ZBcm379Ahn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025253169a040a982e0045b942"
+    },
+    {
+      "id": "mb-2187d248-1a3b-35d0-a4ec-bead586ff547",
+      "category": "music",
+      "title": "Fallen — Evanescence",
+      "summary": "Album by Evanescence, first released 2003-03-04.",
+      "quality": "verified",
+      "date": "2003-03-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Evanescence"
+        },
+        {
+          "label": "Released",
+          "value": "2003-03-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2187d248-1a3b-35d0-a4ec-bead586ff547",
+      "sources": [
+        {
+          "title": "Fallen – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2187d248-1a3b-35d0-a4ec-bead586ff547",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q155612",
+          "url": "https://www.wikidata.org/wiki/Q155612",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5ozEqFzXMZyJkfekXLkUUo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b452e368a6ab2cff47147b3c"
+    },
+    {
+      "id": "mb-40d124e4-4e05-3d27-9011-93c8650255a6",
+      "category": "music",
+      "title": "Body Language — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 2003-11-10.",
+      "quality": "verified",
+      "date": "2003-11-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "2003-11-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/40d124e4-4e05-3d27-9011-93c8650255a6",
+      "sources": [
+        {
+          "title": "Body Language – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/40d124e4-4e05-3d27-9011-93c8650255a6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q208326",
+          "url": "https://www.wikidata.org/wiki/Q208326",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7vd7tsL9QEJSKX4nvkkP9T",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b4d0dbb69e32f213f8c9f7a7"
+    },
+    {
+      "id": "mb-add6cf16-f4c1-3d50-9b28-633b35ca8189",
+      "category": "music",
+      "title": "In the Zone — Britney Spears",
+      "summary": "Album by Britney Spears, first released 2003-11-13.",
+      "quality": "partial",
+      "date": "2003-11-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Britney Spears"
+        },
+        {
+          "label": "Released",
+          "value": "2003-11-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/add6cf16-f4c1-3d50-9b28-633b35ca8189",
+      "sources": [
+        {
+          "title": "In the Zone – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/add6cf16-f4c1-3d50-9b28-633b35ca8189",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q27166",
+          "url": "https://www.wikidata.org/wiki/Q27166",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4GseLPnzBsZ8kQYEBvYYwX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d02344f5f66245ed15d78005"
+    },
+    {
+      "id": "mb-6f151223-f3a3-3e57-810f-598f7897006c",
+      "category": "music",
+      "title": "Absolution — Muse",
+      "summary": "Album by Muse, first released 2003-09-15.",
+      "quality": "partial",
+      "date": "2003-09-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muse"
+        },
+        {
+          "label": "Released",
+          "value": "2003-09-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6f151223-f3a3-3e57-810f-598f7897006c",
+      "sources": [
+        {
+          "title": "Absolution – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6f151223-f3a3-3e57-810f-598f7897006c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q210904",
+          "url": "https://www.wikidata.org/wiki/Q210904",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0HcHPBu9aaF1MxOiZmUQTl",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028cb690f962092fd44bbe2bf4"
+    },
+    {
+      "id": "mb-e5e9cecd-bf09-3b13-9edd-4f085a5a27ac",
+      "category": "music",
+      "title": "American Life — Madonna",
+      "summary": "Album by Madonna, first released 2003-04-21.",
+      "quality": "verified",
+      "date": "2003-04-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "2003-04-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e5e9cecd-bf09-3b13-9edd-4f085a5a27ac",
+      "sources": [
+        {
+          "title": "American Life – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e5e9cecd-bf09-3b13-9edd-4f085a5a27ac",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q391206",
+          "url": "https://www.wikidata.org/wiki/Q391206",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2NZMONdo9NISDReH0DvrT6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ee3fbab0d3eaaf826edc01a8"
+    },
+    {
+      "id": "mb-5c14fd50-a2f1-3672-9537-b0dad91bea2f",
+      "category": "music",
+      "title": "Hail to the Thief — Radiohead",
+      "summary": "Album by Radiohead, first released 2003-05-26.",
+      "quality": "partial",
+      "date": "2003-05-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Radiohead"
+        },
+        {
+          "label": "Released",
+          "value": "2003-05-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5c14fd50-a2f1-3672-9537-b0dad91bea2f",
+      "sources": [
+        {
+          "title": "Hail to the Thief – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5c14fd50-a2f1-3672-9537-b0dad91bea2f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q274963",
+          "url": "https://www.wikidata.org/wiki/Q274963",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1OAMyQGaooBR0qjxDEjG4t",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024a1fd90fcfbc6fb0cd21637d"
+    },
+    {
+      "id": "mb-3bbfa3e4-dfbc-31f2-93d8-86f109d5158c",
+      "category": "music",
+      "title": "Dance of Death — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 2003-09-03.",
+      "quality": "partial",
+      "date": "2003-09-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "2003-09-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3bbfa3e4-dfbc-31f2-93d8-86f109d5158c",
+      "sources": [
+        {
+          "title": "Dance of Death – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3bbfa3e4-dfbc-31f2-93d8-86f109d5158c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q721945",
+          "url": "https://www.wikidata.org/wiki/Q721945",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4YsgFGkP1KeSFDWfZqVioX",
+      "spotifyAlbumId": "0jt8OtAiK8HEAGWRrX4VY7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0221d0b230679cb43d3fd7a387"
+    },
+    {
+      "id": "mb-a0d5a09b-8b6b-32d0-a025-105e68146fa1",
+      "category": "music",
+      "title": "Seven Nation Army — The White Stripes",
+      "summary": "Single by The White Stripes, first released 2003-04-21.",
+      "quality": "partial",
+      "date": "2003-04-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The White Stripes"
+        },
+        {
+          "label": "Released",
+          "value": "2003-04-21"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a0d5a09b-8b6b-32d0-a025-105e68146fa1",
+      "sources": [
+        {
+          "title": "Seven Nation Army – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a0d5a09b-8b6b-32d0-a025-105e68146fa1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q1420378",
+          "url": "https://www.wikidata.org/wiki/Q1420378",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "03OGe1S2a7i35BmuKbWaHk",
+      "spotifyAlbumId": "2ntSwmOLAM0fMML87wtLKq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026b95b9b21fd8e09061381e24"
+    },
+    {
+      "id": "mb-8a0b8a6c-d6ff-33d3-83ad-106e39901282",
+      "category": "music",
+      "title": "Number Ones — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 2003-11-17.",
+      "quality": "verified",
+      "date": "2003-11-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "2003-11-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8a0b8a6c-d6ff-33d3-83ad-106e39901282",
+      "sources": [
+        {
+          "title": "Number Ones – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8a0b8a6c-d6ff-33d3-83ad-106e39901282",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:10:45.945Z"
+        },
+        {
+          "title": "Wikidata Q719955",
+          "url": "https://www.wikidata.org/wiki/Q719955",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1jcYwZsN7JEve9xsq9BuUX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02eb15b69407230b713423d3cb"
+    }
+  ]
+}

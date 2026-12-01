@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "year": 1940,
+  "topic": "music",
+  "contentVersion": "8122fb0f7a64",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-df936d57-468d-3ba7-b437-f7b557241635",
+      "category": "music",
+      "title": "Dust Bowl Ballads — Woody Guthrie",
+      "summary": "Album by Woody Guthrie, first released 1940-07.",
+      "quality": "verified",
+      "date": "1940-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Woody Guthrie"
+        },
+        {
+          "label": "Released",
+          "value": "1940-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/df936d57-468d-3ba7-b437-f7b557241635",
+      "sources": [
+        {
+          "title": "Dust Bowl Ballads – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/df936d57-468d-3ba7-b437-f7b557241635",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q385071",
+          "url": "https://www.wikidata.org/wiki/Q385071",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3DNbNDMcZhfVGd0LaGZMEy",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a70e5cf18fc073e9a27c7467"
+    },
+    {
+      "id": "mb-ed46af6a-255d-4b56-8cbf-d4da3337b7c4",
+      "category": "music",
+      "title": "The Midnight Special — Lead Belly and The Golden Gate Quartet",
+      "summary": "Album by Lead Belly and The Golden Gate Quartet, first released 1940.",
+      "quality": "verified",
+      "date": "1940",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lead Belly and The Golden Gate Quartet"
+        },
+        {
+          "label": "Released",
+          "value": "1940"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ed46af6a-255d-4b56-8cbf-d4da3337b7c4",
+      "sources": [
+        {
+          "title": "The Midnight Special – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ed46af6a-255d-4b56-8cbf-d4da3337b7c4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q30647008",
+          "url": "https://www.wikidata.org/wiki/Q30647008",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6QjAyBZhSsXTIR8IZlOCJ9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f80a21df1a97b5b2a4c62fa4"
+    },
+    {
+      "id": "mb-6ca66d19-4715-4da9-90aa-1738647ceab4",
+      "category": "music",
+      "title": "George Gershwin’s Porgy and Bess — George Gershwin; Todd Duncan, Anne Brown, Decca Symphony Orchestra",
+      "summary": "Album by George Gershwin; Todd Duncan, Anne Brown, Decca Symphony Orchestra, first released 1940.",
+      "quality": "verified",
+      "date": "1940",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "George Gershwin; Todd Duncan, Anne Brown, Decca Symphony Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1940"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6ca66d19-4715-4da9-90aa-1738647ceab4",
+      "sources": [
+        {
+          "title": "George Gershwin’s Porgy and Bess – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6ca66d19-4715-4da9-90aa-1738647ceab4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q6124276",
+          "url": "https://www.wikidata.org/wiki/Q6124276",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-922b8fff-a525-3b29-a439-f858b9731cce",
+      "category": "music",
+      "title": "Body and Soul / Fine Dinner — Coleman Hawkins and His Orchestra",
+      "summary": "Single by Coleman Hawkins and His Orchestra, first released 1940.",
+      "quality": "verified",
+      "date": "1940",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coleman Hawkins and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1940"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/922b8fff-a525-3b29-a439-f858b9731cce",
+      "sources": [
+        {
+          "title": "Body and Soul / Fine Dinner – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/922b8fff-a525-3b29-a439-f858b9731cce",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q56676463",
+          "url": "https://www.wikidata.org/wiki/Q56676463",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5hWlAhjgYBGij9eYtwabON",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021c81e5a1581f1ee86535c40f"
+    },
+    {
+      "id": "mb-e1e21b14-d9fb-4bc6-b461-8ae3ba102d4c",
+      "category": "music",
+      "title": "I’ll Never Smile Again / Marcheta — Tommy Dorsey and His Orchestra",
+      "summary": "Single by Tommy Dorsey and His Orchestra, first released 1940.",
+      "quality": "verified",
+      "date": "1940",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tommy Dorsey and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1940"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e1e21b14-d9fb-4bc6-b461-8ae3ba102d4c",
+      "sources": [
+        {
+          "title": "I’ll Never Smile Again / Marcheta – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e1e21b14-d9fb-4bc6-b461-8ae3ba102d4c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q57389567",
+          "url": "https://www.wikidata.org/wiki/Q57389567",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0vgSXig1YPWlOxQ5SWbXer",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fa950cb8e83b578afe5140f3"
+    },
+    {
+      "id": "mb-283fa1fc-4685-481f-a938-aa4ad9c0de8b",
+      "category": "music",
+      "title": "Little Curly Hair in a High Chair / The Breeze and I — Jimmy Dorsey & His Orchestra",
+      "summary": "Single by Jimmy Dorsey & His Orchestra, first released 1940-04.",
+      "quality": "verified",
+      "date": "1940-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jimmy Dorsey & His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1940-04"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/283fa1fc-4685-481f-a938-aa4ad9c0de8b",
+      "sources": [
+        {
+          "title": "Little Curly Hair in a High Chair / The Breeze and I – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/283fa1fc-4685-481f-a938-aa4ad9c0de8b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q57611458",
+          "url": "https://www.wikidata.org/wiki/Q57611458",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-095f5b6b-d51f-42db-8add-dfe3cfa68593",
+      "category": "music",
+      "title": "Whispering Grass (Don’t Tell the Trees) / Maybe — Ink Spots",
+      "summary": "Single by Ink Spots, first released 1940-07.",
+      "quality": "verified",
+      "date": "1940-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ink Spots"
+        },
+        {
+          "label": "Released",
+          "value": "1940-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/095f5b6b-d51f-42db-8add-dfe3cfa68593",
+      "sources": [
+        {
+          "title": "Whispering Grass (Don’t Tell the Trees) / Maybe – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/095f5b6b-d51f-42db-8add-dfe3cfa68593",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q105415445",
+          "url": "https://www.wikidata.org/wiki/Q105415445",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-fb32e320-8fac-4b2d-952b-37c05aa562ce",
+      "category": "music",
+      "title": "Zindagi — Pankaj Mullick",
+      "summary": "Album by Pankaj Mullick, first released 1940.",
+      "quality": "verified",
+      "date": "1940",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pankaj Mullick"
+        },
+        {
+          "label": "Released",
+          "value": "1940"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fb32e320-8fac-4b2d-952b-37c05aa562ce",
+      "sources": [
+        {
+          "title": "Zindagi – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fb32e320-8fac-4b2d-952b-37c05aa562ce",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q114141190",
+          "url": "https://www.wikidata.org/wiki/Q114141190",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-670e1540-a517-4abe-9e9d-5b581ee3d833",
+      "category": "music",
+      "title": "Adios, Mariquita Linda / Frenesi — Artie Shaw and His Orchestra",
+      "summary": "Single by Artie Shaw and His Orchestra, first released 1940-09.",
+      "quality": "partial",
+      "date": "1940-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Artie Shaw and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1940-09"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/670e1540-a517-4abe-9e9d-5b581ee3d833",
+      "sources": [
+        {
+          "title": "Adios, Mariquita Linda / Frenesi – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/670e1540-a517-4abe-9e9d-5b581ee3d833",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q105171982",
+          "url": "https://www.wikidata.org/wiki/Q105171982",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-2fccb166-c80f-4e1b-a1a1-d598e5b00f55",
+      "category": "music",
+      "title": "Imagination / Say “Si Si” — Glenn Miller and His Orchestra",
+      "summary": "Single by Glenn Miller and His Orchestra, first released 1940-03.",
+      "quality": "verified",
+      "date": "1940-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Glenn Miller and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1940-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2fccb166-c80f-4e1b-a1a1-d598e5b00f55",
+      "sources": [
+        {
+          "title": "Imagination / Say “Si Si” – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2fccb166-c80f-4e1b-a1a1-d598e5b00f55",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q57651066",
+          "url": "https://www.wikidata.org/wiki/Q57651066",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2SstqbDxb8aXlkzIbqDh2k",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021c1810026f6787b2a29ca6bd"
+    },
+    {
+      "id": "mb-3cb095d6-b594-4bee-9e17-293c8f1fa33d",
+      "category": "music",
+      "title": "Blueberry Hill / Maybe — Sammy Kaye & His Orchestra",
+      "summary": "Single by Sammy Kaye & His Orchestra, first released 1940-05-31.",
+      "quality": "verified",
+      "date": "1940-05-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Sammy Kaye & His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1940-05-31"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3cb095d6-b594-4bee-9e17-293c8f1fa33d",
+      "sources": [
+        {
+          "title": "Blueberry Hill / Maybe – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3cb095d6-b594-4bee-9e17-293c8f1fa33d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:33:16.856Z"
+        },
+        {
+          "title": "Wikidata Q105413914",
+          "url": "https://www.wikidata.org/wiki/Q105413914",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2agu02wvL9XfYvLfy4sPGo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028c8c6a56eaea901996fa3fc4"
+    }
+  ]
+}

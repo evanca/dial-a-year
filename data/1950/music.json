@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "year": 1950,
+  "topic": "music",
+  "contentVersion": "c5d3b1bc87bf",
+  "generatedAt": "2026-11-06T18:36:15.482Z",
+  "artifacts": [
+    {
+      "id": "mb-d986aa1d-42d2-308a-a54b-d0339339ae01",
+      "category": "music",
+      "title": "The Famous 1938 Carnegie Hall Jazz Concert — Benny Goodman",
+      "summary": "Album by Benny Goodman, first released 1950.",
+      "quality": "verified",
+      "date": "1950",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Benny Goodman"
+        },
+        {
+          "label": "Released",
+          "value": "1950"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d986aa1d-42d2-308a-a54b-d0339339ae01",
+      "sources": [
+        {
+          "title": "The Famous 1938 Carnegie Hall Jazz Concert – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d986aa1d-42d2-308a-a54b-d0339339ae01",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q581837",
+          "url": "https://www.wikidata.org/wiki/Q581837",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-c63316e6-dcbb-460b-a103-f4a8f63c510f",
+      "category": "music",
+      "title": "Ella Sings Gershwin — Ella Fitzgerald with Ellis Larkins at the Piano",
+      "summary": "Album by Ella Fitzgerald with Ellis Larkins at the Piano, first released 1950.",
+      "quality": "verified",
+      "date": "1950",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ella Fitzgerald with Ellis Larkins at the Piano"
+        },
+        {
+          "label": "Released",
+          "value": "1950"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c63316e6-dcbb-460b-a103-f4a8f63c510f",
+      "sources": [
+        {
+          "title": "Ella Sings Gershwin – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c63316e6-dcbb-460b-a103-f4a8f63c510f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q1279265",
+          "url": "https://www.wikidata.org/wiki/Q1279265",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3DJYxksYYP018jgpOTVXqO",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f3207aaf4dc5cad05fd14583"
+    },
+    {
+      "id": "mb-5695bdc8-006f-39c8-9431-7636240773a0",
+      "category": "music",
+      "title": "Sing and Dance With Frank Sinatra — Frank Sinatra",
+      "summary": "Album by Frank Sinatra, first released 1950-10-16.",
+      "quality": "verified",
+      "date": "1950-10-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra"
+        },
+        {
+          "label": "Released",
+          "value": "1950-10-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5695bdc8-006f-39c8-9431-7636240773a0",
+      "sources": [
+        {
+          "title": "Sing and Dance With Frank Sinatra – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5695bdc8-006f-39c8-9431-7636240773a0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q1408656",
+          "url": "https://www.wikidata.org/wiki/Q1408656",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-4697f624-d08c-3fc9-97d8-91704e12c8fe",
+      "category": "music",
+      "title": "Voice of the Xtabay — Yma Sumac",
+      "summary": "Album by Yma Sumac, first released 1950.",
+      "quality": "verified",
+      "date": "1950",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Yma Sumac"
+        },
+        {
+          "label": "Released",
+          "value": "1950"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4697f624-d08c-3fc9-97d8-91704e12c8fe",
+      "sources": [
+        {
+          "title": "Voice of the Xtabay – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4697f624-d08c-3fc9-97d8-91704e12c8fe",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q7939595",
+          "url": "https://www.wikidata.org/wiki/Q7939595",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-17fd9f5e-c2a5-3731-9aca-03b6f56710f1",
+      "category": "music",
+      "title": "Young Man With a Horn — Doris Day & Harry James",
+      "summary": "Album by Doris Day & Harry James, first released 1950-03-13.",
+      "quality": "verified",
+      "date": "1950-03-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Doris Day & Harry James"
+        },
+        {
+          "label": "Released",
+          "value": "1950-03-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/17fd9f5e-c2a5-3731-9aca-03b6f56710f1",
+      "sources": [
+        {
+          "title": "Young Man With a Horn – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/17fd9f5e-c2a5-3731-9aca-03b6f56710f1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q8058281",
+          "url": "https://www.wikidata.org/wiki/Q8058281",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-a23d77e8-e9ae-3743-8d80-430f6bab3a03",
+      "category": "music",
+      "title": "American Folk Songs — Jo Stafford",
+      "summary": "Album by Jo Stafford, first released 1950-01-01.",
+      "quality": "verified",
+      "date": "1950-01-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jo Stafford"
+        },
+        {
+          "label": "Released",
+          "value": "1950-01-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a23d77e8-e9ae-3743-8d80-430f6bab3a03",
+      "sources": [
+        {
+          "title": "American Folk Songs – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a23d77e8-e9ae-3743-8d80-430f6bab3a03",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q4743792",
+          "url": "https://www.wikidata.org/wiki/Q4743792",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-86eb404d-147e-400c-a408-5774f0cc5ce0",
+      "category": "music",
+      "title": "Chansons des cafés de Paris — Édith Piaf",
+      "summary": "Album by Édith Piaf, first released 1950.",
+      "quality": "verified",
+      "date": "1950",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Édith Piaf"
+        },
+        {
+          "label": "Released",
+          "value": "1950"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/86eb404d-147e-400c-a408-5774f0cc5ce0",
+      "sources": [
+        {
+          "title": "Chansons des cafés de Paris – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/86eb404d-147e-400c-a408-5774f0cc5ce0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q104875821",
+          "url": "https://www.wikidata.org/wiki/Q104875821",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-cadf7805-c7a7-487e-8626-ba41f59a830f",
+      "category": "music",
+      "title": "Long Gone Lonesome Blues / My Son Calls Another Man Daddy — Hank Williams with His Drifting Cowboys",
+      "summary": "Single by Hank Williams with His Drifting Cowboys, first released 1950-03-26.",
+      "quality": "verified",
+      "date": "1950-03-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Hank Williams with His Drifting Cowboys"
+        },
+        {
+          "label": "Released",
+          "value": "1950-03-26"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cadf7805-c7a7-487e-8626-ba41f59a830f",
+      "sources": [
+        {
+          "title": "Long Gone Lonesome Blues / My Son Calls Another Man Daddy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cadf7805-c7a7-487e-8626-ba41f59a830f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q109264999",
+          "url": "https://www.wikidata.org/wiki/Q109264999",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5GrT1ZFUV2lFhMfsJ0nuN2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c04e1384477d683f51737138"
+    },
+    {
+      "id": "mb-00620a50-ae61-474e-9b1c-a553892cd265",
+      "category": "music",
+      "title": "With This Ring I Thee Wed / I'm Moving On — Hank Snow and his Rainbow Ranch Boys",
+      "summary": "Single by Hank Snow and his Rainbow Ranch Boys, first released 1950-05.",
+      "quality": "verified",
+      "date": "1950-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Hank Snow and his Rainbow Ranch Boys"
+        },
+        {
+          "label": "Released",
+          "value": "1950-05"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/00620a50-ae61-474e-9b1c-a553892cd265",
+      "sources": [
+        {
+          "title": "With This Ring I Thee Wed / I'm Moving On – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/00620a50-ae61-474e-9b1c-a553892cd265",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:36:19.189Z"
+        },
+        {
+          "title": "Wikidata Q108736548",
+          "url": "https://www.wikidata.org/wiki/Q108736548",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5nz7vAPx4kLfmyPn7RKwpA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0226560e46388041d2e4005633"
+    }
+  ]
+}

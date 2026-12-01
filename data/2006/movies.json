@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2006,
+  "topic": "movies",
+  "contentVersion": "64ed3d057b91",
+  "generatedAt": "2026-11-07T19:26:46.202Z",
+  "artifacts": [
+    {
+      "id": "tmdb-214",
+      "category": "movies",
+      "horror": true,
+      "title": "Saw III",
+      "summary": "Jigsaw has disappeared. Along with his new apprentice Amanda, the puppet-master behind the cruel, intricate games that have terrified a community and baffled police has once again eluded capture and vanished.",
+      "quality": "single-source",
+      "date": "2006-10-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-10-26"
+        },
+        {
+          "label": "Director",
+          "value": "Darren Lynn Bousman"
+        },
+        {
+          "label": "Starring",
+          "value": "Tobin Bell, Shawnee Smith, Angus Macfadyen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4iO9n24Rb10peXV0JH2EldIOrAp.jpg",
+          "alt": "Poster for Saw III",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Saw III – TMDB",
+            "url": "https://www.themoviedb.org/movie/214",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/214",
+      "sources": [
+        {
+          "title": "Saw III – TMDB",
+          "url": "https://www.themoviedb.org/movie/214",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1124",
+      "category": "movies",
+      "title": "The Prestige",
+      "summary": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+      "quality": "single-source",
+      "date": "2006-10-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-10-19"
+        },
+        {
+          "label": "Director",
+          "value": "Christopher Nolan"
+        },
+        {
+          "label": "Starring",
+          "value": "Hugh Jackman, Christian Bale, Michael Caine"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+          "alt": "Poster for The Prestige",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Prestige – TMDB",
+            "url": "https://www.themoviedb.org/movie/1124",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1124",
+      "sources": [
+        {
+          "title": "The Prestige – TMDB",
+          "url": "https://www.themoviedb.org/movie/1124",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-58",
+      "category": "movies",
+      "title": "Pirates of the Caribbean: Dead Man's Chest",
+      "summary": "Captain Jack Sparrow’s got a blood debt to pay: he owes his soul to the legendary Davy Jones, ghastly Ruler of the Ocean Depths.",
+      "quality": "single-source",
+      "date": "2006-07-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-07-06"
+        },
+        {
+          "label": "Director",
+          "value": "Gore Verbinski"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Orlando Bloom, Keira Knightley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uXEqmloGyP7UXAiphJUu2v2pcuE.jpg",
+          "alt": "Poster for Pirates of the Caribbean: Dead Man's Chest",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pirates of the Caribbean: Dead Man's Chest – TMDB",
+            "url": "https://www.themoviedb.org/movie/58",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/58",
+      "sources": [
+        {
+          "title": "Pirates of the Caribbean: Dead Man's Chest – TMDB",
+          "url": "https://www.themoviedb.org/movie/58",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1422",
+      "category": "movies",
+      "title": "The Departed",
+      "summary": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise.",
+      "quality": "single-source",
+      "date": "2006-10-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-10-04"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Scorsese"
+        },
+        {
+          "label": "Starring",
+          "value": "Leonardo DiCaprio, Matt Damon, Jack Nicholson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nT97ifVT2J1yMQmeq20Qblg61T.jpg",
+          "alt": "Poster for The Departed",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Departed – TMDB",
+            "url": "https://www.themoviedb.org/movie/1422",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1422",
+      "sources": [
+        {
+          "title": "The Departed – TMDB",
+          "url": "https://www.themoviedb.org/movie/1422",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-752",
+      "category": "movies",
+      "title": "V for Vendetta",
+      "summary": "In a world in which Great Britain has become a fascist state, a masked vigilante known only as “V” conducts guerrilla warfare against the oppressive British government.",
+      "quality": "single-source",
+      "date": "2006-02-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-02-23"
+        },
+        {
+          "label": "Director",
+          "value": "James McTeigue"
+        },
+        {
+          "label": "Starring",
+          "value": "Natalie Portman, Hugo Weaving, Stephen Rea"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1avD1JeaRiJX5M4ahPdZPypGoGN.jpg",
+          "alt": "Poster for V for Vendetta",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "V for Vendetta – TMDB",
+            "url": "https://www.themoviedb.org/movie/752",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/752",
+      "sources": [
+        {
+          "title": "V for Vendetta – TMDB",
+          "url": "https://www.themoviedb.org/movie/752",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-920",
+      "category": "movies",
+      "title": "Cars",
+      "summary": "Lightning McQueen, a hotshot rookie race car driven to succeed, discovers that life is about the journey, not the finish line, when he finds himself unexpectedly detoured in the sleepy Route 66 town of Radiator Springs.",
+      "quality": "single-source",
+      "date": "2006-06-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-06-08"
+        },
+        {
+          "label": "Director",
+          "value": "John Lasseter"
+        },
+        {
+          "label": "Starring",
+          "value": "Owen Wilson, Paul Newman, Bonnie Hunt"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
+          "alt": "Poster for Cars",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Cars – TMDB",
+            "url": "https://www.themoviedb.org/movie/920",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/920",
+      "sources": [
+        {
+          "title": "Cars – TMDB",
+          "url": "https://www.themoviedb.org/movie/920",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-350",
+      "category": "movies",
+      "title": "The Devil Wears Prada",
+      "summary": "A young woman from the Midwest gets more than she bargained for when she moves to New York to become a writer and ends up as the assistant to the tyrannical, larger-than-life editor-in-chief of a major fashion magazine.",
+      "quality": "single-source",
+      "date": "2006-06-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-06-29"
+        },
+        {
+          "label": "Director",
+          "value": "David Frankel"
+        },
+        {
+          "label": "Starring",
+          "value": "Meryl Streep, Anne Hathaway, Emily Blunt"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8912AsVuS7Sj915apArUFbv6F9L.jpg",
+          "alt": "Poster for The Devil Wears Prada",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Devil Wears Prada – TMDB",
+            "url": "https://www.themoviedb.org/movie/350",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/350",
+      "sources": [
+        {
+          "title": "The Devil Wears Prada – TMDB",
+          "url": "https://www.themoviedb.org/movie/350",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-36557",
+      "category": "movies",
+      "title": "Casino Royale",
+      "summary": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market.",
+      "quality": "single-source",
+      "date": "2006-11-14",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-11-14"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Campbell"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Craig, Eva Green, Mads Mikkelsen"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
+          "alt": "Poster for Casino Royale",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Casino Royale – TMDB",
+            "url": "https://www.themoviedb.org/movie/36557",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/36557",
+      "sources": [
+        {
+          "title": "Casino Royale – TMDB",
+          "url": "https://www.themoviedb.org/movie/36557",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1417",
+      "category": "movies",
+      "title": "Pan's Labyrinth",
+      "summary": "In post–civil war Spain, 10-year-old Ofelia moves with her pregnant mother to live under the control of her cruel stepfather.",
+      "quality": "single-source",
+      "date": "2006-10-11",
+      "country": "MX",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-10-11"
+        },
+        {
+          "label": "Director",
+          "value": "Guillermo del Toro"
+        },
+        {
+          "label": "Starring",
+          "value": "Ivana Baquero, Sergi López, Maribel Verdú"
+        },
+        {
+          "label": "Country",
+          "value": "MX"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/khBQ6nN5FLfg9XgPXIZDkABJjqo.jpg",
+          "alt": "Poster for Pan's Labyrinth",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pan's Labyrinth – TMDB",
+            "url": "https://www.themoviedb.org/movie/1417",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1417",
+      "sources": [
+        {
+          "title": "Pan's Labyrinth – TMDB",
+          "url": "https://www.themoviedb.org/movie/1417",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1593",
+      "category": "movies",
+      "title": "Night at the Museum",
+      "summary": "Chaos reigns at the natural history museum when night watchman Larry Daley accidentally stirs up an ancient curse, awakening Attila the Hun, an army of gladiators, a Tyrannosaurus rex and other exhibits.",
+      "quality": "single-source",
+      "date": "2006-12-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2006-12-20"
+        },
+        {
+          "label": "Director",
+          "value": "Shawn Levy"
+        },
+        {
+          "label": "Starring",
+          "value": "Ben Stiller, Carla Gugino, Dick Van Dyke"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pDsAAYf6Zn0yiAGJ6lYGs6hoZ4E.jpg",
+          "alt": "Poster for Night at the Museum",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Night at the Museum – TMDB",
+            "url": "https://www.themoviedb.org/movie/1593",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:26:46.596Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1593",
+      "sources": [
+        {
+          "title": "Night at the Museum – TMDB",
+          "url": "https://www.themoviedb.org/movie/1593",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:26:46.596Z"
+        }
+      ]
+    }
+  ]
+}

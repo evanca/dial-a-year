@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "year": 1984,
+  "topic": "news",
+  "contentVersion": "17506d6e4a9d",
+  "generatedAt": "2026-11-07T19:20:05.940Z",
+  "artifacts": [
+    {
+      "id": "hl-1984-f4e72db224",
+      "category": "news",
+      "title": "Space Shuttle Challenger Launched on the 10th Space Shuttle Mission",
+      "summary": "STS-41-B: Space Shuttle Challenger is launched on the 10th Space Shuttle mission.",
+      "quality": "single-source",
+      "date": "1984-02-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-02-03"
+        },
+        {
+          "label": "Byline",
+          "value": "February 3, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "STS-41-B"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-41-B",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-82ac4b8012",
+      "category": "news",
+      "title": "The National Union of Mineworkers Strikes as Tens of Thousands of Miners",
+      "summary": "The National Union of Mineworkers strikes as tens of thousands of miners in the United Kingdom stop working in protest over colliery closures, starting the United Kingdom miners' strike that lasts a year.",
+      "quality": "partial",
+      "date": "1984-03-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-03-12"
+        },
+        {
+          "label": "Byline",
+          "value": "March 12, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "1984–1985 United Kingdom miners' strike"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984%E2%80%931985_United_Kingdom_miners'_strike",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q918544",
+          "url": "https://www.wikidata.org/wiki/Q918544",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-b329b26630",
+      "category": "news",
+      "title": "Indian Squadron Leader Rakesh Sharma Launched into Space, Aboard the Soyuz T-11",
+      "summary": "Indian Squadron Leader Rakesh Sharma is launched into space, aboard the Soyuz T-11.",
+      "quality": "single-source",
+      "date": "1984-04-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-04-02"
+        },
+        {
+          "label": "Byline",
+          "value": "April 2, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz T-11"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_T-11",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-81e4f13484",
+      "category": "news",
+      "title": "The Louisiana World Exposition, Also Known as the 1984 World's Fair, Opens",
+      "summary": "The Louisiana World Exposition, also known as the 1984 World's Fair, opens.",
+      "quality": "verified",
+      "date": "1984-05-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-05-12"
+        },
+        {
+          "label": "Byline",
+          "value": "May 12, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "1984 Louisiana World Exposition"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_Louisiana_World_Exposition",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q1436394",
+          "url": "https://www.wikidata.org/wiki/Q1436394",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-db32fb893f",
+      "category": "news",
+      "title": "16 – Voting Days for the European Parliament Election",
+      "summary": "16 – voting days for the European Parliament election",
+      "quality": "verified",
+      "date": "1984-06-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-06-14"
+        },
+        {
+          "label": "Byline",
+          "value": "June 14, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "1984 European Parliament election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_European_Parliament_election",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q1376075",
+          "url": "https://www.wikidata.org/wiki/Q1376075",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-bf98e20752",
+      "category": "news",
+      "title": "New Zealand Prime Minister Rob Muldoon Calls a Snap Election and Defeated",
+      "summary": "New Zealand Prime Minister Rob Muldoon calls a snap election and is defeated by opposition Labour leader David Lange.",
+      "quality": "verified",
+      "date": "1984-07-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-07-14"
+        },
+        {
+          "label": "Byline",
+          "value": "July 14, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "1984 New Zealand general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_New_Zealand_general_election",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q17055253",
+          "url": "https://www.wikidata.org/wiki/Q17055253",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-50d0e36f79",
+      "category": "news",
+      "title": "Edgar Reitz's Film Series Heimat Begins Release in Germany",
+      "summary": "Edgar Reitz's film series Heimat begins release in Germany.",
+      "quality": "verified",
+      "date": "1984-09-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-09-16"
+        },
+        {
+          "label": "Byline",
+          "value": "September 16, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "Heimat (film series)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Heimat_(film_series)",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q646233",
+          "url": "https://www.wikidata.org/wiki/Q646233",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-75becf1d7c",
+      "category": "news",
+      "title": "Marc Garneau Becomes the First Canadian in Space",
+      "summary": "STS-41-G: Marc Garneau becomes the first Canadian in space, aboard the Space Shuttle Challenger.",
+      "quality": "single-source",
+      "date": "1984-10-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-10-05"
+        },
+        {
+          "label": "Byline",
+          "value": "October 5, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "STS-41-G"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-41-G",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-e4254009f9",
+      "category": "news",
+      "title": "The Sandinista Front Wins the Nicaraguan General Elections",
+      "summary": "The Sandinista Front wins the Nicaraguan general elections.",
+      "quality": "verified",
+      "date": "1984-11-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-11-04"
+        },
+        {
+          "label": "Byline",
+          "value": "November 4, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "1984 Nicaraguan general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1984_Nicaraguan_general_election",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        },
+        {
+          "title": "Wikidata Q7024484",
+          "url": "https://www.wikidata.org/wiki/Q7024484",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1984-b1c4c0a6c5",
+      "category": "news",
+      "title": "The Light Rail Transit in Manila Begins Service",
+      "summary": "The Light Rail Transit in Manila begins service with the opening of its southern segment, as the first rapid transit service in Southeast Asia.",
+      "quality": "single-source",
+      "date": "1984-12-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1984-12-01"
+        },
+        {
+          "label": "Byline",
+          "value": "December 1, 1984 · Wikipedia, events of 1984"
+        },
+        {
+          "label": "About",
+          "value": "LRT Line 1 (Metro Manila)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/LRT_Line_1_(Metro_Manila)",
+      "sources": [
+        {
+          "title": "1984 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1984",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:06.755Z"
+        }
+      ]
+    }
+  ]
+}

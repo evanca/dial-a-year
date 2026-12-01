@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1995,
+  "topic": "music",
+  "contentVersion": "0d425f7fb8d0",
+  "generatedAt": "2026-11-06T19:06:39.038Z",
+  "artifacts": [
+    {
+      "id": "mb-780e6a16-9384-307d-ae65-02e1d6313753",
+      "category": "music",
+      "title": "Made in Heaven — Queen",
+      "summary": "Album by Queen, first released 1995-10-24.",
+      "quality": "partial",
+      "date": "1995-10-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1995-10-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/780e6a16-9384-307d-ae65-02e1d6313753",
+      "sources": [
+        {
+          "title": "Made in Heaven – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/780e6a16-9384-307d-ae65-02e1d6313753",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q155593",
+          "url": "https://www.wikidata.org/wiki/Q155593",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "274tWwrhGJy0IFeMENjWi7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0295b06b0399c5f32d804dbb89"
+    },
+    {
+      "id": "mb-2324e560-e8ba-302d-a43d-2ea5ec9c83f7",
+      "category": "music",
+      "title": "HIStory: Past, Present and Future, Book I — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 1995-06-16.",
+      "quality": "verified",
+      "date": "1995-06-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1995-06-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2324e560-e8ba-302d-a43d-2ea5ec9c83f7",
+      "sources": [
+        {
+          "title": "HIStory: Past, Present and Future, Book I – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2324e560-e8ba-302d-a43d-2ea5ec9c83f7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q44347",
+          "url": "https://www.wikidata.org/wiki/Q44347",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3OBhnTLrvkoEEETjFA3Qfk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b4a878f008a0eda552446701"
+    },
+    {
+      "id": "mb-b00edfa4-ae7a-3580-a904-85682bf6198d",
+      "category": "music",
+      "title": "Dreaming of You — Selena",
+      "summary": "Album by Selena, first released 1995-07-18.",
+      "quality": "verified",
+      "date": "1995-07-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Selena"
+        },
+        {
+          "label": "Released",
+          "value": "1995-07-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b00edfa4-ae7a-3580-a904-85682bf6198d",
+      "sources": [
+        {
+          "title": "Dreaming of You – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b00edfa4-ae7a-3580-a904-85682bf6198d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q115374",
+          "url": "https://www.wikidata.org/wiki/Q115374",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5EL8hqM8YQJHKKnzGdahly",
+      "spotifyAlbumId": "2IevUWpkZ9KUcr6ZhtklE0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02332344b575d4acea537704f5"
+    },
+    {
+      "id": "mb-806eb9e1-06c6-385e-bf04-f3c5e2b4a6be",
+      "category": "music",
+      "title": "Herzeleid — Rammstein",
+      "summary": "Album by Rammstein, first released 1995-09-24.",
+      "quality": "partial",
+      "date": "1995-09-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rammstein"
+        },
+        {
+          "label": "Released",
+          "value": "1995-09-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/806eb9e1-06c6-385e-bf04-f3c5e2b4a6be",
+      "sources": [
+        {
+          "title": "Herzeleid – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/806eb9e1-06c6-385e-bf04-f3c5e2b4a6be",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q213063",
+          "url": "https://www.wikidata.org/wiki/Q213063",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6HlDm9fzYxk4vkkr3YEvSv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dcdfc25819de77e79c2edf49"
+    },
+    {
+      "id": "mb-80b8b365-7e51-3be2-886f-b4d15016078d",
+      "category": "music",
+      "title": "p·u·l·s·e — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1995-05-29.",
+      "quality": "verified",
+      "date": "1995-05-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1995-05-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/80b8b365-7e51-3be2-886f-b4d15016078d",
+      "sources": [
+        {
+          "title": "p·u·l·s·e – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/80b8b365-7e51-3be2-886f-b4d15016078d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q550550",
+          "url": "https://www.wikidata.org/wiki/Q550550",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-0228aef5-0a09-369a-b848-349567572fa5",
+      "category": "music",
+      "title": "One Hot Minute — Red Hot Chili Peppers",
+      "summary": "Album by Red Hot Chili Peppers, first released 1995-09-08.",
+      "quality": "partial",
+      "date": "1995-09-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "1995-09-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0228aef5-0a09-369a-b848-349567572fa5",
+      "sources": [
+        {
+          "title": "One Hot Minute – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0228aef5-0a09-369a-b848-349567572fa5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q117225",
+          "url": "https://www.wikidata.org/wiki/Q117225",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "51PDILgbGYlDPlW3MPNdGV",
+      "spotifyAlbumId": "2rQ135imvelvp89D8eEZOi",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027f3dcf99224570b053294ccf"
+    },
+    {
+      "id": "mb-061f572e-7660-3c6b-b4cd-cf66d46da93c",
+      "category": "music",
+      "title": "Insomniac — Green Day",
+      "summary": "Album by Green Day, first released 1995-10-06.",
+      "quality": "verified",
+      "date": "1995-10-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Green Day"
+        },
+        {
+          "label": "Released",
+          "value": "1995-10-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/061f572e-7660-3c6b-b4cd-cf66d46da93c",
+      "sources": [
+        {
+          "title": "Insomniac – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/061f572e-7660-3c6b-b4cd-cf66d46da93c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q214708",
+          "url": "https://www.wikidata.org/wiki/Q214708",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7d3nOmFvL51roNElAdpi9d",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ac9a652335cf34de9a65292a"
+    },
+    {
+      "id": "mb-02994ff3-e782-30da-9d57-1f35d67a2c67",
+      "category": "music",
+      "title": "Gangsta’s Paradise — Coolio featuring L.V.",
+      "summary": "Single by Coolio featuring L.V., first released 1995-08-01.",
+      "quality": "partial",
+      "date": "1995-08-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coolio featuring L.V."
+        },
+        {
+          "label": "Released",
+          "value": "1995-08-01"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/02994ff3-e782-30da-9d57-1f35d67a2c67",
+      "sources": [
+        {
+          "title": "Gangsta’s Paradise – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/02994ff3-e782-30da-9d57-1f35d67a2c67",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q1493554",
+          "url": "https://www.wikidata.org/wiki/Q1493554",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1DIXPcTDzTj8ZMHt3PDt8p",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027438996f6fe67c59d75d4e43"
+    },
+    {
+      "id": "mb-cc7e6348-cc55-31fa-aeb2-748a46a81cb3",
+      "category": "music",
+      "title": "(What’s the Story) Morning Glory? — Oasis",
+      "summary": "Album by Oasis, first released 1995-10-02.",
+      "quality": "verified",
+      "date": "1995-10-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Oasis"
+        },
+        {
+          "label": "Released",
+          "value": "1995-10-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cc7e6348-cc55-31fa-aeb2-748a46a81cb3",
+      "sources": [
+        {
+          "title": "(What’s the Story) Morning Glory? – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cc7e6348-cc55-31fa-aeb2-748a46a81cb3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q8360",
+          "url": "https://www.wikidata.org/wiki/Q8360",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2SN0PTIOwIGduKBo3EKM5I",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f13998f348c262a51fb865cb"
+    },
+    {
+      "id": "mb-4477b6ae-6935-315c-8a41-482cdf3d7040",
+      "category": "music",
+      "title": "The X Factor — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1995-10-02.",
+      "quality": "verified",
+      "date": "1995-10-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1995-10-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4477b6ae-6935-315c-8a41-482cdf3d7040",
+      "sources": [
+        {
+          "title": "The X Factor – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4477b6ae-6935-315c-8a41-482cdf3d7040",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q725380",
+          "url": "https://www.wikidata.org/wiki/Q725380",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6WfjGJr0B94tvUZPhJUBE6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0228a662c62f04387445f4265f"
+    },
+    {
+      "id": "mb-cfc98a2a-6aaa-3dda-a01d-e034e56c4fec",
+      "category": "music",
+      "title": "Me Against the World — 2Pac",
+      "summary": "Album by 2Pac, first released 1995-03-14.",
+      "quality": "verified",
+      "date": "1995-03-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "2Pac"
+        },
+        {
+          "label": "Released",
+          "value": "1995-03-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cfc98a2a-6aaa-3dda-a01d-e034e56c4fec",
+      "sources": [
+        {
+          "title": "Me Against the World – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cfc98a2a-6aaa-3dda-a01d-e034e56c4fec",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q637860",
+          "url": "https://www.wikidata.org/wiki/Q637860",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3OrucS4sHv6Bl9GS4rafEk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0204b9ab6bd4bf6a350ba902ea"
+    },
+    {
+      "id": "mb-3560f4d8-6604-369b-b8d4-dc951c40ac85",
+      "category": "music",
+      "title": "Something to Remember — Madonna",
+      "summary": "Album by Madonna, first released 1995-11-03.",
+      "quality": "partial",
+      "date": "1995-11-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1995-11-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3560f4d8-6604-369b-b8d4-dc951c40ac85",
+      "sources": [
+        {
+          "title": "Something to Remember – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3560f4d8-6604-369b-b8d4-dc951c40ac85",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:41.482Z"
+        },
+        {
+          "title": "Wikidata Q180650",
+          "url": "https://www.wikidata.org/wiki/Q180650",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7kUiJdXqLkMTkpY0PmXUv5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0226f6bb4664640bfa48391cf4"
+    }
+  ]
+}

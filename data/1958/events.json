@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "year": 1958,
+  "topic": "events",
+  "contentVersion": "12653a10d93f",
+  "generatedAt": "2026-11-07T19:13:10.172Z",
+  "artifacts": [
+    {
+      "id": "wp-1958-3b2bc284f1",
+      "category": "events",
+      "title": "The European Economic Community (EEC) comes into being.",
+      "summary": "The European Economic Community (EEC) comes into being.",
+      "quality": "single-source",
+      "date": "1958-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-01-01"
+        },
+        {
+          "label": "About",
+          "value": "European Economic Community"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/960px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "European Economic Community",
+          "rights": "Public domain · User:Verdy p , User:-xfi- , User:Paddu , User:Nightstallion , User:Funakoshi , User:Jeltz , User:Dbenbenn , User:Zscout370",
+          "source": {
+            "title": "File:Flag_of_Europe.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Europe.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/European_Economic_Community",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-eb45e684cb",
+      "category": "events",
+      "title": "Egypt and Syria unite to form the United Arab Republic.",
+      "summary": "Egypt and Syria unite to form the United Arab Republic.",
+      "quality": "single-source",
+      "date": "1958-02-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-02-01"
+        },
+        {
+          "label": "About",
+          "value": "United Arab Republic"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Flag_of_the_United_Arab_Republic_%281958%E2%80%931971%29%2C_Flag_of_Syria_%281980%E2%80%932024%29.svg/960px-Flag_of_the_United_Arab_Republic_%281958%E2%80%931971%29%2C_Flag_of_Syria_%281980%E2%80%932024%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "United Arab Republic",
+          "rights": "Public domain · See File history below for details. For further informations, see also: en:Syrian Arab Republic and the en:United Arab Republic .",
+          "source": {
+            "title": "File:Flag_of_the_United_Arab_Republic_(1958–1971),_Flag_of_Syria_(1980–2024).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_United_Arab_Republic_(1958%E2%80%931971)%2C_Flag_of_Syria_(1980%E2%80%932024).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Arab_Republic",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-f4f126c873",
+      "category": "events",
+      "title": "The 30th Academy Awards Ceremony takes place in Hollywood; The Bridge on the River Kwai wins 7 awards…",
+      "summary": "The 30th Academy Awards Ceremony takes place in Hollywood; The Bridge on the River Kwai wins 7 awards, including Academy Award for Best Picture.",
+      "quality": "single-source",
+      "date": "1958-03-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-03-26"
+        },
+        {
+          "label": "About",
+          "value": "The Bridge on the River Kwai"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Bridge_on_the_River_Kwai_%281958_US_poster_-_Style_A%29.jpg/960px-The_Bridge_on_the_River_Kwai_%281958_US_poster_-_Style_A%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "The Bridge on the River Kwai",
+          "rights": "Public domain · \"Copyright © 1958 Columbia Pictures Corporation .\"",
+          "source": {
+            "title": "File:The_Bridge_on_the_River_Kwai_(1958_US_poster_-_Style_A).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThe_Bridge_on_the_River_Kwai_(1958_US_poster_-_Style_A).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Bridge_on_the_River_Kwai",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-5d769e5051",
+      "category": "events",
+      "title": "U.S. President Dwight D. Eisenhower becomes the first American elected official to appear on color television.",
+      "summary": "U.S. President Dwight D. Eisenhower becomes the first American elected official to appear on color television.",
+      "quality": "single-source",
+      "date": "1958-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-05-22"
+        },
+        {
+          "label": "About",
+          "value": "Dwight D. Eisenhower"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-92e2aee682",
+      "category": "events",
+      "title": "Brazil beats Sweden 5–2 in the final game to win the football World Cup in Sweden.",
+      "summary": "Brazil beats Sweden 5–2 in the final game to win the football World Cup in Sweden.",
+      "quality": "verified",
+      "date": "1958-06-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-06-29"
+        },
+        {
+          "label": "About",
+          "value": "1958 FIFA World Cup final"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Gilmar_and_Hamrin_1958_WC_final.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "1958 FIFA World Cup final",
+          "rights": "Public domain · Scanpix",
+          "source": {
+            "title": "File:Gilmar_and_Hamrin_1958_WC_final.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGilmar_and_Hamrin_1958_WC_final.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        },
+        {
+          "title": "Wikidata Q1078991",
+          "url": "https://www.wikidata.org/wiki/Q1078991",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-8e2a7808da",
+      "category": "events",
+      "title": "The U.S. Congress formally creates the National Aeronautics and Space Administration (NASA).",
+      "summary": "The U.S. Congress formally creates the National Aeronautics and Space Administration (NASA).",
+      "quality": "single-source",
+      "date": "1958-07-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-07-29"
+        },
+        {
+          "label": "About",
+          "value": "NASA"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/NASA",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-5abc2ccb46",
+      "category": "events",
+      "title": "China's first television broadcasts start at Beijing Television Station, a predecessor of China Central Television.",
+      "summary": "China's first television broadcasts start at Beijing Television Station, a predecessor of China Central Television.",
+      "quality": "single-source",
+      "date": "1958-09-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-09-02"
+        },
+        {
+          "label": "About",
+          "value": "China Central Television"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/China_Central_Television",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-17f9b8c494",
+      "category": "events",
+      "title": "BankAmericard, the first credit card to be widely offered, is launched in Fresno, California in what becomes known as the \"Fresno Drop\".",
+      "summary": "BankAmericard, the first credit card to be widely offered, is launched in Fresno, California in what becomes known as the \"Fresno Drop\".",
+      "quality": "single-source",
+      "date": "1958-09-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-09-18"
+        },
+        {
+          "label": "About",
+          "value": "Visa Inc."
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Visa_Inc.",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-cf3bae83bb",
+      "category": "events",
+      "title": "The United Kingdom transfers sovereignty of Christmas Island from Singapore to Australia.",
+      "summary": "The United Kingdom transfers sovereignty of Christmas Island from Singapore to Australia.",
+      "quality": "single-source",
+      "date": "1958-10-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-10-01"
+        },
+        {
+          "label": "About",
+          "value": "Christmas Island"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Christmas_Island",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-c3b0df2cfe",
+      "category": "events",
+      "title": "Guinea declares itself independent from France, rejecting that nation's new constitution.",
+      "summary": "Guinea declares itself independent from France, rejecting that nation's new constitution.",
+      "quality": "single-source",
+      "date": "1958-10-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-10-02"
+        },
+        {
+          "label": "About",
+          "value": "Guinea"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/960px-Flag_of_Guinea.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Guinea",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Flag_of_Guinea.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Guinea.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Guinea",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-76587681f0",
+      "category": "events",
+      "title": "1958 Australian federal election: Robert Menzies' Liberal/Country Coalition Government is re-elected with a slightly increased majority…",
+      "summary": "1958 Australian federal election: Robert Menzies' Liberal/Country Coalition Government is re-elected with a slightly increased majority, defeating the Labor Party led by H.V. Evatt. This is the first election where television is used as a medium for communicating with voters. Evatt will eventually resign as Labor leader and will be replaced by his deputy Arthur Calwell.",
+      "quality": "verified",
+      "date": "1958-11-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-11-22"
+        },
+        {
+          "label": "About",
+          "value": "1958 Australian federal election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/1958_Australian_federal_election.svg/960px-1958_Australian_federal_election.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1958 Australian federal election",
+          "rights": "CC BY-SA 4.0 · Erinthecute",
+          "source": {
+            "title": "File:1958_Australian_federal_election.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1958_Australian_federal_election.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1958_Australian_federal_election",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        },
+        {
+          "title": "Wikidata Q3586895",
+          "url": "https://www.wikidata.org/wiki/Q3586895",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1958-3afb7805b2",
+      "category": "events",
+      "title": "A message from U.S. President Dwight D. Eisenhower is broadcast from the SCORE satellite.",
+      "summary": "A message from U.S. President Dwight D. Eisenhower is broadcast from the SCORE satellite.",
+      "quality": "single-source",
+      "date": "1958-12-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1958-12-19"
+        },
+        {
+          "label": "About",
+          "value": "SCORE (satellite)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Atlas-B_with_Score_payload.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "SCORE (satellite)",
+          "rights": "Public domain · U.S. Air Force",
+          "source": {
+            "title": "File:Atlas-B_with_Score_payload.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAtlas-B_with_Score_payload.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/SCORE_(satellite)",
+      "sources": [
+        {
+          "title": "1958 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:11.104Z"
+        }
+      ]
+    }
+  ]
+}

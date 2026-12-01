@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1988,
+  "topic": "people",
+  "contentVersion": "2fdcbcc1d643",
+  "generatedAt": "2026-11-07T19:20:57.770Z",
+  "artifacts": [
+    {
+      "id": "wd-q39246",
+      "category": "people",
+      "title": "Richard Feynman",
+      "summary": "Richard Phillips Feynman (May 11, 1918 – February 15, 1988) was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum electrodynamics (QED), with deep-ploughing consequences for the physics of elementary particles\". He is also known for his work in the path integral formulation of quantum mechanics, the theory of the physics of the superfluidity of supercooled liquid helium, and the parton model.",
+      "quality": "verified",
+      "date": "1988-02-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-02-15"
+        },
+        {
+          "label": "Born",
+          "value": "1918"
+        },
+        {
+          "label": "Known as",
+          "value": "American theoretical physicist (1918–1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/42/Richard_Feynman_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Richard Feynman",
+          "rights": "PD-Sweden · The Nobel Foundation",
+          "source": {
+            "title": "File:Richard_Feynman_Nobel.jpg",
+            "url": "https://en.wikipedia.org/wiki/File%3ARichard_Feynman_Nobel.jpg",
+            "publisher": "Wikimedia",
+            "license": "PD-Sweden"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Richard_Feynman",
+      "sources": [
+        {
+          "title": "Wikidata Q39246",
+          "url": "https://www.wikidata.org/wiki/Q39246",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Richard Feynman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q123078",
+      "category": "people",
+      "title": "Robert A. Heinlein",
+      "summary": "Robert Anson Heinlein ( HYNE-lyne; July 7, 1907 – May 8, 1988) was an American science fiction author, engineer, and naval officer. Sometimes called the \"dean of science fiction writers\", he was among the first to emphasize scientific accuracy in his fiction and was thus a pioneer of the subgenre of hard science fiction. His published works, both fiction and non-fiction, express admiration for competence and emphasize the value of critical thinking.",
+      "quality": "verified",
+      "date": "1988-05-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-05-08"
+        },
+        {
+          "label": "Born",
+          "value": "1907"
+        },
+        {
+          "label": "Known as",
+          "value": "American author and aeronautical engineer (1907–1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Robert_A._Heinlein_%28Doubleday_photo%29_%28retouched%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Robert A. Heinlein",
+          "rights": "Public domain · Photographer unknown, published by Doubleday",
+          "source": {
+            "title": "File:Robert_A._Heinlein_(Doubleday_photo)_(retouched).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARobert_A._Heinlein_(Doubleday_photo)_(retouched).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Robert_A._Heinlein",
+      "sources": [
+        {
+          "title": "Wikidata Q123078",
+          "url": "https://www.wikidata.org/wiki/Q123078",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Robert A. Heinlein – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_A._Heinlein",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q165969",
+      "category": "people",
+      "title": "Isidor Isaac Rabi",
+      "summary": "Israel Isaac \"Isidor\" Rabi (July 29, 1898 – January 11, 1988) was an American physicist who received the Nobel Prize in Physics in 1944 \"for his resonance method for recording the magnetic properties of atomic nuclei.\" He was also one of the first scientists in the United States to work on the cavity magnetron, which is used in microwave radar and microwave ovens. Born into a traditional Polish-Jewish family in Rymanów, Austria-Hungary, Rabi came to the United States as an infant and was raised in New York's Lower East Side. He entered Cornell University as an electrical engineering student in 1916, but soon switched to chemistry.",
+      "quality": "verified",
+      "date": "1988-01-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-01-11"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist (1898–1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/II_Rabi.jpg/960px-II_Rabi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Isidor Rabi",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:II_Rabi.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AII_Rabi.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Isidor_Rabi",
+      "sources": [
+        {
+          "title": "Wikidata Q165969",
+          "url": "https://www.wikidata.org/wiki/Q165969",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Isidor Rabi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isidor_Rabi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q178344",
+      "category": "people",
+      "title": "Luis Walter Alvarez",
+      "summary": "Luis Walter Alvarez (June 13, 1911 – September 1, 1988) was an American experimental physicist, inventor, and professor who was awarded the Nobel Prize in Physics in 1968 for his discovery of resonance states in particle physics using the hydrogen bubble chamber. In 2007 the American Journal of Physics commented, \"Luis Alvarez was one of the most brilliant and productive experimental physicists of the twentieth century.\" After receiving his PhD from the University of Chicago in 1936, Alvarez went to work for Ernest Lawrence at the Radiation Laboratory at the University of California, Berkeley. Alvarez devised a set of experiments to observe K-electron capture in radioactive nuclei, predicted by the beta decay theory but never before observed.",
+      "quality": "verified",
+      "date": "1988-09-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-09-01"
+        },
+        {
+          "label": "Born",
+          "value": "1911"
+        },
+        {
+          "label": "Known as",
+          "value": "American experimental physicist, inventor, and professor (1911–1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg/960px-Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Luis Walter Alvarez",
+          "rights": "Public domain · Lawrence Berkeley National Laboratory / Department of Energy (Very minor restoration by Adam Cuerden )",
+          "source": {
+            "title": "File:Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALuis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luis_Walter_Alvarez",
+      "sources": [
+        {
+          "title": "Wikidata Q178344",
+          "url": "https://www.wikidata.org/wiki/Q178344",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Luis Walter Alvarez – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Luis_Walter_Alvarez",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q180588",
+      "category": "people",
+      "title": "Georgy Malenkov",
+      "summary": "Georgy Maximilianovich Malenkov (8 January 1902 [O.S. 26 December 1901] – 14 January 1988) was a Soviet politician who succeeded Joseph Stalin as Premier and the overall leader of the Soviet Union in March 1953. Shortly thereafter, Malenkov entered into a power struggle with the party's First Secretary, Nikita Khrushchev, which culminated in his removal from the premiership in 1955 as well as the Central Committee Presidium in 1957. Born and raised in Orenburg, Malenkov served in the Red Army during the Russian Civil War and joined the Communist Party in 1920.",
+      "quality": "verified",
+      "date": "1988-01-14",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-01-14"
+        },
+        {
+          "label": "Born",
+          "value": "1902"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet politician (1902–1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/G.M._Malenkov_TASS_Portrait_Trim_Edit.jpg/960px-G.M._Malenkov_TASS_Portrait_Trim_Edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Georgy Malenkov",
+          "rights": "Public domain · G. Weil for TASS",
+          "source": {
+            "title": "File:G.M._Malenkov_TASS_Portrait_Trim_Edit.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AG.M._Malenkov_TASS_Portrait_Trim_Edit.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Georgy_Malenkov",
+      "sources": [
+        {
+          "title": "Wikidata Q180588",
+          "url": "https://www.wikidata.org/wiki/Q180588",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Georgy Malenkov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Georgy_Malenkov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q2512",
+      "category": "people",
+      "title": "Kurt Georg Kiesinger",
+      "summary": "Kurt Georg Kiesinger (6 April 1904 – 9 March 1988) was a German politician and lawyer who served as the chancellor of West Germany from 1 December 1966 to 21 October 1969. Before he became chancellor, he served as Minister-President of Baden-Württemberg from 1958 to 1966 and as President of the Bundesrat from 1962 to 1963. He was chairman of the Christian Democratic Union (CDU) from 1967 to 1971.",
+      "quality": "verified",
+      "date": "1988-03-09",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-03-09"
+        },
+        {
+          "label": "Born",
+          "value": "1904"
+        },
+        {
+          "label": "Known as",
+          "value": "Chancellor of West Germany (1966–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bundesarchiv_B_145_Bild-F029561-0008%2C_Essen%2C_CDU-Bundestagswahlkongress_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Kurt Georg Kiesinger",
+          "rights": "CC BY-SA 3.0 de · Lothar Schaack",
+          "source": {
+            "title": "File:Bundesarchiv_B_145_Bild-F029561-0008,_Essen,_CDU-Bundestagswahlkongress_(cropped)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_B_145_Bild-F029561-0008%2C_Essen%2C_CDU-Bundestagswahlkongress_(cropped)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kurt_Georg_Kiesinger",
+      "sources": [
+        {
+          "title": "Wikidata Q2512",
+          "url": "https://www.wikidata.org/wiki/Q2512",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Kurt Georg Kiesinger – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kurt_Georg_Kiesinger",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q55407",
+      "category": "people",
+      "title": "Raj Kapoor",
+      "summary": "Ranbir Raj Kapoor (born Shrishti Nath Kapoor; 14 December 1924 – 2 June 1988), popularly known as Raj Kapoor was an Indian actor and filmmaker who worked in Hindi cinema. He is considered to be one of the greatest and most influential actors and filmmakers in the history of Indian cinema. He has been referred to as The Greatest Showman of Indian Cinema as well as The Charlie Chaplin of Indian Cinema.",
+      "quality": "verified",
+      "date": "1988-06-02",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-06-02"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian actor and filmmaker (1924–1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Raj_Kapoor_2001_stamp_of_India_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Raj Kapoor",
+          "rights": "GODL-India · India Post, Government of India",
+          "source": {
+            "title": "File:Raj_Kapoor_2001_stamp_of_India_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARaj_Kapoor_2001_stamp_of_India_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "GODL-India"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+      "sources": [
+        {
+          "title": "Wikidata Q55407",
+          "url": "https://www.wikidata.org/wiki/Q55407",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Raj Kapoor – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q71022",
+      "category": "people",
+      "title": "Ernst Ruska",
+      "summary": "Ernst August Friedrich Ruska (25 December 1906 – 27 May 1988) was a German physicist who won the Nobel Prize in Physics in 1986 for his work in electron optics, including the design of the first electron microscope.",
+      "quality": "verified",
+      "date": "1988-05-27",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-05-27"
+        },
+        {
+          "label": "Born",
+          "value": "1906"
+        },
+        {
+          "label": "Known as",
+          "value": "German physicist (1906–1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ernst_Ruska_Electron_Microscope_-_Deutsches_Museum_-_Munich-edit.jpg/960px-Ernst_Ruska_Electron_Microscope_-_Deutsches_Museum_-_Munich-edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ernst Ruska",
+          "rights": "CC BY-SA 3.0 · J Brew , uploaded on the English-speaking Wikipedia by en:User:Hat'nCoat .",
+          "source": {
+            "title": "File:Ernst_Ruska_Electron_Microscope_-_Deutsches_Museum_-_Munich-edit.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AErnst_Ruska_Electron_Microscope_-_Deutsches_Museum_-_Munich-edit.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ernst_Ruska",
+      "sources": [
+        {
+          "title": "Wikidata Q71022",
+          "url": "https://www.wikidata.org/wiki/Q71022",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Ernst Ruska – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernst_Ruska",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q181282",
+      "category": "people",
+      "title": "Enzo Ferrari",
+      "summary": "Enzo Anselmo Giuseppe Maria Ferrari (18 February 1898 – 14 August 1988) was an Italian racing driver and entrepreneur, the founder of Scuderia Ferrari in Grand Prix motor racing, and subsequently of the Ferrari automobile marque. Under his leadership in Formula One, Ferrari won nine World Drivers' Championships and eight World Constructors' Championships during his lifetime. He was widely known as il Commendatore or il Drake, a nickname given by British opponents in reference to the English privateer Francis Drake, due to Ferrari's demonstrated ability and determination in achieving significant sports results with his small company.",
+      "quality": "verified",
+      "date": "1988-08-14",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-08-14"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian racing driver and entrepreneur (1898–1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Enzo_Ferrari_Monza_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Enzo Ferrari",
+          "rights": "Public domain · Rainer W. Schlegelmilch",
+          "source": {
+            "title": "File:Enzo_Ferrari_Monza_1967.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEnzo_Ferrari_Monza_1967.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Enzo_Ferrari",
+      "sources": [
+        {
+          "title": "Wikidata Q181282",
+          "url": "https://www.wikidata.org/wiki/Q181282",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Enzo Ferrari – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Enzo_Ferrari",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q200499",
+      "category": "people",
+      "title": "Muhammad Zia-ul-Haq",
+      "summary": "Muhammad Zia-ul-Haq (12 August 1924 – 17 August 1988) was a Pakistani general who ruled Pakistan from his coup in 1977 until his death in an airplane crash in 1988. He served as the chief martial law administrator from 1977 to 1985, and as the president of Pakistan from 1978 until his death. Zia was also the chief of the army staff of the Pakistan Army from 1976.",
+      "quality": "verified",
+      "date": "1988-08-17",
+      "country": "PK",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-08-17"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Pakistan from 1978 to 1988, of Saudi origin"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/General_Muhammad_Zia-Ul-Haq.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Zia-ul-Haq",
+          "rights": "CC BY-SA 4.0 · Pakistan Army",
+          "source": {
+            "title": "File:General_Muhammad_Zia-Ul-Haq.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeneral_Muhammad_Zia-Ul-Haq.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zia-ul-Haq",
+      "sources": [
+        {
+          "title": "Wikidata Q200499",
+          "url": "https://www.wikidata.org/wiki/Q200499",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Zia-ul-Haq – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zia-ul-Haq",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q188426",
+      "category": "people",
+      "title": "Roy Orbison",
+      "summary": "Roy Kelton Orbison (April 23, 1936 – December 6, 1988) was an American singer, songwriter and guitarist known for his distinctive and powerful voice, complex song structures, and dark, emotional ballads. Orbison's most successful periods were in the early 1960s and the late 1980s. Many of Orbison's songs conveyed vulnerability at a time when most male performers projected strength.",
+      "quality": "verified",
+      "date": "1988-12-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-12-06"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "American musician (1936 –1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Roy_Orbison_in_1965.jpg/960px-Roy_Orbison_in_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Roy Orbison",
+          "rights": "CC0 · Jack de Nijs for Anefo",
+          "source": {
+            "title": "File:Roy_Orbison_in_1965.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARoy_Orbison_in_1965.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Roy_Orbison",
+      "sources": [
+        {
+          "title": "Wikidata Q188426",
+          "url": "https://www.wikidata.org/wiki/Q188426",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Roy Orbison – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roy_Orbison",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q153890",
+      "category": "people",
+      "title": "Nikolaas Tinbergen",
+      "summary": "Nikolaas \"Niko\" Tinbergen ( TIN-bur-gən, Dutch: [ˈnikoː(laːs) ˈtɪmbɛrɣə(n)]; 15 April 1907 – 21 December 1988) was a Dutch biologist and ornithologist who shared the 1973 Nobel Prize in Physiology or Medicine with Karl von Frisch and Konrad Lorenz for their discoveries concerning the organization and elicitation of individual and social behavior patterns in animals. He is regarded as one of the founders of ethology, the study of animal behaviour, and an important figure in the development of that discipline into its contemporary form, behavioral ecology. In 1951, he published The Study of Instinct, an influential book on animal behaviour.",
+      "quality": "verified",
+      "date": "1988-12-21",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1988-12-21"
+        },
+        {
+          "label": "Born",
+          "value": "1907"
+        },
+        {
+          "label": "Known as",
+          "value": "Dutch Zoologist, ethologist (1907-1988)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/1978_Medizin_26._Juni_bis_30._Juni%3B_Diskussionen-_Nikolaas_Tinbergen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111242d.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Nikolaas Tinbergen",
+          "rights": "CC BY 4.0 · Willy Pragher",
+          "source": {
+            "title": "File:1978_Medizin_26._Juni_bis_30._Juni;_Diskussionen-_Nikolaas_Tinbergen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111242d.jpeg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1978_Medizin_26._Juni_bis_30._Juni%3B_Diskussionen-_Nikolaas_Tinbergen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111242d.jpeg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nikolaas_Tinbergen",
+      "sources": [
+        {
+          "title": "Wikidata Q153890",
+          "url": "https://www.wikidata.org/wiki/Q153890",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:21:12.802Z"
+        },
+        {
+          "title": "Nikolaas Tinbergen – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolaas_Tinbergen",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "year": 2019,
+  "topic": "news",
+  "contentVersion": "4b39520bd65d",
+  "generatedAt": "2026-11-07T19:32:11.019Z",
+  "artifacts": [
+    {
+      "id": "hl-2019-6b0c2092f0",
+      "category": "news",
+      "title": "Venezuela Enters a Presidential Crisis",
+      "summary": "Venezuela enters a presidential crisis as Juan Guaidó and the National Assembly declare incumbent President Nicolás Maduro \"illegitimate\".",
+      "quality": "partial",
+      "date": "2019-01-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-01-10"
+        },
+        {
+          "label": "Byline",
+          "value": "January 10, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "Venezuelan presidential crisis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Venezuelan_presidential_crisis",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q60569233",
+          "url": "https://www.wikidata.org/wiki/Q60569233",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-f93425c50d",
+      "category": "news",
+      "title": "SpaceIL Launches the Beresheet Probe",
+      "summary": "SpaceIL launches the Beresheet probe, the world's first privately financed mission to the Moon.",
+      "quality": "single-source",
+      "date": "2019-02-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-02-21"
+        },
+        {
+          "label": "Byline",
+          "value": "February 21, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "Beresheet"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Beresheet",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-ebeb551d05",
+      "category": "news",
+      "title": "The 2019 Estonian Parliamentary Election Held",
+      "summary": "The 2019 Estonian parliamentary election is held to elect all 101 members of the Riigikogu.",
+      "quality": "verified",
+      "date": "2019-03-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-03-03"
+        },
+        {
+          "label": "Byline",
+          "value": "March 3, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "2019 Estonian parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_Estonian_parliamentary_election",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q20036654",
+          "url": "https://www.wikidata.org/wiki/Q20036654",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-fb56c48f18",
+      "category": "news",
+      "title": "Omar al-Bashir Deposed as President of Sudan in a Coup D'état",
+      "summary": "Amid mass protests, Omar al-Bashir is deposed as President of Sudan in a coup d'état, after nearly 30 years in office.",
+      "quality": "verified",
+      "date": "2019-04-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-04-11"
+        },
+        {
+          "label": "Byline",
+          "value": "April 11, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "2019 Sudanese coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_Sudanese_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q63096026",
+          "url": "https://www.wikidata.org/wiki/Q63096026",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-1434cfb7c7",
+      "category": "news",
+      "title": "Narendra Modi Secures a Landslide Victory",
+      "summary": "2019 Indian general election: Narendra Modi secures a landslide victory, with his party BJP alone gaining 303 of the 543 seats in parliament, and his political alliance NDA winning 353 seats of the 543.",
+      "quality": "partial",
+      "date": "2019-05-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-05-23"
+        },
+        {
+          "label": "Byline",
+          "value": "May 23, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "2019 Indian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_Indian_general_election",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q28164181",
+          "url": "https://www.wikidata.org/wiki/Q28164181",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-0123afabc1",
+      "category": "news",
+      "title": "The Supreme Court of Ecuador Rules in Favor of Same-Sex Marriage",
+      "summary": "The Supreme Court of Ecuador rules in favor of same-sex marriage, making it legal throughout the country.",
+      "quality": "partial",
+      "date": "2019-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-06-12"
+        },
+        {
+          "label": "Byline",
+          "value": "June 12, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "Same-sex marriage in Ecuador"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Ecuador",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q10910838",
+          "url": "https://www.wikidata.org/wiki/Q10910838",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-07051b18b2",
+      "category": "news",
+      "title": "The New Democracy Party Wins 158 of 300 Seats",
+      "summary": "2019 Greek legislative election: The New Democracy party wins 158 of 300 seats in the Hellenic Parliament.",
+      "quality": "verified",
+      "date": "2019-07-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-07-07"
+        },
+        {
+          "label": "Byline",
+          "value": "July 7, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "2019 Greek parliamentary election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_Greek_parliamentary_election",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q25053460",
+          "url": "https://www.wikidata.org/wiki/Q25053460",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-efa87b70f4",
+      "category": "news",
+      "title": "The Government of Ecuador Moves to Guayaquil as the Carondelet Palace",
+      "summary": "2019 Ecuadorian protests: The Government of Ecuador, headed by President Lenín Moreno, moves to Guayaquil as the Carondelet Palace in Quito is overtaken by protesters and chaos persists in the capital.",
+      "quality": "partial",
+      "date": "2019-10-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-10-08"
+        },
+        {
+          "label": "Byline",
+          "value": "October 8, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "2019 Ecuadorian protests"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_Ecuadorian_protests",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q69620172",
+          "url": "https://www.wikidata.org/wiki/Q69620172",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-bed874aec7",
+      "category": "news",
+      "title": "Non-Binding Independence Referendum Was Held in Bougainville",
+      "summary": "A non-binding independence referendum was held in Bougainville, an autonomous region of Papua New Guinea. Voters overwhelmingly voted for independence.",
+      "quality": "verified",
+      "date": "2019-11-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-11-23"
+        },
+        {
+          "label": "Byline",
+          "value": "November 23, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "2019 Bougainvillean independence referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q42417787",
+          "url": "https://www.wikidata.org/wiki/Q42417787",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2019-45e9c1820e",
+      "category": "news",
+      "title": "Boris Johnson and His Conservative Party Win a Landslide Victory",
+      "summary": "Boris Johnson and his Conservative Party win a landslide victory in the 2019 United Kingdom general election achieving a majority in the House of Commons of 80 seats.",
+      "quality": "verified",
+      "date": "2019-12-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2019-12-12"
+        },
+        {
+          "label": "Byline",
+          "value": "December 12, 2019 · Wikipedia, events of 2019"
+        },
+        {
+          "label": "About",
+          "value": "2019 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2019_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "2019 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2019",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:32:12.049Z"
+        },
+        {
+          "title": "Wikidata Q30173038",
+          "url": "https://www.wikidata.org/wiki/Q30173038",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

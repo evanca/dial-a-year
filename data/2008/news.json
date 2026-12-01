@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 2008,
+  "topic": "news",
+  "contentVersion": "43f13c4621d3",
+  "generatedAt": "2026-11-07T19:27:40.092Z",
+  "artifacts": [
+    {
+      "id": "hl-2008-a7c7c1d434",
+      "category": "news",
+      "title": "Uncrewed MESSENGER Space Probe Is at Its Closest Approach",
+      "summary": "At 19:04:39 UTC, the uncrewed MESSENGER space probe is at its closest approach during its first flyby of the planet Mercury.",
+      "quality": "single-source",
+      "date": "2008-01-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-01-14"
+        },
+        {
+          "label": "Byline",
+          "value": "January 14, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "Mercury (planet)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-16d70041a5",
+      "category": "news",
+      "title": "Civic Mobilizations in Colombia Against FARC",
+      "summary": "Civic mobilizations in Colombia against FARC, under the name One million voices against FARC.",
+      "quality": "verified",
+      "date": "2008-02-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-02-04"
+        },
+        {
+          "label": "Byline",
+          "value": "February 4, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "One million voices against FARC"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/One_million_voices_against_FARC",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        },
+        {
+          "title": "Wikidata Q965291",
+          "url": "https://www.wikidata.org/wiki/Q965291",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-c671330013",
+      "category": "news",
+      "title": "First European Space Agency Automated Transfer Vehicle Launches from Guiana Space Centre",
+      "summary": "The first European Space Agency Automated Transfer Vehicle, a cargo spacecraft for the International Space Station, launches from Guiana Space Centre in French Guiana.",
+      "quality": "single-source",
+      "date": "2008-03-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-03-09"
+        },
+        {
+          "label": "Byline",
+          "value": "March 9, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "Automated Transfer Vehicle"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Automated_Transfer_Vehicle",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-af1cb26663",
+      "category": "news",
+      "title": "Iron Man Released in Theaters, Starting the Marvel Cinematic Universe",
+      "summary": "Iron Man is released in theaters, starting the Marvel Cinematic Universe.",
+      "quality": "single-source",
+      "date": "2008-05-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-05-02"
+        },
+        {
+          "label": "Byline",
+          "value": "May 2, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "Iron Man (2008 film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-6f0d4bfec9",
+      "category": "news",
+      "title": "The Fermi Gamma-Ray Space Telescope Launched",
+      "summary": "The Fermi Gamma-ray Space Telescope is launched.",
+      "quality": "single-source",
+      "date": "2008-06-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-06-11"
+        },
+        {
+          "label": "Byline",
+          "value": "June 11, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "Fermi Gamma-ray Space Telescope"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fermi_Gamma-ray_Space_Telescope",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-bc762ec5c9",
+      "category": "news",
+      "title": "China Opens Its First High Speed Rail Line",
+      "summary": "China opens its first high speed rail line.",
+      "quality": "single-source",
+      "date": "2008-08-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-08-01"
+        },
+        {
+          "label": "Byline",
+          "value": "August 1, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "Beijing–Tianjin intercity railway"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Beijing%E2%80%93Tianjin_intercity_railway",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-f5a7fbf18d",
+      "category": "news",
+      "title": "SpaceX Falcon 1 Becomes the World's First Privately Developed Space Launch Vehicle",
+      "summary": "SpaceX Falcon 1 becomes the world's first privately developed space launch vehicle to successfully make orbit.",
+      "quality": "single-source",
+      "date": "2008-09-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-09-28"
+        },
+        {
+          "label": "Byline",
+          "value": "September 28, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "RatSat"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/RatSat",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-fc94ce596d",
+      "category": "news",
+      "title": "U.S. President George W. Bush Signs the Revised Emergency Economic Stabilization Act",
+      "summary": "2008 financial crisis: U.S. President George W. Bush signs the revised Emergency Economic Stabilization Act into law, creating a 700 billion dollar Treasury fund to purchase failing bank assets.",
+      "quality": "verified",
+      "date": "2008-10-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-10-03"
+        },
+        {
+          "label": "Byline",
+          "value": "October 3, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "Emergency Economic Stabilization Act of 2008"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Emergency_Economic_Stabilization_Act_of_2008",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        },
+        {
+          "title": "Wikidata Q391478",
+          "url": "https://www.wikidata.org/wiki/Q391478",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-43587d49e0",
+      "category": "news",
+      "title": "İzmir Wildlife Park Has Opened",
+      "summary": "İzmir Wildlife Park has opened.",
+      "quality": "single-source",
+      "date": "2008-11-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-11-30"
+        },
+        {
+          "label": "Byline",
+          "value": "November 30, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "İzmir Wildlife Park"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/%C4%B0zmir_Wildlife_Park",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2008-2701ac4b38",
+      "category": "news",
+      "title": "The Channel Island of Sark Holds Its First Fully Democratic Elections",
+      "summary": "The Channel Island of Sark, a British Crown dependency, holds its first fully democratic elections under a new constitutional arrangement, becoming the last European territory to abolish feudalism.",
+      "quality": "verified",
+      "date": "2008-12-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2008-12-10"
+        },
+        {
+          "label": "Byline",
+          "value": "December 10, 2008 · Wikipedia, events of 2008"
+        },
+        {
+          "label": "About",
+          "value": "2008 Sark general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2008_Sark_general_election",
+      "sources": [
+        {
+          "title": "2008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2008",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:40.940Z"
+        },
+        {
+          "title": "Wikidata Q152942",
+          "url": "https://www.wikidata.org/wiki/Q152942",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

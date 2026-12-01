@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "year": 1970,
+  "topic": "events",
+  "contentVersion": "de461978b993",
+  "generatedAt": "2026-11-07T19:15:45.163Z",
+  "artifacts": [
+    {
+      "id": "wp-1970-ec7e658d2f",
+      "category": "events",
+      "title": "\"All Kinds of Everything\", sung by Dana (music and lyrics by Derry Lindsay and Jackie Smith), wins the Eurovision Song Contest 1970…",
+      "summary": "\"All Kinds of Everything\", sung by Dana (music and lyrics by Derry Lindsay and Jackie Smith), wins the Eurovision Song Contest 1970 (staged in Amsterdam) for Ireland.",
+      "quality": "verified",
+      "date": "1970-03-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-03-21"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1970"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/ESC_1970_Map_2.svg/960px-ESC_1970_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 1970",
+          "rights": "Public domain · ImStevan",
+          "source": {
+            "title": "File:ESC_1970_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_1970_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1970",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        },
+        {
+          "title": "Wikidata Q209673",
+          "url": "https://www.wikidata.org/wiki/Q209673",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-67e92775e6",
+      "category": "events",
+      "title": "Apollo program: Apollo 13 (Jim Lovell, Fred Haise, Jack Swigert) is launched from the United States toward the Moon.",
+      "summary": "Apollo program: Apollo 13 (Jim Lovell, Fred Haise, Jack Swigert) is launched from the United States toward the Moon.",
+      "quality": "single-source",
+      "date": "1970-04-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-04-11"
+        },
+        {
+          "label": "About",
+          "value": "Apollo 13"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Apollo_13",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-1500310071",
+      "category": "events",
+      "title": "The 1970 FIFA World Cup in association football is inaugurated in Mexico. Tactical substitutes are first permitted.",
+      "summary": "The 1970 FIFA World Cup in association football is inaugurated in Mexico. Tactical substitutes are first permitted.",
+      "quality": "verified",
+      "date": "1970-05-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-05-31"
+        },
+        {
+          "label": "About",
+          "value": "1970 FIFA World Cup"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/1970_FIFA_World_Cup.svg/960px-1970_FIFA_World_Cup.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1970 FIFA World Cup",
+          "rights": "Public domain · FIFA",
+          "source": {
+            "title": "File:1970_FIFA_World_Cup.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1970_FIFA_World_Cup.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        },
+        {
+          "title": "Wikidata Q132664",
+          "url": "https://www.wikidata.org/wiki/Q132664",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-0bb17ff28c",
+      "category": "events",
+      "title": "Tonga gains independence from the United Kingdom.",
+      "summary": "Tonga gains independence from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1970-06-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-06-04"
+        },
+        {
+          "label": "About",
+          "value": "Tonga"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tonga",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-207cc128f0",
+      "category": "events",
+      "title": "National Democratic Front for the Liberation of Oman and the Arabian Gulf guerrillas attack military garrisons at Izki and Nizwa in Oman.",
+      "summary": "National Democratic Front for the Liberation of Oman and the Arabian Gulf guerrillas attack military garrisons at Izki and Nizwa in Oman.",
+      "quality": "single-source",
+      "date": "1970-06-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-06-12"
+        },
+        {
+          "label": "About",
+          "value": "Oman"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Oman",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-217f480ece",
+      "category": "events",
+      "title": "Venera program: Venera 7 is launched from the Soviet Union toward Venus.",
+      "summary": "Venera program: Venera 7 is launched from the Soviet Union toward Venus. It later becomes the first spacecraft to transmit data from the surface of another planet successfully.",
+      "quality": "single-source",
+      "date": "1970-08-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-08-17"
+        },
+        {
+          "label": "About",
+          "value": "Venera 7"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Venera_7",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-d3580d42bc",
+      "category": "events",
+      "title": "An assassination attempt against King Hussein of Jordan precipitates the country's Black September crisis.",
+      "summary": "An assassination attempt against King Hussein of Jordan precipitates the country's Black September crisis.",
+      "quality": "partial",
+      "date": "1970-09-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-09-01"
+        },
+        {
+          "label": "About",
+          "value": "Black September"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Smoke_rises_above_Amman_during_Black_September%2C_1_October_1970.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Black September",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Smoke_rises_above_Amman_during_Black_September,_1_October_1970.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASmoke_rises_above_Amman_during_Black_September%2C_1_October_1970.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Black_September",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        },
+        {
+          "title": "Wikidata Q154288",
+          "url": "https://www.wikidata.org/wiki/Q154288",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-88c9fc8e79",
+      "category": "events",
+      "title": "Vietnam Television was established.",
+      "summary": "Vietnam Television was established.",
+      "quality": "single-source",
+      "date": "1970-09-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-09-07"
+        },
+        {
+          "label": "About",
+          "value": "Vietnam Television"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vietnam_Television",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-89fb171907",
+      "category": "events",
+      "title": "Fiji becomes independent.",
+      "summary": "Fiji becomes independent.",
+      "quality": "single-source",
+      "date": "1970-10-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-10-10"
+        },
+        {
+          "label": "About",
+          "value": "Fiji"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Fiji.svg/960px-Flag_of_Fiji.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Fiji",
+          "rights": "Public domain · Tessa Mackenzie",
+          "source": {
+            "title": "File:Flag_of_Fiji.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Fiji.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fiji",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-9a089131a8",
+      "category": "events",
+      "title": "The Lockheed L-1011 TriStar flies for the first time.",
+      "summary": "The Lockheed L-1011 TriStar flies for the first time.",
+      "quality": "single-source",
+      "date": "1970-11-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-11-16"
+        },
+        {
+          "label": "About",
+          "value": "Lockheed L-1011 TriStar"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lockheed_L-1011_TriStar",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-889f01ecd1",
+      "category": "events",
+      "title": "The Grumman F-14 Tomcat makes its first flight.",
+      "summary": "The Grumman F-14 Tomcat makes its first flight.",
+      "quality": "single-source",
+      "date": "1970-12-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-12-21"
+        },
+        {
+          "label": "About",
+          "value": "Grumman F-14 Tomcat"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1970-5c6c3ffc34",
+      "category": "events",
+      "title": "Paul McCartney sues in Britain to dissolve The Beatles' legal partnership.",
+      "summary": "Paul McCartney sues in Britain to dissolve The Beatles' legal partnership.",
+      "quality": "single-source",
+      "date": "1970-12-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1970-12-31"
+        },
+        {
+          "label": "About",
+          "value": "The Beatles"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Beatles",
+      "sources": [
+        {
+          "title": "1970 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:15:46.380Z"
+        }
+      ]
+    }
+  ]
+}

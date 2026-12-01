@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1969,
+  "topic": "people",
+  "contentVersion": "921cc1dfec7b",
+  "generatedAt": "2026-11-07T19:05:38.806Z",
+  "artifacts": [
+    {
+      "id": "wd-q9916",
+      "category": "people",
+      "title": "Dwight D. Eisenhower",
+      "summary": "Dwight David Eisenhower (born David Dwight Eisenhower; October 14, 1890 – March 28, 1969) was the 34th president of the United States, serving from 1953 to 1961. A member of the Republican Party, he was renowned as a World War II general who commanded Allied forces in Operation Torch and Operation Overlord. He attained the five-star rank of General of the Army in 1944.",
+      "quality": "verified",
+      "date": "1969-03-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-03-28"
+        },
+        {
+          "label": "Born",
+          "value": "1890"
+        },
+        {
+          "label": "Known as",
+          "value": "president of the United States from 1953 to 1961 (1890–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg/960px-Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Dwight D. Eisenhower",
+          "rights": "Public domain · White House",
+          "source": {
+            "title": "File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+      "sources": [
+        {
+          "title": "Wikidata Q9916",
+          "url": "https://www.wikidata.org/wiki/Q9916",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Dwight D. Eisenhower – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q36014",
+      "category": "people",
+      "title": "Ho Chi Minh",
+      "summary": "Hồ Chí Minh (born Nguyễn Sinh Cung; 19 May 1890 – 2 September 1969), colloquially known as Uncle Ho (Bác Hồ) among other aliases and sobriquets, was a Vietnamese communist revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945 (known as North Vietnam after 1954). He served as its first president from 1946 until his death in 1969 and as its first prime minister from 1945 to 1955. A committed Marxist–Leninist, Hồ played a central role in establishing the Indochinese Communist Party in 1930 and later led its successor, the Workers' Party of Vietnam (renamed Communist Party of Vietnam after 1976), as chairman until his death.",
+      "quality": "verified",
+      "date": "1969-09-02",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-09-02"
+        },
+        {
+          "label": "Born",
+          "value": "1890"
+        },
+        {
+          "label": "Known as",
+          "value": "Vietnamese communist leader, founder of North Vietnam (1890–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ho_Chi_Minh_-_1946_Portrait_%28cropped%29.jpg/960px-Ho_Chi_Minh_-_1946_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ho Chi Minh",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Ho_Chi_Minh_-_1946_Portrait_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHo_Chi_Minh_-_1946_Portrait_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+      "sources": [
+        {
+          "title": "Wikidata Q36014",
+          "url": "https://www.wikidata.org/wiki/Q36014",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Ho Chi Minh – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q11637",
+      "category": "people",
+      "title": "Judy Garland",
+      "summary": "Judy Garland (born Frances Ethel Gumm; June 10, 1922 – June 22, 1969) was an American actress, singer, and vaudevillian whose career spanned four decades. She is known for her artistic range and strong contralto voice, working in a variety of genres including musicals, comedies, and dramas. Her career and personal life, marked by both public fascination and private struggle, made her a cultural icon.",
+      "quality": "verified",
+      "date": "1969-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-06-22"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress, singer, dancer and vaudevillian (1922–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Judy_Garland_publicity_photo.png/960px-Judy_Garland_publicity_photo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Judy Garland",
+          "rights": "Public domain · Eric Carpenter for en:Metro-Goldwyn-Mayer",
+          "source": {
+            "title": "File:Judy_Garland_publicity_photo.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJudy_Garland_publicity_photo.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Judy_Garland",
+      "sources": [
+        {
+          "title": "Wikidata Q11637",
+          "url": "https://www.wikidata.org/wiki/Q11637",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Judy Garland – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Judy_Garland",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q152388",
+      "category": "people",
+      "title": "Theodor W. Adorno",
+      "summary": "Theodor W. Adorno (born Theodor Ludwig Wiesengrund; 11 September 1903 – 6 August 1969) was a German philosopher, cultural theorist, and music critic. He was a leading member of the Frankfurt School of critical theory, whose work has come to be associated with thinkers such as Ernst Bloch, Walter Benjamin, Max Horkheimer, Erich Fromm, and Herbert Marcuse, for whom the works of Sigmund Freud, Karl Marx, and G. W. F. Hegel were essential to a critique of modern society. As a critic of both fascism and what he called the culture industry, he authored numerous works—such as Dialectic of Enlightenment (1947), Minima Moralia (1951), and Negative Dialectics (1966)—that strongly influenced the European New Left.",
+      "quality": "verified",
+      "date": "1969-08-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-08-06"
+        },
+        {
+          "label": "Born",
+          "value": "1903"
+        },
+        {
+          "label": "Known as",
+          "value": "German philosopher, sociologist and theorist (1903–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Theodor_W._Adorno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Theodor W. Adorno",
+          "rights": "CC BY-SA 3.0 · Jeremy J. Shapiro",
+          "source": {
+            "title": "File:Theodor_W._Adorno.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATheodor_W._Adorno.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Theodor_W._Adorno",
+      "sources": [
+        {
+          "title": "Wikidata Q152388",
+          "url": "https://www.wikidata.org/wiki/Q152388",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Theodor W. Adorno – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Theodor_W._Adorno",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q160534",
+      "category": "people",
+      "title": "Jack Kerouac",
+      "summary": "Jean-Louis Lebris de Kérouac (March 12, 1922 – October 21, 1969), known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation. Of French-Canadian parentage, Kerouac was raised in a French-speaking home in Lowell, Massachusetts. He \"learned English at age six and spoke with a marked accent into his late teens.\" During World War II, he served as a United States Merchant Mariner; he completed his first novel at the time, which was published more than 40 years after his death.",
+      "quality": "verified",
+      "date": "1969-10-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-10-21"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer (1922–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Kerouac_by_Palumbo_2_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jack Kerouac",
+          "rights": "CC BY-SA 2.0 · Kerouac_by_Palumbo.jpg : Tom Palumbo from New York, NY, USA derivative work: Sir Richardson at en.wikipedia",
+          "source": {
+            "title": "File:Kerouac_by_Palumbo_2_(cropped).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKerouac_by_Palumbo_2_(cropped).png",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+      "sources": [
+        {
+          "title": "Wikidata Q160534",
+          "url": "https://www.wikidata.org/wiki/Q160534",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Jack Kerouac – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76509",
+      "category": "people",
+      "title": "Karl Jaspers",
+      "summary": "Karl Theodor Jaspers (23 February 1883 – 26 February 1969) was a German-Swiss psychiatrist and philosopher who had a strong influence on modern theology, psychiatry, and philosophy. His 1913 work General Psychopathology influenced many later diagnostic criteria, and argued for a distinction between \"primary\" and \"secondary\" delusions. After being trained in and practising psychiatry, Jaspers turned to philosophical inquiry and attempted to develop an innovative philosophical system.",
+      "quality": "verified",
+      "date": "1969-02-26",
+      "country": "CH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-02-26"
+        },
+        {
+          "label": "Born",
+          "value": "1883"
+        },
+        {
+          "label": "Known as",
+          "value": "German-Swiss psychiatrist and philosopher (1883–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Karl_Jaspers_1946.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Karl Jaspers",
+          "rights": "Public domain · Unknown (Mondadori Publishers)",
+          "source": {
+            "title": "File:Karl_Jaspers_1946.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKarl_Jaspers_1946.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Karl_Jaspers",
+      "sources": [
+        {
+          "title": "Wikidata Q76509",
+          "url": "https://www.wikidata.org/wiki/Q76509",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Karl Jaspers – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Jaspers",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q61071",
+      "category": "people",
+      "title": "Walter Gropius",
+      "summary": "Walter Adolph Georg Gropius (18 May 1883 – 5 July 1969) was a German-American architect and founder of the Bauhaus School, who is widely regarded as one of the pioneering masters of modernist architecture. He was a founder of Bauhaus in Weimar and taught there for several years, becoming known as a leading proponent of the International Style. Gropius emigrated from Germany to England in 1934 and from England to the United States in 1937, where he spent much of the rest of his life teaching at the Harvard Graduate School of Design.",
+      "quality": "verified",
+      "date": "1969-07-05",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-07-05"
+        },
+        {
+          "label": "Born",
+          "value": "1883"
+        },
+        {
+          "label": "Known as",
+          "value": "German-American architect (1883–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/WalterGropius-1919.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Walter Gropius",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:WalterGropius-1919.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWalterGropius-1919.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Walter_Gropius",
+      "sources": [
+        {
+          "title": "Wikidata Q61071",
+          "url": "https://www.wikidata.org/wiki/Q61071",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Walter Gropius – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Walter_Gropius",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q57072",
+      "category": "people",
+      "title": "Otto Stern",
+      "summary": "Otto Stern (17 February 1888 – 17 August 1969) was a German–American experimental physicist. He is the second most nominated person for a Nobel Prize, with 82 nominations during the years 1925–1945.",
+      "quality": "verified",
+      "date": "1969-08-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-08-17"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "German-American physicist (1888–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Otto_Stern.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Otto Stern",
+          "rights": "Public domain · Nobelprize.org",
+          "source": {
+            "title": "File:Otto_Stern.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOtto_Stern.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Otto_Stern",
+      "sources": [
+        {
+          "title": "Wikidata Q57072",
+          "url": "https://www.wikidata.org/wiki/Q57072",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Otto Stern – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otto_Stern",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q41508",
+      "category": "people",
+      "title": "Ludwig Mies van der Rohe",
+      "summary": "Ludwig Mies van der Rohe (MEESS-...-ROH; born Maria Ludwig Michael Mies; March 27, 1886 – August 17, 1969) was a German and American architect, academic, and interior designer. He was commonly referred to as Mies, his surname. He is regarded as one of the pioneers of modern architecture.",
+      "quality": "verified",
+      "date": "1969-08-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-08-17"
+        },
+        {
+          "label": "Born",
+          "value": "1886"
+        },
+        {
+          "label": "Known as",
+          "value": "German architect (1886–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg/960px-Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ludwig Mies van der Rohe",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Ludwig_Mies_van_der_Rohe_in_Arts_&_Architecture,_June_1960_issue.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALudwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe",
+      "sources": [
+        {
+          "title": "Wikidata Q41508",
+          "url": "https://www.wikidata.org/wiki/Q41508",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Ludwig Mies van der Rohe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q150552",
+      "category": "people",
+      "title": "Franz von Papen",
+      "summary": "Franz Joseph Hermann Michael Maria von Papen, Erbsälzer zu Werl und Neuwerk (29 October 1879 – 2 May 1969) was a German politician, diplomat, army officer, and Prussian nobleman who served as Chancellor of Germany in 1932, and then as Vice-Chancellor under Adolf Hitler from 1933 to 1934. A national conservative and committed monarchist, he is largely remembered for his role in Hitler's rise to power. Born into an influential aristocratic Westphalian family, Papen served in the Prussian Army from 1898 onward and was trained as an officer of the German General Staff.",
+      "quality": "verified",
+      "date": "1969-05-02",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-05-02"
+        },
+        {
+          "label": "Born",
+          "value": "1879"
+        },
+        {
+          "label": "Known as",
+          "value": "German general staff officer, politician, diplomat, nobleman and Chancellor of Germany (1879–1969)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesarchiv_Bild_183-1988-0113-500%2C_Franz_v._Papen_%28cropped%29.jpg/960px-Bundesarchiv_Bild_183-1988-0113-500%2C_Franz_v._Papen_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Franz von Papen",
+          "rights": "CC BY-SA 3.0 de · Unknown Unknown",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_183-1988-0113-500,_Franz_v._Papen_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-1988-0113-500%2C_Franz_v._Papen_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Franz_von_Papen",
+      "sources": [
+        {
+          "title": "Wikidata Q150552",
+          "url": "https://www.wikidata.org/wiki/Q150552",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Franz von Papen – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franz_von_Papen",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q178103",
+      "category": "people",
+      "title": "Cecil Frank Powell",
+      "summary": "Cecil Frank Powell (5 December 1903 – 9 August 1969) was a British experimental physicist who received the Nobel Prize in Physics in 1950 for heading the team that developed the photographic method of studying nuclear processes, and for the resulting discovery of the pion (pi-meson).",
+      "quality": "verified",
+      "date": "1969-08-09",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-08-09"
+        },
+        {
+          "label": "Born",
+          "value": "1903"
+        },
+        {
+          "label": "Known as",
+          "value": "British physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cecil_Powell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "C. F. Powell",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Cecil_Powell.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACecil_Powell.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/C._F._Powell",
+      "sources": [
+        {
+          "title": "Wikidata Q178103",
+          "url": "https://www.wikidata.org/wiki/Q178103",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "C. F. Powell – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/C._F._Powell",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q186185",
+      "category": "people",
+      "title": "Kliment Voroshilov",
+      "summary": "Kliment Yefremovich \"Klim\" Voroshilov (4 February 1881 – 2 December 1969), was a prominent Soviet military officer and politician during the Stalin era (1924–1953). He was one of the original five Marshals of the Soviet Union, the second highest military rank of the Soviet Union (junior to the Generalissimo of the Soviet Union, which was a post only held by Joseph Stalin), and served as Chairman of the Presidium of the Supreme Soviet, the official Soviet head of state, from 1953 to 1960. Born to a Russian worker's family in Ukraine, Voroshilov took part in the Russian Revolution of 1917 as an early member of the Bolsheviks.",
+      "quality": "verified",
+      "date": "1969-12-02",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1969-12-02"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet marshal and politician"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kliment_Voroshilov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Kliment Voroshilov",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Kliment_Voroshilov.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKliment_Voroshilov.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kliment_Voroshilov",
+      "sources": [
+        {
+          "title": "Wikidata Q186185",
+          "url": "https://www.wikidata.org/wiki/Q186185",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:05:49.110Z"
+        },
+        {
+          "title": "Kliment Voroshilov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kliment_Voroshilov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

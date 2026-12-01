@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "year": 1989,
+  "topic": "events",
+  "contentVersion": "8e5d5ebdbc64",
+  "generatedAt": "2026-11-07T19:21:16.455Z",
+  "artifacts": [
+    {
+      "id": "wp-1989-b15a2c1cae",
+      "category": "events",
+      "title": "The Lexus and Infiniti luxury car brands are launched at the North American International Auto Show in Detroit…",
+      "summary": "The Lexus and Infiniti luxury car brands are launched at the North American International Auto Show in Detroit with the unveiling of the 1990 Lexus LS and Infiniti Q45 sedans.",
+      "quality": "single-source",
+      "date": "1989-01-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-01-11"
+        },
+        {
+          "label": "About",
+          "value": "Lexus"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lexus",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-ce816d1e9a",
+      "category": "events",
+      "title": "Revolutions of 1989: The Soviet Union submits to the jurisdiction of the World Court.",
+      "summary": "Revolutions of 1989: The Soviet Union submits to the jurisdiction of the World Court.",
+      "quality": "verified",
+      "date": "1989-03-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-03-09"
+        },
+        {
+          "label": "About",
+          "value": "Revolutions of 1989"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Revolutions of 1989",
+          "rights": "CC BY-SA 3.0 · Unknown photographer, Reproduction by Lear 21 at English Wikipedia .",
+          "source": {
+            "title": "File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWest_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Revolutions_of_1989",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        },
+        {
+          "title": "Wikidata Q382861",
+          "url": "https://www.wikidata.org/wiki/Q382861",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-3d78dd4d1b",
+      "category": "events",
+      "title": "Australian Prime Minister Bob Hawke weeps on national television as he admits marital infidelity.",
+      "summary": "Australian Prime Minister Bob Hawke weeps on national television as he admits marital infidelity.",
+      "quality": "single-source",
+      "date": "1989-03-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-03-20"
+        },
+        {
+          "label": "About",
+          "value": "Prime Minister of Australia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Prime_Minister_of_Australia",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-12fa75ebd0",
+      "category": "events",
+      "title": "The Nintendo Game Boy has its first official release in Japan",
+      "summary": "The Nintendo Game Boy has its first official release in Japan",
+      "quality": "single-source",
+      "date": "1989-04-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-04-21"
+        },
+        {
+          "label": "About",
+          "value": "Game Boy"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Game_Boy",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-0b9248d83e",
+      "category": "events",
+      "title": "A major demonstration occurs in Beijing as part of the 1989 Tiananmen Square protests.",
+      "summary": "A major demonstration occurs in Beijing as part of the 1989 Tiananmen Square protests.",
+      "quality": "verified",
+      "date": "1989-04-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-04-27"
+        },
+        {
+          "label": "About",
+          "value": "1989 Tiananmen Square protests and massacre"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ud%C3%A1losti_na_n%C3%A1m%C4%9Bst%C3%AD_Tian_an_men%2C_%C4%8C%C3%ADna_1989%2C_foto_Ji%C5%99%C3%AD_Tondl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "1989 Tiananmen Square protests and massacre",
+          "rights": "CC BY-SA 4.0 · Jiří Tondl ( Blow up )",
+          "source": {
+            "title": "File:Události_na_náměstí_Tian_an_men,_Čína_1989,_foto_Jiří_Tondl.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUd%C3%A1losti_na_n%C3%A1m%C4%9Bst%C3%AD_Tian_an_men%2C_%C4%8C%C3%ADna_1989%2C_foto_Ji%C5%99%C3%AD_Tondl.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        },
+        {
+          "title": "Wikidata Q99717",
+          "url": "https://www.wikidata.org/wiki/Q99717",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-bff0d416d9",
+      "category": "events",
+      "title": "Cold War: Perestroika – The first McDonald's restaurant in the USSR begins construction in Moscow. It will open on January 31, 1990.",
+      "summary": "Cold War: Perestroika – The first McDonald's restaurant in the USSR begins construction in Moscow. It will open on January 31, 1990.",
+      "quality": "single-source",
+      "date": "1989-05-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-05-03"
+        },
+        {
+          "label": "About",
+          "value": "Cold War"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NATO_vs._Warsaw_Pact_%281949-1990%29.svg/960px-NATO_vs._Warsaw_Pact_%281949-1990%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Cold War",
+          "rights": "CC BY-SA 4.0 · Discombobulates",
+          "source": {
+            "title": "File:NATO_vs._Warsaw_Pact_(1949-1990).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANATO_vs._Warsaw_Pact_(1949-1990).svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cold_War",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-0d984997b3",
+      "category": "events",
+      "title": "The world's first high-definition television (test) broadcasts commence in Japan, in analogue.",
+      "summary": "The world's first high-definition television (test) broadcasts commence in Japan, in analogue.",
+      "quality": "single-source",
+      "date": "1989-06-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-06-03"
+        },
+        {
+          "label": "About",
+          "value": "High-definition television"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/High-definition_television",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-a7d0bc5bc1",
+      "category": "events",
+      "title": "The television sitcom Seinfeld premieres in the United States.",
+      "summary": "The television sitcom Seinfeld premieres in the United States.",
+      "quality": "verified",
+      "date": "1989-07-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-07-05"
+        },
+        {
+          "label": "About",
+          "value": "Seinfeld"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Seinfeld",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        },
+        {
+          "title": "Wikidata Q23733",
+          "url": "https://www.wikidata.org/wiki/Q23733",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-e51ea74125",
+      "category": "events",
+      "title": "Gazprom, an energy production and sales organization in Russia, becomes state-run enterprise…",
+      "summary": "Gazprom, an energy production and sales organization in Russia, becomes state-run enterprise, changing from the Soviet Ministry of Gas Industry.",
+      "quality": "partial",
+      "date": "1989-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-08"
+        },
+        {
+          "label": "About",
+          "value": "Gazprom"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gazprom",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-2b67b02a38",
+      "category": "events",
+      "title": "Nintendo Company Ltd. celebrates its 100th anniversary.",
+      "summary": "Nintendo Company Ltd. celebrates its 100th anniversary.",
+      "quality": "single-source",
+      "date": "1989-09-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-09-23"
+        },
+        {
+          "label": "About",
+          "value": "Nintendo"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nintendo",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-8602c5f4cd",
+      "category": "events",
+      "title": "The Romanian Revolution begins in Timișoara, initiated by the Hungarian minority.",
+      "summary": "The Romanian Revolution begins in Timișoara, initiated by the Hungarian minority.",
+      "quality": "partial",
+      "date": "1989-12-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-12-16"
+        },
+        {
+          "label": "About",
+          "value": "Romanian revolution"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Revolutia_Bucuresti_1989_000.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Romanian revolution",
+          "rights": "Attribution · Not credited",
+          "source": {
+            "title": "File:Revolutia_Bucuresti_1989_000.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARevolutia_Bucuresti_1989_000.JPG",
+            "publisher": "Wikimedia",
+            "license": "Attribution"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Romanian_revolution",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        },
+        {
+          "title": "Wikidata Q204213",
+          "url": "https://www.wikidata.org/wiki/Q204213",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1989-fad0ed9f74",
+      "category": "events",
+      "title": "The first full-length episode of the animated series of The Simpsons, created by Matt Groening made its debut on FOX in the United States…",
+      "summary": "The first full-length episode of the animated series of The Simpsons, created by Matt Groening made its debut on FOX in the United States with the episode \"Simpsons Roasting on an Open Fire\".",
+      "quality": "verified",
+      "date": "1989-12-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1989-12-17"
+        },
+        {
+          "label": "About",
+          "value": "The Simpsons"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Simpsons",
+      "sources": [
+        {
+          "title": "1989 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1989",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:21:17.211Z"
+        },
+        {
+          "title": "Wikidata Q886",
+          "url": "https://www.wikidata.org/wiki/Q886",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

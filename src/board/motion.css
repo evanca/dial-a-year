@@ -1,0 +1,70 @@
+/* Board motion that lives in CSS: the paper
+   left behind during a hand-off, the flight layer, the dust layers, and the
+   reduced-motion rules. Drops, develop and flights run on Web Animations
+   (arrival.js, src/artifacts/flight.js); the dust on SVG filters (dust.js). */
+
+.yb {
+  /* Opacity, not visibility: focus must be able to return to it. No
+     transition while away: focus coming back lifts it at once, so the copy
+     flying home lands on the lifted paper, not where it was a moment ago. */
+  & .slot.is-away .card { opacity: 0; transition: none; }
+
+  /* The hand-off copy and, on the way back, the veil over the board. The
+     copy turns and scales about its centre, as the hero does (flight.js). */
+  &.board-flight { position: fixed; inset: 0; z-index: 50; pointer-events: none; }
+  & .flight-spot { position: fixed; }
+  & .flight-copy { position: relative; width: 100%; margin: 0; transform-origin: 50% 50%; pointer-events: none; translate: none; }
+  & .board-flight__veil {
+    position: fixed; inset: 0;
+    background: radial-gradient(ellipse 70% 65% at 45% 50%, rgba(18, 8, 26, 0.38), rgba(10, 4, 16, 0.86)), rgba(12, 8, 22, 0.2);
+  }
+
+  /* Dial Another Year: the papers' crumble filters live here; the
+     grains fall on one canvas over the board. */
+  & .dust-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+  & .dust-canvas { position: fixed; inset: 0; z-index: 25; width: 100vw; height: 100vh; pointer-events: none; }
+
+  /* Spooky effects (critters.js): a spider on a thread from the top
+     edge, a moth round the lamp. Transforms and opacity only; no clicks,
+     no focus. Below the utility cluster (30) and the Operator line (20). */
+  & .critter { position: absolute; pointer-events: none; }
+  & .critter--spider {
+    position: fixed; top: 0; left: var(--at, 0.5%); z-index: 12; width: 120px; height: calc(var(--thread) + var(--body, 97px));
+    transform: translateY(calc(var(--thread) * -1)); will-change: transform;
+  }
+  /* A thin, silky thread: faint at the top, a little brighter where it meets the spider. */
+  & .critter__thread { width: 1px; height: var(--thread); margin: 0 auto; background: linear-gradient(rgba(214, 205, 230, 0.12), rgba(214, 205, 230, 0.6)); }
+  /* The 3D spider's canvas: its top is 26 px above the thread's end, so the
+     thread meets the abdomen; it spills below the box, clear and click-through. */
+  & .critter__gl { display: block; width: 144px; height: 144px; margin: -26px 0 0 -12px; pointer-events: none; }
+  & .critter__spider { display: block; width: 120px; height: 120px; margin-top: -23px; transform-origin: 50% 23px; overflow: visible; }
+  & .critter__legs { transform-origin: 42px 45px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  & .critter__femur { stroke: #2b2038; stroke-width: 2.1; }
+  & .critter__tibia { stroke: #3d2f50; stroke-width: 1.1; }
+  & .critter__shadow { fill: rgba(0, 0, 0, 0.3); }
+  & .critter__abdomen { stroke: rgba(214, 205, 230, 0.28); stroke-width: 0.5; }
+  & .critter__mark { fill: rgba(190, 150, 120, 0.2); stroke: rgba(190, 150, 120, 0.3); stroke-width: 0.5; }
+  & .critter__abdomen-shine { fill: rgba(255, 255, 255, 0.16); }
+  & .critter__head { fill: #130c1c; stroke: rgba(214, 205, 230, 0.25); stroke-width: 0.5; }
+  & .critter__eye { fill: rgba(235, 225, 255, 0.55); }
+  & .critter--moth { left: 50%; top: 8px; z-index: 7; width: 0; height: 0; }
+  & .critter__orbit { position: absolute; left: 0; top: 0; width: 0; height: 0; will-change: transform; }
+  & .critter__moth { position: absolute; left: 26px; top: -6px; width: 18px; height: 12px; opacity: 0.85; }
+  & .critter__wing { fill: #d9cdb4; }
+  & .critter--moth .critter__body { fill: #6b5a43; stroke: none; }
+
+  /* Reduced motion: no lift, lamp dip, sweep or travel; fades only. */
+  &[data-motion="reduced"] {
+    & :is(.card, .card:hover, .card:focus-within) { translate: none; rotate: var(--r, 0deg); transition: none; }
+    & :is(.lamp, .is-loading .fill) { animation: none; }
+    & .critter { display: none; }
+    & .operator:not(:empty) { animation: board-operator-fade 3600ms linear both; }
+  }
+}
+
+/* The panel's hero flying home over the board after the dialog has closed:
+   outside `.yb`, so only the panel's own object styles reach it. */
+.panel-flight { position: fixed; inset: 0; z-index: 50; pointer-events: none; }
+.panel-flight > .obj { position: fixed; margin: 0; }
+
+@keyframes board-operator-fade { 0% { opacity: 0; } 9%, 89% { opacity: 1; } 100% { opacity: 0; } }

@@ -1,0 +1,186 @@
+/* S01 title card: a page torn from the
+   PAST 4 exchange's telephone directory, lying face up in the dark, with
+   still film grain over everything. Tokens from artifact-panel.css,
+   share/dialogs.css and exit/exit.css; the buttons are the exit slip's.
+   The card sits under the utility cluster (z-index 3), so Mute and
+   Settings stay in reach. */
+:root {
+  --color-directory: #ecdfbe;
+  --color-directory-edge: #d8c597;
+  --color-directory-rule: rgba(43, 31, 23, 0.55);
+  --color-night: #07060a;
+}
+
+/* ---- The dark, and its grain ---- */
+.en-title {
+  position: fixed; inset: 0; z-index: 2; display: grid; place-items: center;
+  padding: 24px 16px; box-sizing: border-box; overflow: auto;
+  background: var(--color-night);
+}
+.en-title::after {
+  content: ""; position: fixed; inset: 0; z-index: 1; pointer-events: none;
+  background: url("title/grain.png") 0 0 / 192px 192px;
+  opacity: 0.06;
+}
+/* Full motion: the grain changes frame four times a second, never faster. */
+.en-title[data-motion="full"]::after { animation: en-grain 1.5s steps(1) infinite; }
+@keyframes en-grain {
+  0% { background-position: 0 0; }
+  17% { background-position: -61px 37px; }
+  33% { background-position: 83px -29px; }
+  50% { background-position: -17px -91px; }
+  67% { background-position: 47px 71px; }
+  83% { background-position: -97px 13px; }
+}
+
+/* ---- The page: torn from the binding on the left, lit from the top left
+   by a light out of frame, a fold across it from being kept in a pocket ---- */
+.en-object {
+  width: min(640px, 100%);
+  transform: rotate(-1.1deg);
+  filter: brightness(1) drop-shadow(0 26px 30px rgba(0, 0, 0, 0.72)) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.5));
+}
+.en-page {
+  /* A darker muted ink than the panel's #5c4838: the page darkens toward
+     its lower right (violet light, inner shadow), where the 12–13.5 px
+     content note and credit line read 4.0–4.4:1 in that ink; this one keeps
+     them over 5:1 on the darkest of it. */
+  --color-paper-muted: #4a382a;
+  container-type: inline-size;
+  position: relative; box-sizing: border-box; padding: 26px 46px 28px 54px;
+  color: var(--color-paper-ink);
+  /* Warm lamp light from the top, the window's violet in the far corner. */
+  background:
+    linear-gradient(transparent 46%, rgba(255, 250, 236, 0.28) 46.3%, rgba(84, 56, 22, 0.13) 46.9%, transparent 48%),
+    linear-gradient(150deg, transparent 58%, rgba(74, 42, 122, 0.14)),
+    linear-gradient(168deg, var(--color-directory) 30%, var(--color-directory-edge));
+  box-shadow: inset 0 0 0 1px rgba(84, 56, 22, 0.12), inset -10px -14px 26px rgba(102, 64, 24, 0.16);
+  clip-path: polygon(
+    9px 0, 100% 0, 100% 100%, 7px 100%, 3px 96.5%, 8px 93%, 2px 89%, 6px 85%, 1px 81.5%, 7px 77%,
+    3px 73%, 9px 69%, 4px 65.5%, 0 61%, 6px 57%, 2px 53%, 8px 49%, 3px 45.5%, 7px 41%, 1px 37%,
+    5px 33%, 9px 29%, 3px 25.5%, 6px 21%, 0 17%, 5px 13%, 2px 9%, 8px 5%, 4px 2%
+  );
+}
+.en-page ::selection { background: rgba(122, 20, 16, 0.24); color: var(--color-paper-ink); }
+
+/* The running head: the exchange and the guide words, as a directory
+   prints them (decorative). */
+.en-head {
+  display: flex; justify-content: space-between; gap: 16px;
+  padding-bottom: 7px; border-bottom: 3px double var(--color-directory-rule);
+  font: 12px/1 "Special Elite", var(--font-ui); letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--color-paper-muted);
+}
+
+/* TXT_ENTRY_01: rubber-stamped across the page after it was printed. */
+.en-stamp {
+  display: inline-block; margin: 18px 0 0 -6px; padding: 6px 10px 5px;
+  font: 700 clamp(13px, 3.4cqi, 16px)/1.15 var(--font-ui); letter-spacing: 0.14em;
+  color: rgba(122, 20, 16, 0.92); text-wrap: balance;
+  border: 2.5px solid rgba(122, 20, 16, 0.78); border-radius: 3px;
+  box-shadow: inset 0 0 0 2px var(--color-directory), inset 0 0 0 3px rgba(122, 20, 16, 0.5);
+  transform: rotate(-2.6deg); transform-origin: 0 50%; mix-blend-mode: multiply;
+  /* Uneven ink: a rubber stamp never prints solid. The film-grain tile,
+     added to a floor of 84% → 69% ink, knocks out only its darkest specks,
+     a few more toward the right where the stamp lifted. Where the ink is
+     whole (most of each letter) it is 7.1:1 on the page. */
+  mask-image: linear-gradient(100deg, #d6d6d6 50%, #b0b0b0), url("title/grain.png");
+  mask-size: 100% 100%, 64px 64px;
+  mask-mode: luminance;
+  mask-composite: add;
+}
+
+/* TXT_ENTRY_02: the listing itself, the largest print on the page. */
+.en-name {
+  margin: 20px 0 0; font: 400 clamp(34px, 12.6cqi, 78px)/0.95 var(--font-super);
+  letter-spacing: 0.05em; white-space: nowrap; color: var(--color-paper-ink);
+}
+.en-tagline {
+  margin: 12px 0 0; max-width: 34ch;
+  font: 18px/1.45 var(--font-read); color: var(--color-paper-ink); text-wrap: pretty;
+}
+
+/* ---- The two choices: Enter the Room inked, Continue Muted in plain
+   paper; the helper sits under Enter, the choice it describes ---- */
+.en-actions {
+  display: grid; grid-template-columns: 1.35fr 1fr; gap: 6px 12px; align-items: start;
+  margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(43, 31, 23, 0.28);
+}
+.en-enter { grid-column: 1; grid-row: 1; }
+.en-muted { grid-column: 2; grid-row: 1; }
+.en-gift { grid-column: 1 / -1; grid-row: 3; }
+.en-helper {
+  grid-column: 1; grid-row: 2; margin: 2px 0 0;
+  font: 15px/1.3 "Special Elite", var(--font-ui); color: var(--color-paper-muted);
+}
+.en-enter, .en-muted {
+  min-height: 48px; padding: 12px 16px; border-radius: 3px; cursor: pointer;
+  font: 16px/1.2 var(--font-ui); text-align: center;
+  transition: transform 120ms var(--ease-out), border-color 120ms, background-color 120ms;
+}
+.en-enter {
+  border: 0; font-weight: 700; letter-spacing: 0.04em; color: var(--color-chrome-ink);
+  background: linear-gradient(#3a2a1f, var(--color-paper-ink));
+  box-shadow: 0 3px 0 #120a06, 0 6px 12px rgba(10, 4, 2, 0.35);
+}
+.en-enter:hover { background: linear-gradient(#4a3426, #33251b); }
+.en-enter:active { transform: translateY(2px); box-shadow: 0 1px 0 #120a06, 0 3px 6px rgba(10, 4, 2, 0.35); }
+.en-muted {
+  color: var(--color-paper-ink);
+  background: rgba(255, 252, 244, 0.45); border: 1.5px solid var(--color-paper-muted);
+}
+.en-muted:hover { border-color: var(--color-paper-ink); background: rgba(255, 252, 244, 0.8); }
+.en-muted:active { transform: translateY(1px); }
+/* Gift a birth year: plain underlined paper text, below the two choices. */
+.en-gift {
+  min-height: 44px; margin-top: 4px; padding: 0 6px; border: 0; background: none; cursor: pointer;
+  font: 16px/1.2 var(--font-ui); color: var(--color-paper-muted);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px;
+}
+.en-gift:hover { color: var(--color-paper-ink); }
+.en-page :focus-visible { outline: 3px solid var(--color-paper-focus); outline-offset: 3px; }
+/* After the first press nothing answers again; the card fades out. */
+.en-title[data-leaving] .en-page { pointer-events: none; }
+.en-title [aria-disabled="true"] { cursor: default; }
+
+/* The content note: the page's fine print. */
+.en-note {
+  margin: 24px 0 0; padding-top: 10px; border-top: 1px solid rgba(43, 31, 23, 0.22);
+  font: 13.5px/1.45 var(--font-read); color: var(--color-paper-muted); text-wrap: pretty;
+}
+
+/* ---- Arrival (full motion only): the page comes up out of the dark as
+   eyes adjust, then the stamp lands. Reduced: all of it is simply there. ---- */
+.en-title[data-motion="full"] .en-object { animation: en-surface 1400ms var(--ease-out) both; }
+.en-title[data-motion="full"] .en-stamp { animation: en-stamp 260ms var(--ease-out) 900ms both; }
+@keyframes en-surface {
+  from {
+    opacity: 0; transform: translateY(10px) rotate(-1.1deg);
+    filter: brightness(0.3) drop-shadow(0 26px 30px rgba(0, 0, 0, 0.72)) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.5));
+  }
+}
+@keyframes en-stamp {
+  from { opacity: 0; transform: scale(1.12) rotate(-2.6deg); }
+}
+
+/* ---- Phones: one column, the helper between the two choices ---- */
+@media (max-width: 560px) {
+  .en-title { padding: 72px 20px 20px; }
+  .en-page { padding: 18px 22px 20px 28px; }
+  /* Two balanced lines rather than one cramped one. */
+  .en-stamp { font-size: 14px; letter-spacing: 0.12em; width: min-content; min-width: 13em; }
+  .en-tagline { text-wrap: balance; }
+  .en-name { margin-top: 14px; }
+  .en-tagline { font-size: 17px; }
+  .en-actions { grid-template-columns: 1fr; margin-top: 20px; padding-top: 16px; }
+  .en-enter, .en-muted, .en-helper, .en-gift { grid-column: 1; grid-row: auto; }
+  .en-helper { margin: 0 0 6px; text-align: center; }
+  .en-note { margin-top: 18px; font-size: 13px; }
+}
+/* Landscape phones: tighter, so the page fits 390 px of height. */
+@media (max-height: 500px) {
+  .en-title { place-items: start center; padding-block: 12px; }
+  .en-name { margin-top: 10px; }
+  .en-actions { margin-top: 14px; padding-top: 12px; }
+  .en-note { margin-top: 12px; }
+}

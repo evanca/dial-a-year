@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "year": 2017,
+  "topic": "events",
+  "contentVersion": "3d868a4cbd46",
+  "generatedAt": "2026-11-07T19:30:51.312Z",
+  "artifacts": [
+    {
+      "id": "wp-2017-df9dd9c3ee",
+      "category": "events",
+      "title": "Millions of people worldwide join the Women's March following the inauguration of Donald Trump as President of the United States.",
+      "summary": "Millions of people worldwide join the Women's March following the inauguration of Donald Trump as President of the United States. 420 marches were reported in the U.S. and 168 in other countries, becoming the largest single-day protest in American history at the time.",
+      "quality": "partial",
+      "date": "2017-01-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-01-21"
+        },
+        {
+          "label": "About",
+          "value": "First inauguration of Donald Trump"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Donald_Trump_swearing_in_ceremony.jpg/960px-Donald_Trump_swearing_in_ceremony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "First inauguration of Donald Trump",
+          "rights": "Public domain · The White House",
+          "source": {
+            "title": "File:Donald_Trump_swearing_in_ceremony.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADonald_Trump_swearing_in_ceremony.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/First_inauguration_of_Donald_Trump",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q27824398",
+          "url": "https://www.wikidata.org/wiki/Q27824398",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-871fb30fc1",
+      "category": "events",
+      "title": "Nintendo releases the Switch worldwide.",
+      "summary": "Nintendo releases the Switch worldwide.",
+      "quality": "single-source",
+      "date": "2017-03-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-03-03"
+        },
+        {
+          "label": "About",
+          "value": "Nintendo Switch"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-96041c1219",
+      "category": "events",
+      "title": "2017 French presidential election: Emmanuel Macron of En Marche! wins the second round of the French presidential election decisively…",
+      "summary": "2017 French presidential election: Emmanuel Macron of En Marche! wins the second round of the French presidential election decisively, defeating Marine Le Pen of the National Front (FN).",
+      "quality": "partial",
+      "date": "2017-05-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-05-07"
+        },
+        {
+          "label": "About",
+          "value": "2017 French presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2017_T1_carte_d%C3%A9partements_%26_r%C3%A9gions.svg/960px-%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2017_T1_carte_d%C3%A9partements_%26_r%C3%A9gions.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2017 French presidential election",
+          "rights": "CC BY-SA 4.0 · Jules Rohault",
+          "source": {
+            "title": "File:Élection_présidentielle_française_de_2017_T1_carte_départements_&_régions.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2017_T1_carte_d%C3%A9partements_%26_r%C3%A9gions.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2017_French_presidential_election",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q7020999",
+          "url": "https://www.wikidata.org/wiki/Q7020999",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-e6b69fdd1e",
+      "category": "events",
+      "title": "The Eurovision Song Contest takes place in Kyiv, Ukraine, and is won by Portuguese entrant Salvador Sobral with the song \"Amar Pelos Dois\".",
+      "summary": "The Eurovision Song Contest takes place in Kyiv, Ukraine, and is won by Portuguese entrant Salvador Sobral with the song \"Amar Pelos Dois\".",
+      "quality": "partial",
+      "date": "2017-05-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-05-09"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2017"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/ESC_2017_Map_2.svg/960px-ESC_2017_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2017",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_2017_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2017_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2017",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q23055386",
+          "url": "https://www.wikidata.org/wiki/Q23055386",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-d286171d9a",
+      "category": "events",
+      "title": "The Qatar diplomatic crisis of 2017–18 starts, as Saudi Arabia, Bahrain, the United Arab Emirates and other Arab countries block Qatari…",
+      "summary": "The Qatar diplomatic crisis of 2017–18 starts, as Saudi Arabia, Bahrain, the United Arab Emirates and other Arab countries block Qatari access to their seas and air.",
+      "quality": "verified",
+      "date": "2017-06-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-06-05"
+        },
+        {
+          "label": "About",
+          "value": "Qatar diplomatic crisis"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Qatari_Diplomatic_Crisis_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Qatar diplomatic crisis",
+          "rights": "CC BY-SA 4.0 · Ivebeenhacked",
+          "source": {
+            "title": "File:Qatari_Diplomatic_Crisis_2017.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AQatari_Diplomatic_Crisis_2017.png",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q30130610",
+          "url": "https://www.wikidata.org/wiki/Q30130610",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-718ff99c5c",
+      "category": "events",
+      "title": "A snap general election is held in the United Kingdom, three years before the next was due, resulting in a hung parliament…",
+      "summary": "A snap general election is held in the United Kingdom, three years before the next was due, resulting in a hung parliament, with the Conservative Party, led by Prime Minister Theresa May, losing their majority in Parliament. The Labour Party, led by Jeremy Corbyn, makes gains for the first time since 1997. Days later, the Conservative Party, now lacking a majority, enters a confidence-and-supply deal with the Northern Ireland loyalist party DUP.",
+      "quality": "verified",
+      "date": "2017-06-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-06-08"
+        },
+        {
+          "label": "About",
+          "value": "2017 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2017_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q25052149",
+          "url": "https://www.wikidata.org/wiki/Q25052149",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-cbc0a89a00",
+      "category": "events",
+      "title": "The International Olympic Committee awards Paris and Los Angeles the right to host the 2024 and 2028 Summer Olympics, respectively.",
+      "summary": "The International Olympic Committee awards Paris and Los Angeles the right to host the 2024 and 2028 Summer Olympics, respectively.",
+      "quality": "single-source",
+      "date": "2017-09-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-09-13"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-51a6623206",
+      "category": "events",
+      "title": "Fortnite Battle Royale releases, becoming one of the biggest video games in the world and a cultural phenomenon.",
+      "summary": "Fortnite Battle Royale releases, becoming one of the biggest video games in the world and a cultural phenomenon.",
+      "quality": "single-source",
+      "date": "2017-09-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-09-26"
+        },
+        {
+          "label": "About",
+          "value": "Fortnite Battle Royale"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fortnite_Battle_Royale",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-34583b37d5",
+      "category": "events",
+      "title": "Based on the results of a previously held referendum, Catalonia declares independence from Spain…",
+      "summary": "Based on the results of a previously held referendum, Catalonia declares independence from Spain, but the Catalan Republic is not recognised by the Spanish government or any other sovereign nation.",
+      "quality": "partial",
+      "date": "2017-10-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-10-27"
+        },
+        {
+          "label": "About",
+          "value": "2017 Catalan independence referendum"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2017_Catalan_Independence_Referendum_by_province.svg/960px-2017_Catalan_Independence_Referendum_by_province.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "2017 Catalan independence referendum",
+          "rights": "CC BY 4.0 · Incognito melon",
+          "source": {
+            "title": "File:2017_Catalan_Independence_Referendum_by_province.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A2017_Catalan_Independence_Referendum_by_province.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2017_Catalan_independence_referendum",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q27145747",
+          "url": "https://www.wikidata.org/wiki/Q27145747",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-20c594df9f",
+      "category": "events",
+      "title": "The German newspaper Süddeutsche Zeitung publishes 13.4 million documents leaked from the offshore law firm Appleby…",
+      "summary": "The German newspaper Süddeutsche Zeitung publishes 13.4 million documents leaked from the offshore law firm Appleby, along with business registries in 19 tax jurisdictions that reveal offshore financial activities on behalf of politicians, celebrities, corporate giants and business leaders. The newspaper shared the documents with the International Consortium of Investigative Journalists and asked it to lead the investigation.",
+      "quality": "verified",
+      "date": "2017-11-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-11-05"
+        },
+        {
+          "label": "About",
+          "value": "Paradise Papers"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Countries_implicated_in_the_Paradise_Papers.svg/960px-Countries_implicated_in_the_Paradise_Papers.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Paradise Papers",
+          "rights": "CC BY-SA 4.0 · JayCoop",
+          "source": {
+            "title": "File:Countries_implicated_in_the_Paradise_Papers.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACountries_implicated_in_the_Paradise_Papers.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Paradise_Papers",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        },
+        {
+          "title": "Wikidata Q42722842",
+          "url": "https://www.wikidata.org/wiki/Q42722842",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-bac4771e8a",
+      "category": "events",
+      "title": "Russia is banned from the 2018 Winter Olympics in Pyeongchang by the International Olympic Committee…",
+      "summary": "Russia is banned from the 2018 Winter Olympics in Pyeongchang by the International Olympic Committee, following an investigation into state-sponsored doping.",
+      "quality": "single-source",
+      "date": "2017-12-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-12-05"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2017-82db058a02",
+      "category": "events",
+      "title": "The Walt Disney Company announces that it will acquire most of 21st Century Fox, including the 20th Century Fox film studio…",
+      "summary": "The Walt Disney Company announces that it will acquire most of 21st Century Fox, including the 20th Century Fox film studio, for $66 billion.",
+      "quality": "single-source",
+      "date": "2017-12-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2017-12-14"
+        },
+        {
+          "label": "About",
+          "value": "The Walt Disney Company"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "sources": [
+        {
+          "title": "2017 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:30:52.083Z"
+        }
+      ]
+    }
+  ]
+}

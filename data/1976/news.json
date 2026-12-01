@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 1976,
+  "topic": "news",
+  "contentVersion": "e23934021b55",
+  "generatedAt": "2026-11-07T19:17:50.833Z",
+  "artifacts": [
+    {
+      "id": "hl-1976-5a83f67984",
+      "category": "news",
+      "title": "Military Dictatorship of General Jorge Rafael Videla Comes to Power in Argentina",
+      "summary": "The military dictatorship of General Jorge Rafael Videla comes to power in Argentina.",
+      "quality": "partial",
+      "date": "1976-03-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-03-29"
+        },
+        {
+          "label": "Byline",
+          "value": "March 29, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "National Reorganization Process"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/National_Reorganization_Process",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        },
+        {
+          "title": "Wikidata Q645986",
+          "url": "https://www.wikidata.org/wiki/Q645986",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-429e6a3ca7",
+      "category": "news",
+      "title": "Portugal's New Constitution Enacted",
+      "summary": "Portugal's new constitution is enacted.",
+      "quality": "single-source",
+      "date": "1976-04-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-04-25"
+        },
+        {
+          "label": "Byline",
+          "value": "April 25, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "Constitution of Portugal"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Constitution_of_Portugal",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-c3101f294d",
+      "category": "news",
+      "title": "The Atari Video Arcade Game Breakout Released",
+      "summary": "The Atari video arcade game Breakout is released.",
+      "quality": "single-source",
+      "date": "1976-05-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-05-13"
+        },
+        {
+          "label": "Byline",
+          "value": "May 13, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "Breakout (video game)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-f39e1eab2c",
+      "category": "news",
+      "title": "Czechoslovakia Beats West Germany 5–3 on Penalties",
+      "summary": "Czechoslovakia beats West Germany 5–3 on penalties to win Euro 76 when the game ends 2–2 after extra time.",
+      "quality": "verified",
+      "date": "1976-06-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-06-20"
+        },
+        {
+          "label": "Byline",
+          "value": "June 20, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 1976"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_1976",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        },
+        {
+          "title": "Wikidata Q188548",
+          "url": "https://www.wikidata.org/wiki/Q188548",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-a1b6c828d3",
+      "category": "news",
+      "title": "The United States Bicentennial Celebrated with Fireworks, Parades",
+      "summary": "The United States Bicentennial is celebrated with fireworks, parades, and the arrival of the Tall Ships on the Eastern Seaboard.",
+      "quality": "verified",
+      "date": "1976-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-07"
+        },
+        {
+          "label": "Byline",
+          "value": "July 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "United States Bicentennial"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_States_Bicentennial",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        },
+        {
+          "title": "Wikidata Q7889582",
+          "url": "https://www.wikidata.org/wiki/Q7889582",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-780b066770",
+      "category": "news",
+      "title": "The Senegalese Political Party PAI-Rénovation Is Legally Recognized",
+      "summary": "The Senegalese political party PAI-Rénovation is legally recognized, becoming the third legal party in the country.",
+      "quality": "single-source",
+      "date": "1976-08-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-08-14"
+        },
+        {
+          "label": "Byline",
+          "value": "August 14, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "African Independence Party – Renewal"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/African_Independence_Party_%E2%80%93_Renewal",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-0ec0458ddd",
+      "category": "news",
+      "title": "Darryl Sittler Scores the Winning Goal in the 1976 Canada Cup",
+      "summary": "Darryl Sittler scores the winning goal in the 1976 Canada Cup for Canada to win over Czechoslovakia in overtime, to win the first Canada Cup in ice hockey.",
+      "quality": "verified",
+      "date": "1976-09-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-09-15"
+        },
+        {
+          "label": "Byline",
+          "value": "September 15, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "1976 Canada Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1976_Canada_Cup",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        },
+        {
+          "title": "Wikidata Q1031949",
+          "url": "https://www.wikidata.org/wiki/Q1031949",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-00e724b3ec",
+      "category": "news",
+      "title": "The Copyright Act of 1976 Extends Copyright Duration",
+      "summary": "The Copyright Act of 1976 extends copyright duration for an additional 19 years in the United States.",
+      "quality": "single-source",
+      "date": "1976-10-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-10-19"
+        },
+        {
+          "label": "Byline",
+          "value": "October 19, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "Copyright Act of 1976"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Copyright_Act_of_1976",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-6f475a8c1e",
+      "category": "news",
+      "title": "Microsoft Is Officially Registered",
+      "summary": "Microsoft is officially registered with the Office of the Secretary of the State of New Mexico.",
+      "quality": "single-source",
+      "date": "1976-11-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-11-26"
+        },
+        {
+          "label": "Byline",
+          "value": "November 26, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "Microsoft"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Microsoft",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1976-de56f60d39",
+      "category": "news",
+      "title": "The Japanese General Election Takes Place",
+      "summary": "The Japanese general election takes place, and the ruling Liberal Democratic Party loses its majority in the 511-member House of Representatives but remains the largest party with 249 seats.",
+      "quality": "verified",
+      "date": "1976-12-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-12-05"
+        },
+        {
+          "label": "Byline",
+          "value": "December 5, 1976 · Wikipedia, events of 1976"
+        },
+        {
+          "label": "About",
+          "value": "1976 Japanese general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1976_Japanese_general_election",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        },
+        {
+          "title": "Wikidata Q1513952",
+          "url": "https://www.wikidata.org/wiki/Q1513952",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

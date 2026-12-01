@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "year": 2013,
+  "topic": "news",
+  "contentVersion": "e81389b994e1",
+  "generatedAt": "2026-11-07T19:29:03.893Z",
+  "artifacts": [
+    {
+      "id": "hl-2013-d592b775bc",
+      "category": "news",
+      "title": "Severe Weather Spawns Eight Tornadoes Across Southern Mississippi and Southwest Alabama Mississippi",
+      "summary": "Severe weather spawns eight tornadoes across southern Mississippi and southwest Alabama, including an EF4 tornado which struck the city of Hattiesburg, Mississippi.",
+      "quality": "verified",
+      "date": "2013-02-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-02-10"
+        },
+        {
+          "label": "Byline",
+          "value": "February 10, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "2013 Hattiesburg tornado"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2013_Hattiesburg_tornado",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q4629402",
+          "url": "https://www.wikidata.org/wiki/Q4629402",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-c15fcba2ea",
+      "category": "news",
+      "title": "The European Union Agrees to a €10 Billion Economic Bailout for Cyprus",
+      "summary": "2012–13 Cypriot financial crisis: The European Union agrees to a €10 billion economic bailout for Cyprus. The bailout loan will be equally split between the European Financial Stabilisation Mechanism, the European Financial Stability Facility, and the International Monetary Fund. The deal precipitates a banking crisis in the island nation.",
+      "quality": "single-source",
+      "date": "2013-03-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-03-25"
+        },
+        {
+          "label": "Byline",
+          "value": "March 25, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "2012–2013 Cypriot financial crisis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2012%E2%80%932013_Cypriot_financial_crisis",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-6e460f29dc",
+      "category": "news",
+      "title": "Nicolás Maduro Declared Winner",
+      "summary": "Venezuelan presidential election: Nicolás Maduro is declared winner with a narrow victory over his opponent Henrique Capriles Radonski. Protests continue to October.",
+      "quality": "partial",
+      "date": "2013-04-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-04-13"
+        },
+        {
+          "label": "Byline",
+          "value": "April 13, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "2013 Venezuelan presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2013_Venezuelan_presidential_election",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q6415351",
+          "url": "https://www.wikidata.org/wiki/Q6415351",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-27823f4e8a",
+      "category": "news",
+      "title": "Social Website Multiply Ceases Operations",
+      "summary": "Social website Multiply, based at this time in Indonesia, ceases operations.",
+      "quality": "single-source",
+      "date": "2013-05-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-05-31"
+        },
+        {
+          "label": "Byline",
+          "value": "May 31, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "Multiply (website)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Multiply_(website)",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-c2ff562f55",
+      "category": "news",
+      "title": "Kevin Rudd Defeats Julia Gillard",
+      "summary": "Kevin Rudd defeats Julia Gillard in an Australian Labor Party leadership ballot and consequently becomes Prime Minister of Australia, three years after Gillard replaced Rudd.",
+      "quality": "verified",
+      "date": "2013-06-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-06-26"
+        },
+        {
+          "label": "Byline",
+          "value": "June 26, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "June 2013 Australian Labor Party leadership spill"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/June_2013_Australian_Labor_Party_leadership_spill",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q16258920",
+          "url": "https://www.wikidata.org/wiki/Q16258920",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-53b6ae2ea6",
+      "category": "news",
+      "title": "Philippe Sworn in as King of the Belgians",
+      "summary": "Philippe is sworn in as King of the Belgians, following the abdication of his father, Albert II.",
+      "quality": "single-source",
+      "date": "2013-07-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-07-21"
+        },
+        {
+          "label": "Byline",
+          "value": "July 21, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "Philippe of Belgium"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-aa1bcdad2b",
+      "category": "news",
+      "title": "All-Time Most Expensive Public School in Norway, Kuben Upper Secondary School, Opens",
+      "summary": "All-time most expensive public school in Norway, Kuben Upper Secondary School, opens.",
+      "quality": "single-source",
+      "date": "2013-08-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-08-19"
+        },
+        {
+          "label": "Byline",
+          "value": "August 19, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "Kuben Upper Secondary School"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kuben_Upper_Secondary_School",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-25a457aa31",
+      "category": "news",
+      "title": "The 2013 Colorado Floods Begin",
+      "summary": "|September 8]] – The 2013 Colorado floods begin, resulting from heavy rain in the Colorado River Basin.",
+      "quality": "partial",
+      "date": "2013-09-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-09-09"
+        },
+        {
+          "label": "Byline",
+          "value": "September 9, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "2013 Colorado floods"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2013_Colorado_floods",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        },
+        {
+          "title": "Wikidata Q14915752",
+          "url": "https://www.wikidata.org/wiki/Q14915752",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-68d3584d28",
+      "category": "news",
+      "title": "Saudi Arabia Rejects a Seat on the United Nations Security Council",
+      "summary": "Saudi Arabia rejects a seat on the United Nations Security Council, making it the first country to reject a seat on the Security Council. Jordan takes the seat on December 6.",
+      "quality": "single-source",
+      "date": "2013-10-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-10-18"
+        },
+        {
+          "label": "Byline",
+          "value": "October 18, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "United Nations Security Council"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations_Security_Council",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2013-f917b926f3",
+      "category": "news",
+      "title": "Three Studies of Lucian Freud Sells for US$142.4 Million",
+      "summary": "Three Studies of Lucian Freud, a series of portraits of Lucian Freud by the British painter Francis Bacon, sells for US$142.4 million in a New York City auction, setting a world record for an auctioned work of art.",
+      "quality": "single-source",
+      "date": "2013-11-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2013-11-12"
+        },
+        {
+          "label": "Byline",
+          "value": "November 12, 2013 · Wikipedia, events of 2013"
+        },
+        {
+          "label": "About",
+          "value": "Francis Bacon (artist)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Francis_Bacon_(artist)",
+      "sources": [
+        {
+          "title": "2013 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:29:04.899Z"
+        }
+      ]
+    }
+  ]
+}

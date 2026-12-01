@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "year": 1946,
+  "topic": "people",
+  "contentVersion": "f6300c08afd0",
+  "generatedAt": "2026-11-07T19:10:30.786Z",
+  "artifacts": [
+    {
+      "id": "wd-q9317",
+      "category": "people",
+      "title": "John Maynard Keynes",
+      "summary": "John Maynard Keynes, 1st Baron Keynes ( KAYNZ; 5 June 1883 – 21 April 1946), was an English economist. His writings formed the basis for the school of thought known as Keynesian economics, as well as its various offshoots. Originally trained in mathematics, he built on and refined earlier work on the causes of business cycles.",
+      "quality": "verified",
+      "date": "1946-04-21",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-04-21"
+        },
+        {
+          "label": "Born",
+          "value": "1883"
+        },
+        {
+          "label": "Known as",
+          "value": "British economist (1883–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/John_Maynard_Keynes_%281929%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "John Maynard Keynes",
+          "rights": "Public domain · Unknown, dedicated to Bettmann Archive",
+          "source": {
+            "title": "File:John_Maynard_Keynes_(1929).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Maynard_Keynes_(1929).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_Maynard_Keynes",
+      "sources": [
+        {
+          "title": "Wikidata Q9317",
+          "url": "https://www.wikidata.org/wiki/Q9317",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "John Maynard Keynes – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Maynard_Keynes",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q42511",
+      "category": "people",
+      "title": "H. G. Wells",
+      "summary": "Herbert George Wells (21 September 1866 – 13 August 1946) was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories. His non-fiction output included works of social commentary, politics, history, popular science, satire, biography, and autobiography.",
+      "quality": "verified",
+      "date": "1946-08-13",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-08-13"
+        },
+        {
+          "label": "Born",
+          "value": "1866"
+        },
+        {
+          "label": "Known as",
+          "value": "English writer (1866–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/H.G._Wells_by_Beresford.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "H. G. Wells",
+          "rights": "Public domain · George Charles Beresford",
+          "source": {
+            "title": "File:H.G._Wells_by_Beresford.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AH.G._Wells_by_Beresford.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/H._G._Wells",
+      "sources": [
+        {
+          "title": "Wikidata Q42511",
+          "url": "https://www.wikidata.org/wiki/Q42511",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "H. G. Wells – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/H._G._Wells",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q43523",
+      "category": "people",
+      "title": "Gerhart Hauptmann",
+      "summary": "Gerhart Johann Robert Hauptmann (15 November 1862 – 6 June 1946) was a German dramatist and novelist. He is counted among the most important promoters of literary naturalism, though he integrated other styles into his work as well. He received the Nobel Prize in Literature in 1912.",
+      "quality": "verified",
+      "date": "1946-06-06",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-06-06"
+        },
+        {
+          "label": "Born",
+          "value": "1862"
+        },
+        {
+          "label": "Known as",
+          "value": "German dramatist who received the Nobel Prize in Literature in 1912 (1862-1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Gerhart_Hauptmann_nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Gerhart Hauptmann",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Gerhart_Hauptmann_nobel.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGerhart_Hauptmann_nobel.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gerhart_Hauptmann",
+      "sources": [
+        {
+          "title": "Wikidata Q43523",
+          "url": "https://www.wikidata.org/wiki/Q43523",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Gerhart Hauptmann – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gerhart_Hauptmann",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47906",
+      "category": "people",
+      "title": "Hermann Göring",
+      "summary": "Hermann Wilhelm Göring (or Goering; 12 January 1893 – 15 October 1946) was a German politician, aviator, military commander, and convicted war criminal. He was one of the most powerful figures in the Nazi Party, which controlled Germany from 1933 to 1945. He also served as Oberbefehlshaber der Luftwaffe (Supreme Commander of the Air Force), a position he held until the final days of the regime.",
+      "quality": "verified",
+      "date": "1946-10-15",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-10-15"
+        },
+        {
+          "label": "Born",
+          "value": "1893"
+        },
+        {
+          "label": "Known as",
+          "value": "German Nazi politician, military leader, and convicted war criminal (1893–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Hermann_Goering_-_Nuremberg_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Hermann Göring",
+          "rights": "Public domain · Charles Alexander, Office of the United States Chief of Counsel",
+          "source": {
+            "title": "File:Hermann_Goering_-_Nuremberg_2_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHermann_Goering_-_Nuremberg_2_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring",
+      "sources": [
+        {
+          "title": "Wikidata Q47906",
+          "url": "https://www.wikidata.org/wiki/Q47906",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Hermann Göring – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q101886",
+      "category": "people",
+      "title": "Joachim von Ribbentrop",
+      "summary": "Ulrich Friedrich-Wilhelm Joachim von Ribbentrop (30 April 1893 – 16 October 1946) was a German politician, diplomat, and war criminal who served as Minister of Foreign Affairs of Nazi Germany from 1938 to 1945. Ribbentrop first came to Adolf Hitler's notice as a well-travelled businessman with more knowledge of the outside world than most senior Nazis and as a perceived authority on foreign affairs. He offered his house Schloss Fuschl for the secret meetings in January 1933 that resulted in Hitler's appointment as Chancellor of Germany.",
+      "quality": "verified",
+      "date": "1946-10-16",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-10-16"
+        },
+        {
+          "label": "Born",
+          "value": "1893"
+        },
+        {
+          "label": "Known as",
+          "value": "German Foreign Minister of Nazi Germany (1893–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bundesarchiv_Bild_183-H04810%2C_Joachim_von_Ribbentrop_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Joachim von Ribbentrop",
+          "rights": "CC BY-SA 3.0 de · Unknown author Unknown author",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_183-H04810,_Joachim_von_Ribbentrop_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-H04810%2C_Joachim_von_Ribbentrop_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Joachim_von_Ribbentrop",
+      "sources": [
+        {
+          "title": "Wikidata Q101886",
+          "url": "https://www.wikidata.org/wiki/Q101886",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Joachim von Ribbentrop – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joachim_von_Ribbentrop",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q131374",
+      "category": "people",
+      "title": "Alexander Alekhine",
+      "summary": "Alexander Alexandrovich Alekhine (31 October [O.S. 19 October] 1892 – March 24, 1946) was a Russian and French chess player and the fourth World Chess Champion, a title he held for two reigns. By the age of 22, Alekhine was already among the strongest chess players in the world. During the 1920s, he won most of the tournaments in which he played.",
+      "quality": "verified",
+      "date": "1946-03-24",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-03-24"
+        },
+        {
+          "label": "Born",
+          "value": "1892"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian-French chess player (1892–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Alexandre_Alekhine_01.jpg/960px-Alexandre_Alekhine_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Alexander Alekhine",
+          "rights": "Public domain · George Grantham Bain Collection (Library of Congress)",
+          "source": {
+            "title": "File:Alexandre_Alekhine_01.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlexandre_Alekhine_01.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alexander_Alekhine",
+      "sources": [
+        {
+          "title": "Wikidata Q131374",
+          "url": "https://www.wikidata.org/wiki/Q131374",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Alexander Alekhine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Alekhine",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q188385",
+      "category": "people",
+      "title": "Gertrude Stein",
+      "summary": "Gertrude Stein (February 3, 1874 – July 27, 1946) was an American novelist, poet, playwright, and art collector. Born in Allegheny, Pennsylvania (now part of Pittsburgh), and raised in Oakland, California, Stein moved to Paris in 1903, and made France her home for the remainder of her life. She hosted a Paris salon, where the leading figures of modernism in literature and art, such as Pablo Picasso, Ernest Hemingway, F. Scott Fitzgerald, Sinclair Lewis, Ezra Pound, Sherwood Anderson and Henri Matisse, would meet.",
+      "quality": "verified",
+      "date": "1946-07-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-07-27"
+        },
+        {
+          "label": "Born",
+          "value": "1874"
+        },
+        {
+          "label": "Known as",
+          "value": "American author (1874–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gertrude_Stein_1935-01-04.jpg/960px-Gertrude_Stein_1935-01-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gertrude Stein",
+          "rights": "Public domain · Carl Van Vechten",
+          "source": {
+            "title": "File:Gertrude_Stein_1935-01-04.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGertrude_Stein_1935-01-04.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gertrude_Stein",
+      "sources": [
+        {
+          "title": "Wikidata Q188385",
+          "url": "https://www.wikidata.org/wiki/Q188385",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Gertrude Stein – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gertrude_Stein",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q133544",
+      "category": "people",
+      "title": "John Logie Baird",
+      "summary": "John Logie Baird (13 August 1888 – 14 June 1946) was a Scottish inventor, electrical engineer and innovator who demonstrated the world's first mechanical television system on 26 January 1926. He went on to invent the first publicly demonstrated colour television system and the first viable purely electronic colour television picture tube. In 1928, the Baird Television Development Company achieved the first transatlantic television transmission.",
+      "quality": "verified",
+      "date": "1946-06-14",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-06-14"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "Scottish inventor, demonstrating the world's first working television (1888–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/John_Logie_Baird_in_1917.jpg/960px-John_Logie_Baird_in_1917.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "John Logie Baird",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:John_Logie_Baird_in_1917.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Logie_Baird_in_1917.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_Logie_Baird",
+      "sources": [
+        {
+          "title": "Wikidata Q133544",
+          "url": "https://www.wikidata.org/wiki/Q133544",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "John Logie Baird – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Logie_Baird",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q229828",
+      "category": "people",
+      "title": "Mikhail Ivanovich Kalinin",
+      "summary": "Mikhail Ivanovich Kalinin (Russian: Михаил Иванович Калинин, IPA: [mʲɪxɐˈ(j)iɫ kɐˈlʲinʲɪn] ; 19 November [O.S. 7 November] 1875 – 3 June 1946) was a Soviet politician and Russian Old Bolshevik revolutionary who served as the head of state of the Soviet Union from 1919 until his resignation in 1946. (This position was largely ceremonial, with actual power residing with Communist Party leader Joseph Stalin.) From 1926 until his death, he was a member of the Politburo of the All-Union Communist Party (Bolsheviks). Born to a peasant family, Kalinin worked as a metal worker in Saint Petersburg and took part in the 1905 Russian Revolution as an early member of the Bolsheviks.",
+      "quality": "verified",
+      "date": "1946-06-03",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-06-03"
+        },
+        {
+          "label": "Born",
+          "value": "1875"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet politician (1875–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD_%281940%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mikhail Kalinin",
+          "rights": "Public domain · Fyodor Kislov / TASS",
+          "source": {
+            "title": "File:Михаил_Калинин_(1940).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD_(1940).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mikhail_Kalinin",
+      "sources": [
+        {
+          "title": "Wikidata Q229828",
+          "url": "https://www.wikidata.org/wiki/Q229828",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Mikhail Kalinin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Kalinin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76361",
+      "category": "people",
+      "title": "Wilhelm Keitel",
+      "summary": "Wilhelm Bodewin Johann Gustav Keitel (22 September 1882 – 16 October 1946) was a German field marshal who held office as chief of the Oberkommando der Wehrmacht (OKW), the high command of Nazi Germany's armed forces, during World War II. He signed a number of criminal orders and directives that led to numerous war crimes. Keitel's rise to the Wehrmacht high command began with his appointment as the head of the Armed Forces Office at the Reich Ministry of War in 1935. Having taken command of the Wehrmacht in 1938, Adolf Hitler replaced the ministry with the OKW and Keitel became its chief.",
+      "quality": "verified",
+      "date": "1946-10-16",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-10-16"
+        },
+        {
+          "label": "Born",
+          "value": "1882"
+        },
+        {
+          "label": "Known as",
+          "value": "German field marshal (1882–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bundesarchiv_Bild_183-H30220%2C_Wilhelm_Keitel_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Wilhelm Keitel",
+          "rights": "CC BY-SA 3.0 de · Unknown Unknown",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_183-H30220,_Wilhelm_Keitel_(cropped)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-H30220%2C_Wilhelm_Keitel_(cropped)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wilhelm_Keitel",
+      "sources": [
+        {
+          "title": "Wikidata Q76361",
+          "url": "https://www.wikidata.org/wiki/Q76361",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Wilhelm Keitel – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wilhelm_Keitel",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q75849",
+      "category": "people",
+      "title": "Alfred Rosenberg",
+      "summary": "Alfred Ernst Rosenberg (12 January 1893 [O.S. 31 December 1892] – 16 October 1946) was a Baltic German Nazi philosopher and convicted war criminal. Rosenberg was first introduced to Adolf Hitler by Dietrich Eckart, and he held several important posts in the Nazi government. He was the head of the NSDAP Office of Foreign Affairs during the entire rule of Nazi Germany (1933–1945), and led Amt Rosenberg ('Rosenberg's bureau'), an official Nazi body for cultural policy and surveillance, between 1934 and 1945.",
+      "quality": "verified",
+      "date": "1946-10-16",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-10-16"
+        },
+        {
+          "label": "Born",
+          "value": "1893"
+        },
+        {
+          "label": "Known as",
+          "value": "Baltic German architect, Nazi politician and ideologue (1893–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bundesarchiv_Bild_146-1969-067-10%2C_Alfred_Rosenberg.jpg/960px-Bundesarchiv_Bild_146-1969-067-10%2C_Alfred_Rosenberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Alfred Rosenberg",
+          "rights": "CC BY-SA 3.0 de · Unknown author Unknown author",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_146-1969-067-10,_Alfred_Rosenberg.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1969-067-10%2C_Alfred_Rosenberg.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alfred_Rosenberg",
+      "sources": [
+        {
+          "title": "Wikidata Q75849",
+          "url": "https://www.wikidata.org/wiki/Q75849",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Alfred Rosenberg – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfred_Rosenberg",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q152030",
+      "category": "people",
+      "title": "Ion Antonescu",
+      "summary": "Ion Antonescu (14 June [O.S. 2 June] 1882 – 1 June 1946) was a Romanian military officer and marshal who presided over two successive wartime dictatorships as Prime Minister and Conducător during most of World War II. Having been responsible for facilitating the Holocaust in Romania, he was overthrown in 1944, before being tried for war crimes and executed two years later in 1946. A Romanian Army career officer who made his name during the 1907 peasants' revolt and the World War I Romanian campaign, the antisemitic Antonescu sympathised with far-right and fascist politics. He was a military attaché to France and later Chief of the General Staff, briefly serving as Defence Minister in the National Christian cabinet of Octavian Goga as well as the subsequent First Cristea cabinet, in which he also served as Air and Marine Minister.",
+      "quality": "verified",
+      "date": "1946-06-01",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1946-06-01"
+        },
+        {
+          "label": "Born",
+          "value": "1882"
+        },
+        {
+          "label": "Known as",
+          "value": "prime minister of Romania during World War II; self-proclaimed \"Leader\" of the Romanian state between 1940–1944, executed for war crimes (1882–1946)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ion_Antonescu_1941.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ion Antonescu",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Ion_Antonescu_1941.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIon_Antonescu_1941.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ion_Antonescu",
+      "sources": [
+        {
+          "title": "Wikidata Q152030",
+          "url": "https://www.wikidata.org/wiki/Q152030",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:10:41.723Z"
+        },
+        {
+          "title": "Ion Antonescu – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ion_Antonescu",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

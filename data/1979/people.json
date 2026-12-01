@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1979,
+  "topic": "people",
+  "contentVersion": "e3d8017540ac",
+  "generatedAt": "2026-11-07T19:18:29.634Z",
+  "artifacts": [
+    {
+      "id": "wd-q40531",
+      "category": "people",
+      "title": "John Wayne",
+      "summary": "Marion Robert Morrison (May 26, 1907 – June 11, 1979), known professionally as John Wayne, was an American actor. Nicknamed \"Duke\", he became a popular icon through his starring roles in films which were produced during Hollywood's Golden Age, especially in Western and war movies. His career flourished from the silent film era of the 1920s to the American New Wave in the 1970s, as he appeared in a total of 179 film and television productions.",
+      "quality": "verified",
+      "date": "1979-06-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-06-11"
+        },
+        {
+          "label": "Born",
+          "value": "1907"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1907–1979)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/John_Wayne_-_still_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "John Wayne",
+          "rights": "Public domain · Unknown photographer",
+          "source": {
+            "title": "File:John_Wayne_-_still_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Wayne_-_still_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_Wayne",
+      "sources": [
+        {
+          "title": "Wikidata Q40531",
+          "url": "https://www.wikidata.org/wiki/Q40531",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "John Wayne – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Wayne",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q104109",
+      "category": "people",
+      "title": "Mary Pickford",
+      "summary": "Gladys Louise Smith (April 8, 1892 – May 29, 1979), baptised as Gladys Marie Smith, known professionally as Mary Pickford, was a Canadian American film actress and producer. A pioneer in the American film industry with a Hollywood career spanning five decades, Pickford was one of the most popular actresses of the silent film era. Beginning her film career in 1909, Pickford became Hollywood's first millionaire by 1916, and, at the height of her career, had complete creative control of her films and was one of the most recognizable women in the world.",
+      "quality": "verified",
+      "date": "1979-05-29",
+      "country": "CA",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-05-29"
+        },
+        {
+          "label": "Born",
+          "value": "1892"
+        },
+        {
+          "label": "Known as",
+          "value": "Canadian actress and producer (1892–1979)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mary_Pickford_cph.3c17995u.jpg/960px-Mary_Pickford_cph.3c17995u.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mary Pickford",
+          "rights": "Public domain · Rufus Porter Moody",
+          "source": {
+            "title": "File:Mary_Pickford_cph.3c17995u.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMary_Pickford_cph.3c17995u.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mary_Pickford",
+      "sources": [
+        {
+          "title": "Wikidata Q104109",
+          "url": "https://www.wikidata.org/wiki/Q104109",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Mary Pickford – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mary_Pickford",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q14356",
+      "category": "people",
+      "title": "Park Chung-hee",
+      "summary": "Park Chung Hee (14 November 1917 – 26 October 1979) was a South Korean politician and army officer who seized power in the May 16 coup of 1961, and served as the third President of South Korea from 1962 until his assassination in 1979. His regime oversaw a period of intense economic growth and transformation, making Park one of the most consequential leaders in Korean history, although his legacy as a military dictator remains a bitter subject. Before his presidency, Park was the second-highest-ranking officer in the South Korean army.",
+      "quality": "verified",
+      "date": "1979-10-26",
+      "country": "KR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-10-26"
+        },
+        {
+          "label": "Born",
+          "value": "1917"
+        },
+        {
+          "label": "Known as",
+          "value": "3rd President of the Republic of Korea"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Park_Chung_Hee_%28%EB%B0%95%EC%A0%95%ED%9D%AC%29_Presidential_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Park Chung Hee",
+          "rights": "CC BY-SA 2.0 · Korea.net / Korean Culture and Information Service",
+          "source": {
+            "title": "File:Park_Chung_Hee_(박정희)_Presidential_Portrait_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APark_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Park_Chung_Hee",
+      "sources": [
+        {
+          "title": "Wikidata Q14356",
+          "url": "https://www.wikidata.org/wiki/Q14356",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Park Chung Hee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Park_Chung_Hee",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q131355",
+      "category": "people",
+      "title": "Zulfikar Ali Bhutto",
+      "summary": "Zulfikar Ali Bhutto (5 January 1928 – 4 April 1979) was a Pakistani statesman who served as the fourth president of Pakistan from 1971 to 1973, and as the ninth prime minister of Pakistan from 1973 until his overthrow in 1977. He was the founder and first chairman of the Pakistan People's Party (PPP) from 1967 until his execution in 1979. Born in Sindh and educated at the University of Southern California, University of California, Berkeley and the University of Oxford, Bhutto trained as a barrister at Lincoln's Inn before entering politics.",
+      "quality": "verified",
+      "date": "1979-04-04",
+      "country": "PK",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-04-04"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "4th President and 9th Prime Minister of Pakistan (1928–1979)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Z_A_Bhutto_%28President_of_Pakistan%29.jpg/960px-Z_A_Bhutto_%28President_of_Pakistan%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Zulfikar Ali Bhutto",
+          "rights": "Public domain · Unknown photographer. Office of President Zulfikar Ali Bhutto.",
+          "source": {
+            "title": "File:Z_A_Bhutto_(President_of_Pakistan).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AZ_A_Bhutto_(President_of_Pakistan).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zulfikar_Ali_Bhutto",
+      "sources": [
+        {
+          "title": "Wikidata Q131355",
+          "url": "https://www.wikidata.org/wiki/Q131355",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Zulfikar Ali Bhutto – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zulfikar_Ali_Bhutto",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q155786",
+      "category": "people",
+      "title": "Dennis Gabor",
+      "summary": "Dennis Gabor (5 June 1900 – 9 February 1979) was a Hungarian-British physicist who received the Nobel Prize in Physics in 1971 for his invention of holography. He obtained British citizenship in 1946 and spent most of his life in England.",
+      "quality": "partial",
+      "date": "1979-02-08",
+      "country": "HU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-02-08"
+        },
+        {
+          "label": "Born",
+          "value": "1900"
+        },
+        {
+          "label": "Known as",
+          "value": "Nobel Prize-winning physicist and inventor of holography"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dennis_Gabor_1971b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Dennis Gabor",
+          "rights": "Public domain · Keystone",
+          "source": {
+            "title": "File:Dennis_Gabor_1971b.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADennis_Gabor_1971b.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dennis_Gabor",
+      "sources": [
+        {
+          "title": "Wikidata Q155786",
+          "url": "https://www.wikidata.org/wiki/Q155786",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Dennis Gabor – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dennis_Gabor",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q60030",
+      "category": "people",
+      "title": "Herbert Marcuse",
+      "summary": "Herbert Marcuse (mar-KOO-zə; July 19, 1898 – July 29, 1979) was a German and American philosopher, social critic, and political theorist, associated with the Frankfurt School of critical theory. Born in Berlin, Marcuse studied at the Friedrich Wilhelm University of Berlin and then at the University of Freiburg, where he received his PhD under the supervision of Martin Heidegger. He was a prominent figure in the Frankfurt-based Institute for Social Research, which later became known as the Frankfurt School.",
+      "quality": "verified",
+      "date": "1979-07-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-07-29"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "German philosopher, sociologist, and political theorist (1898–1979)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Herbert_Marcuse_in_Newton%2C_Massachusetts_1955_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Herbert Marcuse",
+          "rights": "CC BY-SA 3.0 · Copyright holder: Marcuse family, represented by Harold Marcuse",
+          "source": {
+            "title": "File:Herbert_Marcuse_in_Newton,_Massachusetts_1955_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHerbert_Marcuse_in_Newton%2C_Massachusetts_1955_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Herbert_Marcuse",
+      "sources": [
+        {
+          "title": "Wikidata Q60030",
+          "url": "https://www.wikidata.org/wiki/Q60030",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Herbert Marcuse – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Herbert_Marcuse",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q184563",
+      "category": "people",
+      "title": "Shinichiro Tomonaga",
+      "summary": "Shinichiro Tomonaga (朝永 振一郎, Tomonaga Shin'ichirō; March 31, 1906 – July 8, 1979), usually cited as Sin-Itiro Tomonaga in English, was a Japanese physicist. He shared the 1965 Nobel Prize in Physics with Richard Feynman and Julian Schwinger \"for their fundamental work in quantum electrodynamics (QED), with deep-ploughing consequences for the physics of elementary particles\".",
+      "quality": "verified",
+      "date": "1979-07-08",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-07-08"
+        },
+        {
+          "label": "Born",
+          "value": "1906"
+        },
+        {
+          "label": "Known as",
+          "value": "Japanese physicist (1906-1979)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tomonaga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Shin'ichirō Tomonaga",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Tomonaga.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATomonaga.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Shin'ichir%C5%8D_Tomonaga",
+      "sources": [
+        {
+          "title": "Wikidata Q184563",
+          "url": "https://www.wikidata.org/wiki/Q184563",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Shin'ichirō Tomonaga – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shin'ichir%C5%8D_Tomonaga",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q11237",
+      "category": "people",
+      "title": "Nelson Rockefeller",
+      "summary": "Nelson Aldrich Rockefeller (July 8, 1908 – January 26, 1979) was the 41st vice president of the United States, serving from 1974 to 1977 under President Gerald Ford. A member of the Republican Party and the wealthy Rockefeller family, he was the 49th governor of New York from 1959 to 1973. He was the leader of the moderate faction of his party, known as the Rockefeller Republicans.",
+      "quality": "verified",
+      "date": "1979-01-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-01-26"
+        },
+        {
+          "label": "Born",
+          "value": "1908"
+        },
+        {
+          "label": "Known as",
+          "value": "Vice President of the United States from 1974 to 1977"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Nelson_Rockefeller.jpg/960px-Nelson_Rockefeller.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Nelson Rockefeller",
+          "rights": "Public domain · White House",
+          "source": {
+            "title": "File:Nelson_Rockefeller.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANelson_Rockefeller.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nelson_Rockefeller",
+      "sources": [
+        {
+          "title": "Wikidata Q11237",
+          "url": "https://www.wikidata.org/wiki/Q11237",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Nelson Rockefeller – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nelson_Rockefeller",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47878",
+      "category": "people",
+      "title": "Sid Vicious",
+      "summary": "John Simon Ritchie (born Simon John Ritchie; 10 May 1957 – 2 February 1979), known professionally as Sid Vicious, was an English musician, best known as the second bassist for the punk rock band Sex Pistols. After his death in 1979 at the age of 21, he remained an icon of the punk subculture; one of his friends noted that he embodied \"everything in punk that was dark, decadent and nihilistic\".",
+      "quality": "verified",
+      "date": "1979-02-02",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-02-02"
+        },
+        {
+          "label": "Born",
+          "value": "1957"
+        },
+        {
+          "label": "Known as",
+          "value": "English bassist (1957–1979)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sid_Vicious_1978_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Sid Vicious",
+          "rights": "CC BY 2.0 · Chicago Art Department c/o: L. Schorr",
+          "source": {
+            "title": "File:Sid_Vicious_1978_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASid_Vicious_1978_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sid_Vicious",
+      "sources": [
+        {
+          "title": "Wikidata Q47878",
+          "url": "https://www.wikidata.org/wiki/Q47878",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Sid Vicious – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sid_Vicious",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q50713",
+      "category": "people",
+      "title": "Jean Renoir",
+      "summary": "Jean Renoir (15 September 1894 – 12 February 1979) was a French filmmaker, actor, producer and author. His La Grande Illusion (1937) and The Rules of the Game (1939) are often cited by critics as among the greatest films ever made. In 2002, he was ranked fourth on the BFI's Sight & Sound poll of the greatest directors.",
+      "quality": "verified",
+      "date": "1979-02-12",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-02-12"
+        },
+        {
+          "label": "Born",
+          "value": "1894"
+        },
+        {
+          "label": "Known as",
+          "value": "French film director and screenwriter (1894–1979)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Jean_Renoir_%281959%29.tif/lossy-page1-960px-Jean_Renoir_%281959%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jean Renoir",
+          "rights": "Public domain · Unknown Unknown",
+          "source": {
+            "title": "File:Jean_Renoir_(1959).tif",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJean_Renoir_(1959).tif",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jean_Renoir",
+      "sources": [
+        {
+          "title": "Wikidata Q50713",
+          "url": "https://www.wikidata.org/wiki/Q50713",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Jean Renoir – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean_Renoir",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q181665",
+      "category": "people",
+      "title": "Agostinho Neto",
+      "summary": "António Agostinho Neto Kilamba (17 September 1922 – 10 September 1979) was an Angolan communist revolutionary, politician and poet. He served as the first president of Angola from 1975 to 1979, after leading the Popular Movement for the Liberation of Angola (MPLA) during the war for independence. He led the MPLA during the beginning of the Angolan Civil War, which began in 1975 and lasted until 2002.",
+      "quality": "verified",
+      "date": "1979-09-10",
+      "country": "AO",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-09-10"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Angola (1975-1979)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/President_MPLA%2C_heer_Neto_door_Den_Uyl_ontvangen_premier_Den_Uyl_en_A_Neto_%28r%29%2C_Bestanddeelnr_927-8518_%28cropped%29.jpg/960px-President_MPLA%2C_heer_Neto_door_Den_Uyl_ontvangen_premier_Den_Uyl_en_A_Neto_%28r%29%2C_Bestanddeelnr_927-8518_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Agostinho Neto",
+          "rights": "CC0 · Rob Mieremet / Anefo",
+          "source": {
+            "title": "File:President_MPLA,_heer_Neto_door_Den_Uyl_ontvangen_premier_Den_Uyl_en_A_Neto_(r),_Bestanddeelnr_927-8518_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APresident_MPLA%2C_heer_Neto_door_Den_Uyl_ontvangen_premier_Den_Uyl_en_A_Neto_(r)%2C_Bestanddeelnr_927-8518_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Agostinho_Neto",
+      "sources": [
+        {
+          "title": "Wikidata Q181665",
+          "url": "https://www.wikidata.org/wiki/Q181665",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Agostinho Neto – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agostinho_Neto",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q234145",
+      "category": "people",
+      "title": "Giulio Natta",
+      "summary": "Giulio Natta (26 February 1903 – 2 May 1979) was an Italian chemical engineer and Nobel laureate. Natta's work at Politecnico di Milano led to the improvement of earlier work by Karl Ziegler and to the development of the Ziegler–Natta catalyst. The discoveries of Natta and Ziegler revolutionized polymer science by enabling the low-pressure, stereospecific polymerization of olefins, particularly propylene, into highly ordered, crystalline structures (isotactic polypropylene).",
+      "quality": "verified",
+      "date": "1979-05-02",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1979-05-02"
+        },
+        {
+          "label": "Born",
+          "value": "1903"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian chemist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Giulio_Natta_1960s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Giulio Natta",
+          "rights": "Public domain · Unknown (Mondadori Publishers)",
+          "source": {
+            "title": "File:Giulio_Natta_1960s.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGiulio_Natta_1960s.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Giulio_Natta",
+      "sources": [
+        {
+          "title": "Wikidata Q234145",
+          "url": "https://www.wikidata.org/wiki/Q234145",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:18:31.984Z"
+        },
+        {
+          "title": "Giulio Natta – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Giulio_Natta",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

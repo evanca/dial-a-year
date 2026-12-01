@@ -1,0 +1,180 @@
+/* Object looks, part 1: polaroid (people), record sleeve (music), VHS
+   (movies). The mystery case file and sighting report are in
+   artifact-mystery.css.
+   Text on an object always sits on that object's own fill. */
+.artifact-panel[data-topic="music"] { --hero-w: 400px; --hero-aspect: 1; }
+.artifact-panel[data-topic="events"] { --hero-w: 540px; --hero-aspect: 1.15; }
+.artifact-panel[data-topic="movies"] { --hero-w: 300px; --hero-aspect: 0.58; }
+.artifact-panel[data-topic="prices"] { --hero-w: 300px; --hero-aspect: 0.75; }
+.artifact-panel[data-topic="news"] { --hero-w: 420px; --hero-aspect: 0.95; }
+.artifact-panel[data-topic="mystery"] { --hero-w: 340px; --hero-aspect: 0.86; }
+
+.obj p, .obj h3 { margin: 0; }
+.obj h3:focus { outline: none; }
+.obj-date { font: 600 16px/1.2 var(--font-date); font-variant-numeric: lining-nums; color: var(--color-paper-muted); }
+.obj-line { font: 15px/1.35 var(--font-read); color: var(--color-paper-muted); }
+.obj-hero .obj-date { font-size: 19px; }
+
+/* Polaroid */
+.obj-polaroid .obj-front { background: var(--color-polaroid); padding: 8% 8% 9%; }
+.polaroid-photo, .postcard-photo, .vhs-poster, .clipping-photo, .sighting-photo { position: relative; overflow: hidden; background: #1d1519; }
+/* Paper-coloured placeholder while the mirrored image loads.
+   vhs-poster keeps its dark background (the VHS case look is correct there). */
+.polaroid-photo.is-loading { background: var(--color-polaroid); }
+/* Images fade in after they load; reduced motion handled by JS (attachFade
+   is a no-op when reduced is true), so transitions run only when motion is on. */
+:is(.polaroid-photo, .postcard-photo, .vhs-poster, .clipping-photo, .sighting-photo) img,
+.spotify-art img { transition: opacity 350ms ease; }
+:is(.polaroid-photo.is-loading, .postcard-photo.is-loading, .vhs-poster.is-loading,
+  .clipping-photo.is-loading, .sighting-photo.is-loading) img,
+.spotify-art.is-loading img { opacity: 0; }
+.polaroid-photo { aspect-ratio: 1; }
+:is(.polaroid-photo, .postcard-photo, .vhs-poster, .clipping-photo, .sighting-photo) img {
+  display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%;
+  filter: grayscale(1) sepia(0.5) contrast(1.18) brightness(0.86);
+}
+:is(.polaroid-photo, .postcard-photo, .vhs-poster)::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(160deg, rgba(107, 63, 176, 0.42), transparent 48%, rgba(236, 81, 9, 0.3));
+  box-shadow: inset 0 0 36px rgba(10, 4, 8, 0.75); mix-blend-mode: overlay;
+}
+/* No photo (src/artifacts/no-photo.js): a light print with the person's
+   monogram inside an oval cameo line, never a black box. */
+div.no-photo {
+  --np-ink: #5a2e22; display: grid; place-items: center; container-type: inline-size;
+  background:
+    radial-gradient(ellipse 40% 36% at 50% 47%, transparent 97%, rgba(90, 46, 34, 0.45) 98% 99.5%, transparent 100%),
+    radial-gradient(ellipse 75% 70% at 45% 35%, #f4e8d0, #dcc6a0 85%);
+}
+.no-photo::after { display: none; }
+.no-photo__mark::before {
+  content: attr(data-initials); display: block;
+  font: 400 clamp(22px, 34cqi, 72px)/1 var(--font-super, Georgia, serif); letter-spacing: 0.04em; color: rgba(90, 46, 34, 0.82);
+}
+.polaroid-name { font: 17px/1.25 var(--font-hand); margin-top: 10px !important; }
+.obj-hero .polaroid-name { font-size: 26px; margin-top: 16px !important; }
+.obj-hero.obj-polaroid .obj-line { margin-top: 4px; }
+
+/* Record sleeve: generated cover art; the vinyl slides out on hover. */
+.obj-sleeve .obj-front { position: relative; aspect-ratio: 1; box-shadow: none; }
+.sleeve-art {
+  position: absolute; inset: 0; z-index: 1; background-color: var(--ground);
+  box-shadow: var(--shadow-obj), inset 0 0 0 1px rgba(0, 0, 0, 0.4), inset 0 0 40px rgba(0, 0, 0, 0.55);
+}
+.sleeve-art::after {
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 50%, transparent 41%, rgba(255, 240, 210, 0.16) 42%, transparent 44.5%);
+}
+.art-sunburst { background-image: repeating-conic-gradient(from 0deg at 50% 115%, var(--ink) 0 5deg, transparent 5deg 11deg); }
+.art-stripes { background-image: repeating-linear-gradient(-32deg, var(--ink) 0 12px, transparent 12px 30px); }
+.art-halftone { background-image: radial-gradient(circle, var(--ink) 34%, transparent 37%); background-size: 13px 13px; }
+.art-grid {
+  background-image:
+    radial-gradient(circle at 50% 46%, var(--ink) 0 21%, transparent 21.5%),
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--ink) 70%, transparent) 0 2px, transparent 2px 22px),
+    repeating-linear-gradient(0deg, color-mix(in srgb, var(--ink) 70%, transparent) 0 2px, transparent 2px 22px);
+}
+.art-moon {
+  background-image:
+    radial-gradient(circle at 57% 38%, var(--ground) 0 21%, transparent 21.5%),
+    radial-gradient(circle at 48% 44%, var(--ink) 0 23%, transparent 23.5%),
+    radial-gradient(circle, color-mix(in srgb, var(--ink) 55%, transparent) 1px, transparent 1.5px);
+  background-size: auto, auto, 23px 23px;
+}
+.vinyl {
+  position: absolute; z-index: 0; top: 3%; right: -2%; width: 94%; aspect-ratio: 1; border-radius: 50%;
+  background:
+    radial-gradient(circle, #ec5109 0 15%, #151313 15.5% 17%, transparent 17.5%),
+    repeating-radial-gradient(circle, #141112 0 2px, #231e20 2px 3px);
+  box-shadow: 4px 8px 16px rgba(0, 0, 0, 0.55);
+  translate: 12% 0; transition: translate 260ms var(--ease-out);
+}
+button.obj:hover .vinyl, .obj-hero .vinyl { translate: 22% 0; }
+.obj-hero.obj-sleeve { margin-right: 18%; }
+.sleeve-label {
+  position: absolute; z-index: 2; left: 7%; right: 7%; bottom: 7%; padding: 7px 10px 8px;
+  background: var(--color-paper); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+.sleeve-title {
+  /* Never clamped: a long title wraps whole, so wider text spacing loses
+     none of it (WCAG 1.4.12). A span in a cell (fronts.js), so block. */
+  display: block; margin: 0; font: 700 15px/1.2 var(--font-read);
+}
+.sleeve-artist { display: block; font: 15px/1.25 var(--font-read); color: var(--color-paper-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.obj-hero .sleeve-title { font-size: 24px; }
+.obj-hero .sleeve-artist { font-size: 17px; }
+.obj-hero .sleeve-label { padding: 12px 16px 14px; }
+.sticker {
+  position: absolute; z-index: 2; top: 6%; left: 6%; padding: 3px 9px;
+  background: var(--color-sticker); color: var(--color-paper-ink); border-radius: 999px; rotate: -6deg;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+.sticker-type { left: auto; right: 6%; rotate: 5deg; background: var(--color-paper); font: 700 15px/1.2 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; }
+
+/* Spotify cover art: the cover is the sleeve, whole and square, as
+   Spotify serves it (no filter, overlay or crop; corners rounded 4px). The
+   label, date, type and the full Spotify logo (at least 70px) sit on a
+   paper slip under it, never on it. The hero's cover links to Spotify.
+   assets/licenses.md, "Spotify cover art". */
+.obj-sleeve .obj-front:has(.sleeve-cover) { aspect-ratio: auto; display: grid; gap: 10px; align-content: start; }
+.sleeve-cover { position: relative; }
+.sleeve-cover .vinyl { z-index: 0; }
+.spotify-art {
+  position: relative; z-index: 1; display: block; aspect-ratio: 1; border-radius: 4px; overflow: hidden;
+  background: #140c12; box-shadow: var(--shadow-obj);
+}
+.spotify-art img { display: block; width: 100%; height: 100%; object-fit: contain; filter: none; }
+.sleeve-slip {
+  position: relative; z-index: 2; display: grid; gap: 6px; padding: 8px 10px 9px;
+  background: var(--color-paper); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+.sleeve-slip .sleeve-label { position: static; padding: 0; background: none; box-shadow: none; }
+.sleeve-slip__meta { display: flex; align-items: center; gap: 10px; }
+.sleeve-slip__type { font: 700 14px/1.2 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-paper-muted); }
+.obj-hero .sleeve-slip { padding: 12px 16px 14px; gap: 8px; }
+.sleeve-slip__meta { flex-wrap: wrap; row-gap: 4px; }
+.sleeve-slip__meta .obj-date { white-space: nowrap; }
+/* Nothing sits on the cover and it is not tilted: the pin moves to the
+   slip, and the object hangs straight (also while it drops in). */
+/* The panel's lamp (a fixed screen-blend layer, artifact-panel.css) is
+   never over a cover: an object with a cover is lifted above it. The rest
+   of the panel keeps the lamp as it is. */
+.obj:has(.sleeve-cover) { --r: 0deg !important; z-index: 1; }
+.obj:has(.sleeve-cover) > .pin { display: none; }
+.sleeve-slip::before {
+  content: ""; position: absolute; z-index: 3; top: -9px; left: calc(50% - 9px); width: 18px; height: 18px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.75) 0 12%, var(--pin) 34%, color-mix(in srgb, var(--pin) 55%, #000) 100%);
+  box-shadow: 3px 5px 4px rgba(0, 0, 0, 0.55);
+}
+/* The slip makes the hero taller than its square. */
+.stage-hero:has(.sleeve-cover) > .obj { width: min(var(--hero-w), 100%, calc((100dvh - 290px - var(--bar-room, 0px)) * var(--hero-aspect))); }
+
+/* VHS sleeve */
+.obj-vhs .obj-front {
+  position: relative; aspect-ratio: 0.58; display: flex; flex-direction: column; overflow: hidden;
+  background: #120a14; border: 1px solid #2a1c2c;
+}
+.vhs-art, .vhs-poster { position: relative; flex: 1 1 58%; }
+.vhs-art { background: radial-gradient(ellipse at 50% 120%, hsl(var(--hue) 70% 32%), hsl(var(--hue) 55% 12%) 70%); }
+.vhs-art::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18%;
+  background: linear-gradient(#ec5109 0 25%, #ffb066 25% 50%, #eb38d3 50% 75%, #6b3fb0 75%);
+}
+.vhs-moon {
+  position: absolute; top: 14%; left: 50%; width: 38%; aspect-ratio: 1; translate: -50% 0; border-radius: 50%;
+  background: radial-gradient(circle at 40% 38%, #fff3d6, #f2c98a 70%); box-shadow: 0 0 30px 8px rgba(255, 176, 102, 0.45);
+}
+.vhs-hills {
+  position: absolute; left: -10%; right: -10%; bottom: 17%; height: 34%;
+  background:
+    radial-gradient(ellipse 40% 60% at 22% 100%, #07030a 98%, transparent 100%),
+    radial-gradient(ellipse 45% 75% at 72% 100%, #07030a 98%, transparent 100%);
+}
+.vhs-title {
+  padding: 12px 12px 4px; font: 400 19px/1.1 var(--font-super); letter-spacing: 0.04em; color: #f2e6cc;
+  text-shadow: 0 0 12px rgba(235, 56, 211, 0.6);
+}
+.obj-hero .vhs-title { font-size: 32px; padding: 18px 18px 6px; }
+.obj-vhs .sticker { top: auto; bottom: 10px; left: auto; right: 10px; }
+.vhs-line { padding: 2px 18px 52px; color: #d9c9a8; }
+.obj-vhs:not(.obj-hero) .obj-front { padding-bottom: 46px; }

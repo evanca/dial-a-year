@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1964,
+  "topic": "movies",
+  "contentVersion": "f00a4cbea7cf",
+  "generatedAt": "2026-11-07T19:14:26.074Z",
+  "artifacts": [
+    {
+      "id": "tmdb-10299",
+      "category": "movies",
+      "horror": true,
+      "title": "Hush... Hush, Sweet Charlotte",
+      "summary": "An aging, reclusive Southern belle plagued by a horrifying family secret descends into madness after the arrival of a lost relative.",
+      "quality": "single-source",
+      "date": "1964-12-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Aldrich"
+        },
+        {
+          "label": "Starring",
+          "value": "Bette Davis, Olivia de Havilland, Joseph Cotten"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hwVGNaVXFblluLwUjGcJ7RgW1rV.jpg",
+          "alt": "Poster for Hush... Hush, Sweet Charlotte",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Hush... Hush, Sweet Charlotte – TMDB",
+            "url": "https://www.themoviedb.org/movie/10299",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10299",
+      "sources": [
+        {
+          "title": "Hush... Hush, Sweet Charlotte – TMDB",
+          "url": "https://www.themoviedb.org/movie/10299",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-935",
+      "category": "movies",
+      "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+      "summary": "After the insane General Jack D. Ripper initiates a nuclear strike on the Soviet Union, a war room full of politicians, generals and a Russian diplomat all frantically try to stop it.",
+      "quality": "single-source",
+      "date": "1964-01-29",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-01-29"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Peter Sellers, George C. Scott, Sterling Hayden"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gHm96BRW4GoI339rF1vYoYTB6Qe.jpg",
+          "alt": "Poster for Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb – TMDB",
+            "url": "https://www.themoviedb.org/movie/935",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/935",
+      "sources": [
+        {
+          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb – TMDB",
+          "url": "https://www.themoviedb.org/movie/935",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-433",
+      "category": "movies",
+      "title": "Mary Poppins",
+      "summary": "In turn of the century London, a magical nanny employs music and adventure to help two neglected children become closer to their father.",
+      "quality": "single-source",
+      "date": "1964-12-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-12-17"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Stevenson"
+        },
+        {
+          "label": "Starring",
+          "value": "Julie Andrews, Dick Van Dyke, David Tomlinson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/o4Wsby4ydIXhWmtmfvb451D5Np1.jpg",
+          "alt": "Poster for Mary Poppins",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mary Poppins – TMDB",
+            "url": "https://www.themoviedb.org/movie/433",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/433",
+      "sources": [
+        {
+          "title": "Mary Poppins – TMDB",
+          "url": "https://www.themoviedb.org/movie/433",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-391",
+      "category": "movies",
+      "title": "A Fistful of Dollars",
+      "summary": "The Man With No Name enters the Mexican village of San Miguel in the midst of a power struggle among the three Rojo brothers and sheriff John Baxter.",
+      "quality": "single-source",
+      "date": "1964-09-12",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-09-12"
+        },
+        {
+          "label": "Director",
+          "value": "Sergio Leone"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Marianne Koch, Gian Maria Volonté"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg",
+          "alt": "Poster for A Fistful of Dollars",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Fistful of Dollars – TMDB",
+            "url": "https://www.themoviedb.org/movie/391",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/391",
+      "sources": [
+        {
+          "title": "A Fistful of Dollars – TMDB",
+          "url": "https://www.themoviedb.org/movie/391",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-658",
+      "category": "movies",
+      "title": "Goldfinger",
+      "summary": "Special agent 007 comes face to face with one of the most notorious villains of all time, and now he must outwit and outgun the powerful tycoon to prevent him from cashing in on a devious scheme to raid Fort Knox -- and obliterate the world's economy.",
+      "quality": "single-source",
+      "date": "1964-09-20",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-09-20"
+        },
+        {
+          "label": "Director",
+          "value": "Guy Hamilton"
+        },
+        {
+          "label": "Starring",
+          "value": "Sean Connery, Gert Fröbe, Honor Blackman"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aKNFzaqQgPzsGXnsMc4kJH5hFIV.jpg",
+          "alt": "Poster for Goldfinger",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Goldfinger – TMDB",
+            "url": "https://www.themoviedb.org/movie/658",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/658",
+      "sources": [
+        {
+          "title": "Goldfinger – TMDB",
+          "url": "https://www.themoviedb.org/movie/658",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11113",
+      "category": "movies",
+      "title": "My Fair Lady",
+      "summary": "A snobbish phonetics professor agrees to a wager that he can take a flower girl and make her presentable in high society.",
+      "quality": "single-source",
+      "date": "1964-12-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-12-01"
+        },
+        {
+          "label": "Director",
+          "value": "George Cukor"
+        },
+        {
+          "label": "Starring",
+          "value": "Audrey Hepburn, Rex Harrison, Stanley Holloway"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bTXVc29lGSNclf94VIZ49W4gGKl.jpg",
+          "alt": "Poster for My Fair Lady",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "My Fair Lady – TMDB",
+            "url": "https://www.themoviedb.org/movie/11113",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11113",
+      "sources": [
+        {
+          "title": "My Fair Lady – TMDB",
+          "url": "https://www.themoviedb.org/movie/11113",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-506",
+      "category": "movies",
+      "title": "Marnie",
+      "summary": "Marnie is a beautiful but emotionally withdrawn thief, stealing from employers before disappearing under new identities.",
+      "quality": "single-source",
+      "date": "1964-07-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-07-17"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Tippi Hedren, Sean Connery, Diane Baker"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nRRy4VO2A3Py7wiZBPz11PAlogp.jpg",
+          "alt": "Poster for Marnie",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Marnie – TMDB",
+            "url": "https://www.themoviedb.org/movie/506",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/506",
+      "sources": [
+        {
+          "title": "Marnie – TMDB",
+          "url": "https://www.themoviedb.org/movie/506",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4727",
+      "category": "movies",
+      "title": "Le Gendarme de Saint-Tropez",
+      "summary": "The ambitious police officer Cruchot is transferred to St. Tropez.",
+      "quality": "single-source",
+      "date": "1964-09-08",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-09-08"
+        },
+        {
+          "label": "Director",
+          "value": "Jean Girault"
+        },
+        {
+          "label": "Starring",
+          "value": "Louis de Funès, Geneviève Grad, Michel Galabru"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6510K6Y8eYLf9FJ7O4xaOnwhn2u.jpg",
+          "alt": "Poster for Le Gendarme de Saint-Tropez",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Le Gendarme de Saint-Tropez – TMDB",
+            "url": "https://www.themoviedb.org/movie/4727",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4727",
+      "sources": [
+        {
+          "title": "Le Gendarme de Saint-Tropez – TMDB",
+          "url": "https://www.themoviedb.org/movie/4727",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5967",
+      "category": "movies",
+      "title": "The Umbrellas of Cherbourg",
+      "summary": "This simple romantic tragedy begins in 1957. Guy Foucher, a 20-year-old French auto mechanic, has fallen in love with 17-year-old Geneviève Emery, an employee in her widowed mother's chic but financially embattled umbrella shop.",
+      "quality": "single-source",
+      "date": "1964-02-19",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-02-19"
+        },
+        {
+          "label": "Director",
+          "value": "Jacques Demy"
+        },
+        {
+          "label": "Starring",
+          "value": "Catherine Deneuve, Nino Castelnuovo, Anne Vernon"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tAgTf64XKK5ir7w5C7dnB53jWWG.jpg",
+          "alt": "Poster for The Umbrellas of Cherbourg",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Umbrellas of Cherbourg – TMDB",
+            "url": "https://www.themoviedb.org/movie/5967",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5967",
+      "sources": [
+        {
+          "title": "The Umbrellas of Cherbourg – TMDB",
+          "url": "https://www.themoviedb.org/movie/5967",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1871",
+      "category": "movies",
+      "title": "Fantomas",
+      "summary": "Fantômas is a man of many disguises. He uses maquillage as a weapon.",
+      "quality": "single-source",
+      "date": "1964-11-04",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1964-11-04"
+        },
+        {
+          "label": "Director",
+          "value": "André Hunebelle"
+        },
+        {
+          "label": "Starring",
+          "value": "Jean Marais, Louis de Funès, Mylène Demongeot"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eBg2ka0vAHZEwIWAaIYcDVp0wPx.jpg",
+          "alt": "Poster for Fantomas",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fantomas – TMDB",
+            "url": "https://www.themoviedb.org/movie/1871",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:14:26.519Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1871",
+      "sources": [
+        {
+          "title": "Fantomas – TMDB",
+          "url": "https://www.themoviedb.org/movie/1871",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:14:26.519Z"
+        }
+      ]
+    }
+  ]
+}

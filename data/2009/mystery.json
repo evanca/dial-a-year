@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "year": 2009,
+  "topic": "mystery",
+  "contentVersion": "7e894a9eb52c",
+  "generatedAt": "2026-11-06T07:17:11.847Z",
+  "artifacts": [
+    {
+      "id": "ufo-morristown-ufo-hoax",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Morristown UFO hoax",
+      "summary": "In the evening, citizens in Morristown and other town in Morris County, New Jersey saw five red lights in the sky. After three months, two men from the Morristown area announced that they had organized a UFO hoax, meant as a \"social experiment\".",
+      "quality": "single-source",
+      "date": "2009-01-05",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2009-01-05"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Morristown, New Jersey"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Morristown_UFO_January_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Morristown UFO hoax",
+          "rights": "CC BY-SA 2.0 · soron616",
+          "source": {
+            "title": "File:Morristown_UFO_January_2009.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMorristown_UFO_January_2009.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Morristown_UFO_hoax",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Morristown UFO hoax – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Morristown_UFO_hoax",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1970,
+  "topic": "movies",
+  "contentVersion": "043663884aca",
+  "generatedAt": "2026-11-07T19:15:45.163Z",
+  "artifacts": [
+    {
+      "id": "tmdb-65891",
+      "category": "movies",
+      "horror": true,
+      "title": "The Dunwich Horror",
+      "summary": "Dr. Henry Armitage, an expert in the occult, goes to the old Whateley manor in Dunwich looking for Nancy Wagner, a student who went missing the previous night.",
+      "quality": "single-source",
+      "date": "1970-01-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-01-14"
+        },
+        {
+          "label": "Director",
+          "value": "Daniel Haller"
+        },
+        {
+          "label": "Starring",
+          "value": "Sandra Dee, Dean Stockwell, Ed Begley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/veoJRMZSk9RwTnDJmhhNj6WpJWx.jpg",
+          "alt": "Poster for The Dunwich Horror",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Dunwich Horror – TMDB",
+            "url": "https://www.themoviedb.org/movie/65891",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/65891",
+      "sources": [
+        {
+          "title": "The Dunwich Horror – TMDB",
+          "url": "https://www.themoviedb.org/movie/65891",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10112",
+      "category": "movies",
+      "title": "The Aristocats",
+      "summary": "When Madame Adelaide Bonfamille leaves her fortune to Duchess and her children—Bonfamille’s beloved family of cats—the butler plots to steal the money and kidnaps the legatees, leaving them out on a country road.",
+      "quality": "single-source",
+      "date": "1970-12-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-12-24"
+        },
+        {
+          "label": "Director",
+          "value": "Wolfgang Reitherman"
+        },
+        {
+          "label": "Starring",
+          "value": "Phil Harris, Eva Gabor, Sterling Holloway"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aOWs5XMJEABN6SKCTJBCoeD1kCA.jpg",
+          "alt": "Poster for The Aristocats",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Aristocats – TMDB",
+            "url": "https://www.themoviedb.org/movie/10112",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10112",
+      "sources": [
+        {
+          "title": "The Aristocats – TMDB",
+          "url": "https://www.themoviedb.org/movie/10112",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1685",
+      "category": "movies",
+      "title": "Beneath the Planet of the Apes",
+      "summary": "The sole survivor of an interplanetary rescue mission lands on the planet of the apes, and uncovers a horrible secret beneath the surface.",
+      "quality": "single-source",
+      "date": "1970-04-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-04-23"
+        },
+        {
+          "label": "Director",
+          "value": "Ted Post"
+        },
+        {
+          "label": "Starring",
+          "value": "James Franciscus, Kim Hunter, Maurice Evans"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/szHCeYwi4ubewuYnlnz0YGqWnQC.jpg",
+          "alt": "Poster for Beneath the Planet of the Apes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Beneath the Planet of the Apes – TMDB",
+            "url": "https://www.themoviedb.org/movie/1685",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1685",
+      "sources": [
+        {
+          "title": "Beneath the Planet of the Apes – TMDB",
+          "url": "https://www.themoviedb.org/movie/1685",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9394",
+      "category": "movies",
+      "title": "They Call Me Trinity",
+      "summary": "The simple story has the pair coming to the rescue of peace-loving Mormons when land-hungry Major Harriman sends his bullies to harass them into giving up their fertile valley.",
+      "quality": "single-source",
+      "date": "1970-12-22",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-12-22"
+        },
+        {
+          "label": "Director",
+          "value": "Enzo Barboni"
+        },
+        {
+          "label": "Starring",
+          "value": "Terence Hill, Bud Spencer, Steffen Zacharias"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9wpvCdjqqz3VxYkMn5QwDUXhQW6.jpg",
+          "alt": "Poster for They Call Me Trinity",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "They Call Me Trinity – TMDB",
+            "url": "https://www.themoviedb.org/movie/9394",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9394",
+      "sources": [
+        {
+          "title": "They Call Me Trinity – TMDB",
+          "url": "https://www.themoviedb.org/movie/9394",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11202",
+      "category": "movies",
+      "title": "Patton",
+      "summary": "\"Patton\" tells the tale of General George S. Patton, famous tank commander of World War II.",
+      "quality": "single-source",
+      "date": "1970-01-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-01-25"
+        },
+        {
+          "label": "Director",
+          "value": "Franklin J. Schaffner"
+        },
+        {
+          "label": "Starring",
+          "value": "George C. Scott, Karl Malden, Stephen Young"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rLM7jIEPTjj4CF7F1IrzzNjLUCu.jpg",
+          "alt": "Poster for Patton",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Patton – TMDB",
+            "url": "https://www.themoviedb.org/movie/11202",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11202",
+      "sources": [
+        {
+          "title": "Patton – TMDB",
+          "url": "https://www.themoviedb.org/movie/11202",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-651",
+      "category": "movies",
+      "title": "M*A*S*H",
+      "summary": "One of the world's most acclaimed comedies, M*A*S*H focuses on three Korean War Army surgeons brilliantly brought to life by Donald Sutherland, Tom Skerritt and Elliott Gould.",
+      "quality": "single-source",
+      "date": "1970-02-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-02-18"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Altman"
+        },
+        {
+          "label": "Starring",
+          "value": "Donald Sutherland, Elliott Gould, Tom Skerritt"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/on8Q9LhtHYNhmITjUMpgOUkIG8o.jpg",
+          "alt": "Poster for M*A*S*H",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "M*A*S*H – TMDB",
+            "url": "https://www.themoviedb.org/movie/651",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/651",
+      "sources": [
+        {
+          "title": "M*A*S*H – TMDB",
+          "url": "https://www.themoviedb.org/movie/651",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-26451",
+      "category": "movies",
+      "title": "Investigation of a Citizen Above Suspicion",
+      "summary": "Rome, Italy. After committing a heinous crime, a senior police officer exposes evidence incriminating him because his moral commitment prevents him from circumventing the law and the social order it protects.",
+      "quality": "single-source",
+      "date": "1970-10-16",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-10-16"
+        },
+        {
+          "label": "Director",
+          "value": "Elio Petri"
+        },
+        {
+          "label": "Starring",
+          "value": "Gian Maria Volonté, Florinda Bolkan, Gianni Santuccio"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vPTZwlq1IC4o1DCsEZEl2uGljzm.jpg",
+          "alt": "Poster for Investigation of a Citizen Above Suspicion",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Investigation of a Citizen Above Suspicion – TMDB",
+            "url": "https://www.themoviedb.org/movie/26451",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/26451",
+      "sources": [
+        {
+          "title": "Investigation of a Citizen Above Suspicion – TMDB",
+          "url": "https://www.themoviedb.org/movie/26451",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11589",
+      "category": "movies",
+      "title": "Kelly's Heroes",
+      "summary": "A misfit group of World War II American soldiers goes AWOL to rob a bank behind German lines.",
+      "quality": "single-source",
+      "date": "1970-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-06-22"
+        },
+        {
+          "label": "Director",
+          "value": "Brian G. Hutton"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Telly Savalas, Donald Sutherland"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hleMxFKSC42yT0TClS4G29HV11n.jpg",
+          "alt": "Poster for Kelly's Heroes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Kelly's Heroes – TMDB",
+            "url": "https://www.themoviedb.org/movie/11589",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11589",
+      "sources": [
+        {
+          "title": "Kelly's Heroes – TMDB",
+          "url": "https://www.themoviedb.org/movie/11589",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-20345",
+      "category": "movies",
+      "title": "The Bird with the Crystal Plumage",
+      "summary": "An American writer living in Rome witnesses an attempted murder that is connected to an ongoing killing spree in the city and conducts his own investigation, despite him and his girlfriend being targeted by the killer.",
+      "quality": "single-source",
+      "date": "1970-02-27",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-02-27"
+        },
+        {
+          "label": "Director",
+          "value": "Dario Argento"
+        },
+        {
+          "label": "Starring",
+          "value": "Tony Musante, Suzy Kendall, Enrico Maria Salerno"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dpALRkwodEIT7TGX9SqTgwVNn0i.jpg",
+          "alt": "Poster for The Bird with the Crystal Plumage",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Bird with the Crystal Plumage – TMDB",
+            "url": "https://www.themoviedb.org/movie/20345",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/20345",
+      "sources": [
+        {
+          "title": "The Bird with the Crystal Plumage – TMDB",
+          "url": "https://www.themoviedb.org/movie/20345",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11657",
+      "category": "movies",
+      "title": "Le Cercle Rouge",
+      "summary": "When French criminal Corey gets released from prison, he resolves to never return.",
+      "quality": "single-source",
+      "date": "1970-10-19",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1970-10-19"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Pierre Melville"
+        },
+        {
+          "label": "Starring",
+          "value": "Alain Delon, Bourvil, Gian Maria Volonté"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/w56La43IJnGpLepgqfGCAZsbQPp.jpg",
+          "alt": "Poster for Le Cercle Rouge",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Le Cercle Rouge – TMDB",
+            "url": "https://www.themoviedb.org/movie/11657",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:15:45.532Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11657",
+      "sources": [
+        {
+          "title": "Le Cercle Rouge – TMDB",
+          "url": "https://www.themoviedb.org/movie/11657",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:15:45.532Z"
+        }
+      ]
+    }
+  ]
+}

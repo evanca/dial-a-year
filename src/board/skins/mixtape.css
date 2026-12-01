@@ -1,0 +1,53 @@
+/* Skin "mixtape" (1990s): the room's own decade. A cork
+   leaning to the window's violet, clear tinted pushpins, flat label-printer
+   tape in loud colours and a 3.5" floppy disk for the year card. Only
+   rules under [data-skin="mixtape"]; its objects are in objects-mixtape.css. */
+.yb [data-skin="mixtape"] {
+  /* Dark: window-violet night; the lamp is the faintest of all. */
+  --cork-lamp: 0.18;
+  --cork-vignette: rgba(12, 8, 34, 0.7);
+  --lamp-light: 0.24;
+  & .cork::before {
+    content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background: #2b2356; mix-blend-mode: soft-light; opacity: 0.55;
+  }
+
+  & .slot > .tack {
+    background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.9) 0 12%, color-mix(in srgb, var(--pin, #eb38d3) 62%, transparent) 36%, color-mix(in srgb, var(--pin, #eb38d3) 85%, #000) 100%);
+    box-shadow: 3px 5px 4px rgba(0, 0, 0, 0.5), inset 0 0 0 1.5px rgba(255, 255, 255, 0.35);
+  }
+  /* Magenta, blue and amber only. */
+  & .tack--cream { --pin: #ffb066; }
+  & :is(.tack--red, .tack--violet) { --pin: #eb38d3; }
+
+  /* Yellow by default; the slots' violet and blue tapes print pink and
+     pale blue. Flat and printed, not embossed. */
+  & .tag {
+    padding: 5px 12px 4px; border-radius: 3px; rotate: -1.5deg; background-color: #f8dc66;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0) 45%);
+    font: 700 15px/1.25 var(--font-read); letter-spacing: 0.02em; color: #1d1a1f;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.45);
+  }
+  & .tag--violet { background-color: #f6c6ee; }
+  & .tag--blue { background-color: #c9daf0; }
+
+  /* The year: a floppy, its shutter at the top, the year on its label. */
+  & .slot--year { filter: drop-shadow(0 14px 14px rgba(8, 3, 2, 0.55)) drop-shadow(0 2px 3px rgba(8, 3, 2, 0.45)); }
+  & .year {
+    display: flex; flex-direction: column; aspect-ratio: 1; padding: 30% 9% 0; border-radius: 4px; box-shadow: none;
+    background: linear-gradient(160deg, #3a3546, #23202b 70%);
+    clip-path: polygon(0 0, 93% 0, 100% 7%, 100% 100%, 0 100%);
+  }
+  & .year::before {
+    content: ""; position: absolute; left: 26%; width: 50%; top: 0; height: 26%; border-radius: 0 0 2px 2px;
+    background: linear-gradient(90deg, transparent 62%, #23202b 62% 76%, transparent 76%) 0 22% / 100% 56% no-repeat, linear-gradient(#d4d8de, #9aa0a8);
+  }
+  /* The label's printed colour strip is part of the label paper. */
+  & .year__label { position: relative; flex: 1; padding: 22px 12px 10px; background-color: #f4f2ec; }
+  & .year__label::before {
+    content: ""; position: absolute; left: 6px; right: 6px; top: 6px; height: 7px; pointer-events: none;
+    background: linear-gradient(90deg, #557cba 0 70%, #eb38d3 70% 85%, #ffb066 85%);
+  }
+  & .year h1 { padding-top: 6px; font-size: clamp(44px, 4.2cqw, 64px); color: #1d1a1f; }
+  & .year .age { color: #4a4250; }
+}

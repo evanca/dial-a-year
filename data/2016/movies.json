@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2016,
+  "topic": "movies",
+  "contentVersion": "facaa913b186",
+  "generatedAt": "2026-11-07T19:30:08.088Z",
+  "artifacts": [
+    {
+      "id": "tmdb-259693",
+      "category": "movies",
+      "horror": true,
+      "title": "The Conjuring 2",
+      "summary": "Lorraine and Ed Warren travel to north London to help a single mother raising four children alone in a house plagued by malicious spirits.",
+      "quality": "single-source",
+      "date": "2016-06-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-06-08"
+        },
+        {
+          "label": "Director",
+          "value": "James Wan"
+        },
+        {
+          "label": "Starring",
+          "value": "Vera Farmiga, Patrick Wilson, Madison Wolfe"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zEqyD0SBt6HL7W9JQoWwtd5Do1T.jpg",
+          "alt": "Poster for The Conjuring 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Conjuring 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/259693",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/259693",
+      "sources": [
+        {
+          "title": "The Conjuring 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/259693",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-293660",
+      "category": "movies",
+      "title": "Deadpool",
+      "summary": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool.",
+      "quality": "single-source",
+      "date": "2016-02-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-02-09"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Miller"
+        },
+        {
+          "label": "Starring",
+          "value": "Ryan Reynolds, Morena Baccarin, Ed Skrein"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+          "alt": "Poster for Deadpool",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Deadpool – TMDB",
+            "url": "https://www.themoviedb.org/movie/293660",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/293660",
+      "sources": [
+        {
+          "title": "Deadpool – TMDB",
+          "url": "https://www.themoviedb.org/movie/293660",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-271110",
+      "category": "movies",
+      "title": "Captain America: Civil War",
+      "summary": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity.",
+      "quality": "single-source",
+      "date": "2016-04-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-04-27"
+        },
+        {
+          "label": "Director",
+          "value": "Joe Russo"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Evans, Robert Downey Jr., Scarlett Johansson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+          "alt": "Poster for Captain America: Civil War",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Captain America: Civil War – TMDB",
+            "url": "https://www.themoviedb.org/movie/271110",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/271110",
+      "sources": [
+        {
+          "title": "Captain America: Civil War – TMDB",
+          "url": "https://www.themoviedb.org/movie/271110",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-284052",
+      "category": "movies",
+      "title": "Doctor Strange",
+      "summary": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil.",
+      "quality": "single-source",
+      "date": "2016-10-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-10-25"
+        },
+        {
+          "label": "Director",
+          "value": "Scott Derrickson"
+        },
+        {
+          "label": "Starring",
+          "value": "Benedict Cumberbatch, Chiwetel Ejiofor, Rachel McAdams"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
+          "alt": "Poster for Doctor Strange",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Doctor Strange – TMDB",
+            "url": "https://www.themoviedb.org/movie/284052",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/284052",
+      "sources": [
+        {
+          "title": "Doctor Strange – TMDB",
+          "url": "https://www.themoviedb.org/movie/284052",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-259316",
+      "category": "movies",
+      "title": "Fantastic Beasts and Where to Find Them",
+      "summary": "In 1926, Newt Scamander arrives at the Magical Congress of the United States of America with a magically expanded briefcase, which houses a number of dangerous creatures and their habitats.",
+      "quality": "single-source",
+      "date": "2016-11-16",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-11-16"
+        },
+        {
+          "label": "Director",
+          "value": "David Yates"
+        },
+        {
+          "label": "Starring",
+          "value": "Eddie Redmayne, Katherine Waterston, Dan Fogler"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/h6NYfVUyM6CDURtZSnBpz647Ldd.jpg",
+          "alt": "Poster for Fantastic Beasts and Where to Find Them",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fantastic Beasts and Where to Find Them – TMDB",
+            "url": "https://www.themoviedb.org/movie/259316",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/259316",
+      "sources": [
+        {
+          "title": "Fantastic Beasts and Where to Find Them – TMDB",
+          "url": "https://www.themoviedb.org/movie/259316",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-329865",
+      "category": "movies",
+      "title": "Arrival",
+      "summary": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat.",
+      "quality": "single-source",
+      "date": "2016-11-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-11-10"
+        },
+        {
+          "label": "Director",
+          "value": "Denis Villeneuve"
+        },
+        {
+          "label": "Starring",
+          "value": "Amy Adams, Jeremy Renner, Forest Whitaker"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+          "alt": "Poster for Arrival",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Arrival – TMDB",
+            "url": "https://www.themoviedb.org/movie/329865",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/329865",
+      "sources": [
+        {
+          "title": "Arrival – TMDB",
+          "url": "https://www.themoviedb.org/movie/329865",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-209112",
+      "category": "movies",
+      "title": "Batman v Superman: Dawn of Justice",
+      "summary": "Fearing the actions of a god-like Super Hero left unchecked, Gotham City’s own formidable, forceful vigilante takes on Metropolis’s most revered, modern-day savior, while the world wrestles with what sort of hero it really needs.",
+      "quality": "single-source",
+      "date": "2016-03-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-03-23"
+        },
+        {
+          "label": "Director",
+          "value": "Zack Snyder"
+        },
+        {
+          "label": "Starring",
+          "value": "Ben Affleck, Henry Cavill, Jesse Eisenberg"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
+          "alt": "Poster for Batman v Superman: Dawn of Justice",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Batman v Superman: Dawn of Justice – TMDB",
+            "url": "https://www.themoviedb.org/movie/209112",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/209112",
+      "sources": [
+        {
+          "title": "Batman v Superman: Dawn of Justice – TMDB",
+          "url": "https://www.themoviedb.org/movie/209112",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-269149",
+      "category": "movies",
+      "title": "Zootopia",
+      "summary": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case - even if it means partnering with scam-artist fox Nick Wilde to solve the mystery.",
+      "quality": "single-source",
+      "date": "2016-02-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-02-11"
+        },
+        {
+          "label": "Director",
+          "value": "Byron Howard"
+        },
+        {
+          "label": "Starring",
+          "value": "Ginnifer Goodwin, Jason Bateman, Idris Elba"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+          "alt": "Poster for Zootopia",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Zootopia – TMDB",
+            "url": "https://www.themoviedb.org/movie/269149",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/269149",
+      "sources": [
+        {
+          "title": "Zootopia – TMDB",
+          "url": "https://www.themoviedb.org/movie/269149",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-313369",
+      "category": "movies",
+      "title": "La La Land",
+      "summary": "Mia, an aspiring actress, serves lattes to movie stars in between auditions and Sebastian, a jazz musician, scrapes by playing cocktail party gigs in dingy bars, but as success mounts they are faced with decisions that begin to fray the fragile fabric of their love affair…",
+      "quality": "single-source",
+      "date": "2016-12-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-12-01"
+        },
+        {
+          "label": "Director",
+          "value": "Damien Chazelle"
+        },
+        {
+          "label": "Starring",
+          "value": "Ryan Gosling, Emma Stone, John Legend"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+          "alt": "Poster for La La Land",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "La La Land – TMDB",
+            "url": "https://www.themoviedb.org/movie/313369",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/313369",
+      "sources": [
+        {
+          "title": "La La Land – TMDB",
+          "url": "https://www.themoviedb.org/movie/313369",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-330459",
+      "category": "movies",
+      "title": "Rogue One: A Star Wars Story",
+      "summary": "A rogue band of resistance fighters unite for a mission to steal the Death Star plans and bring a new hope to the galaxy.",
+      "quality": "single-source",
+      "date": "2016-12-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2016-12-14"
+        },
+        {
+          "label": "Director",
+          "value": "Gareth Edwards"
+        },
+        {
+          "label": "Starring",
+          "value": "Felicity Jones, Diego Luna, Alan Tudyk"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/i0yw1mFbB7sNGHCs7EXZPzFkdA1.jpg",
+          "alt": "Poster for Rogue One: A Star Wars Story",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rogue One: A Star Wars Story – TMDB",
+            "url": "https://www.themoviedb.org/movie/330459",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:30:08.401Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/330459",
+      "sources": [
+        {
+          "title": "Rogue One: A Star Wars Story – TMDB",
+          "url": "https://www.themoviedb.org/movie/330459",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:30:08.401Z"
+        }
+      ]
+    }
+  ]
+}

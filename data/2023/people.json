@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2023,
+  "topic": "people",
+  "contentVersion": "91105534a3cc",
+  "generatedAt": "2026-11-07T19:34:18.938Z",
+  "artifacts": [
+    {
+      "id": "wd-q11860",
+      "category": "people",
+      "title": "Silvio Berlusconi",
+      "summary": "Silvio Berlusconi (BAIR-luu-SKOH-nee; 29 September 1936 – 12 June 2023) was an Italian media tycoon and politician who served as the prime minister of Italy in three governments from 1994 to 1995, 2001 to 2006 and 2008 to 2011. He was a member of the Chamber of Deputies from 1994 to 2013; a member of the Senate of the Republic from 2022 until his death in 2023, and previously from March to November 2013; and a member of the European Parliament (MEP) from 2019 to 2022, and previously from 1999 to 2001. At the time of his death in 2023, he had a net worth of US$6.8 billion according to Forbes, making him the 352nd-richest man in the world and the third-wealthiest person in Italy.",
+      "quality": "verified",
+      "date": "2023-06-12",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-06-12"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian media tycoon and politician (1936–2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Silvio_Berlusconi_%282010%29_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Silvio Berlusconi",
+          "rights": "Public domain · Silvio_Berlusconi_(2010).jpg : www.la-moncloa.es derivative work: Off2riorob ( talk )",
+          "source": {
+            "title": "File:Silvio_Berlusconi_(2010)_cropped.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASilvio_Berlusconi_(2010)_cropped.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Silvio_Berlusconi",
+      "sources": [
+        {
+          "title": "Wikidata Q11860",
+          "url": "https://www.wikidata.org/wiki/Q11860",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Silvio Berlusconi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Silvio_Berlusconi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q66107",
+      "category": "people",
+      "title": "Henry Kissinger",
+      "summary": "Henry Alfred Kissinger (May 27, 1923 – November 29, 2023) was an American diplomat, political scientist, and politician. A member of the Republican Party, he served as the 7th national security advisor from 1969 to 1975 and as the 56th United States secretary of state from 1973 to 1977, serving under presidents Richard Nixon and Gerald Ford. Born in Germany, Kissinger emigrated to the United States in 1938 as a Jewish refugee fleeing Nazi persecution.",
+      "quality": "verified",
+      "date": "2023-11-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-11-29"
+        },
+        {
+          "label": "Born",
+          "value": "1923"
+        },
+        {
+          "label": "Known as",
+          "value": "American diplomat and geopolitical advisor, served as U.S. Secretary of State from 1973 to 1977 (1923–2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Henry_A._Kissinger%2C_U.S._Secretary_of_State%2C_1973-1977.jpg/960px-Henry_A._Kissinger%2C_U.S._Secretary_of_State%2C_1973-1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Henry Kissinger",
+          "rights": "Public domain · U.S. Department of State from United States",
+          "source": {
+            "title": "File:Henry_A._Kissinger,_U.S._Secretary_of_State,_1973-1977.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHenry_A._Kissinger%2C_U.S._Secretary_of_State%2C_1973-1977.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Henry_Kissinger",
+      "sources": [
+        {
+          "title": "Wikidata Q66107",
+          "url": "https://www.wikidata.org/wiki/Q66107",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Henry Kissinger – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Henry_Kissinger",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q40495",
+      "category": "people",
+      "title": "Pervez Musharraf",
+      "summary": "Pervez Musharraf (11 August 1943 – 5 February 2023) was a Pakistani army general and politician who ruled Pakistan from 1999 to 2008, first as Chief Executive and then as President. He was born in Delhi, the son of a career diplomat, and rose through the ranks of the Pakistan Army to become Chief of the Army Staff in October 1998, appointed by Prime Minister Nawaz Sharif. Musharraf took power in the October 1999 coup d'état that followed the Kargil conflict and Sharif's attempt to dismiss him, and led the country until 2009.",
+      "quality": "verified",
+      "date": "2023-02-05",
+      "country": "PK",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-02-05"
+        },
+        {
+          "label": "Born",
+          "value": "1943"
+        },
+        {
+          "label": "Known as",
+          "value": "Pakistani soldier and politician (1943-2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Pervez_Musharraf_2004_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pervez Musharraf",
+          "rights": "CC BY 3.0 br · Antônio Cruz/ABr",
+          "source": {
+            "title": "File:Pervez_Musharraf_2004_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APervez_Musharraf_2004_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0 br"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pervez_Musharraf",
+      "sources": [
+        {
+          "title": "Wikidata Q40495",
+          "url": "https://www.wikidata.org/wiki/Q40495",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Pervez Musharraf – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pervez_Musharraf",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q93166",
+      "category": "people",
+      "title": "Milan Kundera",
+      "summary": "Milan Kundera (UK: KU(U)N-dər-ə; Czech: [ˈmɪlan ˈkundɛra] ; 1 April 1929 – 11 July 2023) was a Czech and French novelist. Kundera went into exile in France in 1975, acquiring citizenship in 1981. His Czechoslovak citizenship was revoked in 1979, but he was granted Czech citizenship in 2019.",
+      "quality": "verified",
+      "date": "2023-07-11",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-07-11"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "Franco-Czechoslovak poet and novelist (1929—2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Milan_Kundera_redux.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Milan Kundera",
+          "rights": "CC BY-SA 3.0 · Elisa Cabot",
+          "source": {
+            "title": "File:Milan_Kundera_redux.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMilan_Kundera_redux.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Milan_Kundera",
+      "sources": [
+        {
+          "title": "Wikidata Q93166",
+          "url": "https://www.wikidata.org/wiki/Q93166",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Milan Kundera – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Milan_Kundera",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1220",
+      "category": "people",
+      "title": "Giorgio Napolitano",
+      "summary": "Giorgio Napolitano (29 June 1925 – 22 September 2023) was an Italian politician who served as the president of Italy from 2006 to 2015. At the time the longest-serving president in Italian history, and the first to achieve re-election, he played a dominant role in Italian politics for almost a decade, leading some critics to refer to him as Re Giorgio (\"King Giorgio\"). Napolitano was a longtime member of the Italian Communist Party, which he joined in 1945 after taking part in the Italian resistance movement, and of its post-Communist democratic socialist and social democratic successors, from the Democratic Party of the Left to the Democrats of the Left.",
+      "quality": "verified",
+      "date": "2023-09-22",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-09-22"
+        },
+        {
+          "label": "Born",
+          "value": "1925"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Italy from 2006 to 2015"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Presidente_Napolitano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Giorgio Napolitano",
+          "rights": "Attribution · Unknown author Unknown author",
+          "source": {
+            "title": "File:Presidente_Napolitano.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APresidente_Napolitano.jpg",
+            "publisher": "Wikimedia",
+            "license": "Attribution"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Giorgio_Napolitano",
+      "sources": [
+        {
+          "title": "Wikidata Q1220",
+          "url": "https://www.wikidata.org/wiki/Q1220",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Giorgio Napolitano – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Giorgio_Napolitano",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q131814",
+      "category": "people",
+      "title": "Tina Turner",
+      "summary": "Tina Turner (born Anna Mae Bullock; November 26, 1939 – May 24, 2023) was a singer, songwriter, actress and author. Dubbed the \"Queen of Rock 'n' Roll\", she broke both racial and gender barriers in rock music with her vocal prowess and stage presence. She is one of the best-selling music artists of all time, with estimated sales of over 100 million records worldwide.",
+      "quality": "verified",
+      "date": "2023-05-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-05-24"
+        },
+        {
+          "label": "Born",
+          "value": "1939"
+        },
+        {
+          "label": "Known as",
+          "value": "American-born Swiss singer and songwriter (1939–2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tina_Turner_Breaks_All_the_Rules.png/960px-Tina_Turner_Breaks_All_the_Rules.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Tina Turner",
+          "rights": "Public domain · HBO",
+          "source": {
+            "title": "File:Tina_Turner_Breaks_All_the_Rules.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATina_Turner_Breaks_All_the_Rules.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tina_Turner",
+      "sources": [
+        {
+          "title": "Wikidata Q131814",
+          "url": "https://www.wikidata.org/wiki/Q131814",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Tina Turner – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tina_Turner",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q80095",
+      "category": "people",
+      "title": "Kenzaburō Ōe",
+      "summary": "Kenzaburō Ōe (大江 健三郎, Ōe Kenzaburō; 31 January 1935 – 3 March 2023) was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary theory, deal with political, social and philosophical issues, including nuclear weapons, nuclear power, social non-conformism, and existentialism. Ōe was awarded the 1994 Nobel Prize in Literature for creating \"an imagined world, where life and myth condense to form a disconcerting picture of the human predicament today\".",
+      "quality": "verified",
+      "date": "2023-03-03",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-03-03"
+        },
+        {
+          "label": "Born",
+          "value": "1935"
+        },
+        {
+          "label": "Known as",
+          "value": "Japanese writer and Nobel Laureate (1935–2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Kenzaburo-Oe-1-revised.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Kenzaburō Ōe",
+          "rights": "Public domain · Unknown photographer",
+          "source": {
+            "title": "File:Kenzaburo-Oe-1-revised.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKenzaburo-Oe-1-revised.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kenzabur%C5%8D_%C5%8Ce",
+      "sources": [
+        {
+          "title": "Wikidata Q80095",
+          "url": "https://www.wikidata.org/wiki/Q80095",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Kenzaburō Ōe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kenzabur%C5%8D_%C5%8Ce",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q29230",
+      "category": "people",
+      "title": "Martti Ahtisaari",
+      "summary": "Martti Oiva Kalevi Ahtisaari (23 June 1937 – 16 October 2023) was a Finnish politician and diplomat who was the president of Finland from 1994 to 2000. He was Finland's Ambassador to Tanzania from 1973 to 1977 and United Nations Commissioner for Namibia from 1977 to 1981. Noted for his international peace work, he received the Nobel Peace Prize in 2008.",
+      "quality": "verified",
+      "date": "2023-10-16",
+      "country": "FI",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-10-16"
+        },
+        {
+          "label": "Born",
+          "value": "1937"
+        },
+        {
+          "label": "Known as",
+          "value": "President of Finland from 1994 to 2000"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Martti_Ahtisaari_M%C3%A4ntyniemess%C3%A4_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Martti Ahtisaari",
+          "rights": "CC BY 4.0 · Markku Niskanen",
+          "source": {
+            "title": "File:Martti_Ahtisaari_Mäntyniemessä_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMartti_Ahtisaari_M%C3%A4ntyniemess%C3%A4_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Martti_Ahtisaari",
+      "sources": [
+        {
+          "title": "Wikidata Q29230",
+          "url": "https://www.wikidata.org/wiki/Q29230",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Martti Ahtisaari – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martti_Ahtisaari",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q2344210",
+      "category": "people",
+      "title": "Louise Glück",
+      "summary": "Louise Elisabeth Glück ( GLIK; April 22, 1943 – October 13, 2023) was an American poet and essayist. She won the 2020 Nobel Prize in Literature, whose judges praised \"her unmistakable poetic voice that with austere beauty makes individual existence universal\". Her other awards include the Pulitzer Prize, National Humanities Medal, National Book Award, National Book Critics Circle Award, and Bollingen Prize.",
+      "quality": "verified",
+      "date": "2023-10-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-10-13"
+        },
+        {
+          "label": "Born",
+          "value": "1943"
+        },
+        {
+          "label": "Known as",
+          "value": "U.S. poet and Nobel laureate (1943–2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Louise_Gl%C3%BCck_circa_1977.jpg/960px-Louise_Gl%C3%BCck_circa_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Louise Glück",
+          "rights": "Public domain · Gerard Malanga",
+          "source": {
+            "title": "File:Louise_Glück_circa_1977.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALouise_Gl%C3%BCck_circa_1977.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Louise_Gl%C3%BCck",
+      "sources": [
+        {
+          "title": "Wikidata Q2344210",
+          "url": "https://www.wikidata.org/wiki/Q2344210",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Louise Glück – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Louise_Gl%C3%BCck",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q56009",
+      "category": "people",
+      "title": "Gina Lollobrigida",
+      "summary": "Luigia \"Gina\" Lollobrigida (4 July 1927 – 16 January 2023) was an Italian actress, model, photojournalist, and sculptor. She was one of the highest-profile European actresses of the 1950s and 1960s, a period in which she was an international sex symbol and was dubbed \"the most beautiful woman in the world\". Nicknamed \"la Bersagliera\" in her country after her famed role in Bread, Love and Dreams as well as her combative character, at the time of her death she was among the last surviving high-profile international actors from the Golden Age of Hollywood cinema.",
+      "quality": "verified",
+      "date": "2023-01-16",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-01-16"
+        },
+        {
+          "label": "Born",
+          "value": "1927"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian actress, photojournalist, and politician (1927–2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gina_Lollobrigida_-_Publicity_still_%281956%29.png/960px-Gina_Lollobrigida_-_Publicity_still_%281956%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gina Lollobrigida",
+          "rights": "Public domain · United Artists",
+          "source": {
+            "title": "File:Gina_Lollobrigida_-_Publicity_still_(1956).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGina_Lollobrigida_-_Publicity_still_(1956).png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gina_Lollobrigida",
+      "sources": [
+        {
+          "title": "Wikidata Q56009",
+          "url": "https://www.wikidata.org/wiki/Q56009",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Gina Lollobrigida – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gina_Lollobrigida",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q18111",
+      "category": "people",
+      "title": "Li Keqiang",
+      "summary": "Li Keqiang (pinyin: Lǐ Kèqiáng; 3 July 1955 – 27 October 2023) was a Chinese politician and economist who served as premier of China from 2013 to 2023 and was the second-ranking member of the Chinese Communist Party (CCP)'s Politburo Standing Committee from 2012 to 2022. Born in Hefei, Anhui province, Li rose through the ranks in the Communist Youth League of China, serving as its first secretary from 1993 to 1998. From 1998 to 2004, he served in Henan, including as governor and later as party secretary of the province.",
+      "quality": "verified",
+      "date": "2023-10-27",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-10-27"
+        },
+        {
+          "label": "Born",
+          "value": "1955"
+        },
+        {
+          "label": "Known as",
+          "value": "Premier of the People's Republic of China from 2013 to 2023"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Shinz%C5%8D_Abe_Li_Keqiang_20191225_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Li Keqiang",
+          "rights": "CC BY 4.0 · 内閣官房広報室",
+          "source": {
+            "title": "File:Shinzō_Abe_Li_Keqiang_20191225_(1)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AShinz%C5%8D_Abe_Li_Keqiang_20191225_(1)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Li_Keqiang",
+      "sources": [
+        {
+          "title": "Wikidata Q18111",
+          "url": "https://www.wikidata.org/wiki/Q18111",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Li Keqiang – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Li_Keqiang",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q171758",
+      "category": "people",
+      "title": "Matthew Perry",
+      "summary": "Matthew Langford Perry (August 19, 1969 – October 28, 2023) was a Canadian and American actor. Known primarily for his work in comedy, he gained international fame for starring as Chandler Bing on the NBC television sitcom Friends (1994–2004), receiving his first Primetime Emmy Award nomination in 2002 for the role. Perry also appeared on Ally McBeal (2002), The West Wing (2003) and The Ron Clark Story (2006) receiving Primetime Emmy Award nominations for his performances in the latter two.",
+      "quality": "verified",
+      "date": "2023-10-28",
+      "country": "CA",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2023-10-28"
+        },
+        {
+          "label": "Born",
+          "value": "1969"
+        },
+        {
+          "label": "Known as",
+          "value": "American-Canadian actor (1969–2023)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Matthew_Perry_in_support_of_Awareness_on_Drug_Courts_and_Reduced_Substance_Abuse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Matthew Perry",
+          "rights": "Public domain · Valerie Jarrett / @vj44 via X (Twitter)",
+          "source": {
+            "title": "File:Matthew_Perry_in_support_of_Awareness_on_Drug_Courts_and_Reduced_Substance_Abuse.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMatthew_Perry_in_support_of_Awareness_on_Drug_Courts_and_Reduced_Substance_Abuse.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Matthew_Perry",
+      "sources": [
+        {
+          "title": "Wikidata Q171758",
+          "url": "https://www.wikidata.org/wiki/Q171758",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:31.327Z"
+        },
+        {
+          "title": "Matthew Perry – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Matthew_Perry",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

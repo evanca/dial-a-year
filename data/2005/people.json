@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2005,
+  "topic": "people",
+  "contentVersion": "cab746d35dfc",
+  "generatedAt": "2026-11-07T19:26:37.858Z",
+  "artifacts": [
+    {
+      "id": "wd-q989",
+      "category": "people",
+      "title": "John Paul II",
+      "summary": "Pope John Paul II (born Karol Józef Wojtyła; 18 May 1920 – 2 April 2005) was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century.",
+      "quality": "verified",
+      "date": "2005-04-02",
+      "country": "PL",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-04-02"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "pope, cardinal, bishop, priest, author"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pope John Paul II",
+          "rights": "CC BY-SA 3.0 · Gregorini Demetrio",
+          "source": {
+            "title": "File:ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+      "sources": [
+        {
+          "title": "Wikidata Q989",
+          "url": "https://www.wikidata.org/wiki/Q989",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Pope John Paul II – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q41921",
+      "category": "people",
+      "title": "Rosa Parks",
+      "summary": "Rosa Louise McCauley Parks (February 4, 1913 – October 24, 2005) was an American civil rights activist. She is best known for her 1955 refusal to move from her seat on a bus in Montgomery, Alabama, in defiance of Jim Crow racial segregation laws, which sparked the Montgomery bus boycott. She is sometimes known as the \"mother of the civil rights movement\".",
+      "quality": "verified",
+      "date": "2005-10-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-10-24"
+        },
+        {
+          "label": "Born",
+          "value": "1913"
+        },
+        {
+          "label": "Known as",
+          "value": "civil rights activist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/960px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Rosa Parks",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Rosa_Parks,_November_1956_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARosa_Parks%2C_November_1956_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rosa_Parks",
+      "sources": [
+        {
+          "title": "Wikidata Q41921",
+          "url": "https://www.wikidata.org/wiki/Q41921",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Rosa Parks – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rosa_Parks",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q83059",
+      "category": "people",
+      "title": "Saul Bellow",
+      "summary": "Saul Bellow (born Solomon Bellows; June 10, 1915 – April 5, 2005) was a Canadian and American writer. For his literary work, Bellow was awarded the Pulitzer Prize, the 1976 Nobel Prize in Literature, and the National Medal of Arts. He is the only writer to win the National Book Award for Fiction three times, and he received the National Book Foundation's lifetime Medal for Distinguished Contribution to American Letters in 1990.",
+      "quality": "verified",
+      "date": "2005-04-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-04-05"
+        },
+        {
+          "label": "Born",
+          "value": "1915"
+        },
+        {
+          "label": "Known as",
+          "value": "Canadian-American writer (1915–2005)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Saul_Bellow_%28Herzog_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Saul Bellow",
+          "rights": "Public domain · Photograph by Jeff Lowenthal. Published by Viking Press.",
+          "source": {
+            "title": "File:Saul_Bellow_(Herzog_portrait).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASaul_Bellow_(Herzog_portrait).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saul_Bellow",
+      "sources": [
+        {
+          "title": "Wikidata Q83059",
+          "url": "https://www.wikidata.org/wiki/Q83059",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Saul Bellow – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saul_Bellow",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q80596",
+      "category": "people",
+      "title": "Arthur Miller",
+      "summary": "Arthur Asher Miller (October 17, 1915 – February 10, 2005) was an American playwright and essayist in 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953), and A View from the Bridge (1955). He wrote several screenplays, including The Misfits (1961).",
+      "quality": "verified",
+      "date": "2005-02-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-02-10"
+        },
+        {
+          "label": "Born",
+          "value": "1915"
+        },
+        {
+          "label": "Known as",
+          "value": "American playwright and essayist (1915–2005)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Arthur_Miller_1966.jpg/960px-Arthur_Miller_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Arthur Miller",
+          "rights": "CC0 · Eric Koch for Anefo",
+          "source": {
+            "title": "File:Arthur_Miller_1966.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AArthur_Miller_1966.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Arthur_Miller",
+      "sources": [
+        {
+          "title": "Wikidata Q80596",
+          "url": "https://www.wikidata.org/wiki/Q80596",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Arthur Miller – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Miller",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q155794",
+      "category": "people",
+      "title": "Hans Bethe",
+      "summary": "Hans Albrecht Eduard Bethe (2 July 1906 – 6 March 2005) was a German-American physicist who made major contributions to nuclear physics, astrophysics, quantum electrodynamics and solid-state physics, and received the Nobel Prize in Physics in 1967 for his work on the theory of stellar nucleosynthesis. For most of his career, Bethe was a professor at Cornell University. In 1931, Bethe developed the Bethe ansatz, which is a method for finding the exact solutions for the eigenvalues and eigenvectors of certain one-dimensional quantum many-body models.",
+      "quality": "verified",
+      "date": "2005-03-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-03-06"
+        },
+        {
+          "label": "Born",
+          "value": "1906"
+        },
+        {
+          "label": "Known as",
+          "value": "German-American nuclear physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hans_Bethe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Hans Bethe",
+          "rights": "Attribution · Los Alamos National Laboratory",
+          "source": {
+            "title": "File:Hans_Bethe.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHans_Bethe.jpg",
+            "publisher": "Wikimedia",
+            "license": "Attribution"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hans_Bethe",
+      "sources": [
+        {
+          "title": "Wikidata Q155794",
+          "url": "https://www.wikidata.org/wiki/Q155794",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Hans Bethe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hans_Bethe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q9576",
+      "category": "people",
+      "title": "James Callaghan",
+      "summary": "Leonard James Callaghan, Baron Callaghan of Cardiff ( KAL-ə-han; 27 March 1912 – 26 March 2005) was Prime Minister of the United Kingdom from 1976 to 1979 and Leader of the Labour Party from 1976 to 1980. Callaghan is the only person to have held all four Great Offices of State, having also served as Chancellor of the Exchequer from 1964 to 1967, Home Secretary from 1967 to 1970 and Foreign Secretary from 1974 to 1976. He was a member of Parliament (MP) from 1945 to 1987.",
+      "quality": "verified",
+      "date": "2005-03-26",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-03-26"
+        },
+        {
+          "label": "Born",
+          "value": "1912"
+        },
+        {
+          "label": "Known as",
+          "value": "former prime minister of the United Kingdom (1912–2005)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Prime_Minister_James_Callaghan_%28cropped_2%29.jpg/960px-Prime_Minister_James_Callaghan_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "James Callaghan",
+          "rights": "Public domain · Marion S. Trikosko",
+          "source": {
+            "title": "File:Prime_Minister_James_Callaghan_(cropped_2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APrime_Minister_James_Callaghan_(cropped_2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/James_Callaghan",
+      "sources": [
+        {
+          "title": "Wikidata Q9576",
+          "url": "https://www.wikidata.org/wiki/Q9576",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "James Callaghan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Callaghan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q131549",
+      "category": "people",
+      "title": "Claude Simon",
+      "summary": "Claude Eugène Henri Simon (10 October 1913 – 6 July 2005) was a French novelist and recipient of the 1985 Nobel Prize in Literature.",
+      "quality": "verified",
+      "date": "2005-07-06",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-07-06"
+        },
+        {
+          "label": "Born",
+          "value": "1913"
+        },
+        {
+          "label": "Known as",
+          "value": "French writer (1913–2005)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Claude_Simon_1967.jpg/960px-Claude_Simon_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Claude Simon",
+          "rights": "CC BY-SA 3.0 nl · Unknown author Unknown author",
+          "source": {
+            "title": "File:Claude_Simon_1967.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AClaude_Simon_1967.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 nl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Claude_Simon",
+      "sources": [
+        {
+          "title": "Wikidata Q131549",
+          "url": "https://www.wikidata.org/wiki/Q131549",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Claude Simon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Claude_Simon",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q164521",
+      "category": "people",
+      "title": "George Best",
+      "summary": "George Best (22 May 1946 – 25 November 2005) was a Northern Irish professional footballer who played as a right winger, spending most of his club career at Manchester United. A skillful dribbler, he is considered one of the greatest players of all time, along with being considered one of the most talented to play. He was named European Footballer of the Year in 1968 and came fifth in the FIFA Player of the Century vote.",
+      "quality": "verified",
+      "date": "2005-11-25",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-11-25"
+        },
+        {
+          "label": "Born",
+          "value": "1946"
+        },
+        {
+          "label": "Known as",
+          "value": "Northern Irish footballer (1946–2005)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/George_best_1976.jpg/960px-George_best_1976.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "George Best",
+          "rights": "CC0 · Bert Verhoeff for Anefo , NL-HaNA, ANEFO / neg. stroken, 1945-1989",
+          "source": {
+            "title": "File:George_best_1976.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeorge_best_1976.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/George_Best",
+      "sources": [
+        {
+          "title": "Wikidata Q164521",
+          "url": "https://www.wikidata.org/wiki/Q164521",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "George Best – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Best",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q183532",
+      "category": "people",
+      "title": "Anne Bancroft",
+      "summary": "Anne Bancroft (born Anna Maria Louisa Italiano; September 17, 1931 – June 6, 2005) was an American actress. Respected for her acting prowess and versatility, Bancroft received an Academy Award, three BAFTA Awards, two Golden Globe Awards, two Tony Awards, two Primetime Emmy Awards, and a Cannes Film Festival Award. She is one of 24 thespians to achieve the Triple Crown of Acting.",
+      "quality": "verified",
+      "date": "2005-06-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-06-06"
+        },
+        {
+          "label": "Born",
+          "value": "1931"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress (1931–2005)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Anne_Bancroft_1952.jpg/960px-Anne_Bancroft_1952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Anne Bancroft",
+          "rights": "Public domain · Twentieth Century-Fox studio",
+          "source": {
+            "title": "File:Anne_Bancroft_1952.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnne_Bancroft_1952.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anne_Bancroft",
+      "sources": [
+        {
+          "title": "Wikidata Q183532",
+          "url": "https://www.wikidata.org/wiki/Q183532",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Anne Bancroft – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anne_Bancroft",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q128967",
+      "category": "people",
+      "title": "Edward Heath",
+      "summary": "Sir Edward Richard George Heath (9 July 1916 – 17 July 2005) was a British statesman who served as Prime Minister of the United Kingdom from 1970 to 1974 and Leader of the Conservative Party from 1965 to 1975. Heath also served as a Member of Parliament (MP) from 1950 to 2001. Outside politics, Heath was a yachtsman, musician and author.",
+      "quality": "verified",
+      "date": "2005-07-17",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-07-17"
+        },
+        {
+          "label": "Born",
+          "value": "1916"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime Minister of the United Kingdom from 1970 to 1974 (1916–2005)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Edward_Heath_4_Allan_Warren.jpg/960px-Edward_Heath_4_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Edward Heath",
+          "rights": "CC BY-SA 3.0 · Allan Warren",
+          "source": {
+            "title": "File:Edward_Heath_4_Allan_Warren.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEdward_Heath_4_Allan_Warren.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Edward_Heath",
+      "sources": [
+        {
+          "title": "Wikidata Q128967",
+          "url": "https://www.wikidata.org/wiki/Q128967",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Edward Heath – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edward_Heath",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q182031",
+      "category": "people",
+      "title": "Jack Kilby",
+      "summary": "Jack St. Clair Kilby (November 8, 1923 – June 20, 2005) was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas Instruments in 1958. For this invention, Kilby shared the 2000 Nobel Prize in Physics.",
+      "quality": "verified",
+      "date": "2005-06-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-06-20"
+        },
+        {
+          "label": "Born",
+          "value": "1923"
+        },
+        {
+          "label": "Known as",
+          "value": "American electrical engineer (1923–2005)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Jack_Kilby_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jack Kilby",
+          "rights": "CC BY-SA 4.0 · James R. Biard",
+          "source": {
+            "title": "File:Jack_Kilby_(cropped).png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJack_Kilby_(cropped).png",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jack_Kilby",
+      "sources": [
+        {
+          "title": "Wikidata Q182031",
+          "url": "https://www.wikidata.org/wiki/Q182031",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Jack Kilby – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jack_Kilby",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q183187",
+      "category": "people",
+      "title": "Fahd bin Abdulaziz Al Saud",
+      "summary": "Fahd bin Abdulaziz Al Saud (1920, 1921 or 1923 – 1 August 2005) was King and Prime Minister of Saudi Arabia from 13 June 1982 until his death in 2005. Prior to his ascension, he was Crown Prince of Saudi Arabia from 1975 to 1982. Fahd was the eldest of the Sudairi Seven, the sons of King Abdulaziz by Hassa bint Ahmed Al Sudairi.",
+      "quality": "verified",
+      "date": "2005-08-01",
+      "country": "SA",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2005-08-01"
+        },
+        {
+          "label": "Born",
+          "value": "1923"
+        },
+        {
+          "label": "Known as",
+          "value": "King of Saudi Arabia from 1982 to 2005"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fahd_of_Saudi_Arabia_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Fahd of Saudi Arabia",
+          "rights": "Public domain · Unknown Author",
+          "source": {
+            "title": "File:Fahd_of_Saudi_Arabia_Portrait_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFahd_of_Saudi_Arabia_Portrait_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fahd_of_Saudi_Arabia",
+      "sources": [
+        {
+          "title": "Wikidata Q183187",
+          "url": "https://www.wikidata.org/wiki/Q183187",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:26:40.940Z"
+        },
+        {
+          "title": "Fahd of Saudi Arabia – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fahd_of_Saudi_Arabia",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

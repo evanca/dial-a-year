@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "year": 2020,
+  "topic": "music",
+  "contentVersion": "6832151ff7e6",
+  "generatedAt": "2026-11-06T19:19:40.481Z",
+  "artifacts": [
+    {
+      "id": "mb-accd791c-5948-4414-8ae2-16b71f487863",
+      "category": "music",
+      "title": "Chromatica — Lady Gaga",
+      "summary": "Album by Lady Gaga, first released 2020-05-29.",
+      "quality": "verified",
+      "date": "2020-05-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lady Gaga"
+        },
+        {
+          "label": "Released",
+          "value": "2020-05-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/accd791c-5948-4414-8ae2-16b71f487863",
+      "sources": [
+        {
+          "title": "Chromatica – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/accd791c-5948-4414-8ae2-16b71f487863",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q86919359",
+          "url": "https://www.wikidata.org/wiki/Q86919359",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "05c49JgPmL4Uz2ZeqRx5SP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026040effba89b9b00a6f6743a"
+    },
+    {
+      "id": "mb-f1d08326-c23b-4b43-be3b-20b33ab10bf6",
+      "category": "music",
+      "title": "folklore — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2020-07-24.",
+      "quality": "verified",
+      "date": "2020-07-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2020-07-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f1d08326-c23b-4b43-be3b-20b33ab10bf6",
+      "sources": [
+        {
+          "title": "folklore – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f1d08326-c23b-4b43-be3b-20b33ab10bf6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q97620733",
+          "url": "https://www.wikidata.org/wiki/Q97620733",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2fenSS68JI1h4Fo296JfGr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0295f754318336a07e85ec59bc"
+    },
+    {
+      "id": "mb-aa366795-92d7-4d67-91fa-6741f82a4858",
+      "category": "music",
+      "title": "Future Nostalgia — Dua Lipa",
+      "summary": "Album by Dua Lipa, first released 2020-03-21.",
+      "quality": "partial",
+      "date": "2020-03-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dua Lipa"
+        },
+        {
+          "label": "Released",
+          "value": "2020-03-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/aa366795-92d7-4d67-91fa-6741f82a4858",
+      "sources": [
+        {
+          "title": "Future Nostalgia – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/aa366795-92d7-4d67-91fa-6741f82a4858",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q76962209",
+          "url": "https://www.wikidata.org/wiki/Q76962209",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5lKlFlReHOLShQKyRv6AL9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024aa538a481e67131c214135a"
+    },
+    {
+      "id": "mb-7db1808d-53bc-4bde-9ee2-5dfc96cfeb45",
+      "category": "music",
+      "title": "Positions — Ariana Grande",
+      "summary": "Album by Ariana Grande, first released 2020-10-30.",
+      "quality": "verified",
+      "date": "2020-10-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ariana Grande"
+        },
+        {
+          "label": "Released",
+          "value": "2020-10-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7db1808d-53bc-4bde-9ee2-5dfc96cfeb45",
+      "sources": [
+        {
+          "title": "Positions – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7db1808d-53bc-4bde-9ee2-5dfc96cfeb45",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q100351980",
+          "url": "https://www.wikidata.org/wiki/Q100351980",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7igeByaBM0MgGsgXtNxDJ7",
+      "spotifyAlbumId": "3euz4vS7ezKGnNSwgyvKcd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0255b8f4c3458e256eca14f18f"
+    },
+    {
+      "id": "mb-d0d03eaa-d880-4c12-b3ae-3013e327ed90",
+      "category": "music",
+      "title": "Dynamite — BTS",
+      "summary": "Single by BTS, first released 2020-08-21.",
+      "quality": "verified",
+      "date": "2020-08-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "BTS"
+        },
+        {
+          "label": "Released",
+          "value": "2020-08-21"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d0d03eaa-d880-4c12-b3ae-3013e327ed90",
+      "sources": [
+        {
+          "title": "Dynamite – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d0d03eaa-d880-4c12-b3ae-3013e327ed90",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q98073193",
+          "url": "https://www.wikidata.org/wiki/Q98073193",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0v1x6rN6JHRapa03JElljE",
+      "spotifyAlbumId": "3zWmE5c3alhuoPLphxjMVd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022f86d9710377e63bfbc82ba8"
+    },
+    {
+      "id": "mb-78570bea-2a26-467c-a3db-c52723ceb394",
+      "category": "music",
+      "title": "After Hours — The Weeknd",
+      "summary": "Album by The Weeknd, first released 2020-02-19.",
+      "quality": "partial",
+      "date": "2020-02-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Weeknd"
+        },
+        {
+          "label": "Released",
+          "value": "2020-02-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/78570bea-2a26-467c-a3db-c52723ceb394",
+      "sources": [
+        {
+          "title": "After Hours – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/78570bea-2a26-467c-a3db-c52723ceb394",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q85189613",
+          "url": "https://www.wikidata.org/wiki/Q85189613",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2r7TwHFlJ25UHF28NqjD2X",
+      "spotifyAlbumId": "03NCvBIGqzLPhLoi4pDb3L",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0281a3bb9348718b9703364c1c"
+    },
+    {
+      "id": "mb-bc217c64-db43-4311-9b73-fca6d25c4ac5",
+      "category": "music",
+      "title": "Music to Be Murdered By — Eminem",
+      "summary": "Album by Eminem, first released 2020-01-17.",
+      "quality": "verified",
+      "date": "2020-01-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eminem"
+        },
+        {
+          "label": "Released",
+          "value": "2020-01-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bc217c64-db43-4311-9b73-fca6d25c4ac5",
+      "sources": [
+        {
+          "title": "Music to Be Murdered By – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bc217c64-db43-4311-9b73-fca6d25c4ac5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q82663017",
+          "url": "https://www.wikidata.org/wiki/Q82663017",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4otkd9As6YaxxEkIjXPiZ6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022f44aec83b20e40f3baef73c"
+    },
+    {
+      "id": "mb-f81a75f0-ee3a-4e10-9d27-701e654d901b",
+      "category": "music",
+      "title": "Smile — Katy Perry",
+      "summary": "Album by Katy Perry, first released 2020-08-27.",
+      "quality": "partial",
+      "date": "2020-08-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Katy Perry"
+        },
+        {
+          "label": "Released",
+          "value": "2020-08-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f81a75f0-ee3a-4e10-9d27-701e654d901b",
+      "sources": [
+        {
+          "title": "Smile – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f81a75f0-ee3a-4e10-9d27-701e654d901b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q97069531",
+          "url": "https://www.wikidata.org/wiki/Q97069531",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "59s3aMqR9uOzLIXAcgBCEm",
+      "spotifyAlbumId": "47zMF6LrXQ8odi6Xv1unC0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025ebe6cbd74a47a5e8ea88985"
+    },
+    {
+      "id": "mb-17841c18-e49d-45d6-b11b-db867ab6d452",
+      "category": "music",
+      "title": "Power Up — AC/DC",
+      "summary": "Album by AC/DC, first released 2020-11-13.",
+      "quality": "verified",
+      "date": "2020-11-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "AC/DC"
+        },
+        {
+          "label": "Released",
+          "value": "2020-11-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/17841c18-e49d-45d6-b11b-db867ab6d452",
+      "sources": [
+        {
+          "title": "Power Up – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/17841c18-e49d-45d6-b11b-db867ab6d452",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q100127054",
+          "url": "https://www.wikidata.org/wiki/Q100127054",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3bTNxJYk2bwdWBMtrjBxb0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f"
+    },
+    {
+      "id": "mb-c4bb9940-e53e-4d5c-a19c-dab81e0f9687",
+      "category": "music",
+      "title": "Rare — Selena Gomez",
+      "summary": "Album by Selena Gomez, first released 2020-01-10.",
+      "quality": "verified",
+      "date": "2020-01-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Selena Gomez"
+        },
+        {
+          "label": "Released",
+          "value": "2020-01-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c4bb9940-e53e-4d5c-a19c-dab81e0f9687",
+      "sources": [
+        {
+          "title": "Rare – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c4bb9940-e53e-4d5c-a19c-dab81e0f9687",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q75997524",
+          "url": "https://www.wikidata.org/wiki/Q75997524",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "58yyMhnGNaCZLWBtkEk1Nn",
+      "spotifyAlbumId": "3YPFaTR7WMi1Hd4NVKdCJx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022abcc266597eb46f897a8666"
+    },
+    {
+      "id": "mb-21991306-db33-4cb1-a722-801b2e310401",
+      "category": "music",
+      "title": "No Time to Die — Billie Eilish",
+      "summary": "Single by Billie Eilish, first released 2020-02-13.",
+      "quality": "verified",
+      "date": "2020-02-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Billie Eilish"
+        },
+        {
+          "label": "Released",
+          "value": "2020-02-13"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/21991306-db33-4cb1-a722-801b2e310401",
+      "sources": [
+        {
+          "title": "No Time to Die – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/21991306-db33-4cb1-a722-801b2e310401",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q84761142",
+          "url": "https://www.wikidata.org/wiki/Q84761142",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "73SpzrcaHk0RQPFP73vqVR",
+      "spotifyAlbumId": "5sXSHscDjBez8VF20cSyad",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f7b7174bef6f3fbfda3a0bb7"
+    },
+    {
+      "id": "mb-f7031004-f900-4a8d-9687-314d74030fa5",
+      "category": "music",
+      "title": "Say So — Doja Cat feat. Nicki Minaj",
+      "summary": "Single by Doja Cat feat. Nicki Minaj, first released 2020-04-30.",
+      "quality": "partial",
+      "date": "2020-04-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Doja Cat feat. Nicki Minaj"
+        },
+        {
+          "label": "Released",
+          "value": "2020-04-30"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f7031004-f900-4a8d-9687-314d74030fa5",
+      "sources": [
+        {
+          "title": "Say So – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f7031004-f900-4a8d-9687-314d74030fa5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:19:46.969Z"
+        },
+        {
+          "title": "Wikidata Q83634294",
+          "url": "https://www.wikidata.org/wiki/Q83634294",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "11VApNQCWLJdzxWrlmwzUa",
+      "spotifyAlbumId": "0ASezZlauNS0e3SGrjWCXK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02646c4001098e211dee87b764"
+    }
+  ]
+}

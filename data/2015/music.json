@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 2015,
+  "topic": "music",
+  "contentVersion": "5c90d9f50d65",
+  "generatedAt": "2026-11-06T19:17:08.140Z",
+  "artifacts": [
+    {
+      "id": "mb-5537624c-3d2f-4f5c-8099-df916082c85c",
+      "category": "music",
+      "title": "25 — Adele",
+      "summary": "Album by Adele, first released 2015-11-20.",
+      "quality": "verified",
+      "date": "2015-11-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Adele"
+        },
+        {
+          "label": "Released",
+          "value": "2015-11-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5537624c-3d2f-4f5c-8099-df916082c85c",
+      "sources": [
+        {
+          "title": "25 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5537624c-3d2f-4f5c-8099-df916082c85c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q21168841",
+          "url": "https://www.wikidata.org/wiki/Q21168841",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7uwTHXmFa1Ebi5flqBosig",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025ffbbc3dca25d5c81491af1f"
+    },
+    {
+      "id": "mb-2220348e-c3f7-4da7-9cad-d84530077234",
+      "category": "music",
+      "title": "The Book of Souls — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 2015-09-04.",
+      "quality": "verified",
+      "date": "2015-09-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "2015-09-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2220348e-c3f7-4da7-9cad-d84530077234",
+      "sources": [
+        {
+          "title": "The Book of Souls – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2220348e-c3f7-4da7-9cad-d84530077234",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q20155876",
+          "url": "https://www.wikidata.org/wiki/Q20155876",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3pIwnbv906QKqV77xMllV7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d3cfeccfb72cbcf883acba13"
+    },
+    {
+      "id": "mb-7b66c815-30fc-434e-b530-25e12f0b21c4",
+      "category": "music",
+      "title": "See You Again — Wiz Khalifa feat. Charlie Puth",
+      "summary": "Single by Wiz Khalifa feat. Charlie Puth, first released 2015-03-10.",
+      "quality": "partial",
+      "date": "2015-03-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Wiz Khalifa feat. Charlie Puth"
+        },
+        {
+          "label": "Released",
+          "value": "2015-03-10"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7b66c815-30fc-434e-b530-25e12f0b21c4",
+      "sources": [
+        {
+          "title": "See You Again – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7b66c815-30fc-434e-b530-25e12f0b21c4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q19756862",
+          "url": "https://www.wikidata.org/wiki/Q19756862",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "00SNGvA3aGn5uE2uGGhOJR",
+      "spotifyAlbumId": "02tTjKlh9iQ5jlWYPbKLJZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02916d2308473f0c00c3470b19"
+    },
+    {
+      "id": "mb-ab88ca0b-da32-4e01-ae9b-198b0b7b8681",
+      "category": "music",
+      "title": "Rebel Heart — Madonna",
+      "summary": "Album by Madonna, first released 2015-03-05.",
+      "quality": "partial",
+      "date": "2015-03-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "2015-03-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ab88ca0b-da32-4e01-ae9b-198b0b7b8681",
+      "sources": [
+        {
+          "title": "Rebel Heart – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ab88ca0b-da32-4e01-ae9b-198b0b7b8681",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q18650966",
+          "url": "https://www.wikidata.org/wiki/Q18650966",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5NFLUa7LJ8la1znPXcxIfd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c3f85b46bc94d88c360db58b"
+    },
+    {
+      "id": "mb-8dcbc499-2325-47bf-9e92-30bc5b0603e2",
+      "category": "music",
+      "title": "Made in the A.M. — One Direction",
+      "summary": "Album by One Direction, first released 2015-11-13.",
+      "quality": "verified",
+      "date": "2015-11-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "One Direction"
+        },
+        {
+          "label": "Released",
+          "value": "2015-11-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8dcbc499-2325-47bf-9e92-30bc5b0603e2",
+      "sources": [
+        {
+          "title": "Made in the A.M. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8dcbc499-2325-47bf-9e92-30bc5b0603e2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q21006348",
+          "url": "https://www.wikidata.org/wiki/Q21006348",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1gMxiQQSg5zeu4htBosASY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024a075ca70ae4143a37eb4fbe"
+    },
+    {
+      "id": "mb-f197f325-141b-45e0-99ef-bdc0bf453346",
+      "category": "music",
+      "title": "Faded — Alan Walker",
+      "summary": "Single by Alan Walker, first released 2015-12-03.",
+      "quality": "verified",
+      "date": "2015-12-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Alan Walker"
+        },
+        {
+          "label": "Released",
+          "value": "2015-12-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f197f325-141b-45e0-99ef-bdc0bf453346",
+      "sources": [
+        {
+          "title": "Faded – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f197f325-141b-45e0-99ef-bdc0bf453346",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q22041338",
+          "url": "https://www.wikidata.org/wiki/Q22041338",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "698ItKASDavgwZ3WjaWjtz",
+      "spotifyAlbumId": "4pvMZr2Kfe1typbTqMHa8z",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c8dc7bd02b88a5a9834bda8e"
+    },
+    {
+      "id": "mb-27da3ef8-f3b0-47bf-898d-9bdf4af7fc04",
+      "category": "music",
+      "title": "A Head Full of Dreams — Coldplay",
+      "summary": "Album by Coldplay, first released 2015-12-04.",
+      "quality": "verified",
+      "date": "2015-12-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2015-12-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/27da3ef8-f3b0-47bf-898d-9bdf4af7fc04",
+      "sources": [
+        {
+          "title": "A Head Full of Dreams – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/27da3ef8-f3b0-47bf-898d-9bdf4af7fc04",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q19363369",
+          "url": "https://www.wikidata.org/wiki/Q19363369",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6f49kbOuQSOsStBpyGvQfA",
+      "spotifyAlbumId": "3cfAM8b8KqJRoIzt3zLKqw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6"
+    },
+    {
+      "id": "mb-2f225b26-8867-41bc-aede-718bd3c9fa18",
+      "category": "music",
+      "title": "Endless Forms Most Beautiful — Nightwish",
+      "summary": "Album by Nightwish, first released 2015-03-25.",
+      "quality": "partial",
+      "date": "2015-03-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nightwish"
+        },
+        {
+          "label": "Released",
+          "value": "2015-03-25"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2f225b26-8867-41bc-aede-718bd3c9fa18",
+      "sources": [
+        {
+          "title": "Endless Forms Most Beautiful – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2f225b26-8867-41bc-aede-718bd3c9fa18",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q18668276",
+          "url": "https://www.wikidata.org/wiki/Q18668276",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3pZC6budk57zB6jpXq4PAj",
+      "spotifyAlbumId": "2FviQq6iUOb4FBrnySgWuh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a38feeee5617ac9e646cb8f4"
+    },
+    {
+      "id": "mb-d9103c72-3807-4378-9ce7-b6f3e8fdd547",
+      "category": "music",
+      "title": "To Pimp a Butterfly — Kendrick Lamar",
+      "summary": "Album by Kendrick Lamar, first released 2015-03-15.",
+      "quality": "verified",
+      "date": "2015-03-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kendrick Lamar"
+        },
+        {
+          "label": "Released",
+          "value": "2015-03-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d9103c72-3807-4378-9ce7-b6f3e8fdd547",
+      "sources": [
+        {
+          "title": "To Pimp a Butterfly – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d9103c72-3807-4378-9ce7-b6f3e8fdd547",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q19602856",
+          "url": "https://www.wikidata.org/wiki/Q19602856",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7ycBtnsMtyVbbwTfJwRjSP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cdb645498cd3d8a2db4d05e1"
+    },
+    {
+      "id": "mb-3133d4d5-5cfb-4f53-87f5-f3a97c8f310d",
+      "category": "music",
+      "title": "Drones — Muse",
+      "summary": "Album by Muse, first released 2015-06-04.",
+      "quality": "partial",
+      "date": "2015-06-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muse"
+        },
+        {
+          "label": "Released",
+          "value": "2015-06-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3133d4d5-5cfb-4f53-87f5-f3a97c8f310d",
+      "sources": [
+        {
+          "title": "Drones – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3133d4d5-5cfb-4f53-87f5-f3a97c8f310d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q18221034",
+          "url": "https://www.wikidata.org/wiki/Q18221034",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2wart5Qjnvx1fd7LPdQxgJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02808846f0223d97d5963c420d"
+    },
+    {
+      "id": "mb-d9203a64-a480-4a55-b918-d9f07b17fd78",
+      "category": "music",
+      "title": "Bad Blood — Taylor Swift",
+      "summary": "Single by Taylor Swift, first released 2015-07-10.",
+      "quality": "partial",
+      "date": "2015-07-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2015-07-10"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d9203a64-a480-4a55-b918-d9f07b17fd78",
+      "sources": [
+        {
+          "title": "Bad Blood – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d9203a64-a480-4a55-b918-d9f07b17fd78",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q19892111",
+          "url": "https://www.wikidata.org/wiki/Q19892111",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0BThmcV5jOQywT3aEX84zA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b8bfc2e9ac51c37469bdac1a"
+    },
+    {
+      "id": "mb-a85b8aff-fcbc-4431-95ba-d8c20bbfb77e",
+      "category": "music",
+      "title": "Beauty Behind the Madness — The Weeknd",
+      "summary": "Album by The Weeknd, first released 2015-08-28.",
+      "quality": "verified",
+      "date": "2015-08-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Weeknd"
+        },
+        {
+          "label": "Released",
+          "value": "2015-08-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a85b8aff-fcbc-4431-95ba-d8c20bbfb77e",
+      "sources": [
+        {
+          "title": "Beauty Behind the Madness – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a85b8aff-fcbc-4431-95ba-d8c20bbfb77e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:17:14.751Z"
+        },
+        {
+          "title": "Wikidata Q20686013",
+          "url": "https://www.wikidata.org/wiki/Q20686013",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "64me60zUkA8i189G5TVUYc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0270691d8c32f50cf78a763c30"
+    }
+  ]
+}

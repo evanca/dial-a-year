@@ -1,0 +1,63 @@
+/* Birthday links: the
+   postcard's Birthday tick box, the name written on a dotted line and the
+   privacy note, and the birthday invitation's heading. */
+
+/* Postcard: a tick box inked like the stamps, then the name and the note. */
+.sd-bday { grid-area: bday; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 22px; margin-top: 14px; }
+.sd-bday-toggle {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer;
+  font: 400 22px/1 var(--font-super); letter-spacing: 0.03em; color: var(--color-paper-ink);
+}
+.sd-bday-check {
+  appearance: none; flex: none; display: grid; place-content: center; width: 26px; height: 26px; margin: 0;
+  border: 2.5px solid var(--color-stamp); border-radius: 3px; background: rgba(74, 42, 122, 0.05);
+  transform: rotate(-3deg); cursor: pointer;
+}
+/* The tick: wax red, drawn in a stroke when ticked. */
+.sd-bday-check::after {
+  content: ""; width: 15px; height: 8px; margin-top: -4px;
+  border-left: 3.5px solid var(--color-wax); border-bottom: 3.5px solid var(--color-wax);
+  transform: rotate(-48deg) scale(0); transition: transform 140ms var(--ease-out);
+}
+.sd-bday-check:checked::after { transform: rotate(-48deg) scale(1); }
+.share-dialog[data-motion="reduced"] .sd-bday-check::after { transition: none; }
+
+.sd-bday-more { flex: 1 1 240px; display: grid; gap: 2px; min-width: 0; }
+.sd-bday-more[hidden] { display: none; }
+.sd-bday-label { font: 16px/1.4 var(--font-read); color: var(--color-paper-muted); }
+.sd-bday-name {
+  width: 100%; min-height: 44px; padding: 6px 2px 2px; border: 0; border-bottom: 2px dotted rgba(92, 72, 56, 0.7);
+  border-radius: 0; background: transparent; font: 20px/1.4 var(--font-read); color: var(--color-paper-ink);
+}
+.sd-privacy { margin: 6px 0 0; font: 16px/1.4 var(--font-read); color: var(--color-paper-muted); }
+
+/* Invitation: the birthday line sits over the door, the year under it. */
+.sd-invitation .sd-birthday .sd-hand { margin-bottom: 2px; font: 700 20px/1.4 var(--font-read); text-wrap: balance; }
+.sd-invitation .sd-birthday .sd-year { margin-top: 2px; }
+
+@media (max-width: 760px) {
+  .sd-bday { margin-top: 10px; }
+  .sd-bday-toggle { font-size: 20px; }
+}
+
+/* The message picker, a stack of slips torn from a notepad, and the
+   message the receiver sees once, handwritten under the invitation heading. */
+.sd-msgs { margin: 8px 0 0; padding: 0; border: 0; display: grid; grid-auto-rows: max-content; align-content: start; gap: 6px; max-height: 232px; overflow-y: auto; overscroll-behavior: contain; }
+.sd-msgs legend { padding: 0; }
+.sd-msg-slip {
+  display: flex; align-items: flex-start; gap: 10px; min-height: 44px; padding: 8px 10px; cursor: pointer;
+  font: 18px/1.4 var(--font-read); color: var(--color-paper-ink);
+  background: rgba(255, 250, 235, 0.55); border-left: 3px dotted rgba(92, 72, 56, 0.55);
+  transition: background 120ms var(--ease-out);
+}
+.sd-msg-slip:hover { background: rgba(255, 244, 200, 0.85); }
+.sd-msg-slip:has(:checked) { background: rgba(255, 226, 150, 0.9); border-left: 3px solid var(--color-wax); }
+.sd-msg-slip:has(:focus-visible) { outline: 3px solid var(--color-wax); outline-offset: 2px; }
+.sd-msg-radio { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: var(--color-wax); }
+.share-dialog[data-motion="reduced"] .sd-msg-slip { transition: none; }
+.sd-invitation .sd-bday-msg { margin: 12px 0 0; max-width: 32ch; font: 700 20px/1.4 var(--font-read); color: var(--color-paper-ink); text-wrap: balance; transform: none; }
+@media (max-width: 760px) {
+  .sd-msgs { max-height: 200px; }
+  .sd-invitation .sd-bday-msg, .sd-invitation .sd-birthday .sd-hand { font-size: 18px; }
+  .sd-msg-slip { font-size: 17px; }
+}

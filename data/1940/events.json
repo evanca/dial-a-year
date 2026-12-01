@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "year": 1940,
+  "topic": "events",
+  "contentVersion": "70878c78056b",
+  "generatedAt": "2026-11-07T19:08:04.337Z",
+  "artifacts": [
+    {
+      "id": "wp-1940-e9df3f644e",
+      "category": "events",
+      "title": "Scheduled dates for the 1940 Winter Olympics in Garmisch-Partenkirchen, Germany…",
+      "summary": "Scheduled dates for the 1940 Winter Olympics in Garmisch-Partenkirchen, Germany, cancelled in November 1939 due to WWII (originally allocated to Sapporo, Japan).",
+      "quality": "verified",
+      "date": "1940-02-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-02-02"
+        },
+        {
+          "label": "About",
+          "value": "1940 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1940_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        },
+        {
+          "title": "Wikidata Q9607",
+          "url": "https://www.wikidata.org/wiki/Q9607",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-cb7875319b",
+      "category": "events",
+      "title": "WWII: Former Kuomintang member and Chinese foreign minister, Wang Jingwei, announces the creation of the Reorganized National Government…",
+      "summary": "WWII: Former Kuomintang member and Chinese foreign minister, Wang Jingwei, announces the creation of the Reorganized National Government of the Republic of China in Nanjing.",
+      "quality": "single-source",
+      "date": "1940-03-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-03-30"
+        },
+        {
+          "label": "About",
+          "value": "Wang Jingwei regime"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Flag_of_the_Republic_of_China-Nanjing_%28Peace%2C_Anti-Communism%2C_National_Construction%29.svg/960px-Flag_of_the_Republic_of_China-Nanjing_%28Peace%2C_Anti-Communism%2C_National_Construction%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Wang Jingwei regime",
+          "rights": "Public domain · SVG file created by User:Mononomic on en.wikipedia.org.",
+          "source": {
+            "title": "File:Flag_of_the_Republic_of_China-Nanjing_(Peace,_Anti-Communism,_National_Construction).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Republic_of_China-Nanjing_(Peace%2C_Anti-Communism%2C_National_Construction).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wang_Jingwei_regime",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-5879cafc10",
+      "category": "events",
+      "title": "WWII: Vichy France signs armistice terms with Italy.",
+      "summary": "WWII: Vichy France signs armistice terms with Italy.",
+      "quality": "single-source",
+      "date": "1940-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-06-24"
+        },
+        {
+          "label": "About",
+          "value": "Vichy France"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vichy_France",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-fc4650400d",
+      "category": "events",
+      "title": "General Charles de Gaulle is officially recognized by Britain as the \"Leader of all Free Frenchmen, wherever they may be.\"",
+      "summary": "General Charles de Gaulle is officially recognized by Britain as the \"Leader of all Free Frenchmen, wherever they may be.\"",
+      "quality": "single-source",
+      "date": "1940-06-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-06-28"
+        },
+        {
+          "label": "About",
+          "value": "Free France"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Flag_of_Free_France_%281940-1944%29.svg/960px-Flag_of_Free_France_%281940-1944%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Free France",
+          "rights": "Public domain · See File history below for details.",
+          "source": {
+            "title": "File:Flag_of_Free_France_(1940-1944).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Free_France_(1940-1944).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Free_France",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-acaf75f618",
+      "category": "events",
+      "title": "WWII: Winston Churchill, in a worldwide broadcast, proclaims the intention of Great Britain to fight alone against Germany whatever…",
+      "summary": "WWII: Winston Churchill, in a worldwide broadcast, proclaims the intention of Great Britain to fight alone against Germany whatever the outcome: \"We shall seek no terms. We shall tolerate no parley. We may show mercy. We shall ask none.\"",
+      "quality": "single-source",
+      "date": "1940-07-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-07-14"
+        },
+        {
+          "label": "About",
+          "value": "Winston Churchill"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Winston_Churchill",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-fadbb903c2",
+      "category": "events",
+      "title": "Adolf Hitler makes a peace appeal (\"appeal to reason\") to Britain, in an address to the Reichstag.",
+      "summary": "Adolf Hitler makes a peace appeal (\"appeal to reason\") to Britain, in an address to the Reichstag. BBC German-language broadcaster Sefton Delmer unofficially rejects it at once and Lord Halifax, the British foreign minister, flatly rejects peace terms in a broadcast reply on July 22.",
+      "quality": "single-source",
+      "date": "1940-07-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-07-19"
+        },
+        {
+          "label": "About",
+          "value": "Adolf Hitler"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-41bf0ca129",
+      "category": "events",
+      "title": "Second Vienna Award: Germany and Italy compel Romania to cede half of Transylvania to Hungary.",
+      "summary": "Second Vienna Award: Germany and Italy compel Romania to cede half of Transylvania to Hungary.",
+      "quality": "verified",
+      "date": "1940-08-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-08-30"
+        },
+        {
+          "label": "About",
+          "value": "Second Vienna Award"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Territorial_gains_of_Hungary_1938-41_en.svg/960px-Territorial_gains_of_Hungary_1938-41_en.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Second Vienna Award",
+          "rights": "CC0 · Jxxy",
+          "source": {
+            "title": "File:Territorial_gains_of_Hungary_1938-41_en.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATerritorial_gains_of_Hungary_1938-41_en.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Second_Vienna_Award",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        },
+        {
+          "title": "Wikidata Q243618",
+          "url": "https://www.wikidata.org/wiki/Q243618",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-27d628811b",
+      "category": "events",
+      "title": "British film stars Laurence Olivier and Vivien Leigh are married at the San Ysidro Ranch in California.",
+      "summary": "British film stars Laurence Olivier and Vivien Leigh are married at the San Ysidro Ranch in California.",
+      "quality": "single-source",
+      "date": "1940-08-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-08-31"
+        },
+        {
+          "label": "About",
+          "value": "Vivien Leigh"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vivien_Leigh",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-7b8f2e73c3",
+      "category": "events",
+      "title": "Occupation of Norway by Nazi Germany: German Reichskommissar Josef Terboven appoints a provisional council of state from the pro-Nazi…",
+      "summary": "Occupation of Norway by Nazi Germany: German Reichskommissar Josef Terboven appoints a provisional council of state from the pro-Nazi Nasjonal Samling party, under Vidkun Quisling, as a puppet government for Norway.",
+      "quality": "partial",
+      "date": "1940-09-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-09-25"
+        },
+        {
+          "label": "About",
+          "value": "German occupation of Norway"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Bundesarchiv_Bild_101I-759-0139N-28A%2C_Norwegen%2C_Oslo%2C_deutsche_Offiziere_vor_Nationaltheater.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "German occupation of Norway",
+          "rights": "CC BY-SA 3.0 de · Ruge, Willi",
+          "source": {
+            "title": "File:Bundesarchiv_Bild_101I-759-0139N-28A,_Norwegen,_Oslo,_deutsche_Offiziere_vor_Nationaltheater.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_101I-759-0139N-28A%2C_Norwegen%2C_Oslo%2C_deutsche_Offiziere_vor_Nationaltheater.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/German_occupation_of_Norway",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        },
+        {
+          "title": "Wikidata Q819274",
+          "url": "https://www.wikidata.org/wiki/Q819274",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-5efe139447",
+      "category": "events",
+      "title": "Agatha Christie's mystery novel And Then There Were None is published in book form, in the United States.",
+      "summary": "Agatha Christie's mystery novel And Then There Were None is published in book form, in the United States.",
+      "quality": "single-source",
+      "date": "1940-11-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-11-06"
+        },
+        {
+          "label": "About",
+          "value": "Agatha Christie"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Agatha_Christie",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-c774605209",
+      "category": "events",
+      "title": "The Walt Disney animated film Fantasia, the first commercial film shown in stereophonic sound…",
+      "summary": "The Walt Disney animated film Fantasia, the first commercial film shown in stereophonic sound, has its world premiere at the Broadway Theatre in New York City. It is the first box office failure for Disney, though it recoups its cost years later and becomes one of the most highly regarded of Disney's films.",
+      "quality": "single-source",
+      "date": "1940-11-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-11-13"
+        },
+        {
+          "label": "About",
+          "value": "The Walt Disney Company"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1940-760e483b2d",
+      "category": "events",
+      "title": "WWII: Winston Churchill, in a broadcast address to the people of Italy, blames Benito Mussolini for leading his nation to war…",
+      "summary": "WWII: Winston Churchill, in a broadcast address to the people of Italy, blames Benito Mussolini for leading his nation to war against the British, contrary to Italy's historic friendship with them: \"One man has arrayed the trustees and inheritors of ancient Rome upon the side of the ferocious pagan barbarians.\"",
+      "quality": "single-source",
+      "date": "1940-12-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1940-12-23"
+        },
+        {
+          "label": "About",
+          "value": "Winston Churchill"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Winston_Churchill",
+      "sources": [
+        {
+          "title": "1940 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1940",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:08:05.635Z"
+        }
+      ]
+    }
+  ]
+}

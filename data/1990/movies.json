@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1990,
+  "topic": "movies",
+  "contentVersion": "dcdd77b4ef45",
+  "generatedAt": "2026-11-07T19:21:57.414Z",
+  "artifacts": [
+    {
+      "id": "tmdb-11186",
+      "category": "movies",
+      "horror": true,
+      "title": "Child's Play 2",
+      "summary": "Chucky is reconstructed by a toy factory to dispel the negative publicity surrounding the doll, and tracks young Andy Barclay to a foster home where the chase begins again.",
+      "quality": "single-source",
+      "date": "1990-11-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-11-09"
+        },
+        {
+          "label": "Director",
+          "value": "John Lafia"
+        },
+        {
+          "label": "Starring",
+          "value": "Alex Vincent, Brad Dourif, Christine Elise"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2tPQbPQeHEYAGoXFSW61IWNmoce.jpg",
+          "alt": "Poster for Child's Play 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Child's Play 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/11186",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11186",
+      "sources": [
+        {
+          "title": "Child's Play 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/11186",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-769",
+      "category": "movies",
+      "title": "GoodFellas",
+      "summary": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+      "quality": "single-source",
+      "date": "1990-09-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-09-12"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Scorsese"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert De Niro, Ray Liotta, Joe Pesci"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+          "alt": "Poster for GoodFellas",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "GoodFellas – TMDB",
+            "url": "https://www.themoviedb.org/movie/769",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/769",
+      "sources": [
+        {
+          "title": "GoodFellas – TMDB",
+          "url": "https://www.themoviedb.org/movie/769",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-162",
+      "category": "movies",
+      "title": "Edward Scissorhands",
+      "summary": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward.",
+      "quality": "single-source",
+      "date": "1990-12-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-12-07"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Johnny Depp, Winona Ryder, Dianne Wiest"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/e0FqKFvGPdQNWG8tF9cZBtev9Em.jpg",
+          "alt": "Poster for Edward Scissorhands",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Edward Scissorhands – TMDB",
+            "url": "https://www.themoviedb.org/movie/162",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/162",
+      "sources": [
+        {
+          "title": "Edward Scissorhands – TMDB",
+          "url": "https://www.themoviedb.org/movie/162",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-196",
+      "category": "movies",
+      "title": "Back to the Future Part III",
+      "summary": "The final installment finds Marty digging the trusty DeLorean out of a mineshaft and looking for Doc in the Wild West of 1885.",
+      "quality": "single-source",
+      "date": "1990-05-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-05-25"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Zemeckis"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael J. Fox, Christopher Lloyd, Mary Steenburgen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/crzoVQnMzIrRfHtQw0tLBirNfVg.jpg",
+          "alt": "Poster for Back to the Future Part III",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Back to the Future Part III – TMDB",
+            "url": "https://www.themoviedb.org/movie/196",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/196",
+      "sources": [
+        {
+          "title": "Back to the Future Part III – TMDB",
+          "url": "https://www.themoviedb.org/movie/196",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-114",
+      "category": "movies",
+      "title": "Pretty Woman",
+      "summary": "Vivian is a carefree, streetwise diamond in the rough when she meets sophisticated billionaire Edward in a chance encounter that turns into a week-long business arrangement.",
+      "quality": "single-source",
+      "date": "1990-03-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-03-23"
+        },
+        {
+          "label": "Director",
+          "value": "Garry Marshall"
+        },
+        {
+          "label": "Starring",
+          "value": "Julia Roberts, Richard Gere, Ralph Bellamy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oVKX1Pt1q7jXTkTk51mu2S0sAB0.jpg",
+          "alt": "Poster for Pretty Woman",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pretty Woman – TMDB",
+            "url": "https://www.themoviedb.org/movie/114",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/114",
+      "sources": [
+        {
+          "title": "Pretty Woman – TMDB",
+          "url": "https://www.themoviedb.org/movie/114",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-242",
+      "category": "movies",
+      "title": "The Godfather Part III",
+      "summary": "In the midst of trying to legitimize his business dealings in 1979 New York and Italy, aging mafia don, Michael Corleone seeks forgiveness for his sins while taking a young protege under his wing.",
+      "quality": "single-source",
+      "date": "1990-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Francis Ford Coppola"
+        },
+        {
+          "label": "Starring",
+          "value": "Al Pacino, Diane Keaton, Talia Shire"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lm3pQ2QoQ16pextRsmnUbG2onES.jpg",
+          "alt": "Poster for The Godfather Part III",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Godfather Part III – TMDB",
+            "url": "https://www.themoviedb.org/movie/242",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/242",
+      "sources": [
+        {
+          "title": "The Godfather Part III – TMDB",
+          "url": "https://www.themoviedb.org/movie/242",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-861",
+      "category": "movies",
+      "title": "Total Recall",
+      "summary": "Construction worker Douglas Quaid's obsession with the planet Mars leads him to visit Rekall, a virtual vacation company that manufactures memories.",
+      "quality": "single-source",
+      "date": "1990-06-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-06-01"
+        },
+        {
+          "label": "Director",
+          "value": "Paul Verhoeven"
+        },
+        {
+          "label": "Starring",
+          "value": "Arnold Schwarzenegger, Rachel Ticotin, Sharon Stone"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wVbeL6fkbTKSmNfalj4VoAUUqJv.jpg",
+          "alt": "Poster for Total Recall",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Total Recall – TMDB",
+            "url": "https://www.themoviedb.org/movie/861",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/861",
+      "sources": [
+        {
+          "title": "Total Recall – TMDB",
+          "url": "https://www.themoviedb.org/movie/861",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1573",
+      "category": "movies",
+      "title": "Die Hard 2",
+      "summary": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time.",
+      "quality": "single-source",
+      "date": "1990-07-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-07-03"
+        },
+        {
+          "label": "Director",
+          "value": "Renny Harlin"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Willis, Bonnie Bedelia, William Sadler"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ybki0UWO3OPhaM6MSniuKC7sy1R.jpg",
+          "alt": "Poster for Die Hard 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Die Hard 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/1573",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1573",
+      "sources": [
+        {
+          "title": "Die Hard 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/1573",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-251",
+      "category": "movies",
+      "title": "Ghost",
+      "summary": "After a young man is murdered, his spirit stays behind to warn his lover of impending danger, with the help of a reluctant psychic.",
+      "quality": "single-source",
+      "date": "1990-07-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-07-13"
+        },
+        {
+          "label": "Director",
+          "value": "Jerry Zucker"
+        },
+        {
+          "label": "Starring",
+          "value": "Patrick Swayze, Demi Moore, Whoopi Goldberg"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/w9RaPHov8oM5cnzeE27isnFMsvS.jpg",
+          "alt": "Poster for Ghost",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ghost – TMDB",
+            "url": "https://www.themoviedb.org/movie/251",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/251",
+      "sources": [
+        {
+          "title": "Ghost – TMDB",
+          "url": "https://www.themoviedb.org/movie/251",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1700",
+      "category": "movies",
+      "title": "Misery",
+      "summary": "After an accident, acclaimed novelist Paul Sheldon is rescued by a nurse who claims to be his biggest fan.",
+      "quality": "single-source",
+      "date": "1990-11-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1990-11-30"
+        },
+        {
+          "label": "Director",
+          "value": "Rob Reiner"
+        },
+        {
+          "label": "Starring",
+          "value": "Kathy Bates, James Caan, Richard Farnsworth"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/klPO5oh1LOxiPpdDXZo1ADgpKcw.jpg",
+          "alt": "Poster for Misery",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Misery – TMDB",
+            "url": "https://www.themoviedb.org/movie/1700",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:57.748Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1700",
+      "sources": [
+        {
+          "title": "Misery – TMDB",
+          "url": "https://www.themoviedb.org/movie/1700",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:57.748Z"
+        }
+      ]
+    }
+  ]
+}

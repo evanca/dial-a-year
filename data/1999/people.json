@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "year": 1999,
+  "topic": "people",
+  "contentVersion": "3d732f79858c",
+  "generatedAt": "2026-11-07T19:06:02.434Z",
+  "artifacts": [
+    {
+      "id": "wd-q2001",
+      "category": "people",
+      "title": "Stanley Kubrick",
+      "summary": "Stanley Kubrick (July 26, 1928 – March 7, 1999) was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers. His films spanned a number of genres and gained recognition for their attention to detail, innovative cinematography, extensive set design, and dark humor.",
+      "quality": "verified",
+      "date": "1999-03-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-03-07"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "American filmmaker and photographer (1928–1999)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg/960px-Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Stanley Kubrick",
+          "rights": "Public domain · Columbia Pictures",
+          "source": {
+            "title": "File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+      "sources": [
+        {
+          "title": "Wikidata Q2001",
+          "url": "https://www.wikidata.org/wiki/Q2001",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Stanley Kubrick – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q488006",
+      "category": "people",
+      "title": "Anatoliy Solovyanenko",
+      "summary": "Anatoliy Borysovych Solovianenko (25 September 1932 – 29 July 1999) was a Ukrainian operatic tenor, People's Artist of the USSR (1975), People's Artist of Ukraine, and Shevchenko National Prize winner. Father of Anatolii Solovianenko. He was born into a mining family in Donetsk and graduated from Donetsk Polytechnic Institute in 1954.",
+      "quality": "verified",
+      "date": "1999-07-29",
+      "country": "UA",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-07-29"
+        },
+        {
+          "label": "Born",
+          "value": "1932"
+        },
+        {
+          "label": "Known as",
+          "value": "Ukrainian singer (1932-1999)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Anatoliy_Solovianenko_-_Soviet_Life%2C_October_1984.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Anatoliy Solovianenko",
+          "rights": "Public domain · Published by the Embassy of the Union of Soviet Socialist Republics to the United States of America - photographer uncredited",
+          "source": {
+            "title": "File:Anatoliy_Solovianenko_-_Soviet_Life,_October_1984.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnatoliy_Solovianenko_-_Soviet_Life%2C_October_1984.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anatoliy_Solovianenko",
+      "sources": [
+        {
+          "title": "Wikidata Q488006",
+          "url": "https://www.wikidata.org/wiki/Q488006",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Anatoliy Solovianenko – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anatoliy_Solovianenko",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q186525",
+      "category": "people",
+      "title": "Julius Nyerere",
+      "summary": "Julius Kambarage Nyerere (13 April 1922 – 14 October 1999) was a Tanzanian politician, anti-colonial activist, revolutionary and political theorist. He governed Tanganyika as prime minister from 1961 to 1962 and then as president from 1962 to 1964, after which he led its successor state, Tanzania, as president from 1964 to 1985. He was a founding member and chair of the Tanganyika African National Union (TANU) party and of its successor, Chama Cha Mapinduzi, from 1954 to 1990.",
+      "quality": "verified",
+      "date": "1999-10-14",
+      "country": "TZ",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-10-14"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "Tanzanian politician and writer, first Prime Minister and President of Tanzania (1922–1999)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/President_Nyerere_van_Tanzania%2C_koppen%2C_Bestanddeelnr_928-2879_%28cropped%29.jpg/960px-President_Nyerere_van_Tanzania%2C_koppen%2C_Bestanddeelnr_928-2879_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Julius Nyerere",
+          "rights": "CC0 · Rob Mieremet / Anefo",
+          "source": {
+            "title": "File:President_Nyerere_van_Tanzania,_koppen,_Bestanddeelnr_928-2879_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APresident_Nyerere_van_Tanzania%2C_koppen%2C_Bestanddeelnr_928-2879_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+      "sources": [
+        {
+          "title": "Wikidata Q186525",
+          "url": "https://www.wikidata.org/wiki/Q186525",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Julius Nyerere – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q182870",
+      "category": "people",
+      "title": "Mario Puzo",
+      "summary": "Mario Francis Puzo (October 15, 1920 – July 2, 1999) was an American author and screenwriter. He wrote crime novels about the Italian-American Mafia and Sicilian Mafia, most notably The Godfather (1969), which he later co-adapted into a film trilogy directed by Francis Ford Coppola. He received the Academy Award for Best Adapted Screenplay for the first film in 1972 and for its sequel Part II in 1974.",
+      "quality": "verified",
+      "date": "1999-07-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-07-02"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "American author, screenwriter, and journalist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mario_Puzo_1972_%28cropped%29.jpg/960px-Mario_Puzo_1972_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Mario Puzo",
+          "rights": "Public domain · Bernard Gotfryd",
+          "source": {
+            "title": "File:Mario_Puzo_1972_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMario_Puzo_1972_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mario_Puzo",
+      "sources": [
+        {
+          "title": "Wikidata Q182870",
+          "url": "https://www.wikidata.org/wiki/Q182870",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Mario Puzo – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mario_Puzo",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q35703",
+      "category": "people",
+      "title": "Gertrude B. Elion",
+      "summary": "Gertrude \"Trudy\" Belle Elion (January 23, 1918 – February 21, 1999) was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H. Hitchings and Sir James Black for their use of innovative methods of rational drug design for the development of new drugs. This new method focused on understanding the target of the drug rather than simply using trial-and-error. Her work led to the creation of the anti-retroviral drug AZT, which was the first drug widely used against AIDS. Her well known works also include the development of the first immunosuppressive drug, azathioprine, used to fight rejection in organ transplants, and the first successful antiviral drug, acyclovir (ACV), used in the treatment of herpes infection.",
+      "quality": "verified",
+      "date": "1999-02-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-02-21"
+        },
+        {
+          "label": "Born",
+          "value": "1918"
+        },
+        {
+          "label": "Known as",
+          "value": "American biochemist and pharmacologist (1918–1999)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gertrude_Elion.jpg/960px-Gertrude_Elion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gertrude B. Elion",
+          "rights": "CC BY 4.0 · GlaxoSmithKline plc",
+          "source": {
+            "title": "File:Gertrude_Elion.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGertrude_Elion.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+      "sources": [
+        {
+          "title": "Wikidata Q35703",
+          "url": "https://www.wikidata.org/wiki/Q35703",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Gertrude B. Elion – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q146906",
+      "category": "people",
+      "title": "Hussein I of Jordan",
+      "summary": "Hussein (né Hussein bin Talal al-Hashimi; 14 November 1935 – 7 February 1999) was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad. Hussein was born in Amman as the eldest child of Talal bin Abdullah and Zein al-Sharaf bint Jamil.",
+      "quality": "verified",
+      "date": "1999-02-07",
+      "country": "JO",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-02-07"
+        },
+        {
+          "label": "Born",
+          "value": "1935"
+        },
+        {
+          "label": "Known as",
+          "value": "King of Jordan from 1952 to 1999"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/HusseinJordanien.jpg/960px-HusseinJordanien.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Hussein of Jordan",
+          "rights": "Public domain · Helene C. Stikkel - First uploader was Wikifreund at de.wikipedia",
+          "source": {
+            "title": "File:HusseinJordanien.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHusseinJordanien.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hussein_of_Jordan",
+      "sources": [
+        {
+          "title": "Wikidata Q146906",
+          "url": "https://www.wikidata.org/wiki/Q146906",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Hussein of Jordan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hussein_of_Jordan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q217495",
+      "category": "people",
+      "title": "Iris Murdoch",
+      "summary": "Dame Jean Iris Murdoch ( MUR-dok; 15 July 1919 – 8 February 1999) was an Irish and British novelist and philosopher. Murdoch is best known for her novels about good and evil, sexual relationships, morality, and the power of the unconscious. Her first published novel, Under the Net (1954), was selected in 1998 as one of Modern Library's 100 best English-language novels of the 20th century.",
+      "quality": "verified",
+      "date": "1999-02-08",
+      "country": "IE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-02-08"
+        },
+        {
+          "label": "Born",
+          "value": "1919"
+        },
+        {
+          "label": "Known as",
+          "value": "Irish-born British writer and philosopher (1919–1999)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Iris_Murdoch",
+      "sources": [
+        {
+          "title": "Wikidata Q217495",
+          "url": "https://www.wikidata.org/wiki/Q217495",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Iris Murdoch – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Iris_Murdoch",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q48973",
+      "category": "people",
+      "title": "Glenn Theodore Seaborg",
+      "summary": "Glenn Theodore Seaborg ( SEE-borg; April 19, 1912 – February 25, 1999) was an American chemist whose involvement in the synthesis, discovery and investigation of ten transuranium elements earned him a share of the 1951 Nobel Prize in Chemistry. His work in this area also led to his development of the actinide concept and the arrangement of the actinide series in the periodic table of the elements. Seaborg spent most of his career as an educator and research scientist at the University of California, Berkeley, serving as a professor, and, between 1958 and 1961, as the university's second chancellor.",
+      "quality": "verified",
+      "date": "1999-02-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-02-25"
+        },
+        {
+          "label": "Born",
+          "value": "1912"
+        },
+        {
+          "label": "Known as",
+          "value": "American chemist (1912–1999)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Glenn_Seaborg_-_1964.jpg/960px-Glenn_Seaborg_-_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Glenn T. Seaborg",
+          "rights": "Public domain · Atomic Energy Commission. (1946 - 01/19/1975)",
+          "source": {
+            "title": "File:Glenn_Seaborg_-_1964.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGlenn_Seaborg_-_1964.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Glenn_T._Seaborg",
+      "sources": [
+        {
+          "title": "Wikidata Q48973",
+          "url": "https://www.wikidata.org/wiki/Q48973",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Glenn T. Seaborg – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Glenn_T._Seaborg",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q183703",
+      "category": "people",
+      "title": "Franjo Tuđman",
+      "summary": "Franjo Tuđman (14 May 1922 – 10 December 1999) was a Croatian politician and historian who became the first president of Croatia, from 1990 until his death in 1999. He served following the country's independence from Yugoslavia. Tuđman also was the ninth and last president of the Presidency of SR Croatia from May to July 1990.",
+      "quality": "verified",
+      "date": "1999-12-10",
+      "country": "HR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-12-10"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "Croatian politician, soldier, president and historian (1922–1999)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Franjo_Tudjman_1995.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Franjo Tuđman",
+          "rights": "Public domain · Mark Reinstein",
+          "source": {
+            "title": "File:Franjo_Tudjman_1995.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFranjo_Tudjman_1995.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Franjo_Tu%C4%91man",
+      "sources": [
+        {
+          "title": "Wikidata Q183703",
+          "url": "https://www.wikidata.org/wiki/Q183703",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Franjo Tuđman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Franjo_Tu%C4%91man",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q69103",
+      "category": "people",
+      "title": "Hassan II",
+      "summary": "Hassan II (Hassan bin Mohammed Al Alaoui; 9 July 1929 – 23 July 1999) was King of Morocco from 1961 until his death in 1999. Hassan was born in Rabat during the reign of his father, Mohammed V, who would later lead Morocco to independence from French and Spanish rule. He was the eldest son of the sultan and received a dual education that combined traditional Islamic instruction with modern studies at the Royal College in Rabat, before pursuing legal studies at the University of Bordeaux.",
+      "quality": "verified",
+      "date": "1999-07-23",
+      "country": "MA",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-07-23"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "King of Morocco from 1961 to 1999"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Hassan_II_%281983%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Hassan II",
+          "rights": "CC BY 4.0 · Christian Lambiotte",
+          "source": {
+            "title": "File:Hassan_II_(1983).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHassan_II_(1983).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hassan_II",
+      "sources": [
+        {
+          "title": "Wikidata Q69103",
+          "url": "https://www.wikidata.org/wiki/Q69103",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Hassan II – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hassan_II",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q190503",
+      "category": "people",
+      "title": "Arthur Leonard Schawlow",
+      "summary": "Arthur Leonard Schawlow (May 5, 1921 – April 28, 1999) was an American physicist who, along with Charles Townes, developed the theoretical basis for laser science. His central insight was the use of two mirrors as the resonant cavity to take maser action from microwaves to visible wavelengths. He shared the 1981 Nobel Prize in Physics with Nicolaas Bloembergen and Kai Siegbahn for his work using lasers to determine atomic energy levels with great precision.",
+      "quality": "verified",
+      "date": "1999-04-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-04-28"
+        },
+        {
+          "label": "Born",
+          "value": "1921"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Artur_Schawlow%2C_Stanford_University.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Arthur Leonard Schawlow",
+          "rights": "CC BY 3.0 · Jose Mercado / Stanford News Service",
+          "source": {
+            "title": "File:Artur_Schawlow,_Stanford_University.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AArtur_Schawlow%2C_Stanford_University.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Arthur_Leonard_Schawlow",
+      "sources": [
+        {
+          "title": "Wikidata Q190503",
+          "url": "https://www.wikidata.org/wiki/Q190503",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Arthur Leonard Schawlow – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Leonard_Schawlow",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q182455",
+      "category": "people",
+      "title": "Wilt Chamberlain",
+      "summary": "Wilton Norman Chamberlain ( CHAYM-bər-lin; August 21, 1936 – October 12, 1999) was an American professional basketball player. Standing 7 feet 1 inch (2.16 m) tall, he played center in the National Basketball Association (NBA) for 14 seasons. He was enshrined in the Naismith Memorial Basketball Hall of Fame in 1978, and was elected to the NBA's 35th, 50th, and 75th anniversary teams.",
+      "quality": "verified",
+      "date": "1999-10-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1999-10-12"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "American basketball player (1936–1999)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg/960px-Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Wilt Chamberlain",
+          "rights": "Public domain · Bill Allen",
+          "source": {
+            "title": "File:Wilt_Chamberlain_1960_(cropped)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWilt_Chamberlain_1960_(cropped)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+      "sources": [
+        {
+          "title": "Wikidata Q182455",
+          "url": "https://www.wikidata.org/wiki/Q182455",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:06:27.557Z"
+        },
+        {
+          "title": "Wilt Chamberlain – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

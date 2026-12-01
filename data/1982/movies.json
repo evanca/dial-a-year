@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1982,
+  "topic": "movies",
+  "contentVersion": "3eb834e6c534",
+  "generatedAt": "2026-11-07T19:19:36.743Z",
+  "artifacts": [
+    {
+      "id": "tmdb-1091",
+      "category": "movies",
+      "horror": true,
+      "title": "The Thing",
+      "summary": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+      "quality": "single-source",
+      "date": "1982-06-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-06-25"
+        },
+        {
+          "label": "Director",
+          "value": "John Carpenter"
+        },
+        {
+          "label": "Starring",
+          "value": "Kurt Russell, Wilford Brimley, T.K. Carter"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+          "alt": "Poster for The Thing",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Thing – TMDB",
+            "url": "https://www.themoviedb.org/movie/1091",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1091",
+      "sources": [
+        {
+          "title": "The Thing – TMDB",
+          "url": "https://www.themoviedb.org/movie/1091",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-78",
+      "category": "movies",
+      "title": "Blade Runner",
+      "summary": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
+      "quality": "single-source",
+      "date": "1982-06-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-06-25"
+        },
+        {
+          "label": "Director",
+          "value": "Ridley Scott"
+        },
+        {
+          "label": "Starring",
+          "value": "Harrison Ford, Rutger Hauer, Sean Young"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+          "alt": "Poster for Blade Runner",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Blade Runner – TMDB",
+            "url": "https://www.themoviedb.org/movie/78",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/78",
+      "sources": [
+        {
+          "title": "Blade Runner – TMDB",
+          "url": "https://www.themoviedb.org/movie/78",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-601",
+      "category": "movies",
+      "title": "E.T. the Extra-Terrestrial",
+      "summary": "An alien is left behind on Earth and saved by the 10-year-old Elliott who decides to keep him hidden in his home.",
+      "quality": "single-source",
+      "date": "1982-06-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-06-11"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Henry Thomas, Drew Barrymore, Robert MacNaughton"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+          "alt": "Poster for E.T. the Extra-Terrestrial",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "E.T. the Extra-Terrestrial – TMDB",
+            "url": "https://www.themoviedb.org/movie/601",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/601",
+      "sources": [
+        {
+          "title": "E.T. the Extra-Terrestrial – TMDB",
+          "url": "https://www.themoviedb.org/movie/601",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1368",
+      "category": "movies",
+      "title": "First Blood",
+      "summary": "When former Green Beret John Rambo is harassed by local law enforcement and arrested for vagrancy, he is forced to flee into the mountains and wage an escalating one-man war against his pursuers.",
+      "quality": "single-source",
+      "date": "1982-10-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-10-22"
+        },
+        {
+          "label": "Director",
+          "value": "Ted Kotcheff"
+        },
+        {
+          "label": "Starring",
+          "value": "Sylvester Stallone, Richard Crenna, Brian Dennehy"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/a9sa6ERZCpplbPEO7OMWE763CLD.jpg",
+          "alt": "Poster for First Blood",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "First Blood – TMDB",
+            "url": "https://www.themoviedb.org/movie/1368",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1368",
+      "sources": [
+        {
+          "title": "First Blood – TMDB",
+          "url": "https://www.themoviedb.org/movie/1368",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1371",
+      "category": "movies",
+      "title": "Rocky III",
+      "summary": "Following Rocky Balboa's intense battle with his most powerful adversary yet – the ferocious Clubber Lang – Rocky joins forces with former rival Apollo Creed in an effort to get back his fighting spirit.",
+      "quality": "single-source",
+      "date": "1982-05-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-05-28"
+        },
+        {
+          "label": "Director",
+          "value": "Sylvester Stallone"
+        },
+        {
+          "label": "Starring",
+          "value": "Sylvester Stallone, Talia Shire, Burt Young"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uqw16i2kmwVqkJHzjzbDU4xZ0Pl.jpg",
+          "alt": "Poster for Rocky III",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rocky III – TMDB",
+            "url": "https://www.themoviedb.org/movie/1371",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1371",
+      "sources": [
+        {
+          "title": "Rocky III – TMDB",
+          "url": "https://www.themoviedb.org/movie/1371",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-609",
+      "category": "movies",
+      "title": "Poltergeist",
+      "summary": "The Freelings' suburban home becomes the center of paranormal activity that opens a portal to the 'other side'.",
+      "quality": "single-source",
+      "date": "1982-06-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-06-04"
+        },
+        {
+          "label": "Director",
+          "value": "Tobe Hooper"
+        },
+        {
+          "label": "Starring",
+          "value": "JoBeth Williams, Craig T. Nelson, Beatrice Straight"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4eMN3GANH5GG4kXdHkrTZEUuQ9M.jpg",
+          "alt": "Poster for Poltergeist",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Poltergeist – TMDB",
+            "url": "https://www.themoviedb.org/movie/609",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/609",
+      "sources": [
+        {
+          "title": "Poltergeist – TMDB",
+          "url": "https://www.themoviedb.org/movie/609",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9387",
+      "category": "movies",
+      "title": "Conan the Barbarian",
+      "summary": "A horde of rampaging warriors massacre the parents of young Conan and enslave the young child for years on The Wheel of Pain.",
+      "quality": "single-source",
+      "date": "1982-03-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-03-16"
+        },
+        {
+          "label": "Director",
+          "value": "John Milius"
+        },
+        {
+          "label": "Starring",
+          "value": "Arnold Schwarzenegger, James Earl Jones, Sandahl Bergman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qw2A587Ee61IwcSOLNFRhuOACZZ.jpg",
+          "alt": "Poster for Conan the Barbarian",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Conan the Barbarian – TMDB",
+            "url": "https://www.themoviedb.org/movie/9387",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9387",
+      "sources": [
+        {
+          "title": "Conan the Barbarian – TMDB",
+          "url": "https://www.themoviedb.org/movie/9387",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-97",
+      "category": "movies",
+      "title": "Tron",
+      "summary": "When brilliant video game maker Flynn hacks the mainframe of his ex-employer, he is beamed inside an astonishing digital world and becomes part of the very game he is designing.",
+      "quality": "single-source",
+      "date": "1982-07-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-07-09"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Lisberger"
+        },
+        {
+          "label": "Starring",
+          "value": "Jeff Bridges, Bruce Boxleitner, David Warner"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jigY9B6TKz4qlfikZcd18qtzTK4.jpg",
+          "alt": "Poster for Tron",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Tron – TMDB",
+            "url": "https://www.themoviedb.org/movie/97",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/97",
+      "sources": [
+        {
+          "title": "Tron – TMDB",
+          "url": "https://www.themoviedb.org/movie/97",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-262",
+      "category": "movies",
+      "title": "The King of Comedy",
+      "summary": "Aspiring comic Rupert Pupkin attempts to achieve success in show business by stalking his idol, a late night talk-show host who craves his own privacy.",
+      "quality": "single-source",
+      "date": "1982-12-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Scorsese"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert De Niro, Jerry Lewis, Diahnne Abbott"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/m24EbHxT9NGYEkOlu29YcLOgjgK.jpg",
+          "alt": "Poster for The King of Comedy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The King of Comedy – TMDB",
+            "url": "https://www.themoviedb.org/movie/262",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/262",
+      "sources": [
+        {
+          "title": "The King of Comedy – TMDB",
+          "url": "https://www.themoviedb.org/movie/262",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-783",
+      "category": "movies",
+      "title": "Gandhi",
+      "summary": "In the early years of the 20th century, Mohandas K. Gandhi, a British-trained lawyer, forsakes all worldly possessions to take up the cause of Indian independence.",
+      "quality": "single-source",
+      "date": "1982-12-01",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1982-12-01"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Attenborough"
+        },
+        {
+          "label": "Starring",
+          "value": "Ben Kingsley, Candice Bergen, Edward Fox"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rOXftt7SluxskrFrvU7qFJa5zeN.jpg",
+          "alt": "Poster for Gandhi",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gandhi – TMDB",
+            "url": "https://www.themoviedb.org/movie/783",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:37.041Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/783",
+      "sources": [
+        {
+          "title": "Gandhi – TMDB",
+          "url": "https://www.themoviedb.org/movie/783",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:37.041Z"
+        }
+      ]
+    }
+  ]
+}

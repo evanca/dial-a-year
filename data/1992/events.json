@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "year": 1992,
+  "topic": "events",
+  "contentVersion": "8be523682eb2",
+  "generatedAt": "2026-11-07T19:23:17.221Z",
+  "artifacts": [
+    {
+      "id": "wp-1992-f6ab166935",
+      "category": "events",
+      "title": "Bosnian Serbs declare their own republic within Bosnia and Herzegovina…",
+      "summary": "Bosnian Serbs declare their own republic within Bosnia and Herzegovina, in protest at the decision by Bosniaks and Bosnian Croats to seek recognition by the European Communities.",
+      "quality": "partial",
+      "date": "1992-01-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-01-09"
+        },
+        {
+          "label": "About",
+          "value": "Republic of Bosnia and Herzegovina"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Flag_of_Bosnia_and_Herzegovina_%281992%E2%80%931998%29.svg/960px-Flag_of_Bosnia_and_Herzegovina_%281992%E2%80%931998%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Republic of Bosnia and Herzegovina",
+          "rights": "Public domain · The authors of the final version of the officially adopted flag are Prof. Dr. Enver Imamović and graphic designer Zvonimir Bebek. Other authors from the Working Group prior to the dissolution can be found in the cited sources. The SVG version was created based on official documentation and other relevant sources, as cited above, by LeCorbusierB NRMostar (Reddit username…",
+          "source": {
+            "title": "File:Flag_of_Bosnia_and_Herzegovina_(1992–1998).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Bosnia_and_Herzegovina_(1992%E2%80%931998).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Republic_of_Bosnia_and_Herzegovina",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q1274468",
+          "url": "https://www.wikidata.org/wiki/Q1274468",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-478a9627ec",
+      "category": "events",
+      "title": "Rebel forces occupy Zaire's national radio station in Kinshasa and broadcast a demand for the government's resignation.",
+      "summary": "Rebel forces occupy Zaire's national radio station in Kinshasa and broadcast a demand for the government's resignation.",
+      "quality": "single-source",
+      "date": "1992-01-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-01-22"
+        },
+        {
+          "label": "About",
+          "value": "Kinshasa"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Flag_of_Zaire_%281971%E2%80%931997%29.svg/960px-Flag_of_Zaire_%281971%E2%80%931997%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Zaire",
+          "rights": "Public domain · User:Moyogo",
+          "source": {
+            "title": "File:Flag_of_Zaire_(1971–1997).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Zaire_(1971%E2%80%931997).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kinshasa",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-235780f008",
+      "category": "events",
+      "title": "The opening ceremony for the 1992 Winter Olympics is held in Albertville, France.",
+      "summary": "The opening ceremony for the 1992 Winter Olympics is held in Albertville, France.",
+      "quality": "verified",
+      "date": "1992-02-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-02-08"
+        },
+        {
+          "label": "About",
+          "value": "1992 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1992_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q9660",
+          "url": "https://www.wikidata.org/wiki/Q9660",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-d089dea189",
+      "category": "events",
+      "title": "STS-45: Space Shuttle Atlantis takes off from Cape Canaveral carrying instruments designed to study global warming.",
+      "summary": "STS-45: Space Shuttle Atlantis takes off from Cape Canaveral carrying instruments designed to study global warming.",
+      "quality": "single-source",
+      "date": "1992-03-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-03-22"
+        },
+        {
+          "label": "About",
+          "value": "STS-45"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/STS-45_payload.jpg/960px-STS-45_payload.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "STS-45",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:STS-45_payload.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASTS-45_payload.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/STS-45",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-0205b7dbe8",
+      "category": "events",
+      "title": "In the United Kingdom general election the Conservative Party led by Prime Minister of the United Kingdom John Major narrowly retains power.",
+      "summary": "In the United Kingdom general election the Conservative Party led by Prime Minister of the United Kingdom John Major narrowly retains power.",
+      "quality": "verified",
+      "date": "1992-04-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-04-09"
+        },
+        {
+          "label": "About",
+          "value": "1992 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1992_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q543609",
+          "url": "https://www.wikidata.org/wiki/Q543609",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-27ccacb496",
+      "category": "events",
+      "title": "The Freddie Mercury Tribute Concert, held at Wembley Stadium, London, is televised live to over one billion people…",
+      "summary": "The Freddie Mercury Tribute Concert, held at Wembley Stadium, London, is televised live to over one billion people and raises millions of dollars for AIDS research.",
+      "quality": "verified",
+      "date": "1992-04-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-04-20"
+        },
+        {
+          "label": "About",
+          "value": "The Freddie Mercury Tribute Concert"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Freddie_Mercury_Tribute_Concert",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q20616479",
+          "url": "https://www.wikidata.org/wiki/Q20616479",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-0116ee246e",
+      "category": "events",
+      "title": "STS-49: Space Shuttle Endeavour makes its maiden flight, as a replacement for Space Shuttle Challenger.",
+      "summary": "STS-49: Space Shuttle Endeavour makes its maiden flight, as a replacement for Space Shuttle Challenger.",
+      "quality": "single-source",
+      "date": "1992-05-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-05-07"
+        },
+        {
+          "label": "About",
+          "value": "Space Shuttle Endeavour"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Three_Crew_Members_Capture_Intelsat_VI_-_GPN-2000-001035.jpg/960px-Three_Crew_Members_Capture_Intelsat_VI_-_GPN-2000-001035.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "STS-49",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Three_Crew_Members_Capture_Intelsat_VI_-_GPN-2000-001035.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThree_Crew_Members_Capture_Intelsat_VI_-_GPN-2000-001035.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_Endeavour",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-eb2da78116",
+      "category": "events",
+      "title": "Sweden hosts the UEFA Euro 1992 football tournament, which is won by Denmark.",
+      "summary": "Sweden hosts the UEFA Euro 1992 football tournament, which is won by Denmark.",
+      "quality": "verified",
+      "date": "1992-06-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-06-10"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 1992"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_1992",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q161810",
+          "url": "https://www.wikidata.org/wiki/Q161810",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-806cd25def",
+      "category": "events",
+      "title": "Estonia adopts the kroon as currency, becoming the first former Soviet Republic to replace the Soviet rouble.",
+      "summary": "Estonia adopts the kroon as currency, becoming the first former Soviet Republic to replace the Soviet rouble.",
+      "quality": "verified",
+      "date": "1992-06-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-06-20"
+        },
+        {
+          "label": "About",
+          "value": "Estonian kroon"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Estonian_kroon",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q129983",
+          "url": "https://www.wikidata.org/wiki/Q129983",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-0f275d44cb",
+      "category": "events",
+      "title": "The Slovak National Council declares Slovakia an independent country, signaling the breakup of Czechoslovakia.",
+      "summary": "The Slovak National Council declares Slovakia an independent country, signaling the breakup of Czechoslovakia.",
+      "quality": "partial",
+      "date": "1992-07-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-07-17"
+        },
+        {
+          "label": "About",
+          "value": "Dissolution of Czechoslovakia"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Czechoslovakia.png/960px-Czechoslovakia.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Dissolution of Czechoslovakia",
+          "rights": "Public domain · PANONIAN",
+          "source": {
+            "title": "File:Czechoslovakia.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACzechoslovakia.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q1059215",
+          "url": "https://www.wikidata.org/wiki/Q1059215",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-6b4c13f28c",
+      "category": "events",
+      "title": "The 1992 Summer Olympics are held in Barcelona, Catalonia, Spain.",
+      "summary": "The 1992 Summer Olympics are held in Barcelona, Catalonia, Spain.",
+      "quality": "verified",
+      "date": "1992-07-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-07-25"
+        },
+        {
+          "label": "About",
+          "value": "1992 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1992_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q8488",
+          "url": "https://www.wikidata.org/wiki/Q8488",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1992-ff57a7522e",
+      "category": "events",
+      "title": "In the 1992 United States presidential election, Democratic Arkansas governor Bill Clinton defeats Republican president George H. W. Bush…",
+      "summary": "In the 1992 United States presidential election, Democratic Arkansas governor Bill Clinton defeats Republican president George H. W. Bush and Independent Ross Perot.",
+      "quality": "verified",
+      "date": "1992-11-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1992-11-03"
+        },
+        {
+          "label": "About",
+          "value": "1992 United States presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1992_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "1992 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1992",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:23:17.833Z"
+        },
+        {
+          "title": "Wikidata Q699776",
+          "url": "https://www.wikidata.org/wiki/Q699776",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

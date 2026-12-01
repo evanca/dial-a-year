@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "year": 1973,
+  "topic": "events",
+  "contentVersion": "c61a83d0f135",
+  "generatedAt": "2026-11-07T19:16:46.932Z",
+  "artifacts": [
+    {
+      "id": "wp-1973-775cb84482",
+      "category": "events",
+      "title": "At the 45th Academy Awards, The Godfather wins best picture.",
+      "summary": "At the 45th Academy Awards, The Godfather wins best picture.",
+      "quality": "verified",
+      "date": "1973-03-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-03-27"
+        },
+        {
+          "label": "About",
+          "value": "45th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/45th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        },
+        {
+          "title": "Wikidata Q918125",
+          "url": "https://www.wikidata.org/wiki/Q918125",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-5aa26cc447",
+      "category": "events",
+      "title": "Pioneer 11 is launched on a mission to study the Solar System.",
+      "summary": "Pioneer 11 is launched on a mission to study the Solar System.",
+      "quality": "single-source",
+      "date": "1973-04-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-04-05"
+        },
+        {
+          "label": "About",
+          "value": "Pioneer 11"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pioneer_11",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-aad0f56ab0",
+      "category": "events",
+      "title": "The Sears Tower in Chicago, United States, is topped-out, becoming the world's tallest building at 1451 ft.",
+      "summary": "The Sears Tower in Chicago, United States, is topped-out, becoming the world's tallest building at 1451 ft.",
+      "quality": "single-source",
+      "date": "1973-05-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-05-03"
+        },
+        {
+          "label": "About",
+          "value": "Willis Tower"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Willis_Tower",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-493b04f8a3",
+      "category": "events",
+      "title": "Skylab, the United States' first space station, is launched.",
+      "summary": "Skylab, the United States' first space station, is launched.",
+      "quality": "single-source",
+      "date": "1973-05-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-05-14"
+        },
+        {
+          "label": "About",
+          "value": "Skylab"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Skylab",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-4d5721f4fd",
+      "category": "events",
+      "title": "Leonid Brezhnev addresses the American people on television, the first Soviet leader to do so.",
+      "summary": "Leonid Brezhnev addresses the American people on television, the first Soviet leader to do so.",
+      "quality": "single-source",
+      "date": "1973-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-06-24"
+        },
+        {
+          "label": "About",
+          "value": "Leonid Brezhnev"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Leonid_Brezhnev",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-1478d514f6",
+      "category": "events",
+      "title": "The Bahamas gains full independence within the Commonwealth of Nations.",
+      "summary": "The Bahamas gains full independence within the Commonwealth of Nations.",
+      "quality": "single-source",
+      "date": "1973-07-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-07-10"
+        },
+        {
+          "label": "About",
+          "value": "The Bahamas"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Bahamas",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-54baf09fd8",
+      "category": "events",
+      "title": "The Soviet Mars 5 space probe is launched.",
+      "summary": "The Soviet Mars 5 space probe is launched.",
+      "quality": "single-source",
+      "date": "1973-07-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-07-25"
+        },
+        {
+          "label": "About",
+          "value": "Mars 5"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Mars_4-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mars 5",
+          "rights": "Public domain · Nasa",
+          "source": {
+            "title": "File:Mars_4-5.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMars_4-5.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars_5",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-8ee4ddb99e",
+      "category": "events",
+      "title": "Mars 6, also known as 3MP No. 50P, is launched by the Soviet Union to explore Mars.",
+      "summary": "Mars 6, also known as 3MP No. 50P, is launched by the Soviet Union to explore Mars.",
+      "quality": "single-source",
+      "date": "1973-08-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-08-05"
+        },
+        {
+          "label": "About",
+          "value": "Mars 6"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Mars_6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mars 6",
+          "rights": "Public domain · Nasa",
+          "source": {
+            "title": "File:Mars_6.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMars_6.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars_6",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-ca4f9d7bb9",
+      "category": "events",
+      "title": "Yom Kippur War begins: The fourth and largest Arab–Israeli conflict begins…",
+      "summary": "Yom Kippur War begins: The fourth and largest Arab–Israeli conflict begins, as Egyptian and Syrian forces attack Israeli forces in the Sinai Peninsula and Golan Heights on Yom Kippur.",
+      "quality": "verified",
+      "date": "1973-10-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-10-06"
+        },
+        {
+          "label": "About",
+          "value": "Yom Kippur War"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yom_Kippur_War",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        },
+        {
+          "title": "Wikidata Q49100",
+          "url": "https://www.wikidata.org/wiki/Q49100",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-bdb62a46ee",
+      "category": "events",
+      "title": "The Sydney Opera House in Australia is opened by Queen Elizabeth II after 14 years of construction work.",
+      "summary": "The Sydney Opera House in Australia is opened by Queen Elizabeth II after 14 years of construction work.",
+      "quality": "single-source",
+      "date": "1973-10-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-10-20"
+        },
+        {
+          "label": "About",
+          "value": "Sydney Opera House"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-c57e000b2a",
+      "category": "events",
+      "title": "Mariner program: NASA launches Mariner 10 toward Mercury (on March 29, 1974, it becomes the first space probe to reach that planet).",
+      "summary": "Mariner program: NASA launches Mariner 10 toward Mercury (on March 29, 1974, it becomes the first space probe to reach that planet).",
+      "quality": "single-source",
+      "date": "1973-11-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-11-03"
+        },
+        {
+          "label": "About",
+          "value": "Mariner 10"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mariner_10",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1973-e193ef1849",
+      "category": "events",
+      "title": "Pioneer program: Pioneer 10 sends back the first close-up images of Jupiter.",
+      "summary": "Pioneer program: Pioneer 10 sends back the first close-up images of Jupiter.",
+      "quality": "single-source",
+      "date": "1973-12-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1973-12-03"
+        },
+        {
+          "label": "About",
+          "value": "Pioneer 10"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pioneer_10",
+      "sources": [
+        {
+          "title": "1973 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1973",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:47.953Z"
+        }
+      ]
+    }
+  ]
+}

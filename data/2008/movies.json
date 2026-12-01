@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2008,
+  "topic": "movies",
+  "contentVersion": "ce2abc9d1670",
+  "generatedAt": "2026-11-07T19:27:40.092Z",
+  "artifacts": [
+    {
+      "id": "tmdb-11917",
+      "category": "movies",
+      "horror": true,
+      "title": "Saw V",
+      "summary": "Following Jigsaw's grisly demise, Detective Mark Hoffman is commended as a hero, but Agent Strahm is suspicious, and delves into Hoffman's past.",
+      "quality": "single-source",
+      "date": "2008-10-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-10-23"
+        },
+        {
+          "label": "Director",
+          "value": "David Hackl"
+        },
+        {
+          "label": "Starring",
+          "value": "Tobin Bell, Costas Mandylor, Scott Patterson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rKl79KqLXg60KFyKsLe4wSSjQ08.jpg",
+          "alt": "Poster for Saw V",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Saw V – TMDB",
+            "url": "https://www.themoviedb.org/movie/11917",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11917",
+      "sources": [
+        {
+          "title": "Saw V – TMDB",
+          "url": "https://www.themoviedb.org/movie/11917",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-155",
+      "category": "movies",
+      "title": "The Dark Knight",
+      "summary": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets.",
+      "quality": "single-source",
+      "date": "2008-07-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-07-16"
+        },
+        {
+          "label": "Director",
+          "value": "Christopher Nolan"
+        },
+        {
+          "label": "Starring",
+          "value": "Christian Bale, Heath Ledger, Aaron Eckhart"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+          "alt": "Poster for The Dark Knight",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Dark Knight – TMDB",
+            "url": "https://www.themoviedb.org/movie/155",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/155",
+      "sources": [
+        {
+          "title": "The Dark Knight – TMDB",
+          "url": "https://www.themoviedb.org/movie/155",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1726",
+      "category": "movies",
+      "title": "Iron Man",
+      "summary": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+      "quality": "single-source",
+      "date": "2008-04-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-04-30"
+        },
+        {
+          "label": "Director",
+          "value": "Jon Favreau"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Downey Jr., Terrence Howard, Jeff Bridges"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+          "alt": "Poster for Iron Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Iron Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/1726",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1726",
+      "sources": [
+        {
+          "title": "Iron Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/1726",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10681",
+      "category": "movies",
+      "title": "WALL·E",
+      "summary": "After hundreds of years doing what he was built for, WALL•E— a robot designed to clean up the earth—discovers a new purpose in life when he meets a sleek search robot named EVE.",
+      "quality": "single-source",
+      "date": "2008-06-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-06-26"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Stanton"
+        },
+        {
+          "label": "Starring",
+          "value": "Ben Burtt, Elissa Knight, Jeff Garlin"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+          "alt": "Poster for WALL·E",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "WALL·E – TMDB",
+            "url": "https://www.themoviedb.org/movie/10681",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10681",
+      "sources": [
+        {
+          "title": "WALL·E – TMDB",
+          "url": "https://www.themoviedb.org/movie/10681",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8966",
+      "category": "movies",
+      "title": "Twilight",
+      "summary": "When Bella Swan moves to a small town in the Pacific Northwest, she falls in love with Edward Cullen, a mysterious classmate who reveals himself to be a 108-year-old vampire.",
+      "quality": "single-source",
+      "date": "2008-11-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-11-20"
+        },
+        {
+          "label": "Director",
+          "value": "Catherine Hardwicke"
+        },
+        {
+          "label": "Starring",
+          "value": "Kristen Stewart, Robert Pattinson, Billy Burke"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
+          "alt": "Poster for Twilight",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Twilight – TMDB",
+            "url": "https://www.themoviedb.org/movie/8966",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8966",
+      "sources": [
+        {
+          "title": "Twilight – TMDB",
+          "url": "https://www.themoviedb.org/movie/8966",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4922",
+      "category": "movies",
+      "title": "The Curious Case of Benjamin Button",
+      "summary": "Born under unusual circumstances, Benjamin Button springs into being as an elderly man in a New Orleans nursing home and ages in reverse.",
+      "quality": "single-source",
+      "date": "2008-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "David Fincher"
+        },
+        {
+          "label": "Starring",
+          "value": "Brad Pitt, Cate Blanchett, Taraji P. Henson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/26wEWZYt6yJkwRVkjcbwJEFh9IS.jpg",
+          "alt": "Poster for The Curious Case of Benjamin Button",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Curious Case of Benjamin Button – TMDB",
+            "url": "https://www.themoviedb.org/movie/4922",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4922",
+      "sources": [
+        {
+          "title": "The Curious Case of Benjamin Button – TMDB",
+          "url": "https://www.themoviedb.org/movie/4922",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1724",
+      "category": "movies",
+      "title": "The Incredible Hulk",
+      "summary": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk.",
+      "quality": "single-source",
+      "date": "2008-06-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-06-12"
+        },
+        {
+          "label": "Director",
+          "value": "Louis Leterrier"
+        },
+        {
+          "label": "Starring",
+          "value": "Edward Norton, Liv Tyler, Tim Roth"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
+          "alt": "Poster for The Incredible Hulk",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Incredible Hulk – TMDB",
+            "url": "https://www.themoviedb.org/movie/1724",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1724",
+      "sources": [
+        {
+          "title": "The Incredible Hulk – TMDB",
+          "url": "https://www.themoviedb.org/movie/1724",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9502",
+      "category": "movies",
+      "title": "Kung Fu Panda",
+      "summary": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace.",
+      "quality": "single-source",
+      "date": "2008-06-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-06-04"
+        },
+        {
+          "label": "Director",
+          "value": "Mark Osborne"
+        },
+        {
+          "label": "Starring",
+          "value": "Jack Black, Dustin Hoffman, Angelina Jolie"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+          "alt": "Poster for Kung Fu Panda",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Kung Fu Panda – TMDB",
+            "url": "https://www.themoviedb.org/movie/9502",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9502",
+      "sources": [
+        {
+          "title": "Kung Fu Panda – TMDB",
+          "url": "https://www.themoviedb.org/movie/9502",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8681",
+      "category": "movies",
+      "title": "Taken",
+      "summary": "Bryan Mills, a former government operative, is trying to reconnect with his teenage daughter Kim.",
+      "quality": "single-source",
+      "date": "2008-02-18",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-02-18"
+        },
+        {
+          "label": "Director",
+          "value": "Pierre Morel"
+        },
+        {
+          "label": "Starring",
+          "value": "Liam Neeson, Maggie Grace, Famke Janssen"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg",
+          "alt": "Poster for Taken",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Taken – TMDB",
+            "url": "https://www.themoviedb.org/movie/8681",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8681",
+      "sources": [
+        {
+          "title": "Taken – TMDB",
+          "url": "https://www.themoviedb.org/movie/8681",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13223",
+      "category": "movies",
+      "title": "Gran Torino",
+      "summary": "Disgruntled Korean War veteran Walt Kowalski sets out to reform his neighbor, Thao Lor, a Hmong teenager who tried to steal Kowalski's prized possession: a 1972 Gran Torino.",
+      "quality": "single-source",
+      "date": "2008-12-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2008-12-12"
+        },
+        {
+          "label": "Director",
+          "value": "Clint Eastwood"
+        },
+        {
+          "label": "Starring",
+          "value": "Clint Eastwood, Christopher Carley, Bee Vang"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zUybYvxWdAJy5hhYovsXtHSWI1l.jpg",
+          "alt": "Poster for Gran Torino",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gran Torino – TMDB",
+            "url": "https://www.themoviedb.org/movie/13223",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:27:40.434Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13223",
+      "sources": [
+        {
+          "title": "Gran Torino – TMDB",
+          "url": "https://www.themoviedb.org/movie/13223",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:27:40.434Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "year": 1960,
+  "topic": "events",
+  "contentVersion": "bdd2235312de",
+  "generatedAt": "2026-11-07T19:13:31.970Z",
+  "artifacts": [
+    {
+      "id": "wp-1960-120fec1311",
+      "category": "events",
+      "title": "Cameroon becomes independent from France.",
+      "summary": "Cameroon becomes independent from France.",
+      "quality": "single-source",
+      "date": "1960-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Cameroon"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cameroon",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-87044d3300",
+      "category": "events",
+      "title": "Hollywood Walk of Fame is established.",
+      "summary": "Hollywood Walk of Fame is established.",
+      "quality": "single-source",
+      "date": "1960-02-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-02-08"
+        },
+        {
+          "label": "About",
+          "value": "Hollywood Walk of Fame"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-d8d429d23b",
+      "category": "events",
+      "title": "The 1960 Winter Olympics begin at the Squaw Valley Ski Resort in Placer County, California.",
+      "summary": "The 1960 Winter Olympics begin at the Squaw Valley Ski Resort in Placer County, California.",
+      "quality": "verified",
+      "date": "1960-02-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-02-18"
+        },
+        {
+          "label": "About",
+          "value": "1960 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1960_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        },
+        {
+          "title": "Wikidata Q9634",
+          "url": "https://www.wikidata.org/wiki/Q9634",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-ece3c31c6f",
+      "category": "events",
+      "title": "At the 32nd Academy Awards Ceremony, Ben-Hur wins a record 11 Oscars, including Best Picture.",
+      "summary": "At the 32nd Academy Awards Ceremony, Ben-Hur wins a record 11 Oscars, including Best Picture.",
+      "quality": "verified",
+      "date": "1960-04-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-04-04"
+        },
+        {
+          "label": "About",
+          "value": "32nd Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/32nd_Academy_Awards",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        },
+        {
+          "title": "Wikidata Q917167",
+          "url": "https://www.wikidata.org/wiki/Q917167",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-88d97a7400",
+      "category": "events",
+      "title": "New Zealand's first television station begins broadcasting, in the city of Auckland.",
+      "summary": "New Zealand's first television station begins broadcasting, in the city of Auckland.",
+      "quality": "single-source",
+      "date": "1960-06-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-06-01"
+        },
+        {
+          "label": "About",
+          "value": "Television station"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Television_station",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-c417842642",
+      "category": "events",
+      "title": "Joseph Kasa-Vubu is elected as the first President of the independent Democratic Republic of the Congo.",
+      "summary": "Joseph Kasa-Vubu is elected as the first President of the independent Democratic Republic of the Congo.",
+      "quality": "single-source",
+      "date": "1960-06-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-06-24"
+        },
+        {
+          "label": "About",
+          "value": "Democratic Republic of the Congo"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Joseph_Kasa-Vubu_at_the_Belgo-Congolese_Round_Table_Conference.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Joseph Kasa-Vubu",
+          "rights": "CC0 · unknown photographer / Anefo",
+          "source": {
+            "title": "File:Joseph_Kasa-Vubu_at_the_Belgo-Congolese_Round_Table_Conference.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJoseph_Kasa-Vubu_at_the_Belgo-Congolese_Round_Table_Conference.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-b0bf5a0165",
+      "category": "events",
+      "title": "The Mediterranean island of Cyprus receives its independence from the United Kingdom.",
+      "summary": "The Mediterranean island of Cyprus receives its independence from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1960-08-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-08-16"
+        },
+        {
+          "label": "About",
+          "value": "Cyprus"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cyprus",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-f18391b3e0",
+      "category": "events",
+      "title": "The 1960 Summer Olympic Games begin in Rome.",
+      "summary": "The 1960 Summer Olympic Games begin in Rome.",
+      "quality": "verified",
+      "date": "1960-08-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-08-25"
+        },
+        {
+          "label": "About",
+          "value": "1960 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1960_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        },
+        {
+          "title": "Wikidata Q8415",
+          "url": "https://www.wikidata.org/wiki/Q8415",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-1fbb5dc26f",
+      "category": "events",
+      "title": "Mali, the sole remaining member of the \"Mali Federation\" (following the withdrawal of Senegal one month earlier), declares its full…",
+      "summary": "Mali, the sole remaining member of the \"Mali Federation\" (following the withdrawal of Senegal one month earlier), declares its full independence as the Republic of Mali.",
+      "quality": "single-source",
+      "date": "1960-09-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-09-22"
+        },
+        {
+          "label": "About",
+          "value": "Mali"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mali",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-d6c2eb056b",
+      "category": "events",
+      "title": "Hanna-Barbera's animated sitcom The Flintstones premieres on ABC television in the United States.",
+      "summary": "Hanna-Barbera's animated sitcom The Flintstones premieres on ABC television in the United States.",
+      "quality": "verified",
+      "date": "1960-09-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-09-30"
+        },
+        {
+          "label": "About",
+          "value": "The Flintstones"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Flintstones",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        },
+        {
+          "title": "Wikidata Q201358",
+          "url": "https://www.wikidata.org/wiki/Q201358",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-a4580814bf",
+      "category": "events",
+      "title": "Mauritania becomes independent of France.",
+      "summary": "Mauritania becomes independent of France.",
+      "quality": "single-source",
+      "date": "1960-11-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-11-28"
+        },
+        {
+          "label": "About",
+          "value": "Mauritania"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mauritania",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1960-0fb4391292",
+      "category": "events",
+      "title": "The African and Malagasy Organisation for Economic Cooperation (OAMCE – Organisation Africain et Malagache de Coopération Économique) is…",
+      "summary": "The African and Malagasy Organisation for Economic Cooperation (OAMCE – Organisation Africain et Malagache de Coopération Économique) is established.",
+      "quality": "partial",
+      "date": "1960-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1960-12"
+        },
+        {
+          "label": "About",
+          "value": "Madagascar"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Madagascar",
+      "sources": [
+        {
+          "title": "1960 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:33.036Z"
+        }
+      ]
+    }
+  ]
+}

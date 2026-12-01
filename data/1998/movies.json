@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1998,
+  "topic": "movies",
+  "contentVersion": "0bb5ef9063a3",
+  "generatedAt": "2026-11-07T19:24:45.763Z",
+  "artifacts": [
+    {
+      "id": "tmdb-36647",
+      "category": "movies",
+      "horror": true,
+      "title": "Blade",
+      "summary": "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
+      "quality": "single-source",
+      "date": "1998-08-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-08-21"
+        },
+        {
+          "label": "Director",
+          "value": "Stephen Norrington"
+        },
+        {
+          "label": "Starring",
+          "value": "Wesley Snipes, Stephen Dorff, Kris Kristofferson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oWT70TvbsmQaqyphCZpsnQR7R32.jpg",
+          "alt": "Poster for Blade",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Blade – TMDB",
+            "url": "https://www.themoviedb.org/movie/36647",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/36647",
+      "sources": [
+        {
+          "title": "Blade – TMDB",
+          "url": "https://www.themoviedb.org/movie/36647",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-37165",
+      "category": "movies",
+      "title": "The Truman Show",
+      "summary": "In a picture-perfect seaside town, an insurance salesman begins to realize that his entire existence may be staged and observed by a vast unseen audience as part of a long-running real-time reality TV show.",
+      "quality": "single-source",
+      "date": "1998-06-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-06-04"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Weir"
+        },
+        {
+          "label": "Starring",
+          "value": "Jim Carrey, Ed Harris, Laura Linney"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+          "alt": "Poster for The Truman Show",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Truman Show – TMDB",
+            "url": "https://www.themoviedb.org/movie/37165",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/37165",
+      "sources": [
+        {
+          "title": "The Truman Show – TMDB",
+          "url": "https://www.themoviedb.org/movie/37165",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-857",
+      "category": "movies",
+      "title": "Saving Private Ryan",
+      "summary": "As U.S. troops storm the beaches of Normandy, three brothers lie dead on the battlefield, with a fourth trapped behind enemy lines.",
+      "quality": "single-source",
+      "date": "1998-07-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-07-24"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hanks, Tom Sizemore, Edward Burns"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+          "alt": "Poster for Saving Private Ryan",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Saving Private Ryan – TMDB",
+            "url": "https://www.themoviedb.org/movie/857",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/857",
+      "sources": [
+        {
+          "title": "Saving Private Ryan – TMDB",
+          "url": "https://www.themoviedb.org/movie/857",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-73",
+      "category": "movies",
+      "title": "American History X",
+      "summary": "Derek Vineyard is paroled after serving 3 years in prison for killing two African-American men.",
+      "quality": "single-source",
+      "date": "1998-07-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-07-01"
+        },
+        {
+          "label": "Director",
+          "value": "Tony Kaye"
+        },
+        {
+          "label": "Starring",
+          "value": "Edward Norton, Edward Furlong, Beverly D'Angelo"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/x2drgoXYZ8484lqyDj7L1CEVR4T.jpg",
+          "alt": "Poster for American History X",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "American History X – TMDB",
+            "url": "https://www.themoviedb.org/movie/73",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/73",
+      "sources": [
+        {
+          "title": "American History X – TMDB",
+          "url": "https://www.themoviedb.org/movie/73",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-115",
+      "category": "movies",
+      "title": "The Big Lebowski",
+      "summary": "Jeffrey 'The Dude' Lebowski, a Los Angeles slacker who only wants to bowl and drink White Russians, is mistaken for another Jeffrey Lebowski, a wheelchair-bound millionaire, and finds himself dragged into a strange series of events involving nihilists, adult film producers, ferrets, errant toes…",
+      "quality": "single-source",
+      "date": "1998-03-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-03-06"
+        },
+        {
+          "label": "Director",
+          "value": "Joel Coen"
+        },
+        {
+          "label": "Starring",
+          "value": "Jeff Bridges, John Goodman, Julianne Moore"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg",
+          "alt": "Poster for The Big Lebowski",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Big Lebowski – TMDB",
+            "url": "https://www.themoviedb.org/movie/115",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/115",
+      "sources": [
+        {
+          "title": "The Big Lebowski – TMDB",
+          "url": "https://www.themoviedb.org/movie/115",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10674",
+      "category": "movies",
+      "title": "Mulan",
+      "summary": "When Imperial China calls one man from every family to defend the empire from invading Huns, a young woman disguises herself as a soldier to take her ailing father’s place.",
+      "quality": "single-source",
+      "date": "1998-06-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-06-18"
+        },
+        {
+          "label": "Director",
+          "value": "Tony Bancroft"
+        },
+        {
+          "label": "Starring",
+          "value": "Ming-Na Wen, Eddie Murphy, BD Wong"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+          "alt": "Poster for Mulan",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mulan – TMDB",
+            "url": "https://www.themoviedb.org/movie/10674",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10674",
+      "sources": [
+        {
+          "title": "Mulan – TMDB",
+          "url": "https://www.themoviedb.org/movie/10674",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9487",
+      "category": "movies",
+      "title": "A Bug's Life",
+      "summary": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
+      "quality": "single-source",
+      "date": "1998-11-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-11-25"
+        },
+        {
+          "label": "Director",
+          "value": "John Lasseter"
+        },
+        {
+          "label": "Starring",
+          "value": "Dave Foley, Kevin Spacey, Julia Louis-Dreyfus"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
+          "alt": "Poster for A Bug's Life",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Bug's Life – TMDB",
+            "url": "https://www.themoviedb.org/movie/9487",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9487",
+      "sources": [
+        {
+          "title": "A Bug's Life – TMDB",
+          "url": "https://www.themoviedb.org/movie/9487",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-95",
+      "category": "movies",
+      "title": "Armageddon",
+      "summary": "When an asteroid threatens to collide with Earth, NASA honcho Dan Truman determines the only way to stop it is to drill into its surface and detonate a nuclear bomb.",
+      "quality": "single-source",
+      "date": "1998-07-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-07-01"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Bay"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Willis, Billy Bob Thornton, Ben Affleck"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eTM3qtGhDU8cvjpoa6KEt5E2auU.jpg",
+          "alt": "Poster for Armageddon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Armageddon – TMDB",
+            "url": "https://www.themoviedb.org/movie/95",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/95",
+      "sources": [
+        {
+          "title": "Armageddon – TMDB",
+          "url": "https://www.themoviedb.org/movie/95",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-100",
+      "category": "movies",
+      "title": "Lock, Stock and Two Smoking Barrels",
+      "summary": "A card shark and his unwillingly-enlisted friends need to make a lot of cash quick after losing a sketchy poker match.",
+      "quality": "single-source",
+      "date": "1998-08-28",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-08-28"
+        },
+        {
+          "label": "Director",
+          "value": "Guy Ritchie"
+        },
+        {
+          "label": "Starring",
+          "value": "Vinnie Jones, Jason Flemyng, Dexter Fletcher"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6pJB2t3MbQUy9m5pFIBHXLqnqNd.jpg",
+          "alt": "Poster for Lock, Stock and Two Smoking Barrels",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lock, Stock and Two Smoking Barrels – TMDB",
+            "url": "https://www.themoviedb.org/movie/100",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/100",
+      "sources": [
+        {
+          "title": "Lock, Stock and Two Smoking Barrels – TMDB",
+          "url": "https://www.themoviedb.org/movie/100",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-297",
+      "category": "movies",
+      "title": "Meet Joe Black",
+      "summary": "Bill Parrish has it all - success, wealth and power. Days before his 65th birthday, he receives a visit from a mysterious stranger, Joe Black, who soon reveals himself as Death.",
+      "quality": "single-source",
+      "date": "1998-11-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1998-11-12"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Brest"
+        },
+        {
+          "label": "Starring",
+          "value": "Brad Pitt, Anthony Hopkins, Claire Forlani"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fDPAjvfPMomkKF7cMRmL5Anak61.jpg",
+          "alt": "Poster for Meet Joe Black",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Meet Joe Black – TMDB",
+            "url": "https://www.themoviedb.org/movie/297",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:46.127Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/297",
+      "sources": [
+        {
+          "title": "Meet Joe Black – TMDB",
+          "url": "https://www.themoviedb.org/movie/297",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:46.127Z"
+        }
+      ]
+    }
+  ]
+}

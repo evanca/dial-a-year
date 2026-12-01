@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "year": 1972,
+  "topic": "news",
+  "contentVersion": "4a1d65195a27",
+  "generatedAt": "2026-11-07T19:16:33.053Z",
+  "artifacts": [
+    {
+      "id": "hl-1972-845e54fd70",
+      "category": "news",
+      "title": "The Aboriginal Tent Embassy Set up on the Lawn of Parliament House",
+      "summary": "The Aboriginal Tent Embassy is set up on the lawn of Parliament House in Canberra.",
+      "quality": "single-source",
+      "date": "1972-01-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-01-26"
+        },
+        {
+          "label": "Byline",
+          "value": "January 26, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "Aboriginal Tent Embassy"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aboriginal_Tent_Embassy",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-73756edb55",
+      "category": "news",
+      "title": "The Soviet Uncrewed Spaceship Luna 20 Lands on the Moon",
+      "summary": "The Soviet uncrewed spaceship Luna 20 lands on the Moon.",
+      "quality": "single-source",
+      "date": "1972-02-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-02-21"
+        },
+        {
+          "label": "Byline",
+          "value": "February 21, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "Luna 20"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luna_20",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-23a775b140",
+      "category": "news",
+      "title": "The Soviet Union Launches Venera 8",
+      "summary": "The Soviet Union launches Venera 8, which will make the first soft landing on Venus.",
+      "quality": "single-source",
+      "date": "1972-03-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-03-27"
+        },
+        {
+          "label": "Byline",
+          "value": "March 27, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "Venera 8"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Venera_8",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-d5e9ba4913",
+      "category": "news",
+      "title": "The 44th Annual Academy Awards Held at the Dorothy Chandler Pavilion",
+      "summary": "The 44th Annual Academy Awards are held at the Dorothy Chandler Pavilion in Los Angeles.",
+      "quality": "verified",
+      "date": "1972-04-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-04-10"
+        },
+        {
+          "label": "Byline",
+          "value": "April 10, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "44th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/44th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q289412",
+          "url": "https://www.wikidata.org/wiki/Q289412",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-620bd38ce9",
+      "category": "news",
+      "title": "General Elections Held in Italy",
+      "summary": "General elections are held in Italy.",
+      "quality": "verified",
+      "date": "1972-05-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-05-07"
+        },
+        {
+          "label": "Byline",
+          "value": "May 7, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "1972 Italian general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1972_Italian_general_election",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q2053456",
+          "url": "https://www.wikidata.org/wiki/Q2053456",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-a235d9693b",
+      "category": "news",
+      "title": "West Germany Beats the Soviet Union 3–0 in the Final",
+      "summary": "West Germany beats the Soviet Union 3–0 in the final to win Euro '72.",
+      "quality": "verified",
+      "date": "1972-06-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-06-18"
+        },
+        {
+          "label": "Byline",
+          "value": "June 18, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 1972"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_1972",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q182386",
+          "url": "https://www.wikidata.org/wiki/Q182386",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-558ed12d64",
+      "category": "news",
+      "title": "The United States Launches Landsat 1, the First Earth-Resources Satellite",
+      "summary": "The United States launches Landsat 1, the first Earth-resources satellite.",
+      "quality": "single-source",
+      "date": "1972-07-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-07-23"
+        },
+        {
+          "label": "Byline",
+          "value": "July 23, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "Landsat 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Landsat_1",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-891fe7335f",
+      "category": "news",
+      "title": "Brilliant Meteor Seen in the Western U.S. and Canada",
+      "summary": "1972 Great Daylight Fireball: A brilliant meteor is seen in the western U.S. and Canada as an Apollo asteroid skips off the Earth's atmosphere.",
+      "quality": "verified",
+      "date": "1972-08-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-08-10"
+        },
+        {
+          "label": "Byline",
+          "value": "August 10, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "1972 Great Daylight Fireball"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1972_Great_Daylight_Fireball",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q1069742",
+          "url": "https://www.wikidata.org/wiki/Q1069742",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-9ca16e0fc5",
+      "category": "news",
+      "title": "Norway Rejects Membership of the European Economic Community",
+      "summary": "1972 Norwegian EC referendum: Norway rejects membership of the European Economic Community.",
+      "quality": "verified",
+      "date": "1972-09-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-09-25"
+        },
+        {
+          "label": "Byline",
+          "value": "September 25, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "1972 Norwegian European Communities membership referendum"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1972_Norwegian_European_Communities_membership_referendum",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q1780683",
+          "url": "https://www.wikidata.org/wiki/Q1780683",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1972-dee9ca8771",
+      "category": "news",
+      "title": "Republican Incumbent Richard Nixon Defeats Democratic Senator George McGovern in a Landslide",
+      "summary": "1972 United States presidential election: Republican incumbent Richard Nixon defeats Democratic Senator George McGovern in a landslide. The election has the lowest voter turnout since 1948, with only 55 percent of the electorate voting.",
+      "quality": "verified",
+      "date": "1972-11-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1972-11-07"
+        },
+        {
+          "label": "Byline",
+          "value": "November 7, 1972 · Wikipedia, events of 1972"
+        },
+        {
+          "label": "About",
+          "value": "1972 United States presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1972_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "1972 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1972",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:16:34.045Z"
+        },
+        {
+          "title": "Wikidata Q644161",
+          "url": "https://www.wikidata.org/wiki/Q644161",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2001,
+  "topic": "movies",
+  "contentVersion": "95f9bce4a55e",
+  "generatedAt": "2026-11-07T19:25:15.738Z",
+  "artifacts": [
+    {
+      "id": "tmdb-1933",
+      "category": "movies",
+      "horror": true,
+      "title": "The Others",
+      "summary": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light.",
+      "quality": "single-source",
+      "date": "2001-08-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-08-02"
+        },
+        {
+          "label": "Director",
+          "value": "Alejandro Amenábar"
+        },
+        {
+          "label": "Starring",
+          "value": "Nicole Kidman, Alakina Mann, James Bentley"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/p8g1vlTvpM6nr2hMMiZ1fUlKF0D.jpg",
+          "alt": "Poster for The Others",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Others – TMDB",
+            "url": "https://www.themoviedb.org/movie/1933",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1933",
+      "sources": [
+        {
+          "title": "The Others – TMDB",
+          "url": "https://www.themoviedb.org/movie/1933",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-671",
+      "category": "movies",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "summary": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life.",
+      "quality": "single-source",
+      "date": "2001-11-16",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-11-16"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Columbus"
+        },
+        {
+          "label": "Starring",
+          "value": "Daniel Radcliffe, Rupert Grint, Emma Watson"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+          "alt": "Poster for Harry Potter and the Philosopher's Stone",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Harry Potter and the Philosopher's Stone – TMDB",
+            "url": "https://www.themoviedb.org/movie/671",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/671",
+      "sources": [
+        {
+          "title": "Harry Potter and the Philosopher's Stone – TMDB",
+          "url": "https://www.themoviedb.org/movie/671",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-120",
+      "category": "movies",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "summary": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator.",
+      "quality": "single-source",
+      "date": "2001-12-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Jackson"
+        },
+        {
+          "label": "Starring",
+          "value": "Elijah Wood, Ian McKellen, Viggo Mortensen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+          "alt": "Poster for The Lord of the Rings: The Fellowship of the Ring",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Lord of the Rings: The Fellowship of the Ring – TMDB",
+            "url": "https://www.themoviedb.org/movie/120",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/120",
+      "sources": [
+        {
+          "title": "The Lord of the Rings: The Fellowship of the Ring – TMDB",
+          "url": "https://www.themoviedb.org/movie/120",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-585",
+      "category": "movies",
+      "title": "Monsters, Inc.",
+      "summary": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis.",
+      "quality": "single-source",
+      "date": "2001-11-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-11-01"
+        },
+        {
+          "label": "Director",
+          "value": "Pete Docter"
+        },
+        {
+          "label": "Starring",
+          "value": "John Goodman, Billy Crystal, Mary Gibbs"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+          "alt": "Poster for Monsters, Inc.",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Monsters, Inc. – TMDB",
+            "url": "https://www.themoviedb.org/movie/585",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/585",
+      "sources": [
+        {
+          "title": "Monsters, Inc. – TMDB",
+          "url": "https://www.themoviedb.org/movie/585",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-808",
+      "category": "movies",
+      "title": "Shrek",
+      "summary": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek.",
+      "quality": "single-source",
+      "date": "2001-05-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-05-18"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Adamson"
+        },
+        {
+          "label": "Starring",
+          "value": "Mike Myers, Eddie Murphy, Cameron Diaz"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iB64vpL3dIObOtMZgX3RqdVdQDc.jpg",
+          "alt": "Poster for Shrek",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Shrek – TMDB",
+            "url": "https://www.themoviedb.org/movie/808",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/808",
+      "sources": [
+        {
+          "title": "Shrek – TMDB",
+          "url": "https://www.themoviedb.org/movie/808",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-129",
+      "category": "movies",
+      "title": "Spirited Away",
+      "summary": "A young girl, Chihiro, becomes trapped in a strange new world of spirits.",
+      "quality": "single-source",
+      "date": "2001-07-20",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-07-20"
+        },
+        {
+          "label": "Director",
+          "value": "Hayao Miyazaki"
+        },
+        {
+          "label": "Starring",
+          "value": "Rumi Hiiragi, Miyu Irino, Mari Natsuki"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+          "alt": "Poster for Spirited Away",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Spirited Away – TMDB",
+            "url": "https://www.themoviedb.org/movie/129",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/129",
+      "sources": [
+        {
+          "title": "Spirited Away – TMDB",
+          "url": "https://www.themoviedb.org/movie/129",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-141",
+      "category": "movies",
+      "title": "Donnie Darko",
+      "summary": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
+      "quality": "single-source",
+      "date": "2001-01-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-01-19"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Kelly"
+        },
+        {
+          "label": "Starring",
+          "value": "Jake Gyllenhaal, Jena Malone, James Duval"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/j2AtZFsflxiluaNtajMTI0Avm8C.jpg",
+          "alt": "Poster for Donnie Darko",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Donnie Darko – TMDB",
+            "url": "https://www.themoviedb.org/movie/141",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/141",
+      "sources": [
+        {
+          "title": "Donnie Darko – TMDB",
+          "url": "https://www.themoviedb.org/movie/141",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-161",
+      "category": "movies",
+      "title": "Ocean's Eleven",
+      "summary": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos.",
+      "quality": "single-source",
+      "date": "2001-12-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-12-07"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Soderbergh"
+        },
+        {
+          "label": "Starring",
+          "value": "George Clooney, Brad Pitt, Andy Garcia"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
+          "alt": "Poster for Ocean's Eleven",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ocean's Eleven – TMDB",
+            "url": "https://www.themoviedb.org/movie/161",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/161",
+      "sources": [
+        {
+          "title": "Ocean's Eleven – TMDB",
+          "url": "https://www.themoviedb.org/movie/161",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-194",
+      "category": "movies",
+      "title": "Amélie",
+      "summary": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others.",
+      "quality": "single-source",
+      "date": "2001-04-25",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-04-25"
+        },
+        {
+          "label": "Director",
+          "value": "Jean-Pierre Jeunet"
+        },
+        {
+          "label": "Starring",
+          "value": "Audrey Tautou, Mathieu Kassovitz, Rufus"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+          "alt": "Poster for Amélie",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Amélie – TMDB",
+            "url": "https://www.themoviedb.org/movie/194",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/194",
+      "sources": [
+        {
+          "title": "Amélie – TMDB",
+          "url": "https://www.themoviedb.org/movie/194",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-453",
+      "category": "movies",
+      "title": "A Beautiful Mind",
+      "summary": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all.",
+      "quality": "single-source",
+      "date": "2001-12-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2001-12-14"
+        },
+        {
+          "label": "Director",
+          "value": "Ron Howard"
+        },
+        {
+          "label": "Starring",
+          "value": "Russell Crowe, Jennifer Connelly, Ed Harris"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+          "alt": "Poster for A Beautiful Mind",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Beautiful Mind – TMDB",
+            "url": "https://www.themoviedb.org/movie/453",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:25:16.186Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/453",
+      "sources": [
+        {
+          "title": "A Beautiful Mind – TMDB",
+          "url": "https://www.themoviedb.org/movie/453",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:25:16.186Z"
+        }
+      ]
+    }
+  ]
+}

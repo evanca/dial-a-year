@@ -1,0 +1,53 @@
+/* The loading line: black with
+   the title card's film grain at once, then after 600 ms TXT_LOAD_ROOM_01
+   in --font-ui 16 px, centred, in the chrome ink #f2e6cc (the spec's
+   --color-ink, which no stylesheet defines). Plain HTML and CSS, so it shows
+   before any module loads. It fades out under the title card (z-index 2)
+   and leaves the accessibility tree when the boot gate (src/boot/gate.js)
+   sets <html data-boot="room">, or when the 2D fallback has mounted its
+   first screen and sets <html data-fallback> (so there is no black gap
+   while the fallback's module loads). */
+.room-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 24px;
+  background: #07060a;
+  transition: opacity 400ms ease-out, visibility 0s linear 400ms;
+}
+
+.room-loading::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url("title/grain.png") 0 0 / 192px 192px;
+  opacity: 0.06;
+}
+
+.room-loading-line {
+  margin: 0;
+  font: 16px/1.4 "Courier Prime", "Special Elite", "Courier New", monospace;
+  color: #f2e6cc;
+  text-align: center;
+  animation: room-loading-in 300ms ease-out 600ms both;
+}
+
+@keyframes room-loading-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+html[data-boot="room"] .room-loading,
+html[data-fallback] .room-loading {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .room-loading { transition: none; }
+  .room-loading-line { animation-duration: 0s; }
+}

@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "year": 1961,
+  "topic": "events",
+  "contentVersion": "8d67034caea2",
+  "generatedAt": "2026-11-07T19:13:44.838Z",
+  "artifacts": [
+    {
+      "id": "wp-1961-2f34fe93fe",
+      "category": "events",
+      "title": "The USSR launches Venera 1 towards Venus.",
+      "summary": "The USSR launches Venera 1 towards Venus.",
+      "quality": "single-source",
+      "date": "1961-02-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-02-12"
+        },
+        {
+          "label": "About",
+          "value": "Venera 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Venera_1",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-c983602939",
+      "category": "events",
+      "title": "United States President John F. Kennedy establishes the Peace Corps.",
+      "summary": "United States President John F. Kennedy establishes the Peace Corps.",
+      "quality": "single-source",
+      "date": "1961-03-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-03-01"
+        },
+        {
+          "label": "About",
+          "value": "Peace Corps"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Peace_Corps",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-a8013bf3b9",
+      "category": "events",
+      "title": "\"Nous les amoureux\" sung by Jean-Claude Pascal (music by Jacques Datin, lyrics by Maurice Vidalin) wins the Eurovision Song Contest 1961…",
+      "summary": "\"Nous les amoureux\" sung by Jean-Claude Pascal (music by Jacques Datin, lyrics by Maurice Vidalin) wins the Eurovision Song Contest 1961 (staged in Cannes) for Luxembourg.",
+      "quality": "verified",
+      "date": "1961-03-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-03-18"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1961"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1961",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        },
+        {
+          "title": "Wikidata Q200794",
+          "url": "https://www.wikidata.org/wiki/Q200794",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-e0548fc288",
+      "category": "events",
+      "title": "Vostok 1: Soviet cosmonaut Yuri Gagarin becomes the first human in space, orbiting the Earth once before parachuting to the ground.",
+      "summary": "Vostok 1: Soviet cosmonaut Yuri Gagarin becomes the first human in space, orbiting the Earth once before parachuting to the ground.",
+      "quality": "single-source",
+      "date": "1961-04-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-04-12"
+        },
+        {
+          "label": "About",
+          "value": "Vostok 1"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg/960px-%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Vostok 1",
+          "rights": "CC BY 4.0 · ТАСС",
+          "source": {
+            "title": "File:Космонавт_Юрий_Гагарин_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vostok_1",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-76494eb527",
+      "category": "events",
+      "title": "The 33rd Academy Awards ceremony is held in Santa Monica, California: The Apartment (1960) wins most awards, including Best Picture.",
+      "summary": "The 33rd Academy Awards ceremony is held in Santa Monica, California: The Apartment (1960) wins most awards, including Best Picture.",
+      "quality": "single-source",
+      "date": "1961-04-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-04-17"
+        },
+        {
+          "label": "About",
+          "value": "The Apartment"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Apartment",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-7539cfb99c",
+      "category": "events",
+      "title": "In a speech on \"Television and the Public Interest\" to the National Association of Broadcasters in the United States, FCC chairman Newton…",
+      "summary": "In a speech on \"Television and the Public Interest\" to the National Association of Broadcasters in the United States, FCC chairman Newton N. Minow describes commercial television programming as a \"vast wasteland\".",
+      "quality": "single-source",
+      "date": "1961-05-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-05-09"
+        },
+        {
+          "label": "About",
+          "value": "Federal Communications Commission"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Federal_Communications_Commission",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-51ac5c5697",
+      "category": "events",
+      "title": "Peter Benenson's article \"The Forgotten Prisoners\" is published in several internationally read newspapers.",
+      "summary": "Peter Benenson's article \"The Forgotten Prisoners\" is published in several internationally read newspapers. This is later considered the founding of the human rights organization Amnesty International.",
+      "quality": "single-source",
+      "date": "1961-05-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-05-28"
+        },
+        {
+          "label": "About",
+          "value": "Amnesty International"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Amnesty_International",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-17a870b2ac",
+      "category": "events",
+      "title": "U.S. President John F. Kennedy gives a widely watched TV speech on the Berlin Crisis, warning \"we will not be driven out of Berlin.\"",
+      "summary": "U.S. President John F. Kennedy gives a widely watched TV speech on the Berlin Crisis, warning \"we will not be driven out of Berlin.\" Kennedy urges Americans to build fallout shelters, setting off a four-month debate on civil defense.",
+      "quality": "partial",
+      "date": "1961-07-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-07-25"
+        },
+        {
+          "label": "About",
+          "value": "Berlin Crisis of 1961"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/US_Army_tanks_face_off_against_Soviet_tanks%2C_Berlin_1961.jpg/960px-US_Army_tanks_face_off_against_Soviet_tanks%2C_Berlin_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Berlin Crisis of 1961",
+          "rights": "Public domain · U.S. Army photo Photo Credit: USAMHI",
+          "source": {
+            "title": "File:US_Army_tanks_face_off_against_Soviet_tanks,_Berlin_1961.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUS_Army_tanks_face_off_against_Soviet_tanks%2C_Berlin_1961.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Berlin_Crisis_of_1961",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        },
+        {
+          "title": "Wikidata Q708321",
+          "url": "https://www.wikidata.org/wiki/Q708321",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-c53158642d",
+      "category": "events",
+      "title": "Vostok 2: Soviet cosmonaut Gherman Titov becomes the second human to orbit the Earth…",
+      "summary": "Vostok 2: Soviet cosmonaut Gherman Titov becomes the second human to orbit the Earth, and the first to be in outer space for more than one day.",
+      "quality": "single-source",
+      "date": "1961-08-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-08-06"
+        },
+        {
+          "label": "About",
+          "value": "Vostok 2"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Vostok2patch.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Vostok 2",
+          "rights": "Public domain · PD Soviet",
+          "source": {
+            "title": "File:Vostok2patch.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3AVostok2patch.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vostok_2",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-9843e26766",
+      "category": "events",
+      "title": "In France, the Organisation de l'armée secrète (OAS) slips an anti-de Gaulle message into TV programming.",
+      "summary": "In France, the Organisation de l'armée secrète (OAS) slips an anti-de Gaulle message into TV programming.",
+      "quality": "single-source",
+      "date": "1961-09-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-09-21"
+        },
+        {
+          "label": "About",
+          "value": "Organisation armée secrète"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Organisation_arm%C3%A9e_secr%C3%A8te",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-c79d07464a",
+      "category": "events",
+      "title": "Cold War: In a nationally broadcast speech, Cuban leader Fidel Castro announces he is a Marxist–Leninist…",
+      "summary": "Cold War: In a nationally broadcast speech, Cuban leader Fidel Castro announces he is a Marxist–Leninist, and that Cuba will adopt socialism.",
+      "quality": "single-source",
+      "date": "1961-12-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-12-02"
+        },
+        {
+          "label": "About",
+          "value": "Cold War"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NATO_vs._Warsaw_Pact_%281949-1990%29.svg/960px-NATO_vs._Warsaw_Pact_%281949-1990%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Cold War",
+          "rights": "CC BY-SA 4.0 · Discombobulates",
+          "source": {
+            "title": "File:NATO_vs._Warsaw_Pact_(1949-1990).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANATO_vs._Warsaw_Pact_(1949-1990).svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cold_War",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1961-e844982e01",
+      "category": "events",
+      "title": "Ireland's first national television station, Telefís Éireann (later Raidió Teilifís Éireann), begins broadcasting.",
+      "summary": "Ireland's first national television station, Telefís Éireann (later Raidió Teilifís Éireann), begins broadcasting.",
+      "quality": "single-source",
+      "date": "1961-12-31",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1961-12-31"
+        },
+        {
+          "label": "About",
+          "value": "RTÉ"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/RT%C3%89",
+      "sources": [
+        {
+          "title": "1961 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1961",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:45.852Z"
+        }
+      ]
+    }
+  ]
+}

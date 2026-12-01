@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "year": 1974,
+  "topic": "music",
+  "contentVersion": "5d695bebc2a8",
+  "generatedAt": "2026-11-06T18:46:36.019Z",
+  "artifacts": [
+    {
+      "id": "mb-002ed683-3327-3df0-88c8-318746089925",
+      "category": "music",
+      "title": "Sheer Heart Attack — Queen",
+      "summary": "Album by Queen, first released 1974-11-01.",
+      "quality": "partial",
+      "date": "1974-11-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1974-11-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/002ed683-3327-3df0-88c8-318746089925",
+      "sources": [
+        {
+          "title": "Sheer Heart Attack – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/002ed683-3327-3df0-88c8-318746089925",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q219747",
+          "url": "https://www.wikidata.org/wiki/Q219747",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1Gnrd76EubInPV4KjOJ1Zr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0209e2ec500166cf2d5ac21050"
+    },
+    {
+      "id": "mb-a997e8ed-6e37-315b-bfdf-cd31f14e3fcc",
+      "category": "music",
+      "title": "KISS — KISS",
+      "summary": "Album by KISS, first released 1974-02-08.",
+      "quality": "partial",
+      "date": "1974-02-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "KISS"
+        },
+        {
+          "label": "Released",
+          "value": "1974-02-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a997e8ed-6e37-315b-bfdf-cd31f14e3fcc",
+      "sources": [
+        {
+          "title": "KISS – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a997e8ed-6e37-315b-bfdf-cd31f14e3fcc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q739935",
+          "url": "https://www.wikidata.org/wiki/Q739935",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0NjpmoajQlllfKH9FaNliD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025621f132b6d5ce5254b5aa2a"
+    },
+    {
+      "id": "mb-1f78ea53-5e9c-46b6-8cd4-9d8a9c547a85",
+      "category": "music",
+      "title": "Waterloo — ABBA (Björn, Benny, Agnetha & Frida)",
+      "summary": "Album by ABBA (Björn, Benny, Agnetha & Frida), first released 1974-03-04.",
+      "quality": "verified",
+      "date": "1974-03-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "ABBA (Björn, Benny, Agnetha & Frida)"
+        },
+        {
+          "label": "Released",
+          "value": "1974-03-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1f78ea53-5e9c-46b6-8cd4-9d8a9c547a85",
+      "sources": [
+        {
+          "title": "Waterloo – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1f78ea53-5e9c-46b6-8cd4-9d8a9c547a85",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q744013",
+          "url": "https://www.wikidata.org/wiki/Q744013",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5n3ZomaSndQ5v9eYUrFFI1",
+      "spotifyAlbumId": "4hHXvnHGn6pmHhdnnmNdmn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02882f6401de034bf0ad4079ba"
+    },
+    {
+      "id": "mb-0dc4835d-b21a-3612-bac6-ab1e782a1396",
+      "category": "music",
+      "title": "Diamond Dogs — David Bowie",
+      "summary": "Album by David Bowie, first released 1974-05-24.",
+      "quality": "partial",
+      "date": "1974-05-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1974-05-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0dc4835d-b21a-3612-bac6-ab1e782a1396",
+      "sources": [
+        {
+          "title": "Diamond Dogs – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0dc4835d-b21a-3612-bac6-ab1e782a1396",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q1629619",
+          "url": "https://www.wikidata.org/wiki/Q1629619",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "72mfhbEsMtXR6s7v9UhKe3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ad22c83a6e1567f8453c32b3"
+    },
+    {
+      "id": "mb-a323f028-9a93-36af-ae53-c72c2d8fa3f2",
+      "category": "music",
+      "title": "Rocka Rolla — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1974-08.",
+      "quality": "partial",
+      "date": "1974-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1974-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a323f028-9a93-36af-ae53-c72c2d8fa3f2",
+      "sources": [
+        {
+          "title": "Rocka Rolla – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a323f028-9a93-36af-ae53-c72c2d8fa3f2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q261328",
+          "url": "https://www.wikidata.org/wiki/Q261328",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7vgrekAHCJyEB5EzrEPTH4",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ef640f338d1b7a374aed34fb"
+    },
+    {
+      "id": "mb-95d17f98-dfe2-36c4-b950-fcdc1bdbc279",
+      "category": "music",
+      "title": "Stormbringer — Deep Purple",
+      "summary": "Album by Deep Purple, first released 1974-11.",
+      "quality": "partial",
+      "date": "1974-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Deep Purple"
+        },
+        {
+          "label": "Released",
+          "value": "1974-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/95d17f98-dfe2-36c4-b950-fcdc1bdbc279",
+      "sources": [
+        {
+          "title": "Stormbringer – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/95d17f98-dfe2-36c4-b950-fcdc1bdbc279",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q677290",
+          "url": "https://www.wikidata.org/wiki/Q677290",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5v7E58jgi8CGlLlVtuxwVg",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f5a23bb1965c0b2d4b5bf9d7"
+    },
+    {
+      "id": "mb-89bc97c8-921a-3758-8481-3b39c564e297",
+      "category": "music",
+      "title": "Red — King Crimson",
+      "summary": "Album by King Crimson, first released 1974-09-27.",
+      "quality": "partial",
+      "date": "1974-09-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "King Crimson"
+        },
+        {
+          "label": "Released",
+          "value": "1974-09-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/89bc97c8-921a-3758-8481-3b39c564e297",
+      "sources": [
+        {
+          "title": "Red – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/89bc97c8-921a-3758-8481-3b39c564e297",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q928448",
+          "url": "https://www.wikidata.org/wiki/Q928448",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "13dGZzRzFoejmyVXAbTPAH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020960f0681fc6e31fdc55cc43"
+    },
+    {
+      "id": "mb-ea47459b-a69e-3c15-8781-77227a78e1db",
+      "category": "music",
+      "title": "Rush — Rush",
+      "summary": "Album by Rush, first released 1974-03-01.",
+      "quality": "verified",
+      "date": "1974-03-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rush"
+        },
+        {
+          "label": "Released",
+          "value": "1974-03-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ea47459b-a69e-3c15-8781-77227a78e1db",
+      "sources": [
+        {
+          "title": "Rush – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ea47459b-a69e-3c15-8781-77227a78e1db",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q633544",
+          "url": "https://www.wikidata.org/wiki/Q633544",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "30aEqt5gSQzV9g48Tc543R",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0272ae7578b7bdd6daa819b035"
+    },
+    {
+      "id": "mb-f2e5d462-6ec1-3cf8-8ea8-06eab8fe51f5",
+      "category": "music",
+      "title": "The Lamb Lies Down on Broadway — Genesis",
+      "summary": "Album by Genesis, first released 1974-11-18.",
+      "quality": "verified",
+      "date": "1974-11-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Genesis"
+        },
+        {
+          "label": "Released",
+          "value": "1974-11-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f2e5d462-6ec1-3cf8-8ea8-06eab8fe51f5",
+      "sources": [
+        {
+          "title": "The Lamb Lies Down on Broadway – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f2e5d462-6ec1-3cf8-8ea8-06eab8fe51f5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q753867",
+          "url": "https://www.wikidata.org/wiki/Q753867",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "13RW5SdeoAasNbZqAA3QPo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02661d60a4e45b807d27bf5f89"
+    },
+    {
+      "id": "mb-29346fb6-69c8-3f12-90c3-9d6cbce18259",
+      "category": "music",
+      "title": "Get Your Wings — Aerosmith",
+      "summary": "Album by Aerosmith, first released 1974-03-01.",
+      "quality": "verified",
+      "date": "1974-03-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Aerosmith"
+        },
+        {
+          "label": "Released",
+          "value": "1974-03-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/29346fb6-69c8-3f12-90c3-9d6cbce18259",
+      "sources": [
+        {
+          "title": "Get Your Wings – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/29346fb6-69c8-3f12-90c3-9d6cbce18259",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q222777",
+          "url": "https://www.wikidata.org/wiki/Q222777",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6ts9DsFiEy3H9yIYiggLdq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e21078039e2a0098fe318ec8"
+    },
+    {
+      "id": "mb-f73729e8-4501-3088-aa20-44945296036e",
+      "category": "music",
+      "title": "Autobahn — Kraftwerk",
+      "summary": "Album by Kraftwerk, first released 1974-11.",
+      "quality": "verified",
+      "date": "1974-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kraftwerk"
+        },
+        {
+          "label": "Released",
+          "value": "1974-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f73729e8-4501-3088-aa20-44945296036e",
+      "sources": [
+        {
+          "title": "Autobahn – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f73729e8-4501-3088-aa20-44945296036e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q544099",
+          "url": "https://www.wikidata.org/wiki/Q544099",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "31uidLEHAcF8Cw1cX1VCS8",
+      "spotifyAlbumId": "0DzC0tyowMi2O9QfkDRvfJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02afc426a2ec6cca4d262e7bee"
+    },
+    {
+      "id": "mb-cc0ef7ba-01f1-3faf-8238-b63369ff5d2b",
+      "category": "music",
+      "title": "It’s Only Rock ’n Roll — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1974-10-16.",
+      "quality": "partial",
+      "date": "1974-10-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1974-10-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cc0ef7ba-01f1-3faf-8238-b63369ff5d2b",
+      "sources": [
+        {
+          "title": "It’s Only Rock ’n Roll – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cc0ef7ba-01f1-3faf-8238-b63369ff5d2b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:46:46.126Z"
+        },
+        {
+          "title": "Wikidata Q1132036",
+          "url": "https://www.wikidata.org/wiki/Q1132036",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1GlL9kcOGE2qq6IDOOqSQ5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023bd7aa0b67af49ad4d88db04"
+    }
+  ]
+}

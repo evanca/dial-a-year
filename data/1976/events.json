@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "year": 1976,
+  "topic": "events",
+  "contentVersion": "dc40dfee1985",
+  "generatedAt": "2026-11-07T19:17:50.833Z",
+  "artifacts": [
+    {
+      "id": "wp-1976-3135990fe0",
+      "category": "events",
+      "title": "The 1976 Winter Olympics begin in Innsbruck, Austria.",
+      "summary": "The 1976 Winter Olympics begin in Innsbruck, Austria.",
+      "quality": "verified",
+      "date": "1976-02-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-02-04"
+        },
+        {
+          "label": "About",
+          "value": "1976 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1976_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        },
+        {
+          "title": "Wikidata Q9651",
+          "url": "https://www.wikidata.org/wiki/Q9651",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-6e7d16b64c",
+      "category": "events",
+      "title": "The Polisario Front, Western Sahara's national liberation movement, declares independence of the territory under the name…",
+      "summary": "The Polisario Front, Western Sahara's national liberation movement, declares independence of the territory under the name \"Sahrawi Arab Democratic Republic\".",
+      "quality": "single-source",
+      "date": "1976-02-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-02-27"
+        },
+        {
+          "label": "About",
+          "value": "Sahrawi Arab Democratic Republic"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg/960px-Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Sahrawi Arab Democratic Republic",
+          "rights": "Public domain · El Uali Mustafá Sayed from Polisario Front",
+          "source": {
+            "title": "File:Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Sahrawi_Arab_Democratic_Republic.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sahrawi_Arab_Democratic_Republic",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-ebbaedc783",
+      "category": "events",
+      "title": "The Eurovision Song Contest 1976 is won by Brotherhood of Man, representing the United Kingdom, with their song Save Your Kisses for Me.",
+      "summary": "The Eurovision Song Contest 1976 is won by Brotherhood of Man, representing the United Kingdom, with their song Save Your Kisses for Me.",
+      "quality": "verified",
+      "date": "1976-04-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-04-03"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1976"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/ESC_1976_Map_2.svg/960px-ESC_1976_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 1976",
+          "rights": "CC BY-SA 4.0 · Yoyo360",
+          "source": {
+            "title": "File:ESC_1976_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_1976_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1976",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        },
+        {
+          "title": "Wikidata Q209751",
+          "url": "https://www.wikidata.org/wiki/Q209751",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-a9e47eb2e7",
+      "category": "events",
+      "title": "The United States Treasury Department reintroduces the two-dollar bill as a Federal Reserve Note on Thomas Jefferson's 233rd birthday…",
+      "summary": "The United States Treasury Department reintroduces the two-dollar bill as a Federal Reserve Note on Thomas Jefferson's 233rd birthday as part of the United States Bicentennial celebration.",
+      "quality": "single-source",
+      "date": "1976-04-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-04-13"
+        },
+        {
+          "label": "About",
+          "value": "Thomas Jefferson"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-c9e69f1d56",
+      "category": "events",
+      "title": "The CN Tower is opened in Toronto, the tallest free-standing land structure opens to the public.",
+      "summary": "The CN Tower is opened in Toronto, the tallest free-standing land structure opens to the public.",
+      "quality": "single-source",
+      "date": "1976-06-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-06-26"
+        },
+        {
+          "label": "About",
+          "value": "CN Tower"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/CN_Tower",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-ae0c22f216",
+      "category": "events",
+      "title": "Seychelles gains independence from the United Kingdom.",
+      "summary": "Seychelles gains independence from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1976-06-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-06-29"
+        },
+        {
+          "label": "About",
+          "value": "Seychelles"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Seychelles",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-072d7c70e3",
+      "category": "events",
+      "title": "The 1976 Summer Olympics begin in Montreal, Quebec, Canada.",
+      "summary": "The 1976 Summer Olympics begin in Montreal, Quebec, Canada.",
+      "quality": "verified",
+      "date": "1976-07-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-07-17"
+        },
+        {
+          "label": "About",
+          "value": "1976 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1976_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        },
+        {
+          "title": "Wikidata Q8444",
+          "url": "https://www.wikidata.org/wiki/Q8444",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-16dbc16d9f",
+      "category": "events",
+      "title": "14-year-old Romanian gymnast Nadia Comăneci earns the first of seven perfect scores of 10 at the 1976 Summer Olympics.",
+      "summary": "14-year-old Romanian gymnast Nadia Comăneci earns the first of seven perfect scores of 10 at the 1976 Summer Olympics.",
+      "quality": "single-source",
+      "date": "1976-07-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-07-18"
+        },
+        {
+          "label": "About",
+          "value": "Nadia Comăneci"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-2acdaf3ca2",
+      "category": "events",
+      "title": "Trinidad and Tobago becomes a republic, replacing Elizabeth II as its head of state with President Ellis Clarke.",
+      "summary": "Trinidad and Tobago becomes a republic, replacing Elizabeth II as its head of state with President Ellis Clarke.",
+      "quality": "single-source",
+      "date": "1976-08-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-08-01"
+        },
+        {
+          "label": "About",
+          "value": "Trinidad and Tobago"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-ff9b477d9c",
+      "category": "events",
+      "title": "Transkei gains \"independence\" from South Africa.",
+      "summary": "Transkei gains \"independence\" from South Africa.",
+      "quality": "single-source",
+      "date": "1976-10-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-10-26"
+        },
+        {
+          "label": "About",
+          "value": "Transkei"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Transkei",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-83acd6ee8f",
+      "category": "events",
+      "title": "Carrie, an American supernatural horror film directed by Brian De Palma, is premiered in 17 theaters in the Washington, D.C.-Baltimore area.",
+      "summary": "Carrie, an American supernatural horror film directed by Brian De Palma, is premiered in 17 theaters in the Washington, D.C.-Baltimore area.",
+      "quality": "single-source",
+      "date": "1976-11-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-11-03"
+        },
+        {
+          "label": "About",
+          "value": "Brian De Palma"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Brian_De_Palma",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1976-9eabc0fc2e",
+      "category": "events",
+      "title": "Jaime Ornelas Camacho takes office as the first President of the Regional Government of Madeira, Portugal.",
+      "summary": "Jaime Ornelas Camacho takes office as the first President of the Regional Government of Madeira, Portugal.",
+      "quality": "single-source",
+      "date": "1976-11-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1976-11-19"
+        },
+        {
+          "label": "About",
+          "value": "Madeira"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Flag_of_Madeira.svg/960px-Flag_of_Madeira.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Madeira",
+          "rights": "CC BY-SA 1.0 · Original: Brian Boru Vector: Nuno Tavares",
+          "source": {
+            "title": "File:Flag_of_Madeira.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Madeira.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 1.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Madeira",
+      "sources": [
+        {
+          "title": "1976 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:17:52.032Z"
+        }
+      ]
+    }
+  ]
+}

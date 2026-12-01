@@ -1,0 +1,50 @@
+/* ---- Credits section of the settings dialog (src/settings/credits.js) ---- */
+.settings-credits-section {
+  margin: 4px 0 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(185, 196, 193, 0.25);
+  color: #a9b5b1;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.settings-credits-section h3 {
+  margin: 0 0 8px;
+  color: #dfe7e4;
+  font: 20px/1.2 "IM Fell English SC", Georgia, serif;
+  letter-spacing: 0.04em;
+}
+
+.settings-credits-section h4 {
+  margin: 14px 0 4px;
+  color: #dfe7e4;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.settings-credit-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.settings-credit-list li {
+  margin: 0 0 6px;
+}
+
+.settings-credit-link {
+  color: #dfe7e4;
+  text-underline-offset: 2px;
+}
+
+.settings-credit-link:focus-visible {
+  outline: 2px solid #b33a3a;
+  outline-offset: 2px;
+}
+
+.settings-credit-logo {
+  display: block;
+  width: 120px;
+  height: auto;
+  margin: 2px 0 6px;
+}

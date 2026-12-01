@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "year": 1947,
+  "topic": "mystery",
+  "contentVersion": "d4077716d232",
+  "generatedAt": "2026-11-06T07:16:49.846Z",
+  "artifacts": [
+    {
+      "id": "ufo-roswell-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "The Roswell Incident",
+      "summary": "Walter Haut, a United States Army Air Forces spokesperson, issued a press release announcing the \"capture\" of a \"flying saucer\". Hours later, the Army announced that the find was a crashed weather balloon.",
+      "quality": "single-source",
+      "date": "1947-07-08",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1947-07-08"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; about 30 mi. north of Roswell, New Mexico"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Roswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg/960px-Roswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Roswell incident",
+          "rights": "Public domain · Roswell Daily Record.",
+          "source": {
+            "title": "File:Roswell_Daily_Record._July_8,_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Roswell_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Roswell incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roswell_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-1947-flying-disc-craze",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "1947 flying disc craze",
+      "summary": "In 1947, from June to July, a rash of reported sightings of unidentified flying objects (UFOs) in the United States were widely publicized by the news media. The craze began on June 24, when media nationwide reported civilian pilot Kenneth Arnold's story of witnessing disc-shaped objects which headline writers dubbed \"Flying Saucers\".",
+      "quality": "single-source",
+      "date": "1947-06-24",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1947-06-24"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Rhodes_UFO_photos.png/960px-Rhodes_UFO_photos.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "1947 flying disc craze",
+          "rights": "Public domain · William A. Rhodes",
+          "source": {
+            "title": "File:Rhodes_UFO_photos.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1947_flying_disc_craze",
+      "sources": [
+        {
+          "title": "1947 flying disc craze – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1947_flying_disc_craze",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:57.151Z"
+        },
+        {
+          "title": "Wikidata Q112788907",
+          "url": "https://www.wikidata.org/wiki/Q112788907",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-kenneth-arnold-ufo-sighting",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Kenneth Arnold UFO sighting",
+      "summary": "On June 24, 1947, Arnold said he saw nine unusual objects flying in a chain near Mount Rainier, Washington, while he was searching for a missing military aircraft in his CallAir A-2. He described the objects as almost blindingly bright when they reflected the Sun's rays; their flight as \"erratic\" (\"like the tail of a Chinese kite\") and flying at \"tremendous speed\".",
+      "quality": "single-source",
+      "date": "1947-06-24",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1947-06-24"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Mount Rainier, Washington"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Chicago_Sun_1947-06-26-2_Flying_Saucer_headline-th.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Kenneth Arnold UFO sighting",
+          "rights": "Public domain · UPI",
+          "source": {
+            "title": "File:Chicago_Sun_1947-06-26-2_Flying_Saucer_headline-th.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AChicago_Sun_1947-06-26-2_Flying_Saucer_headline-th.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings in the United States – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings_in_the_United_States",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.447Z"
+        },
+        {
+          "title": "Kenneth Arnold UFO sighting – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-maury-island-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Maury Island incident",
+      "summary": "The Maury Island incident is alleged to have occurred on June 21, 1947. This encounter was notably reported before Kenneth Arnold's sighting, the latter event famously having marked the start of the 1947 flying disc craze.",
+      "quality": "single-source",
+      "date": "1947-06-21",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1947-06-21"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Maury Island, Washington"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Maury_Island_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings in the United States – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings_in_the_United_States",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.447Z"
+        },
+        {
+          "title": "Maury Island incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maury_Island_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-twin-falls-saucer-hoax",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Twin Falls saucer hoax",
+      "summary": "The Twin Falls saucer hoax was a purported flying disc discovered in Twin Falls, Idaho, United States, on July 11, 1947. Amid a nationwide wave of alleged \"flying disc\" sightings, residents of Twin Falls reported recovering a 30 in (76 cm)-diameter \"disc\".",
+      "quality": "single-source",
+      "date": "1947-07-11",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1947-07-11"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/1c/Twin_Falls_saucer_hoax.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Twin Falls saucer hoax",
+          "rights": "PD-US",
+          "source": {
+            "title": "File:Twin_Falls_saucer_hoax.png",
+            "url": "https://en.wikipedia.org/wiki/File%3ATwin_Falls_saucer_hoax.png",
+            "publisher": "Wikimedia",
+            "license": "PD-US"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Twin_Falls_saucer_hoax",
+      "sources": [
+        {
+          "title": "Twin Falls saucer hoax – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Twin_Falls_saucer_hoax",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:50.137Z"
+        },
+        {
+          "title": "Wikidata Q109967973",
+          "url": "https://www.wikidata.org/wiki/Q109967973",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    },
+    {
+      "id": "ufo-flight-105-ufo-sighting",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Flight 105 UFO sighting",
+      "summary": "A United Airlines crew including Captain Emil Smith, co-pilot Ralph Stephens, and flight attendant Marty Morrow witnessed nine unidentified objects. Believing them to be aircraft, Smith flashed the plane's landing lights intending to alert the objects, which he described as \"smooth on the bottom and rough appearing on top\".",
+      "quality": "single-source",
+      "date": "1947-07-04",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1947-07-04"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; En route from Boise, Idaho to Pendleton, Oregon"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/74/Kenneth_Arnold%2C_Emil_J_Smith%2C_and_Ralph_Stephens.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Flight 105 UFO sighting",
+          "rights": "PD-US · Acme Newspictures",
+          "source": {
+            "title": "File:Kenneth_Arnold,_Emil_J_Smith,_and_Ralph_Stephens.png",
+            "url": "https://en.wikipedia.org/wiki/File%3AKenneth_Arnold%2C_Emil_J_Smith%2C_and_Ralph_Stephens.png",
+            "publisher": "Wikimedia",
+            "license": "PD-US"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Flight_105_UFO_sighting",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Flight 105 UFO sighting – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flight_105_UFO_sighting",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

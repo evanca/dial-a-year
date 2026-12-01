@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "topic": "movies",
+  "contentVersion": "b9d3ca2660d4",
+  "generatedAt": "2026-11-07T19:29:28.308Z",
+  "artifacts": [
+    {
+      "id": "tmdb-238636",
+      "category": "movies",
+      "horror": true,
+      "title": "The Purge: Anarchy",
+      "summary": "One night per year, the government sanctions a 12-hour period in which citizens can commit any crime they wish -- including murder -- without fear of punishment or imprisonment.",
+      "quality": "single-source",
+      "date": "2014-07-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-07-17"
+        },
+        {
+          "label": "Director",
+          "value": "James DeMonaco"
+        },
+        {
+          "label": "Starring",
+          "value": "Frank Grillo, Carmen Ejogo, Zach Gilford"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kFQFUBujj2XZxyOFJ1cEL13O9Ao.jpg",
+          "alt": "Poster for The Purge: Anarchy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Purge: Anarchy – TMDB",
+            "url": "https://www.themoviedb.org/movie/238636",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/238636",
+      "sources": [
+        {
+          "title": "The Purge: Anarchy – TMDB",
+          "url": "https://www.themoviedb.org/movie/238636",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-157336",
+      "category": "movies",
+      "title": "Interstellar",
+      "summary": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+      "quality": "single-source",
+      "date": "2014-11-04",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-11-04"
+        },
+        {
+          "label": "Director",
+          "value": "Christopher Nolan"
+        },
+        {
+          "label": "Starring",
+          "value": "Matthew McConaughey, Anne Hathaway, Michael Caine"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+          "alt": "Poster for Interstellar",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Interstellar – TMDB",
+            "url": "https://www.themoviedb.org/movie/157336",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/157336",
+      "sources": [
+        {
+          "title": "Interstellar – TMDB",
+          "url": "https://www.themoviedb.org/movie/157336",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-118340",
+      "category": "movies",
+      "title": "Guardians of the Galaxy",
+      "summary": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser.",
+      "quality": "single-source",
+      "date": "2014-07-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-07-30"
+        },
+        {
+          "label": "Director",
+          "value": "James Gunn"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Pratt, Zoe Saldaña, Dave Bautista"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+          "alt": "Poster for Guardians of the Galaxy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Guardians of the Galaxy – TMDB",
+            "url": "https://www.themoviedb.org/movie/118340",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/118340",
+      "sources": [
+        {
+          "title": "Guardians of the Galaxy – TMDB",
+          "url": "https://www.themoviedb.org/movie/118340",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-245891",
+      "category": "movies",
+      "title": "John Wick",
+      "summary": "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
+      "quality": "single-source",
+      "date": "2014-10-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-10-16"
+        },
+        {
+          "label": "Director",
+          "value": "Chad Stahelski"
+        },
+        {
+          "label": "Starring",
+          "value": "Keanu Reeves, Michael Nyqvist, Alfie Allen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg",
+          "alt": "Poster for John Wick",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "John Wick – TMDB",
+            "url": "https://www.themoviedb.org/movie/245891",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/245891",
+      "sources": [
+        {
+          "title": "John Wick – TMDB",
+          "url": "https://www.themoviedb.org/movie/245891",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-100402",
+      "category": "movies",
+      "title": "Captain America: The Winter Soldier",
+      "summary": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world.",
+      "quality": "single-source",
+      "date": "2014-03-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-03-20"
+        },
+        {
+          "label": "Director",
+          "value": "Joe Russo"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Evans, Samuel L. Jackson, Scarlett Johansson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+          "alt": "Poster for Captain America: The Winter Soldier",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Captain America: The Winter Soldier – TMDB",
+            "url": "https://www.themoviedb.org/movie/100402",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/100402",
+      "sources": [
+        {
+          "title": "Captain America: The Winter Soldier – TMDB",
+          "url": "https://www.themoviedb.org/movie/100402",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-210577",
+      "category": "movies",
+      "title": "Gone Girl",
+      "summary": "With his wife's disappearance having become the focus of an intense media circus, a man sees the spotlight turned on him when it's suspected that he may not be innocent.",
+      "quality": "single-source",
+      "date": "2014-10-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-10-01"
+        },
+        {
+          "label": "Director",
+          "value": "David Fincher"
+        },
+        {
+          "label": "Starring",
+          "value": "Ben Affleck, Rosamund Pike, Neil Patrick Harris"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ts996lKsxvjkO2yiYG0ht4qAicO.jpg",
+          "alt": "Poster for Gone Girl",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gone Girl – TMDB",
+            "url": "https://www.themoviedb.org/movie/210577",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/210577",
+      "sources": [
+        {
+          "title": "Gone Girl – TMDB",
+          "url": "https://www.themoviedb.org/movie/210577",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-198663",
+      "category": "movies",
+      "title": "The Maze Runner",
+      "summary": "A teenager with no memory of his past finds himself among a group of boys living in a walled enclosure surrounded by a massive, ever-changing maze.",
+      "quality": "single-source",
+      "date": "2014-09-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-09-10"
+        },
+        {
+          "label": "Director",
+          "value": "Wes Ball"
+        },
+        {
+          "label": "Starring",
+          "value": "Dylan O'Brien, Kaya Scodelario, Thomas Brodie-Sangster"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ode14q7WtDugFDp78fo9lCsmay9.jpg",
+          "alt": "Poster for The Maze Runner",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Maze Runner – TMDB",
+            "url": "https://www.themoviedb.org/movie/198663",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/198663",
+      "sources": [
+        {
+          "title": "The Maze Runner – TMDB",
+          "url": "https://www.themoviedb.org/movie/198663",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-205596",
+      "category": "movies",
+      "title": "The Imitation Game",
+      "summary": "Based on the real life story of legendary cryptanalyst Alan Turing, the film portrays the nail-biting race against time by Turing and his brilliant team of code-breakers at Britain's top-secret Government Code and Cypher School at Bletchley Park, during the darkest days of World War II.",
+      "quality": "single-source",
+      "date": "2014-11-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-11-14"
+        },
+        {
+          "label": "Director",
+          "value": "Morten Tyldum"
+        },
+        {
+          "label": "Starring",
+          "value": "Benedict Cumberbatch, Keira Knightley, Matthew Goode"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zSqJ1qFq8NXFfi7JeIYMlzyR0dx.jpg",
+          "alt": "Poster for The Imitation Game",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Imitation Game – TMDB",
+            "url": "https://www.themoviedb.org/movie/205596",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/205596",
+      "sources": [
+        {
+          "title": "The Imitation Game – TMDB",
+          "url": "https://www.themoviedb.org/movie/205596",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-240832",
+      "category": "movies",
+      "title": "Lucy",
+      "summary": "A woman, accidentally caught in a dark deal, turns the tables on her captors and transforms into a merciless warrior evolved beyond human logic.",
+      "quality": "single-source",
+      "date": "2014-07-25",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-07-25"
+        },
+        {
+          "label": "Director",
+          "value": "Luc Besson"
+        },
+        {
+          "label": "Starring",
+          "value": "Scarlett Johansson, Morgan Freeman, Choi Min-sik"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kRbpUTRNm6QbLQFPFWUcNC4czEm.jpg",
+          "alt": "Poster for Lucy",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lucy – TMDB",
+            "url": "https://www.themoviedb.org/movie/240832",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/240832",
+      "sources": [
+        {
+          "title": "Lucy – TMDB",
+          "url": "https://www.themoviedb.org/movie/240832",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-244786",
+      "category": "movies",
+      "title": "Whiplash",
+      "summary": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
+      "quality": "single-source",
+      "date": "2014-10-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2014-10-10"
+        },
+        {
+          "label": "Director",
+          "value": "Damien Chazelle"
+        },
+        {
+          "label": "Starring",
+          "value": "Miles Teller, J.K. Simmons, Paul Reiser"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+          "alt": "Poster for Whiplash",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Whiplash – TMDB",
+            "url": "https://www.themoviedb.org/movie/244786",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:28.634Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/244786",
+      "sources": [
+        {
+          "title": "Whiplash – TMDB",
+          "url": "https://www.themoviedb.org/movie/244786",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:28.634Z"
+        }
+      ]
+    }
+  ]
+}

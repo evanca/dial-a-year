@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1973,
+  "topic": "movies",
+  "contentVersion": "5fdca0e46fb8",
+  "generatedAt": "2026-11-07T19:16:46.932Z",
+  "artifacts": [
+    {
+      "id": "tmdb-9552",
+      "category": "movies",
+      "horror": true,
+      "title": "The Exorcist",
+      "summary": "When a mysterious entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
+      "quality": "single-source",
+      "date": "1973-12-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-12-26"
+        },
+        {
+          "label": "Director",
+          "value": "William Friedkin"
+        },
+        {
+          "label": "Starring",
+          "value": "Ellen Burstyn, Linda Blair, Jason Miller"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+          "alt": "Poster for The Exorcist",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Exorcist – TMDB",
+            "url": "https://www.themoviedb.org/movie/9552",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9552",
+      "sources": [
+        {
+          "title": "The Exorcist – TMDB",
+          "url": "https://www.themoviedb.org/movie/9552",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11886",
+      "category": "movies",
+      "title": "Robin Hood",
+      "summary": "With King Richard off to the Crusades, Prince John and his slithering minion, Sir Hiss, set about taxing Nottingham's citizens with support from the corrupt sheriff - and staunch opposition by the wily Robin Hood and his band of merry men.",
+      "quality": "single-source",
+      "date": "1973-11-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-11-08"
+        },
+        {
+          "label": "Director",
+          "value": "Wolfgang Reitherman"
+        },
+        {
+          "label": "Starring",
+          "value": "Brian Bedford, Phil Harris, Andy Devine"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/x9AvkYek0bGdxQSZ8W3lAjGrREm.jpg",
+          "alt": "Poster for Robin Hood",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Robin Hood – TMDB",
+            "url": "https://www.themoviedb.org/movie/11886",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11886",
+      "sources": [
+        {
+          "title": "Robin Hood – TMDB",
+          "url": "https://www.themoviedb.org/movie/11886",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9277",
+      "category": "movies",
+      "title": "The Sting",
+      "summary": "A novice con man teams up with an acknowledged master to avenge the murder of a mutual friend by pulling off the ultimate big con and swindling a fortune from a big-time mobster.",
+      "quality": "single-source",
+      "date": "1973-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "George Roy Hill"
+        },
+        {
+          "label": "Starring",
+          "value": "Paul Newman, Robert Redford, Robert Shaw"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ckmYng37zey8INYf6d10cVgIG93.jpg",
+          "alt": "Poster for The Sting",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Sting – TMDB",
+            "url": "https://www.themoviedb.org/movie/9277",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9277",
+      "sources": [
+        {
+          "title": "The Sting – TMDB",
+          "url": "https://www.themoviedb.org/movie/9277",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-253",
+      "category": "movies",
+      "title": "Live and Let Die",
+      "summary": "James Bond must investigate a mysterious murder case of a British agent in New Orleans.",
+      "quality": "single-source",
+      "date": "1973-06-27",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-06-27"
+        },
+        {
+          "label": "Director",
+          "value": "Guy Hamilton"
+        },
+        {
+          "label": "Starring",
+          "value": "Roger Moore, Yaphet Kotto, Jane Seymour"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/39qkrjqMZs6utwNmihVImC3ghas.jpg",
+          "alt": "Poster for Live and Let Die",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Live and Let Die – TMDB",
+            "url": "https://www.themoviedb.org/movie/253",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/253",
+      "sources": [
+        {
+          "title": "Live and Let Die – TMDB",
+          "url": "https://www.themoviedb.org/movie/253",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-203",
+      "category": "movies",
+      "title": "Mean Streets",
+      "summary": "A small-time hood must choose from among love, friendship and the chance to rise within the mob.",
+      "quality": "single-source",
+      "date": "1973-10-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-10-14"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Scorsese"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert De Niro, Harvey Keitel, David Proval"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9msfwOeGc9uL1iRRTBdEf15XonC.jpg",
+          "alt": "Poster for Mean Streets",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mean Streets – TMDB",
+            "url": "https://www.themoviedb.org/movie/203",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/203",
+      "sources": [
+        {
+          "title": "Mean Streets – TMDB",
+          "url": "https://www.themoviedb.org/movie/203",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9040",
+      "category": "movies",
+      "title": "Serpico",
+      "summary": "New York cop Frank Serpico blows the whistle on the rampant corruption in the force only to have his comrades turn against him.",
+      "quality": "single-source",
+      "date": "1973-12-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-12-18"
+        },
+        {
+          "label": "Director",
+          "value": "Sidney Lumet"
+        },
+        {
+          "label": "Starring",
+          "value": "Al Pacino, John Randolph, Jack Kehoe"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pRagfd10PPWryFRSzLPIivfAXHJ.jpg",
+          "alt": "Poster for Serpico",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Serpico – TMDB",
+            "url": "https://www.themoviedb.org/movie/9040",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9040",
+      "sources": [
+        {
+          "title": "Serpico – TMDB",
+          "url": "https://www.themoviedb.org/movie/9040",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5924",
+      "category": "movies",
+      "title": "Papillon",
+      "summary": "A man befriends a fellow criminal as the two of them begin serving their sentence on a dreadful prison island, which inspires the man to plot his escape.",
+      "quality": "single-source",
+      "date": "1973-12-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "Franklin J. Schaffner"
+        },
+        {
+          "label": "Starring",
+          "value": "Steve McQueen, Dustin Hoffman, Victor Jory"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/356oqQpug682OERsWV0bGZ0YxwQ.jpg",
+          "alt": "Poster for Papillon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Papillon – TMDB",
+            "url": "https://www.themoviedb.org/movie/5924",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5924",
+      "sources": [
+        {
+          "title": "Papillon – TMDB",
+          "url": "https://www.themoviedb.org/movie/5924",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9461",
+      "category": "movies",
+      "title": "Enter the Dragon",
+      "summary": "A martial artist agrees to spy on a reclusive crime lord using his invitation to a tournament there as cover.",
+      "quality": "single-source",
+      "date": "1973-08-17",
+      "country": "HK",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-08-17"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Clouse"
+        },
+        {
+          "label": "Starring",
+          "value": "Bruce Lee, John Saxon, Jim Kelly"
+        },
+        {
+          "label": "Country",
+          "value": "HK"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vtoCU1PfAZSNTgt6uXnBOTLfpOk.jpg",
+          "alt": "Poster for Enter the Dragon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Enter the Dragon – TMDB",
+            "url": "https://www.themoviedb.org/movie/9461",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9461",
+      "sources": [
+        {
+          "title": "Enter the Dragon – TMDB",
+          "url": "https://www.themoviedb.org/movie/9461",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16307",
+      "category": "movies",
+      "title": "The Wicker Man",
+      "summary": "Police sergeant Neil Howie is called to an island village in search of a missing girl whom the locals claim never existed.",
+      "quality": "single-source",
+      "date": "1973-12-06",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-12-06"
+        },
+        {
+          "label": "Director",
+          "value": "Robin Hardy"
+        },
+        {
+          "label": "Starring",
+          "value": "Edward Woodward, Christopher Lee, Britt Ekland"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wwtrXRL8SiOWxhwLEvw7iBgYh0g.jpg",
+          "alt": "Poster for The Wicker Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Wicker Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/16307",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16307",
+      "sources": [
+        {
+          "title": "The Wicker Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/16307",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-838",
+      "category": "movies",
+      "title": "American Graffiti",
+      "summary": "A couple of high school graduates spend one final night cruising the strip with their buddies before they go off to college.",
+      "quality": "single-source",
+      "date": "1973-08-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1973-08-11"
+        },
+        {
+          "label": "Director",
+          "value": "George Lucas"
+        },
+        {
+          "label": "Starring",
+          "value": "Richard Dreyfuss, Ron Howard, Paul Le Mat"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1tjLivPad2PX8FAzWko7FPIb8d2.jpg",
+          "alt": "Poster for American Graffiti",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "American Graffiti – TMDB",
+            "url": "https://www.themoviedb.org/movie/838",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:16:47.234Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/838",
+      "sources": [
+        {
+          "title": "American Graffiti – TMDB",
+          "url": "https://www.themoviedb.org/movie/838",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:16:47.234Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "year": 1946,
+  "topic": "mystery",
+  "contentVersion": "1fe20d1ab389",
+  "generatedAt": "2026-11-06T07:16:49.443Z",
+  "artifacts": [
+    {
+      "id": "ufo-ghost-rockets",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "The Ghost Rockets",
+      "summary": "Thousands of UFO sightings were reported over Europe. Due in part to concerns that foreign governments were testing recovered experimental German technology, the Swedish and Greek governments investigated the reports separately.",
+      "quality": "partial",
+      "date": "1946",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1946"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Scandinavia and other parts of Europe"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ghostrocket_7-09-1946.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ghost rockets",
+          "rights": "Public domain · Erik Reuterswärd",
+          "source": {
+            "title": "File:Ghostrocket_7-09-1946.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGhostrocket_7-09-1946.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ghost_rockets",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Ghost rockets – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghost_rockets",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-ngelholm-ufo-memorial",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Ängelholm UFO memorial",
+      "summary": "Swedish entrepreneur Gösta Carlsson, attributed his success to a 1946 UFO encounter, that he commemorated with a concrete monument. Independent investigations did not verify his account.",
+      "quality": "single-source",
+      "date": "1946-05-18",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1946-05-18"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Sweden; Ängelholm, Kristianstads County"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/%C3%84ngelholm_UFO_memorial",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Ängelholm UFO memorial – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C3%84ngelholm_UFO_memorial",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

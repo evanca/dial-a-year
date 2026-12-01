@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "topic": "mystery",
+  "contentVersion": "e2400beea98d",
+  "generatedAt": "2026-11-06T07:17:12.976Z",
+  "artifacts": [
+    {
+      "id": "ufo-pentagon-ufo-videos",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "USS Theodore Roosevelt UFO incidents",
+      "summary": "Navy pilots from the Theodore Roosevelt began to notice unexplained objects on their radar after an equipment upgrade. Some pilots were unable to see the objects.",
+      "quality": "single-source",
+      "date": "2014-06-02",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2014-06-02"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; East Coast of the United States"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Pentagon UFO videos – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mystery-iptf14hls",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "IPTF14hls",
+      "summary": "iPTF14hls is an unusual supernova star that erupted continuously for about 1,000 days beginning in September 2014 before becoming a remnant nebula. It had previously erupted in 1954.",
+      "quality": "partial",
+      "date": "2014-09",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2014-09"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/IPTF14hls",
+      "sources": [
+        {
+          "title": "IPTF14hls – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/IPTF14hls",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:08:35.781Z"
+        },
+        {
+          "title": "Wikidata Q42887016",
+          "url": "https://www.wikidata.org/wiki/Q42887016",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T07:13:36.247Z"
+        }
+      ]
+    }
+  ]
+}

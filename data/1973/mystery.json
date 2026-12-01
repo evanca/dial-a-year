@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 1973,
+  "topic": "mystery",
+  "contentVersion": "536fa5eff56b",
+  "generatedAt": "2026-11-06T07:16:58.986Z",
+  "artifacts": [
+    {
+      "id": "ufo-pascagoula-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Pascagoula Abduction",
+      "summary": "Charles Hickson and Calvin Parker were fishing from a pier on the Pascagoula River when they say that they heard whirring sounds and witnessed a craft over 30 feet long with flashing lights. Both men say they were paralyzed and then taken by humanoids with \"robotic slit-mouths\" and \"crab-like pincers\".",
+      "quality": "single-source",
+      "date": "1973-10-11",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1973-10-11"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Pascagoula, Mississippi"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pascagoula_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Pascagoula incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pascagoula_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

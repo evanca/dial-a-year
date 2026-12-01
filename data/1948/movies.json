@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1948,
+  "topic": "movies",
+  "contentVersion": "3f14a67636c0",
+  "generatedAt": "2026-11-07T19:10:56.064Z",
+  "artifacts": [
+    {
+      "id": "tmdb-3073",
+      "category": "movies",
+      "horror": true,
+      "title": "Bud Abbott and Lou Costello Meet Frankenstein",
+      "summary": "The Wolf Man tries to warn a dimwitted porter that Dracula wants his brain for Frankenstein monster's body.",
+      "quality": "single-source",
+      "date": "1948-06-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-06-01"
+        },
+        {
+          "label": "Director",
+          "value": "Charles Barton"
+        },
+        {
+          "label": "Starring",
+          "value": "Bud Abbott, Lou Costello, Lon Chaney Jr."
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tCMtyjL7aFRalXBDkHKz1bMVRHm.jpg",
+          "alt": "Poster for Bud Abbott and Lou Costello Meet Frankenstein",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bud Abbott and Lou Costello Meet Frankenstein – TMDB",
+            "url": "https://www.themoviedb.org/movie/3073",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3073",
+      "sources": [
+        {
+          "title": "Bud Abbott and Lou Costello Meet Frankenstein – TMDB",
+          "url": "https://www.themoviedb.org/movie/3073",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1580",
+      "category": "movies",
+      "title": "Rope",
+      "summary": "Two young men attempt to prove they committed the perfect murder by hosting a dinner party for the family of a classmate they just strangled to death.",
+      "quality": "single-source",
+      "date": "1948-02-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-02-01"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "James Stewart, John Dall, Farley Granger"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/9ar6rxLDB8kagAnXZKn6h9smscr.jpg",
+          "alt": "Poster for Rope",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rope – TMDB",
+            "url": "https://www.themoviedb.org/movie/1580",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1580",
+      "sources": [
+        {
+          "title": "Rope – TMDB",
+          "url": "https://www.themoviedb.org/movie/1580",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5156",
+      "category": "movies",
+      "title": "Bicycle Thieves",
+      "summary": "Unemployed Antonio is elated when he finally finds work hanging posters around war-torn Rome.",
+      "quality": "single-source",
+      "date": "1948-07-21",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-07-21"
+        },
+        {
+          "label": "Director",
+          "value": "Vittorio De Sica"
+        },
+        {
+          "label": "Starring",
+          "value": "Lamberto Maggiorani, Enzo Staiola, Lianella Carell"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iPdVqIpmR3bRvOQJPrn4pr2KR3q.jpg",
+          "alt": "Poster for Bicycle Thieves",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Bicycle Thieves – TMDB",
+            "url": "https://www.themoviedb.org/movie/5156",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5156",
+      "sources": [
+        {
+          "title": "Bicycle Thieves – TMDB",
+          "url": "https://www.themoviedb.org/movie/5156",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3090",
+      "category": "movies",
+      "title": "The Treasure of the Sierra Madre",
+      "summary": "Two jobless Americans convince a prospector to travel to the mountains of Mexico with them in search of gold.",
+      "quality": "single-source",
+      "date": "1948-01-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-01-15"
+        },
+        {
+          "label": "Director",
+          "value": "John Huston"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Walter Huston, Tim Holt"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pWcst7zVbi8Z8W6GFrdNE7HHRxL.jpg",
+          "alt": "Poster for The Treasure of the Sierra Madre",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Treasure of the Sierra Madre – TMDB",
+            "url": "https://www.themoviedb.org/movie/3090",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3090",
+      "sources": [
+        {
+          "title": "The Treasure of the Sierra Madre – TMDB",
+          "url": "https://www.themoviedb.org/movie/3090",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-19542",
+      "category": "movies",
+      "title": "The Red Shoes",
+      "summary": "A fledgling ballerina falls in love with a brilliant composer, but the jealous head of the ballet company plots to drive them apart.",
+      "quality": "single-source",
+      "date": "1948-09-06",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-09-06"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Powell"
+        },
+        {
+          "label": "Starring",
+          "value": "Anton Walbrook, Marius Goring, Moira Shearer"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vPvpBWFWDvEXuQBkoYgA6A89GVp.jpg",
+          "alt": "Poster for The Red Shoes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Red Shoes – TMDB",
+            "url": "https://www.themoviedb.org/movie/19542",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/19542",
+      "sources": [
+        {
+          "title": "The Red Shoes – TMDB",
+          "url": "https://www.themoviedb.org/movie/19542",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3089",
+      "category": "movies",
+      "title": "Red River",
+      "summary": "Following the Civil War, headstrong rancher Thomas Dunson decides to lead a perilous cattle drive from Texas to Missouri.",
+      "quality": "single-source",
+      "date": "1948-09-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-09-17"
+        },
+        {
+          "label": "Director",
+          "value": "Howard Hawks"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Montgomery Clift, Joanne Dru"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jyNTsAzrIWB441OtvfbgKtx1kFS.jpg",
+          "alt": "Poster for Red River",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Red River – TMDB",
+            "url": "https://www.themoviedb.org/movie/3089",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3089",
+      "sources": [
+        {
+          "title": "Red River – TMDB",
+          "url": "https://www.themoviedb.org/movie/3089",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11016",
+      "category": "movies",
+      "title": "Key Largo",
+      "summary": "A hurricane swells outside, but it's nothing compared to the storm within the hotel at Key Largo.",
+      "quality": "single-source",
+      "date": "1948-07-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-07-16"
+        },
+        {
+          "label": "Director",
+          "value": "John Huston"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Edward G. Robinson, Lauren Bacall"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rySfmQQZhS7RswOiJcJrww6FcHy.jpg",
+          "alt": "Poster for Key Largo",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Key Largo – TMDB",
+            "url": "https://www.themoviedb.org/movie/11016",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11016",
+      "sources": [
+        {
+          "title": "Key Largo – TMDB",
+          "url": "https://www.themoviedb.org/movie/11016",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8016",
+      "category": "movies",
+      "title": "Germany, Year Zero",
+      "summary": "In the ruins of post-WWII Berlin, a twelve-year-old boy is left to his own devices in order to help provide for his family.",
+      "quality": "single-source",
+      "date": "1948-07-11",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-07-11"
+        },
+        {
+          "label": "Director",
+          "value": "Roberto Rossellini"
+        },
+        {
+          "label": "Starring",
+          "value": "Edmund Moeschke, Ernst Pittschau, Ingetraud Hinze"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sdxegsjrrvujXvv2GLPENyDlWDI.jpg",
+          "alt": "Poster for Germany, Year Zero",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Germany, Year Zero – TMDB",
+            "url": "https://www.themoviedb.org/movie/8016",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8016",
+      "sources": [
+        {
+          "title": "Germany, Year Zero – TMDB",
+          "url": "https://www.themoviedb.org/movie/8016",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-37347",
+      "category": "movies",
+      "title": "Fort Apache",
+      "summary": "Owen Thursday sees his new posting to the desolate Fort Apache as a chance to claim the military honour which he believes is rightfully his.",
+      "quality": "single-source",
+      "date": "1948-05-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-05-21"
+        },
+        {
+          "label": "Director",
+          "value": "John Ford"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Henry Fonda, Shirley Temple"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5PqKsWVlyIFuMeV1UkK6Q9Q8y9k.jpg",
+          "alt": "Poster for Fort Apache",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fort Apache – TMDB",
+            "url": "https://www.themoviedb.org/movie/37347",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/37347",
+      "sources": [
+        {
+          "title": "Fort Apache – TMDB",
+          "url": "https://www.themoviedb.org/movie/37347",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-13757",
+      "category": "movies",
+      "title": "Melody Time",
+      "summary": "In the grand tradition of Disney's great musical classics, Melody Time features seven timeless stories, each enhanced with high-spirited music and unforgettable characters.",
+      "quality": "single-source",
+      "date": "1948-05-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1948-05-27"
+        },
+        {
+          "label": "Director",
+          "value": "Clyde Geronimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Roy Rogers, Dennis Day, Freddy Martin"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pKR4iRyDdIX1T13z1Vs5jBERXni.jpg",
+          "alt": "Poster for Melody Time",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Melody Time – TMDB",
+            "url": "https://www.themoviedb.org/movie/13757",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:10:56.356Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/13757",
+      "sources": [
+        {
+          "title": "Melody Time – TMDB",
+          "url": "https://www.themoviedb.org/movie/13757",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:10:56.356Z"
+        }
+      ]
+    }
+  ]
+}

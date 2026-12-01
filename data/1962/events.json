@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "year": 1962,
+  "topic": "events",
+  "contentVersion": "df2780342827",
+  "generatedAt": "2026-11-07T19:13:57.701Z",
+  "artifacts": [
+    {
+      "id": "wp-1962-8c41179347",
+      "category": "events",
+      "title": "Western Samoa becomes independent from New Zealand.",
+      "summary": "Western Samoa becomes independent from New Zealand.",
+      "quality": "single-source",
+      "date": "1962-01-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-01-01"
+        },
+        {
+          "label": "About",
+          "value": "Samoa"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Samoa",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-18d25da4d7",
+      "category": "events",
+      "title": "President of France Charles de Gaulle calls for Algeria to be granted independence.",
+      "summary": "President of France Charles de Gaulle calls for Algeria to be granted independence.",
+      "quality": "single-source",
+      "date": "1962-02-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-02-05"
+        },
+        {
+          "label": "About",
+          "value": "Algeria"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/960px-Flag_of_Algeria.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Algeria",
+          "rights": "Public domain · Original: National Liberation Front of Algeria Vector: SKopp",
+          "source": {
+            "title": "File:Flag_of_Algeria.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Algeria.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Algeria",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-a6058d6e3d",
+      "category": "events",
+      "title": "First Lady Jacqueline Kennedy takes television viewers on a tour of the White House.",
+      "summary": "First Lady Jacqueline Kennedy takes television viewers on a tour of the White House.",
+      "quality": "single-source",
+      "date": "1962-02-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-02-14"
+        },
+        {
+          "label": "About",
+          "value": "Jacqueline Kennedy Onassis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jacqueline_Kennedy_Onassis",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-02d7998055",
+      "category": "events",
+      "title": "\"Un premier amour\", sung by Isabelle Aubret (music by Claude-Henri Vic, lyrics by Roland Stephane Valade)…",
+      "summary": "\"Un premier amour\", sung by Isabelle Aubret (music by Claude-Henri Vic, lyrics by Roland Stephane Valade), wins the Eurovision Song Contest 1962 (staged in Luxembourg) for France.",
+      "quality": "verified",
+      "date": "1962-03-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-03-18"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1962"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1962",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        },
+        {
+          "title": "Wikidata Q203254",
+          "url": "https://www.wikidata.org/wiki/Q203254",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-d3d8de94c8",
+      "category": "events",
+      "title": "S.L. Benfica beats Real Madrid 5–3 at the Olympic Stadium in Amsterdam to win the 1961–62 European Cup in association football.",
+      "summary": "S.L. Benfica beats Real Madrid 5–3 at the Olympic Stadium in Amsterdam to win the 1961–62 European Cup in association football.",
+      "quality": "single-source",
+      "date": "1962-05-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-05-02"
+        },
+        {
+          "label": "About",
+          "value": "Real Madrid CF"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-3cc2a5693b",
+      "category": "events",
+      "title": "The 1962 FIFA World Cup begins in Chile.",
+      "summary": "The 1962 FIFA World Cup begins in Chile.",
+      "quality": "verified",
+      "date": "1962-05-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-05-30"
+        },
+        {
+          "label": "About",
+          "value": "1962 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        },
+        {
+          "title": "Wikidata Q160813",
+          "url": "https://www.wikidata.org/wiki/Q160813",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-20fc7890b1",
+      "category": "events",
+      "title": "Rwanda and Burundi gain full independence from Belgium.",
+      "summary": "Rwanda and Burundi gain full independence from Belgium.",
+      "quality": "single-source",
+      "date": "1962-07-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-07-01"
+        },
+        {
+          "label": "About",
+          "value": "Rwanda"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rwanda",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-be3cbc6116",
+      "category": "events",
+      "title": "The Rolling Stones make their debut at London's Marquee Club, opening for Long John Baldry.",
+      "summary": "The Rolling Stones make their debut at London's Marquee Club, opening for Long John Baldry.",
+      "quality": "single-source",
+      "date": "1962-07-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-07-12"
+        },
+        {
+          "label": "About",
+          "value": "The Rolling Stones"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Rolling_Stones",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-bf3726da2d",
+      "category": "events",
+      "title": "The Caribbean island of Jamaica becomes independent of the United Kingdom's British Empire…",
+      "summary": "The Caribbean island of Jamaica becomes independent of the United Kingdom's British Empire and is the first English speaking-sovereign country in the West Indies and is first part of the Commonwealth of Nations.",
+      "quality": "single-source",
+      "date": "1962-08-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-08-06"
+        },
+        {
+          "label": "About",
+          "value": "Jamaica"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/960px-Flag_of_Jamaica.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jamaica",
+          "rights": "Public domain · The SVG code is valid . This vector image was created with Inkscape by SKopp , and then manually edited by Zscout370 , Madden and others.",
+          "source": {
+            "title": "File:Flag_of_Jamaica.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Jamaica.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jamaica",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-26c1aa2170",
+      "category": "events",
+      "title": "Bob Dylan premieres his song \"A Hard Rain's a-Gonna Fall\", at Carnegie Hall in New York City.",
+      "summary": "Bob Dylan premieres his song \"A Hard Rain's a-Gonna Fall\", at Carnegie Hall in New York City.",
+      "quality": "single-source",
+      "date": "1962-09-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-09-22"
+        },
+        {
+          "label": "About",
+          "value": "Bob Dylan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bob_Dylan",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-491d4ea015",
+      "category": "events",
+      "title": "Second Vatican Council: Pope John XXIII convenes the first ecumenical council of the Roman Catholic Church in 92 years.",
+      "summary": "Second Vatican Council: Pope John XXIII convenes the first ecumenical council of the Roman Catholic Church in 92 years.",
+      "quality": "verified",
+      "date": "1962-10-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-10-11"
+        },
+        {
+          "label": "About",
+          "value": "Second Vatican Council"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Vatican_II_photo.jpg/960px-Vatican_II_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Second Vatican Council",
+          "rights": "CC BY 3.0 · The taker of the photo is unknown, the publisher is from Carroll College.",
+          "source": {
+            "title": "File:Vatican_II_photo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AVatican_II_photo.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Second_Vatican_Council",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        },
+        {
+          "title": "Wikidata Q169789",
+          "url": "https://www.wikidata.org/wiki/Q169789",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1962-20148aa97a",
+      "category": "events",
+      "title": "Cuban Missile Crisis begins when U.S. President Kennedy is told of photographs (taken from U-2 flights) showing Soviet nuclear weapon…",
+      "summary": "Cuban Missile Crisis begins when U.S. President Kennedy is told of photographs (taken from U-2 flights) showing Soviet nuclear weapon installations being constructed on Cuba in the Caribbean. A stand-off ensues for 12 days between the United States and the Soviet Union, threatening the world with nuclear war.",
+      "quality": "verified",
+      "date": "1962-10-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1962-10-16"
+        },
+        {
+          "label": "About",
+          "value": "Cuban Missile Crisis"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Usaf.u2.750pix.jpg/960px-Usaf.u2.750pix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Lockheed U-2",
+          "rights": "Public domain · United States Department of the Air Force",
+          "source": {
+            "title": "File:Usaf.u2.750pix.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUsaf.u2.750pix.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis",
+      "sources": [
+        {
+          "title": "1962 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:58.600Z"
+        },
+        {
+          "title": "Wikidata Q128160",
+          "url": "https://www.wikidata.org/wiki/Q128160",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "year": 1987,
+  "topic": "news",
+  "contentVersion": "ea180bb06c4f",
+  "generatedAt": "2026-11-07T19:20:40.487Z",
+  "artifacts": [
+    {
+      "id": "hl-1987-60a2b6f8ec",
+      "category": "news",
+      "title": "About 20,000 Protestors Marched in a Civil Rights Demonstration in Forsyth County",
+      "summary": "1987 Forsyth County protests: About 20,000 protestors marched in a civil rights demonstration in Forsyth County, Georgia, United States.",
+      "quality": "partial",
+      "date": "1987-01-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-01-24"
+        },
+        {
+          "label": "Byline",
+          "value": "January 24, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "1987 Forsyth County protests"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1987_Forsyth_County_protests",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        },
+        {
+          "title": "Wikidata Q116205593",
+          "url": "https://www.wikidata.org/wiki/Q116205593",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-cdafb24149",
+      "category": "news",
+      "title": "New Constitution of the Philippines Goes into Effect",
+      "summary": "The new Constitution of the Philippines goes into effect, which replaces the earlier Constitution instituted by Ferdinand Marcos.",
+      "quality": "single-source",
+      "date": "1987-02-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-02-02"
+        },
+        {
+          "label": "Byline",
+          "value": "February 2, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "Constitution of the Philippines"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Constitution_of_the_Philippines",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-62dc5d8f78",
+      "category": "news",
+      "title": "The 59th Academy Awards Take Place in Los Angeles",
+      "summary": "The 59th Academy Awards take place in Los Angeles, with Platoon winning Best Picture.",
+      "quality": "single-source",
+      "date": "1987-03-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-03-30"
+        },
+        {
+          "label": "Byline",
+          "value": "March 30, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "Platoon (film)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Platoon_(film)",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-b2ebd4d0eb",
+      "category": "news",
+      "title": "Inaugural Rugby World Cup Hosted",
+      "summary": "The inaugural Rugby World Cup hosted by both New Zealand and Australia kicks off. In the opening match of the new tournament, New Zealand beat Italy in the pool stage.",
+      "quality": "verified",
+      "date": "1987-05-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-05-22"
+        },
+        {
+          "label": "Byline",
+          "value": "May 22, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "1987 Rugby World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1987_Rugby_World_Cup",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        },
+        {
+          "title": "Wikidata Q1322777",
+          "url": "https://www.wikidata.org/wiki/Q1322777",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-d9c9326420",
+      "category": "news",
+      "title": "The Conservative Party of the United Kingdom Is Re-Elected",
+      "summary": "The Conservative Party of the United Kingdom, led by Margaret Thatcher, is re-elected for a third term at the 1987 general election.",
+      "quality": "verified",
+      "date": "1987-06-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-06-11"
+        },
+        {
+          "label": "Byline",
+          "value": "June 11, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "1987 United Kingdom general election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1987_United_Kingdom_general_election",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        },
+        {
+          "title": "Wikidata Q918472",
+          "url": "https://www.wikidata.org/wiki/Q918472",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-08e9329fb1",
+      "category": "news",
+      "title": "Bob Hawke's Labor Government Is Re-Elected with an Increased Majority",
+      "summary": "1987 Australian federal election: Bob Hawke's Labor government is re-elected with an increased majority, defeating the Liberal Party led by John Howard and the National Party led by Ian Sinclair.",
+      "quality": "verified",
+      "date": "1987-07-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-07-11"
+        },
+        {
+          "label": "Byline",
+          "value": "July 11, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "1987 Australian federal election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1987_Australian_federal_election",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        },
+        {
+          "title": "Wikidata Q1357787",
+          "url": "https://www.wikidata.org/wiki/Q1357787",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-def7773a49",
+      "category": "news",
+      "title": "The World Commission on Environment and Development Publishes Its Report",
+      "summary": "The World Commission on Environment and Development, also known as the Brundtland Commission, publishes its report, Our Common Future.",
+      "quality": "single-source",
+      "date": "1987-08-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-08-04"
+        },
+        {
+          "label": "Byline",
+          "value": "August 4, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "Our Common Future"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Our_Common_Future",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-c8513a41cb",
+      "category": "news",
+      "title": "President Jean-Baptiste Bagaza Deposed by Major Pierre Buyoya",
+      "summary": "In a coup d'état in Burundi, President Jean-Baptiste Bagaza is deposed by Major Pierre Buyoya.",
+      "quality": "verified",
+      "date": "1987-09-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-09-03"
+        },
+        {
+          "label": "Byline",
+          "value": "September 3, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "1987 Burundian coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1987_Burundian_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        },
+        {
+          "title": "Wikidata Q4583594",
+          "url": "https://www.wikidata.org/wiki/Q4583594",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-f6fc7f5756",
+      "category": "news",
+      "title": "Military Coup Orchestrated by Blaise Compaoré Against Incumbent President Thomas Sankara",
+      "summary": "In Burkina Faso, a military coup is orchestrated by Blaise Compaoré against incumbent President Thomas Sankara.",
+      "quality": "verified",
+      "date": "1987-10-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-10-15"
+        },
+        {
+          "label": "Byline",
+          "value": "October 15, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "1987 Burkina Faso coup d'état"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1987_Burkina_Faso_coup_d'%C3%A9tat",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        },
+        {
+          "title": "Wikidata Q60764387",
+          "url": "https://www.wikidata.org/wiki/Q60764387",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1987-c7ff9ba7c4",
+      "category": "news",
+      "title": "Pope John Paul II Issues the Encyclical Sollicitudo Rei Socialis",
+      "summary": "Pope John Paul II issues the encyclical Sollicitudo rei socialis (On Social Concern).",
+      "quality": "single-source",
+      "date": "1987-12-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1987-12-30"
+        },
+        {
+          "label": "Byline",
+          "value": "December 30, 1987 · Wikipedia, events of 1987"
+        },
+        {
+          "label": "About",
+          "value": "Sollicitudo rei socialis"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sollicitudo_rei_socialis",
+      "sources": [
+        {
+          "title": "1987 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1987",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:41.531Z"
+        }
+      ]
+    }
+  ]
+}

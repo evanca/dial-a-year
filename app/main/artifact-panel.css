@@ -1,0 +1,309 @@
+/* Artifact panel v2: tokens, layout, pins, motion, states.
+   Object looks live in
+   artifact-objects.css and artifact-paper.css. */
+:root {
+  --color-paper: #ece2cb;
+  --color-polaroid: #f3ead6;
+  --color-paper-ink: #2b1f17;
+  --color-paper-muted: #5c4838;
+  --color-paper-link: #7a2e10;
+  --color-paper-focus: #4a2a7a;
+  --color-stamp: #4a2a7a;
+  --color-chrome: rgba(16, 10, 24, 0.86);
+  --color-chrome-ink: #f2e6cc;
+  --color-sticker: #ffb066;
+  --color-focus: #b99cff;
+  --font-super: "IM Fell English SC", Georgia, serif;
+  --font-date: "Cormorant Garamond", "IM Fell English SC", Georgia, serif;
+  --font-ui: "Courier Prime", "Special Elite", "Courier New", monospace;
+  --font-read: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-hand: "Rock Salt", "Marker Felt", cursive;
+  --shadow-obj: 0 14px 28px rgba(8, 3, 2, 0.55), 0 2px 4px rgba(8, 3, 2, 0.45);
+  --shadow-lift: 0 26px 40px rgba(8, 3, 2, 0.6), 0 4px 8px rgba(8, 3, 2, 0.4);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* The room stays visible: a violet veil, darker at the edges, a slight blur. */
+.artifact-panel::backdrop {
+  background:
+    radial-gradient(ellipse 70% 65% at 45% 50%, rgba(18, 8, 26, 0.38), rgba(10, 4, 16, 0.86)),
+    rgba(12, 8, 22, 0.2);
+  backdrop-filter: blur(2.5px);
+}
+@media (update: slow), (prefers-reduced-transparency: reduce) {
+  .artifact-panel::backdrop { backdrop-filter: none; background-color: rgba(12, 8, 22, 0.55); }
+}
+.artifact-panel {
+  --hero-w: 340px;
+  --hero-aspect: 0.8;
+  position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0; background: transparent; color: var(--color-paper-ink);
+  font: 16px/1.5 var(--font-read);
+  display: grid; grid-template-rows: auto 1fr; overflow: hidden;
+}
+/* `display: grid` would otherwise show the closed dialog's header. */
+.artifact-panel:not([open]) { display: none; }
+.artifact-panel:focus { outline: none; }
+.artifact-lamp {
+  position: fixed; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 45% 55% at 34% 30%, rgba(255, 176, 102, 0.16), transparent 70%);
+  mix-blend-mode: screen; animation: artifact-lamp 7s steps(1, end) infinite;
+}
+@keyframes artifact-lamp { 0%, 61%, 66%, 100% { opacity: 1; } 62% { opacity: 0.55; } 64% { opacity: 0.85; } }
+
+/* Header: a pinned paper label, buttons like the room's own. */
+.artifact-header {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
+  padding: 22px 32px 0; position: relative; z-index: 2;
+}
+.artifact-label {
+  position: relative; background: var(--color-paper); padding: 10px 22px 10px 20px;
+  transform: rotate(-1.6deg); box-shadow: var(--shadow-obj);
+}
+.artifact-heading { margin: 0; font: 400 clamp(26px, 3vw, 34px) / 1.1 var(--font-super); letter-spacing: 0.04em; }
+.artifact-heading:focus { outline: none; }
+.artifact-heading:focus-visible { outline: 2px solid var(--color-paper-focus); outline-offset: 4px; }
+.artifact-stamp {
+  position: absolute; right: -18px; bottom: -30px; margin: 0; padding: 2px 10px;
+  font: 700 15px/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap;
+  color: var(--color-stamp); background: rgba(236, 226, 203, 0.94);
+  border: 2px solid var(--color-stamp); border-radius: 3px; transform: rotate(-5deg);
+}
+.artifact-stamp[hidden] { display: none; }
+.artifact-actions { display: flex; gap: 8px; margin-left: auto; }
+.artifact-button, .artifact-panel .paper-button {
+  min-width: 44px; min-height: 44px; padding: 10px 14px; cursor: pointer;
+  font: 16px/1 var(--font-ui); color: var(--color-chrome-ink);
+  background: var(--color-chrome); border: 1px solid rgba(242, 230, 204, 0.55); border-radius: 2px;
+}
+.artifact-button:hover, .artifact-panel .paper-button:hover { border-color: var(--color-chrome-ink); }
+.artifact-panel .paper-button[aria-disabled="true"] { opacity: 0.6; cursor: not-allowed; }
+.artifact-panel :is(button, a):focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }
+.artifact-panel .obj-back a:focus-visible { outline: 2px solid var(--color-paper-focus); outline-offset: 3px; }
+
+/* Stage: one hero, the rest a loose pinned collage. */
+.artifact-stage {
+  display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr); gap: 32px;
+  padding: 18px 40px 0; min-height: 0;
+}
+.stage-hero { display: grid; place-items: center; align-content: center; gap: 22px; padding-bottom: 28px; }
+.stage-hero > .obj { width: min(var(--hero-w), 100%, calc((100dvh - 190px) * var(--hero-aspect))); }
+.collage {
+  list-style: none; margin: 0; padding: 36px 22px 64px; overflow-y: auto; min-height: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 40px 30px; align-items: start;
+  mask-image: linear-gradient(to bottom, transparent 0, #000 28px, #000 calc(100% - 64px), transparent);
+  scrollbar-width: none;
+}
+.collage-cell { transform: translate(var(--dx), var(--dy)); }
+/* The prices footnote explaining "2026*": small, muted, last row. */
+.artifact-footnote {
+  margin: 0; padding: 4px 32px 10px; position: relative; z-index: 2; text-align: right;
+  font: 12px/1.4 var(--font-ui); color: var(--color-chrome-ink); opacity: 0.72;
+}
+
+/* Objects: the shared frame. */
+.obj {
+  position: relative; display: block; width: 100%; padding: 0; border: 0; margin: 0;
+  font: inherit; color: inherit; text-align: inherit; background: none; cursor: pointer;
+  rotate: var(--r); transition: transform 180ms var(--ease-out);
+  animation: artifact-drop 560ms var(--ease-out) both; animation-delay: calc(var(--i) * 70ms);
+  perspective: 1400px;
+}
+.obj-hero, .is-placeholder { cursor: default; }
+/* A hero that arrives by the pin's flight is already in
+   place when it lands: no drop of its own. */
+.obj-hero.is-flown { animation: none; }
+.obj-card { position: relative; display: grid; transform-style: preserve-3d; transition: transform 480ms var(--ease-out); }
+.obj-face { grid-area: 1 / 1; display: block; box-shadow: var(--shadow-obj); backface-visibility: hidden; transition: box-shadow 180ms var(--ease-out); }
+.obj-back { transform: rotateY(180deg); }
+.is-flipped .obj-card { transform: rotateY(180deg); }
+button.obj:hover, button.obj:focus-visible { transform: translateY(-8px) rotate(calc(var(--r) * -0.6)); }
+button.obj:hover .obj-face, button.obj:focus-visible .obj-face { box-shadow: var(--shadow-lift); }
+.obj-flip { position: absolute; left: 50%; bottom: -58px; transform: translateX(-50%); rotate: calc(var(--r) * -1); }
+.pin {
+  position: absolute; z-index: 3; top: -9px; left: calc(50% - 9px); width: 18px; height: 18px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.75) 0 12%, var(--pin) 34%, color-mix(in srgb, var(--pin) 55%, #000) 100%);
+  box-shadow: 3px 5px 4px rgba(0, 0, 0, 0.55);
+}
+@keyframes artifact-drop {
+  0% { opacity: 0; translate: 0 -46px; rotate: calc(var(--r) * 3); scale: 1.06; }
+  55% { opacity: 1; translate: 0 5px; rotate: var(--r); scale: 1; }
+  78% { translate: 0 -2px; rotate: calc(var(--r) * 1.1); }
+  100% { translate: 0 0; rotate: var(--r); }
+}
+
+/* Loading: blank objects of the topic's kind, "developing". */
+.is-placeholder .obj-front { aspect-ratio: var(--hero-aspect); background: var(--color-polaroid); position: relative; }
+.is-placeholder .obj-front::after {
+  content: ""; position: absolute; inset: 10px 10px 30%;
+  background: linear-gradient(110deg, #2a2230 30%, #4a3a42 50%, #2a2230 70%) 0 0 / 300% 100%;
+  animation: artifact-develop 2.4s ease-in-out infinite;
+}
+@keyframes artifact-develop { from { background-position: 100% 0; } to { background-position: 0 0; } }
+.slip {
+  margin: 0; padding: 8px 14px; background: var(--color-paper); transform: rotate(1.5deg);
+  font: 400 19px/1.3 var(--font-super); box-shadow: var(--shadow-obj);
+}
+
+/* Phone: hero on top, two-column collage below; the dialog scrolls. */
+.artifact-panel[data-layout="phone"] { overflow-y: auto; display: block; }
+.artifact-panel[data-layout="phone"] .artifact-header { padding: 14px 14px 0; flex-wrap: wrap; }
+.artifact-panel[data-layout="phone"] .artifact-label { padding: 8px 14px; }
+.artifact-panel[data-layout="phone"] .artifact-heading { font-size: 24px; }
+.artifact-panel[data-layout="phone"] .artifact-stamp { position: static; display: inline-block; margin-top: 6px; transform: rotate(-2deg); }
+.artifact-panel[data-layout="phone"] .artifact-stamp[hidden] { display: none; }
+.artifact-panel[data-layout="phone"] .artifact-button { padding: 10px; }
+.artifact-panel[data-layout="phone"] .artifact-stage { display: block; padding: 26px 16px 32px; }
+.artifact-panel[data-layout="phone"] .stage-hero { padding-bottom: 76px; }
+.artifact-panel[data-layout="phone"] .stage-hero > .obj { width: min(var(--hero-w), 76vw, calc((100dvh - 250px) * var(--hero-aspect))); }
+.artifact-panel[data-layout="phone"][data-topic="music"] .stage-hero > .obj { width: 64vw; }
+.artifact-panel[data-layout="phone"] .artifact-footnote { position: sticky; bottom: 0; padding: 8px 14px; text-align: center; background: rgba(12, 8, 22, 0.82); opacity: 1; color: rgba(242, 230, 204, 0.78); }
+.artifact-panel[data-layout="phone"] .collage { overflow: visible; mask-image: none; padding: 8px 6px 24px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 22px; } /* minmax(0): a 300 px cover must not widen a column past the screen */
+.artifact-panel[data-layout="landscape"] .artifact-heading { font-size: 22px; }
+.artifact-panel[data-layout="landscape"] .stage-hero > .obj { width: min(var(--hero-w), 100%, calc((100dvh - 120px) * var(--hero-aspect))); }
+
+/* Reduced motion (the app's own setting, which follows the system by default). */
+.artifact-panel[data-motion="reduced"] .obj { animation: artifact-fade 150ms linear both; animation-delay: 0ms; transition: none; }
+.artifact-panel[data-motion="reduced"] .obj-card { transition: none; }
+.artifact-panel[data-motion="reduced"] .is-flipped .obj-card { transform: none; }
+.artifact-panel[data-motion="reduced"] .obj-back { transform: none; opacity: 0; transition: opacity 150ms linear; }
+.artifact-panel[data-motion="reduced"] .is-flipped .obj-back { opacity: 1; }
+.artifact-panel[data-motion="reduced"] .is-flipped .obj-front { opacity: 0; }
+.artifact-panel[data-motion="reduced"] button.obj:is(:hover, :focus-visible) { transform: none; }
+.artifact-panel[data-motion="reduced"] .artifact-lamp,
+.artifact-panel[data-motion="reduced"] .is-placeholder .obj-front::after { animation: none; }
+.artifact-panel[data-motion="reduced"] .vinyl { transition: none; }
+@keyframes artifact-fade { from { opacity: 0; } to { opacity: 1; } }
+
+
+/* The music player bar (listen.js): one Spotify player in a small deck of
+   dark wood with two brass screws, like the board's frame, floating at the
+   panel's foot. The player sits in a beige paper well, shown as Spotify
+   serves it (no filter, no rotation, nothing over it). The panel keeps
+   --bar-room free under its cards, so the bar covers none of them. */
+.artifact-panel:has(> .listen-bar:not([hidden])) { --bar-room: 132px; }
+.artifact-panel:has(> .listen-bar:not([hidden])) .artifact-stage { padding-bottom: var(--bar-room); }
+.listen-bar {
+  position: fixed; z-index: 5; left: 50%; bottom: max(14px, env(safe-area-inset-bottom));
+  width: min(560px, calc(100% - 24px)); translate: -50% 0;
+}
+.listen-bar { --player-h: 80px; }
+/* An album's player is Spotify's 152 px one, so its track list is whole; the
+   bar and the room kept under the cards grow by the 72 px, only while it plays. */
+.listen-bar.listen-album { --player-h: 152px; }
+.artifact-panel:has(> .listen-bar.listen-album:not([hidden])) { --bar-room: 204px; }
+.listen-bar[hidden] { display: none; }
+.listen-bar__deck {
+  position: relative; padding: 10px 34px; border-radius: 10px;
+  background:
+    repeating-linear-gradient(91deg, rgba(20, 6, 2, 0.16) 0 1px, transparent 1px 9px, rgba(255, 200, 150, 0.04) 9px 10px, transparent 10px 23px),
+    linear-gradient(90deg, rgba(52, 58, 131, 0.28), transparent 30%),
+    linear-gradient(#7a3a18, #5a2309 45%, #3e1504);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 210, 160, 0.24), inset 0 -3px 0 rgba(0, 0, 0, 0.45),
+    0 22px 40px rgba(4, 1, 1, 0.75), 0 6px 14px rgba(4, 1, 1, 0.6);
+}
+.listen-bar__deck::before, .listen-bar__deck::after {
+  content: ""; position: absolute; top: calc(50% - 6px); width: 12px; height: 12px; border-radius: 50%;
+  background:
+    linear-gradient(40deg, transparent 42%, rgba(70, 40, 6, 0.85) 42% 58%, transparent 58%),
+    radial-gradient(circle at 35% 30%, #f7e2ac, #c39237 55%, #5c3e0e);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+}
+.listen-bar__deck::before { left: 11px; }
+.listen-bar__deck::after { right: 11px; rotate: 70deg; }
+.listen-bar__well {
+  display: grid; grid-template: var(--player-h) / minmax(0, 1fr); padding: 4px; border-radius: 12px;
+  background: var(--color-paper); box-shadow: inset 0 2px 5px rgba(40, 20, 5, 0.5), 0 1px 0 rgba(255, 210, 160, 0.2);
+}
+.listen-bar__well > * { grid-area: 1 / 1; }
+.listen-bar iframe {
+  position: relative; z-index: 1; display: block; width: 100%; height: var(--player-h); border: 0; border-radius: 8px;
+  transition: opacity 200ms ease-out;
+}
+.listen-bar .listen-button { place-self: center; }
+@media (max-width: 520px) {
+  .listen-bar { bottom: max(8px, env(safe-area-inset-bottom)); width: calc(100% - 16px); }
+  .listen-bar__deck { padding: 8px 26px; }
+  .listen-bar__deck::before { left: 7px; }
+  .listen-bar__deck::after { right: 7px; }
+  .artifact-panel:has(> .listen-bar:not([hidden])) { --bar-room: 124px; }
+  .artifact-panel:has(> .listen-bar.listen-album:not([hidden])) { --bar-room: 196px; }
+}
+
+/* While the song loads: a record turns (once per 1.8 s, 33 1/3 rpm) where
+   Spotify puts the cover, with two faint lines where its title goes. The
+   frame is over it from the start and see-through until Spotify paints, so
+   nothing waits on the frame's load event (it can come before Spotify paints
+   or 30 s after). No load after 25 s: "Tap to try again", the frame hidden
+   at once but still loading; a late load fades it back in. */
+.listen-hold {
+  box-sizing: border-box; display: flex; align-items: center; gap: 14px; width: 100%; height: var(--player-h); margin: 0; padding: 0 12px;
+  border: 0; border-radius: 8px; background: rgba(60, 40, 20, 0.1); color: var(--color-paper-ink);
+  font: 400 16px/1.3 var(--font-read); cursor: default; pointer-events: none; touch-action: pan-y;
+}
+.listen-hold::after {
+  content: ""; flex: 1; max-width: 220px; height: 26px;
+  background: linear-gradient(rgba(43, 31, 23, 0.22) 0 9px, transparent 9px 17px, rgba(43, 31, 23, 0.14) 17px 26px) 0 0 / 70% 100% no-repeat;
+}
+.listen-bar.listen-failed .listen-hold { cursor: pointer; pointer-events: auto; }
+.listen-bar.listen-failed .listen-hold::after { display: none; }
+.listen-hold:focus-visible { outline: 3px solid var(--color-paper-ink); outline-offset: -3px; }
+@media (min-width: 700px) { .listen-hold { font-size: 18px; } }
+.listen-hold__retry { display: none; white-space: nowrap; }
+.listen-bar.listen-failed .listen-hold__retry { display: inline; }
+.listen-bar.listen-idle .listen-hold { visibility: hidden; }
+.listen-hold__disc {
+  flex: none; position: relative; width: 56px; height: 56px; border-radius: 50%;
+  background: radial-gradient(circle, var(--color-paper-ink) 0 6%, var(--color-sticker) 7% 24%, #1b120d 25% 100%);
+  box-shadow: inset 0 0 0 4px #1b120d, inset 0 0 0 5px rgba(255, 255, 255, 0.2), inset 0 0 0 10px #1b120d, inset 0 0 0 11px rgba(255, 255, 255, 0.16), inset 0 0 0 16px #1b120d, inset 0 0 0 17px rgba(255, 255, 255, 0.12);
+}
+.listen-hold__disc::after { content: ""; position: absolute; left: 50%; top: 5px; width: 3px; height: 9px; margin-left: -1.5px; border-radius: 2px; background: rgba(255, 255, 255, 0.55); } /* a mark so the turning shows */
+.listen-bar:is(.listen-loading, .listen-ready) .listen-hold__disc { animation: listen-spin 1.8s linear infinite; }
+.listen-bar.listen-failed .listen-hold__disc::after { display: none; }
+@keyframes listen-spin { to { transform: rotate(360deg); } }
+.listen-bar.listen-failed iframe { opacity: 0; transition: none; }
+/* A wheel or swipe over the player scrolls: while the panel scrolls (and
+   until it has been still for 300 ms) the frame ignores the pointer, and a
+   failed frame never takes one, so the retry gets the tap (listen.js). */
+.listen-bar:is(.listen-moving, .listen-failed) iframe { pointer-events: none; }
+
+/* A music card's ▶ mark, on its paper (never on a cover): a little black
+   record with an orange label. The card whose song plays has the record
+   turning and three level bars beside it ("now playing"). On the hero the
+   mark is the play button; in a collage cell the whole card is. */
+.obj:has(> .play-mark) .sleeve-slip { padding-right: 58px; }
+.obj-hero:has(> .play-mark) .sleeve-slip { padding-right: 72px; }
+.play-mark {
+  position: absolute; z-index: 4; right: 10px; bottom: 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; /* the level bars stack over the record, clear of the slip's text */
+  margin: 0; padding: 0; border: 0; background: none; color: var(--color-paper-ink); pointer-events: none;
+}
+.play-mark--hero { right: 14px; bottom: 12px; min-width: 44px; min-height: 44px; justify-content: flex-end; cursor: pointer; pointer-events: auto; }
+.is-flipped > .play-mark { visibility: hidden; }
+.play-mark__disc {
+  position: relative; flex: none; width: 34px; height: 34px; border-radius: 50%;
+  background: radial-gradient(circle, var(--color-sticker) 0 36%, #1b120d 37% 100%);
+  box-shadow: inset 0 0 0 4px #1b120d, inset 0 0 0 5px rgba(255, 255, 255, 0.22), 0 2px 4px rgba(0, 0, 0, 0.45);
+  transition: transform 180ms var(--ease-out);
+}
+.play-mark--hero .play-mark__disc { width: 44px; height: 44px; }
+.play-mark__disc::after { /* ▶ on the label */
+  content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 10px; margin: -5px 0 0 -3px;
+  background: var(--color-paper-ink); clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.play-mark--hero .play-mark__disc::after { width: 11px; height: 12px; margin: -6px 0 0 -4px; }
+.play-mark:hover .play-mark__disc, button.obj:hover .play-mark__disc { transform: scale(1.08); }
+.play-mark--hero:focus-visible { outline: 3px solid var(--color-paper-focus); outline-offset: 2px; border-radius: 50%; }
+.play-mark__eq { display: none; align-items: flex-end; gap: 3px; height: 20px; }
+.play-mark__eq > span { width: 4px; height: 100%; border-radius: 1px; background: var(--color-paper-link); transform-origin: bottom; animation: play-eq 900ms ease-in-out infinite alternate; }
+.play-mark__eq > span:nth-child(2) { animation-delay: -300ms; }
+.play-mark__eq > span:nth-child(3) { animation-delay: -600ms; }
+@keyframes play-eq { from { transform: scaleY(0.3); } to { transform: scaleY(1); } }
+.play-mark.is-playing .play-mark__eq { display: flex; }
+.play-mark.is-playing .play-mark__disc { animation: listen-spin 1.8s linear infinite; }
+.play-mark.is-playing .play-mark__disc::after { /* the spindle hole, not ▶ */
+  width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; clip-path: none;
+}
+.artifact-panel[data-motion="reduced"] :is(.listen-hold__disc, .play-mark__disc, .play-mark__eq > span) { animation: none; }
+.artifact-panel[data-motion="reduced"] .play-mark__eq > span:nth-child(2) { transform: scaleY(0.6); }
+.artifact-panel[data-motion="reduced"] .listen-bar iframe { transition: none; }

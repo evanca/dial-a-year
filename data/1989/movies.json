@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1989,
+  "topic": "movies",
+  "contentVersion": "18bde33a8c1d",
+  "generatedAt": "2026-11-07T19:21:16.455Z",
+  "artifacts": [
+    {
+      "id": "tmdb-8913",
+      "category": "movies",
+      "horror": true,
+      "title": "Pet Sematary",
+      "summary": "After the Creed family's cat is accidentally killed, a friendly neighbor advises its burial in a mysterious nearby cemetery.",
+      "quality": "single-source",
+      "date": "1989-04-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-04-21"
+        },
+        {
+          "label": "Director",
+          "value": "Mary Lambert"
+        },
+        {
+          "label": "Starring",
+          "value": "Dale Midkiff, Fred Gwynne, Denise Crosby"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8ZtH1V4rhrtP53ezlEWrCaMALXF.jpg",
+          "alt": "Poster for Pet Sematary",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Pet Sematary – TMDB",
+            "url": "https://www.themoviedb.org/movie/8913",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8913",
+      "sources": [
+        {
+          "title": "Pet Sematary – TMDB",
+          "url": "https://www.themoviedb.org/movie/8913",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-165",
+      "category": "movies",
+      "title": "Back to the Future Part II",
+      "summary": "Marty and Doc are at it again as the time-traveling duo head to 2015 to nip some McFly family woes in the bud.",
+      "quality": "single-source",
+      "date": "1989-11-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-11-22"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Zemeckis"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael J. Fox, Christopher Lloyd, Lea Thompson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hQq8xZe5uLjFzSBt4LanNP7SQjl.jpg",
+          "alt": "Poster for Back to the Future Part II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Back to the Future Part II – TMDB",
+            "url": "https://www.themoviedb.org/movie/165",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/165",
+      "sources": [
+        {
+          "title": "Back to the Future Part II – TMDB",
+          "url": "https://www.themoviedb.org/movie/165",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-207",
+      "category": "movies",
+      "title": "Dead Poets Society",
+      "summary": "At an elite, old-fashioned boarding school in New England, a passionate English teacher inspires his students to rebel against convention and seize the potential of every day, courting the disdain of the stern headmaster.",
+      "quality": "single-source",
+      "date": "1989-06-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-06-02"
+        },
+        {
+          "label": "Director",
+          "value": "Peter Weir"
+        },
+        {
+          "label": "Starring",
+          "value": "Robin Williams, Robert Sean Leonard, Ethan Hawke"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg",
+          "alt": "Poster for Dead Poets Society",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dead Poets Society – TMDB",
+            "url": "https://www.themoviedb.org/movie/207",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/207",
+      "sources": [
+        {
+          "title": "Dead Poets Society – TMDB",
+          "url": "https://www.themoviedb.org/movie/207",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-89",
+      "category": "movies",
+      "title": "Indiana Jones and the Last Crusade",
+      "summary": "In 1938, an art collector appeals to eminent archaeologist Dr. Indiana Jones to embark on a search for the Holy Grail.",
+      "quality": "single-source",
+      "date": "1989-05-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-05-24"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Harrison Ford, Sean Connery, Denholm Elliott"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sizg1AU8f8JDZX4QIgE4pjUMBvx.jpg",
+          "alt": "Poster for Indiana Jones and the Last Crusade",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Indiana Jones and the Last Crusade – TMDB",
+            "url": "https://www.themoviedb.org/movie/89",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/89",
+      "sources": [
+        {
+          "title": "Indiana Jones and the Last Crusade – TMDB",
+          "url": "https://www.themoviedb.org/movie/89",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-268",
+      "category": "movies",
+      "title": "Batman",
+      "summary": "Having witnessed his parents' brutal murder as a child, millionaire philanthropist Bruce Wayne fights crime in Gotham City disguised as Batman, a costumed hero who strikes fear into the hearts of villains.",
+      "quality": "single-source",
+      "date": "1989-06-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-06-21"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael Keaton, Jack Nicholson, Kim Basinger"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
+          "alt": "Poster for Batman",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Batman – TMDB",
+            "url": "https://www.themoviedb.org/movie/268",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/268",
+      "sources": [
+        {
+          "title": "Batman – TMDB",
+          "url": "https://www.themoviedb.org/movie/268",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10144",
+      "category": "movies",
+      "title": "The Little Mermaid",
+      "summary": "This colorful adventure tells the story of an impetuous mermaid princess named Ariel who falls in love with the very human Prince Eric and puts everything on the line for the chance to be with him.",
+      "quality": "single-source",
+      "date": "1989-11-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-11-17"
+        },
+        {
+          "label": "Director",
+          "value": "Ron Clements"
+        },
+        {
+          "label": "Starring",
+          "value": "Jodi Benson, Samuel E. Wright, Pat Carroll"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/plcZXvI310FkbwIptvd6rqk63LP.jpg",
+          "alt": "Poster for The Little Mermaid",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Little Mermaid – TMDB",
+            "url": "https://www.themoviedb.org/movie/10144",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10144",
+      "sources": [
+        {
+          "title": "The Little Mermaid – TMDB",
+          "url": "https://www.themoviedb.org/movie/10144",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2978",
+      "category": "movies",
+      "title": "Ghostbusters II",
+      "summary": "The discovery of a massive river of ectoplasm and a resurgence of spectral activity allows the staff of Ghostbusters to revive the business.",
+      "quality": "single-source",
+      "date": "1989-06-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-06-16"
+        },
+        {
+          "label": "Director",
+          "value": "Ivan Reitman"
+        },
+        {
+          "label": "Starring",
+          "value": "Bill Murray, Dan Aykroyd, Sigourney Weaver"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iUZPi31KDP0n5ycpycEsvl51BdV.jpg",
+          "alt": "Poster for Ghostbusters II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Ghostbusters II – TMDB",
+            "url": "https://www.themoviedb.org/movie/2978",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2978",
+      "sources": [
+        {
+          "title": "Ghostbusters II – TMDB",
+          "url": "https://www.themoviedb.org/movie/2978",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-16859",
+      "category": "movies",
+      "title": "Kiki's Delivery Service",
+      "summary": "A young witch, on her mandatory year of independent life, finds fitting into a new community difficult while she supports herself by running an air courier service.",
+      "quality": "single-source",
+      "date": "1989-07-29",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-07-29"
+        },
+        {
+          "label": "Director",
+          "value": "Hayao Miyazaki"
+        },
+        {
+          "label": "Starring",
+          "value": "Minami Takayama, Rei Sakuma, Kappei Yamaguchi"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg",
+          "alt": "Poster for Kiki's Delivery Service",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Kiki's Delivery Service – TMDB",
+            "url": "https://www.themoviedb.org/movie/16859",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/16859",
+      "sources": [
+        {
+          "title": "Kiki's Delivery Service – TMDB",
+          "url": "https://www.themoviedb.org/movie/16859",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-942",
+      "category": "movies",
+      "title": "Lethal Weapon 2",
+      "summary": "Riggs and Murtaugh are on the trail of South African diplomats using their immunity to engage in criminal activities.",
+      "quality": "single-source",
+      "date": "1989-07-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-07-07"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Donner"
+        },
+        {
+          "label": "Starring",
+          "value": "Mel Gibson, Danny Glover, Joe Pesci"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1EEIUw0tkX7AJZ1ikZrtKZZKlC6.jpg",
+          "alt": "Poster for Lethal Weapon 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lethal Weapon 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/942",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/942",
+      "sources": [
+        {
+          "title": "Lethal Weapon 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/942",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2756",
+      "category": "movies",
+      "title": "The Abyss",
+      "summary": "A civilian oil rig crew is recruited to conduct a search and rescue effort when a nuclear submarine mysteriously sinks.",
+      "quality": "single-source",
+      "date": "1989-08-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1989-08-09"
+        },
+        {
+          "label": "Director",
+          "value": "James Cameron"
+        },
+        {
+          "label": "Starring",
+          "value": "Ed Harris, Mary Elizabeth Mastrantonio, Michael Biehn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2dCit3XAtv9KWCJvRKdPkJ0FAkH.jpg",
+          "alt": "Poster for The Abyss",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Abyss – TMDB",
+            "url": "https://www.themoviedb.org/movie/2756",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:21:16.803Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2756",
+      "sources": [
+        {
+          "title": "The Abyss – TMDB",
+          "url": "https://www.themoviedb.org/movie/2756",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:21:16.803Z"
+        }
+      ]
+    }
+  ]
+}

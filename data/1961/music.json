@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "year": 1961,
+  "topic": "music",
+  "contentVersion": "9d9722542833",
+  "generatedAt": "2026-11-07T19:38:25.096Z",
+  "artifacts": [
+    {
+      "id": "mb-f24a4d78-b79c-3249-830a-f0f07a55fb00",
+      "category": "music",
+      "title": "Let’s Twist Again — Chubby Checker",
+      "summary": "Single by Chubby Checker, first released 1961-06-19.",
+      "quality": "verified",
+      "date": "1961-06-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chubby Checker"
+        },
+        {
+          "label": "Released",
+          "value": "1961-06-19"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f24a4d78-b79c-3249-830a-f0f07a55fb00",
+      "sources": [
+        {
+          "title": "Let’s Twist Again – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f24a4d78-b79c-3249-830a-f0f07a55fb00",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q2715264",
+          "url": "https://www.wikidata.org/wiki/Q2715264",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1INWPr855fwWdAOeecbu0W",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d14cd6c24470c6de13265d0a"
+    },
+    {
+      "id": "mb-58211648-e89e-3971-9e1a-4928a20cd5e3",
+      "category": "music",
+      "title": "(Marie's the Name) His Latest Flame — Elvis Presley",
+      "summary": "Single by Elvis Presley, first released 1961-08-08.",
+      "quality": "verified",
+      "date": "1961-08-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elvis Presley"
+        },
+        {
+          "label": "Released",
+          "value": "1961-08-08"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/58211648-e89e-3971-9e1a-4928a20cd5e3",
+      "sources": [
+        {
+          "title": "(Marie's the Name) His Latest Flame – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/58211648-e89e-3971-9e1a-4928a20cd5e3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q3434043",
+          "url": "https://www.wikidata.org/wiki/Q3434043",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4qbLOU1T7xgTH87eUSkvJ1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0253f941c094e3f95ff33034da"
+    },
+    {
+      "id": "mb-b60cdf20-74b7-3bed-b233-0f4818235895",
+      "category": "music",
+      "title": "My Favorite Things — John Coltrane",
+      "summary": "Album by John Coltrane, first released 1961-03.",
+      "quality": "verified",
+      "date": "1961-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Coltrane"
+        },
+        {
+          "label": "Released",
+          "value": "1961-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b60cdf20-74b7-3bed-b233-0f4818235895",
+      "sources": [
+        {
+          "title": "My Favorite Things – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b60cdf20-74b7-3bed-b233-0f4818235895",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q1956380",
+          "url": "https://www.wikidata.org/wiki/Q1956380",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3nLStxdTkSzihxm7FTLzCP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c00913832628c23c7952ae7b"
+    },
+    {
+      "id": "mb-91944a9f-5881-30bb-b427-f9a2e8b36835",
+      "category": "music",
+      "title": "Wang Dang Doodle / Back Door Man — Howlin’ Wolf",
+      "summary": "Single by Howlin’ Wolf, first released 1961.",
+      "quality": "verified",
+      "date": "1961",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Howlin’ Wolf"
+        },
+        {
+          "label": "Released",
+          "value": "1961"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/91944a9f-5881-30bb-b427-f9a2e8b36835",
+      "sources": [
+        {
+          "title": "Wang Dang Doodle / Back Door Man – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/91944a9f-5881-30bb-b427-f9a2e8b36835",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q798320",
+          "url": "https://www.wikidata.org/wiki/Q798320",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7qdaoK5MVbLSB9JJU3un2a",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021c53e2b6323e4c8f42db255a"
+    },
+    {
+      "id": "mb-8e921fc1-a775-3875-9f0e-55260c5f835e",
+      "category": "music",
+      "title": "Free Jazz — The Ornette Coleman Double Quartet",
+      "summary": "Album by The Ornette Coleman Double Quartet, first released 1961-09.",
+      "quality": "verified",
+      "date": "1961-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Ornette Coleman Double Quartet"
+        },
+        {
+          "label": "Released",
+          "value": "1961-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8e921fc1-a775-3875-9f0e-55260c5f835e",
+      "sources": [
+        {
+          "title": "Free Jazz – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8e921fc1-a775-3875-9f0e-55260c5f835e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q1408653",
+          "url": "https://www.wikidata.org/wiki/Q1408653",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-79a8fca9-2678-3c9c-a18f-b6f715d2375d",
+      "category": "music",
+      "title": "Sunday at the Village Vanguard — Bill Evans Trio featuring Scott LaFaro",
+      "summary": "Album by Bill Evans Trio featuring Scott LaFaro, first released 1961.",
+      "quality": "verified",
+      "date": "1961",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bill Evans Trio featuring Scott LaFaro"
+        },
+        {
+          "label": "Released",
+          "value": "1961"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/79a8fca9-2678-3c9c-a18f-b6f715d2375d",
+      "sources": [
+        {
+          "title": "Sunday at the Village Vanguard – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/79a8fca9-2678-3c9c-a18f-b6f715d2375d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q1065855",
+          "url": "https://www.wikidata.org/wiki/Q1065855",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "20ONXWjxrJhlX3rfNeAbS0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027470b2e6751e5f77de46dc4c"
+    },
+    {
+      "id": "mb-d986242d-adc5-3148-951c-319c1c33b904",
+      "category": "music",
+      "title": "Lonely and Blue — Roy Orbison",
+      "summary": "Album by Roy Orbison, first released 1961-01.",
+      "quality": "verified",
+      "date": "1961-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Roy Orbison"
+        },
+        {
+          "label": "Released",
+          "value": "1961-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d986242d-adc5-3148-951c-319c1c33b904",
+      "sources": [
+        {
+          "title": "Lonely and Blue – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d986242d-adc5-3148-951c-319c1c33b904",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q1938209",
+          "url": "https://www.wikidata.org/wiki/Q1938209",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-7f5e9a98-d9db-3310-ad31-12e5593f3c9b",
+      "category": "music",
+      "title": "Someday My Prince Will Come — Miles Davis Sextet",
+      "summary": "Album by Miles Davis Sextet, first released 1961-12-11.",
+      "quality": "verified",
+      "date": "1961-12-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis Sextet"
+        },
+        {
+          "label": "Released",
+          "value": "1961-12-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7f5e9a98-d9db-3310-ad31-12e5593f3c9b",
+      "sources": [
+        {
+          "title": "Someday My Prince Will Come – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7f5e9a98-d9db-3310-ad31-12e5593f3c9b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q931516",
+          "url": "https://www.wikidata.org/wiki/Q931516",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4Khts8jtPr6XbQP10q80Hw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a75b7acd5c81d2090d445923"
+    },
+    {
+      "id": "mb-8bbec9cc-ba01-4a8e-b9cc-4843654f0ac2",
+      "category": "music",
+      "title": "The Blues and the Abstract Truth — Oliver Nelson",
+      "summary": "Album by Oliver Nelson, first released 1961-08.",
+      "quality": "verified",
+      "date": "1961-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Oliver Nelson"
+        },
+        {
+          "label": "Released",
+          "value": "1961-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8bbec9cc-ba01-4a8e-b9cc-4843654f0ac2",
+      "sources": [
+        {
+          "title": "The Blues and the Abstract Truth – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8bbec9cc-ba01-4a8e-b9cc-4843654f0ac2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q1392110",
+          "url": "https://www.wikidata.org/wiki/Q1392110",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5eYXXVTYehJrV1caDN4pmd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fbd8ad5f06513ee48b7f9e4c"
+    },
+    {
+      "id": "mb-1dc0fb79-068a-4c6d-a425-7a9823f873b3",
+      "category": "music",
+      "title": "Take Good Care of My Baby / Bashful Bob — Bobby Vee with The Johnny Mann Singers",
+      "summary": "Single by Bobby Vee with The Johnny Mann Singers, first released 1961-07-20.",
+      "quality": "verified",
+      "date": "1961-07-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bobby Vee with The Johnny Mann Singers"
+        },
+        {
+          "label": "Released",
+          "value": "1961-07-20"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1dc0fb79-068a-4c6d-a425-7a9823f873b3",
+      "sources": [
+        {
+          "title": "Take Good Care of My Baby / Bashful Bob – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1dc0fb79-068a-4c6d-a425-7a9823f873b3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q3435374",
+          "url": "https://www.wikidata.org/wiki/Q3435374",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4qRtbcbeTLB7g4yOI0Lxlr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dfec5a38c228ef2b3d3aeede"
+    },
+    {
+      "id": "mb-2379d5a7-b5ec-445c-bf0f-bb76ae84dd0a",
+      "category": "music",
+      "title": "The Lure of the Grand Canyon — Johnny Cash",
+      "summary": "Album by Johnny Cash, first released 1961.",
+      "quality": "verified",
+      "date": "1961",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Johnny Cash"
+        },
+        {
+          "label": "Released",
+          "value": "1961"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2379d5a7-b5ec-445c-bf0f-bb76ae84dd0a",
+      "sources": [
+        {
+          "title": "The Lure of the Grand Canyon – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2379d5a7-b5ec-445c-bf0f-bb76ae84dd0a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q1662420",
+          "url": "https://www.wikidata.org/wiki/Q1662420",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-d136cbbe-343d-303d-981d-5baf869835d5",
+      "category": "music",
+      "title": "Peppermint Twist — Joey Dee & the Starliters",
+      "summary": "Single by Joey Dee & the Starliters, first released 1961-10.",
+      "quality": "verified",
+      "date": "1961-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Joey Dee & the Starliters"
+        },
+        {
+          "label": "Released",
+          "value": "1961-10"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d136cbbe-343d-303d-981d-5baf869835d5",
+      "sources": [
+        {
+          "title": "Peppermint Twist – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d136cbbe-343d-303d-981d-5baf869835d5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:33.386Z"
+        },
+        {
+          "title": "Wikidata Q7166430",
+          "url": "https://www.wikidata.org/wiki/Q7166430",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0pPVtUVSrT96fr8kaGRH9M",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fc5f166965a3e314ce529e4c"
+    }
+  ]
+}

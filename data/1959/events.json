@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "year": 1959,
+  "topic": "events",
+  "contentVersion": "6c4877faa09a",
+  "generatedAt": "2026-11-07T19:13:21.640Z",
+  "artifacts": [
+    {
+      "id": "wp-1959-79ea3b11da",
+      "category": "events",
+      "title": "Soviet lunar probe Luna 1 is the first human-made object to attain escape velocity from Earth.",
+      "summary": "Soviet lunar probe Luna 1 is the first human-made object to attain escape velocity from Earth. It reaches the vicinity of Earth's Moon, where it was intended to crash-land, but instead becomes the first spacecraft to go into heliocentric orbit.",
+      "quality": "single-source",
+      "date": "1959-01-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-01-02"
+        },
+        {
+          "label": "About",
+          "value": "Luna 1"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luna_1",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-a784c9ecdf",
+      "category": "events",
+      "title": "Alaska is admitted as the 49th U.S. state.",
+      "summary": "Alaska is admitted as the 49th U.S. state.",
+      "quality": "single-source",
+      "date": "1959-01-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-01-03"
+        },
+        {
+          "label": "About",
+          "value": "Alaska"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alaska",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-9b1ede2de3",
+      "category": "events",
+      "title": "Mattel's Barbie doll debuts in the United States.",
+      "summary": "Mattel's Barbie doll debuts in the United States.",
+      "quality": "single-source",
+      "date": "1959-03-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-03-09"
+        },
+        {
+          "label": "About",
+          "value": "Barbie"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Barbie",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-9f5b176d84",
+      "category": "events",
+      "title": "The Eurovision Song Contest 1959, staged in Cannes…",
+      "summary": "The Eurovision Song Contest 1959, staged in Cannes, is won for the Netherlands by \"'n Beetje\" sung by Teddy Scholten (music by Dick Schallies, lyrics by Willy van Hemert).",
+      "quality": "verified",
+      "date": "1959-03-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-03-11"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1959"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/ESC_1959_Map_2.svg/960px-ESC_1959_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 1959",
+          "rights": "Public domain · ImStevan",
+          "source": {
+            "title": "File:ESC_1959_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_1959_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1959",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        },
+        {
+          "title": "Wikidata Q199924",
+          "url": "https://www.wikidata.org/wiki/Q199924",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-01925d8d3d",
+      "category": "events",
+      "title": "The 31st Academy Awards ceremony is held in Hollywood. Musical film Gigi receives a record 9 Oscars.",
+      "summary": "The 31st Academy Awards ceremony is held in Hollywood. Musical film Gigi receives a record 9 Oscars.",
+      "quality": "verified",
+      "date": "1959-04-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-04-06"
+        },
+        {
+          "label": "About",
+          "value": "31st Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/31st_Academy_Awards",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        },
+        {
+          "title": "Wikidata Q178975",
+          "url": "https://www.wikidata.org/wiki/Q178975",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-ff264a5d05",
+      "category": "events",
+      "title": "1959 FA Cup Final: Nottingham Forest defeat Luton Town 2–1 at Wembley Stadium.",
+      "summary": "1959 FA Cup Final: Nottingham Forest defeat Luton Town 2–1 at Wembley Stadium.",
+      "quality": "verified",
+      "date": "1959-05-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-05-02"
+        },
+        {
+          "label": "About",
+          "value": "1959 FA Cup final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1959_FA_Cup_final",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        },
+        {
+          "title": "Wikidata Q4569618",
+          "url": "https://www.wikidata.org/wiki/Q4569618",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-e81e3842f0",
+      "category": "events",
+      "title": "Hawaii is admitted as the 50th and last U.S. state.",
+      "summary": "Hawaii is admitted as the 50th and last U.S. state.",
+      "quality": "single-source",
+      "date": "1959-08-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-08-21"
+        },
+        {
+          "label": "About",
+          "value": "Hawaii"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hawaii",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-17a82d5b66",
+      "category": "events",
+      "title": "Soviet spacecraft Luna 2 becomes the first human-made object to crash on the Moon.",
+      "summary": "Soviet spacecraft Luna 2 becomes the first human-made object to crash on the Moon.",
+      "quality": "single-source",
+      "date": "1959-09-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-09-14"
+        },
+        {
+          "label": "About",
+          "value": "Luna 2"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luna_2",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-0e40695f3d",
+      "category": "events",
+      "title": "The hypersonic North American X-15 research aircraft, piloted by Scott Crossfield…",
+      "summary": "The hypersonic North American X-15 research aircraft, piloted by Scott Crossfield, makes its first powered flight at Edwards Air Force Base, California.",
+      "quality": "single-source",
+      "date": "1959-09-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-09-17"
+        },
+        {
+          "label": "About",
+          "value": "North American X-15"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/X-15_flying.jpg/960px-X-15_flying.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "North American X-15",
+          "rights": "Public domain · U.S. Air Force",
+          "source": {
+            "title": "File:X-15_flying.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AX-15_flying.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/North_American_X-15",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-738370bd8a",
+      "category": "events",
+      "title": "The Soviet probe Luna 3 sends back the first ever images of the far side of the Moon.",
+      "summary": "The Soviet probe Luna 3 sends back the first ever images of the far side of the Moon.",
+      "quality": "single-source",
+      "date": "1959-10-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-10-07"
+        },
+        {
+          "label": "About",
+          "value": "Luna 3"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Luna_3",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-3a38965ce6",
+      "category": "events",
+      "title": "First appearance of Astérix the Gaul, in a French comic magazine.",
+      "summary": "First appearance of Astérix the Gaul, in a French comic magazine.",
+      "quality": "verified",
+      "date": "1959-10-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-10-29"
+        },
+        {
+          "label": "About",
+          "value": "Asterix"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Asterix",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        },
+        {
+          "title": "Wikidata Q42490",
+          "url": "https://www.wikidata.org/wiki/Q42490",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1959-dad7943d3c",
+      "category": "events",
+      "title": "Religious epic film Ben-Hur, starring Charlton Heston, which will be by far the highest-grossing film of the year and will go on to win…",
+      "summary": "Religious epic film Ben-Hur, starring Charlton Heston, which will be by far the highest-grossing film of the year and will go on to win a record 11 Academy Awards, premieres at New York City's Loews Theater in Ultra Panavision 70.",
+      "quality": "single-source",
+      "date": "1959-11-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1959-11-18"
+        },
+        {
+          "label": "About",
+          "value": "Ben-Hur (1959 film)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ben_Hur_1959_film_Poster.jpg/960px-Ben_Hur_1959_film_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ben-Hur (1959 film)",
+          "rights": "Public domain · Reynold Brown",
+          "source": {
+            "title": "File:Ben_Hur_1959_film_Poster.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABen_Hur_1959_film_Poster.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ben-Hur_(1959_film)",
+      "sources": [
+        {
+          "title": "1959 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1959",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:13:22.661Z"
+        }
+      ]
+    }
+  ]
+}

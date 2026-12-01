@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "year": 1940,
+  "topic": "people",
+  "contentVersion": "e8eb9098b795",
+  "generatedAt": "2026-11-07T19:08:04.337Z",
+  "artifacts": [
+    {
+      "id": "wd-q33391",
+      "category": "people",
+      "title": "Leon Trotsky",
+      "summary": "Lev Davidovich Trotsky (né Bronstein; 7 November [O.S. 26 October] 1879 – 21 August 1940), better known as Leon Trotsky, was a Russian revolutionary, Soviet politician, and political theorist. He was a key figure in the 1905 Revolution, the October Revolution of 1917, the Russian Civil War, and the establishment of the Soviet Union, from which he was exiled in 1929 before his assassination in 1940. Trotsky and Vladimir Lenin were widely considered the two most prominent figures in the Soviet state from 1917 until Lenin's death in 1924.",
+      "quality": "verified",
+      "date": "1940-08-21",
+      "country": "MX",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-08-21"
+        },
+        {
+          "label": "Born",
+          "value": "1879"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian Marxist revolutionary (1879–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leon_Trotsky_1918_%283x4_rotated_cropped_b%29.jpg/960px-Leon_Trotsky_1918_%283x4_rotated_cropped_b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Leon Trotsky",
+          "rights": "CC0 · Rijksmuseum",
+          "source": {
+            "title": "File:Leon_Trotsky_1918_(3x4_rotated_cropped_b).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALeon_Trotsky_1918_(3x4_rotated_cropped_b).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Leon_Trotsky",
+      "sources": [
+        {
+          "title": "Wikidata Q33391",
+          "url": "https://www.wikidata.org/wiki/Q33391",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Leon Trotsky – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leon_Trotsky",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q44519",
+      "category": "people",
+      "title": "Selma Lagerlöf",
+      "summary": "Selma Ottilia Lovisa Lagerlöf (, US also; 20 November 1858 – 16 March 1940) was a Swedish writer. She published her first novel, Gösta Berling's Saga, at the age of 33. She was the first woman to win the Nobel Prize in Literature, which she was awarded in 1909.",
+      "quality": "verified",
+      "date": "1940-03-16",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-03-16"
+        },
+        {
+          "label": "Born",
+          "value": "1858"
+        },
+        {
+          "label": "Known as",
+          "value": "Swedish writer (1858–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Selma_Lagerl%C3%B6f.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Selma Lagerlöf",
+          "rights": "Public domain",
+          "source": {
+            "title": "File:Selma_Lagerlöf.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASelma_Lagerl%C3%B6f.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Selma_Lagerl%C3%B6f",
+      "sources": [
+        {
+          "title": "Wikidata Q44519",
+          "url": "https://www.wikidata.org/wiki/Q44519",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Selma Lagerlöf – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Selma_Lagerl%C3%B6f",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q79969",
+      "category": "people",
+      "title": "Emma Goldman",
+      "summary": "Emma Goldman (June 27, 1869 – May 14, 1940) was a Russian-born anarchist revolutionary, political activist, and writer. She played a pivotal role in the development of anarchist political philosophy in North America and Europe in the first half of the 20th century. Born in Kaunas, Lithuania (then within the Russian Empire), to a Lithuanian Jewish family, Goldman immigrated to the United States in 1885.",
+      "quality": "verified",
+      "date": "1940-05-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-05-14"
+        },
+        {
+          "label": "Born",
+          "value": "1869"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian-born American anarchist (1869–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Emma_Goldman_seated.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Emma Goldman",
+          "rights": "Public domain · Takuma Kajiwara",
+          "source": {
+            "title": "File:Emma_Goldman_seated.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEmma_Goldman_seated.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Emma_Goldman",
+      "sources": [
+        {
+          "title": "Wikidata Q79969",
+          "url": "https://www.wikidata.org/wiki/Q79969",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Emma Goldman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emma_Goldman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q93354",
+      "category": "people",
+      "title": "F. Scott Fitzgerald",
+      "summary": "Francis Scott Key Fitzgerald (September 24, 1896 – December 21, 1940), widely known as F. Scott Fitzgerald or simply Scott Fitzgerald, was an American novelist, essayist, and short story writer. He is most notable for his novels depicting the flamboyance and excess of the Jazz Age, a term that he popularized in his short story collection Tales of the Jazz Age. He published four novels, four story collections, and 164 short stories.",
+      "quality": "verified",
+      "date": "1940-12-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-12-21"
+        },
+        {
+          "label": "Born",
+          "value": "1896"
+        },
+        {
+          "label": "Known as",
+          "value": "American writer (1896–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/F._Scott_Fitzgerald_%281921_portrait_-_crop%29_Retouched.jpg/960px-F._Scott_Fitzgerald_%281921_portrait_-_crop%29_Retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "F. Scott Fitzgerald",
+          "rights": "Public domain · Photographer unknown. The publicity photo was distributed by Fitzgerald's publisher, Scribner's (source: Curtis, William (April 15, 1922). \"Some Recent Books\". Town Country , Vol. LXXIX, pp. 62, 76; see photo caption). First known publication in The World's Work monthly magazine.",
+          "source": {
+            "title": "File:F._Scott_Fitzgerald_(1921_portrait_-_crop)_Retouched.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AF._Scott_Fitzgerald_(1921_portrait_-_crop)_Retouched.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald",
+      "sources": [
+        {
+          "title": "Wikidata Q93354",
+          "url": "https://www.wikidata.org/wiki/Q93354",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "F. Scott Fitzgerald – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q10664",
+      "category": "people",
+      "title": "Neville Chamberlain",
+      "summary": "Arthur Neville Chamberlain (18 March 1869 – 9 November 1940) was Prime Minister of the United Kingdom from May 1937 to May 1940 and Leader of the Conservative Party from May 1937 to October 1940. He is known for his foreign policy of appeasement, and in particular for his signing of the Munich Agreement on 30 September 1938, ceding the German-speaking Sudetenland region of Czechoslovakia to Nazi Germany led by Adolf Hitler. Following the invasion of Poland on 1 September 1939, which marked the beginning of the Second World War, Chamberlain announced the declaration of war on Germany two days later and led the United Kingdom through the first eight months of the war until his resignation as prime minister on 10 May 1940.",
+      "quality": "verified",
+      "date": "1940-11-09",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-11-09"
+        },
+        {
+          "label": "Born",
+          "value": "1869"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime Minister of the United Kingdom from 1937 to 1940"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neville-Chamberlain.jpg/960px-Neville-Chamberlain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Neville Chamberlain",
+          "rights": "Public domain · Bassano Ltd",
+          "source": {
+            "title": "File:Neville-Chamberlain.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANeville-Chamberlain.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Neville_Chamberlain",
+      "sources": [
+        {
+          "title": "Wikidata Q10664",
+          "url": "https://www.wikidata.org/wiki/Q10664",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Neville Chamberlain – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Neville_Chamberlain",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q47285",
+      "category": "people",
+      "title": "Joseph John Thomson",
+      "summary": "Sir Joseph John Thomson (18 December 1856 – 30 August 1940) was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction of electricity by gases.\" In 1897, he showed that cathode rays were composed of previously unknown negatively charged particles (now called electrons), which he calculated must have bodies much smaller than atoms and a very large charge-to-mass ratio. The electron was the first subatomic particle to be discovered.",
+      "quality": "verified",
+      "date": "1940-08-30",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-08-30"
+        },
+        {
+          "label": "Born",
+          "value": "1856"
+        },
+        {
+          "label": "Known as",
+          "value": "British physicist (1856-1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/J.J_Thomson.jpg/960px-J.J_Thomson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "J. J. Thomson",
+          "rights": "Public domain · Not Mentioned",
+          "source": {
+            "title": "File:J.J_Thomson.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJ.J_Thomson.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/J._J._Thomson",
+      "sources": [
+        {
+          "title": "Wikidata Q47285",
+          "url": "https://www.wikidata.org/wiki/Q47285",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "J. J. Thomson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/J._J._Thomson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q835",
+      "category": "people",
+      "title": "Mikhail Bulgakov",
+      "summary": "Mikhail Afanasyevich Bulgakov (buul-GAH-kof) was a Russian and Soviet novelist and playwright. His novel The Master and Margarita, published posthumously, has been called one of the masterpieces of the 20th century. He also wrote the novel The White Guard and the plays Ivan Vasilievich, Flight (also called The Run), and The Days of the Turbins.",
+      "quality": "single-source",
+      "date": "1940-03-10",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-03-10"
+        },
+        {
+          "label": "Born",
+          "value": "1891"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian author (1891–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB-%D0%91%D1%83%D0%BB%D0%B3%D0%B0%D0%BA%D0%BE%D0%B2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mikhail Bulgakov",
+          "rights": "Public domain · Moisej Nappelbaum",
+          "source": {
+            "title": "File:Михаил-Булгаков.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB-%D0%91%D1%83%D0%BB%D0%B3%D0%B0%D0%BA%D0%BE%D0%B2.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mikhail_Bulgakov",
+      "sources": [
+        {
+          "title": "Wikidata Q835",
+          "url": "https://www.wikidata.org/wiki/Q835",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Mikhail Bulgakov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Bulgakov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q61078",
+      "category": "people",
+      "title": "Walter Benjamin",
+      "summary": "Walter Bendix Schönflies Benjamin (BEN-yə-min; 15 July 1892 – 26 September 1940) was a German philosopher, cultural critic, media theorist, and essayist. An eclectic thinker who combined elements of German idealism, Jewish mysticism, Western Marxism, and post-Kantianism, he made contributions to the philosophy of history, metaphysics, historical materialism, criticism, and aesthetics, and had an oblique but overwhelmingly influential impact on the resurrection of the Kabbalah by virtue of his life-long epistolary relationship with Gershom Scholem. In popular culture and left-wing journalism he often appears as an exemplar whose experience is representative of the tragedy of German Jewish intellectuals under Nazi Germany.",
+      "quality": "verified",
+      "date": "1940-09-26",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-09-26"
+        },
+        {
+          "label": "Born",
+          "value": "1892"
+        },
+        {
+          "label": "Known as",
+          "value": "German cultural critic, philosopher and social critic (1892–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Walter_Benjamin_vers_1928.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Walter Benjamin",
+          "rights": "Public domain · Photo d'identité sans auteur, 1928",
+          "source": {
+            "title": "File:Walter_Benjamin_vers_1928.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWalter_Benjamin_vers_1928.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Walter_Benjamin",
+      "sources": [
+        {
+          "title": "Wikidata Q61078",
+          "url": "https://www.wikidata.org/wiki/Q61078",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Walter Benjamin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Walter_Benjamin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q129173",
+      "category": "people",
+      "title": "Verner von Heidenstam",
+      "summary": "Carl Gustaf Verner von Heidenstam (6 July 1859 – 20 May 1940) was a Swedish poet, novelist and laureate of the 1916 Nobel Prize in Literature. He was a member of the Swedish Academy from 1912. His poems and prose work are filled with a great joy of life, sometimes imbued with a love of Swedish history and scenery, particularly its physical aspects.",
+      "quality": "verified",
+      "date": "1940-05-20",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-05-20"
+        },
+        {
+          "label": "Born",
+          "value": "1859"
+        },
+        {
+          "label": "Known as",
+          "value": "Swedish writer (1859–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Swedish_Conservatism_Flags_Symbol.svg/960px-Swedish_Conservatism_Flags_Symbol.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Verner von Heidenstam",
+          "rights": "CC0 · Hstoops",
+          "source": {
+            "title": "File:Swedish_Conservatism_Flags_Symbol.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASwedish_Conservatism_Flags_Symbol.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Verner_von_Heidenstam",
+      "sources": [
+        {
+          "title": "Wikidata Q129173",
+          "url": "https://www.wikidata.org/wiki/Q129173",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Verner von Heidenstam – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Verner_von_Heidenstam",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76606",
+      "category": "people",
+      "title": "Carl Bosch",
+      "summary": "Carl Bosch (27 August 1874 – 26 April 1940) was a German chemist and engineer and Nobel Laureate in Chemistry. He was a pioneer in the field of high-pressure industrial chemistry and founder of IG Farben, at one point the world's largest chemical company. He also developed the Haber–Bosch process, important for the large-scale synthesis of fertilizers and explosives.",
+      "quality": "verified",
+      "date": "1940-04-26",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-04-26"
+        },
+        {
+          "label": "Born",
+          "value": "1874"
+        },
+        {
+          "label": "Known as",
+          "value": "German chemical engineer (1874–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Carl_Bosch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Carl Bosch",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:Carl_Bosch.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACarl_Bosch.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Carl_Bosch",
+      "sources": [
+        {
+          "title": "Wikidata Q76606",
+          "url": "https://www.wikidata.org/wiki/Q76606",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Carl Bosch – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carl_Bosch",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q49080",
+      "category": "people",
+      "title": "Isaak Babel",
+      "summary": "Isaac Emmanuilovich Babel (13 July [O.S. 1 July] 1894 – 27 January 1940) was a Russian and Soviet writer, journalist, playwright, and literary translator. He is best known as the author of Red Cavalry and Odessa Stories, and has been acclaimed as \"the greatest prose writer of Russian Jewry\". Babel was arrested by the NKVD on 15 May 1939 on fabricated charges of terrorism and espionage, and executed on 27 January 1940.",
+      "quality": "verified",
+      "date": "1940-01-27",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-01-27"
+        },
+        {
+          "label": "Born",
+          "value": "1894"
+        },
+        {
+          "label": "Known as",
+          "value": "Russian language journalist, playwright, literary translator, and short story writer (1894–1940)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Isaac_Babel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Isaac Babel",
+          "rights": "Public domain · anonimous",
+          "source": {
+            "title": "File:Isaac_Babel.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIsaac_Babel.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Isaac_Babel",
+      "sources": [
+        {
+          "title": "Wikidata Q49080",
+          "url": "https://www.wikidata.org/wiki/Q49080",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Isaac Babel – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isaac_Babel",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q189803",
+      "category": "people",
+      "title": "Arthur Harden",
+      "summary": "Sir Arthur Harden, FRS (12 October 1865 – 17 June 1940) was a British biochemist. He shared the Nobel Prize in Chemistry in 1929 with Hans Karl August Simon von Euler-Chelpin for their investigations into the fermentation of sugar and fermentative enzymes. He was a founding member of the Biochemical Society and editor of the Biochemical Journal for 25 years.",
+      "quality": "verified",
+      "date": "1940-06-17",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1940-06-17"
+        },
+        {
+          "label": "Born",
+          "value": "1865"
+        },
+        {
+          "label": "Known as",
+          "value": "British biochemist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/ArthurHarden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Arthur Harden",
+          "rights": "Public domain · Nobel Foundation",
+          "source": {
+            "title": "File:ArthurHarden.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AArthurHarden.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Arthur_Harden",
+      "sources": [
+        {
+          "title": "Wikidata Q189803",
+          "url": "https://www.wikidata.org/wiki/Q189803",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:08:06.783Z"
+        },
+        {
+          "title": "Arthur Harden – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Harden",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

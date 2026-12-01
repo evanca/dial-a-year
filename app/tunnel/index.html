@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dial a Year — S06 time tunnel</title>
+  <link rel="stylesheet" href="../../public/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../../src/tunnel/tunnel.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "../../vendor/three/build/three.module.js" } }
+  </script>
+</head>
+<body class="tn-root">
+  <h1 class="visually-hidden">The time tunnel</h1>
+  <canvas class="tn-canvas" aria-hidden="true"></canvas>
+  <button class="tn-skip" type="button" hidden></button>
+  <p class="tn-caption" hidden><span class="tn-caption__line"></span></p>
+  <p class="tn-live visually-hidden" aria-live="polite"></p>
+  <div class="tn-gate" hidden><button class="tn-gate__go" type="button">Continue the call</button></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

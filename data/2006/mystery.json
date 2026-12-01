@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 2006,
+  "topic": "mystery",
+  "contentVersion": "56ff5f4115f6",
+  "generatedAt": "2026-11-06T07:17:11.107Z",
+  "artifacts": [
+    {
+      "id": "ufo-2006-o-hare-international-airport-ufo-sighting",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "2006 O'Hare International Airport UFO sighting",
+      "summary": "United Airlines employees and pilots reported sightings of a saucer-shaped, unlit craft hovering over a Chicago O'Hare Airport terminal, before appearing to leave with a rapid vertical rise.",
+      "quality": "single-source",
+      "date": "2006-11-07",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "2006-11-07"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United States; Chicago, Illinois"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2006_O'Hare_International_Airport_UFO_sighting",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "2006 O'Hare International Airport UFO sighting – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006_O'Hare_International_Airport_UFO_sighting",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

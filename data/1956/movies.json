@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1956,
+  "topic": "movies",
+  "contentVersion": "730b5c5d5cf9",
+  "generatedAt": "2026-11-07T19:12:51.810Z",
+  "artifacts": [
+    {
+      "id": "tmdb-39408",
+      "category": "movies",
+      "horror": true,
+      "title": "The Creature Walks Among Us",
+      "summary": "Scientists surgically transform the Creature into an air-breather, but being able to live on land is not enough to make him comfortable with humans.",
+      "quality": "single-source",
+      "date": "1956-03-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-03-01"
+        },
+        {
+          "label": "Director",
+          "value": "John Sherwood"
+        },
+        {
+          "label": "Starring",
+          "value": "Rex Reason, Jeff Morrow, Leigh Snowden"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lygDmTXJgynNuHkXH0PjJidXQ0F.jpg",
+          "alt": "Poster for The Creature Walks Among Us",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Creature Walks Among Us – TMDB",
+            "url": "https://www.themoviedb.org/movie/39408",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/39408",
+      "sources": [
+        {
+          "title": "The Creature Walks Among Us – TMDB",
+          "url": "https://www.themoviedb.org/movie/39408",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-6844",
+      "category": "movies",
+      "title": "The Ten Commandments",
+      "summary": "Escaping death, a Hebrew infant is raised in a royal household to become a prince.",
+      "quality": "single-source",
+      "date": "1956-11-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-11-08"
+        },
+        {
+          "label": "Director",
+          "value": "Cecil B. DeMille"
+        },
+        {
+          "label": "Starring",
+          "value": "Charlton Heston, Yul Brynner, Anne Baxter"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3Ei59AR64x6dMZfWobPCkZjbqTL.jpg",
+          "alt": "Poster for The Ten Commandments",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Ten Commandments – TMDB",
+            "url": "https://www.themoviedb.org/movie/6844",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/6844",
+      "sources": [
+        {
+          "title": "The Ten Commandments – TMDB",
+          "url": "https://www.themoviedb.org/movie/6844",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-247",
+      "category": "movies",
+      "title": "The Killing",
+      "summary": "Career criminal Johnny Clay recruits a sharpshooter, a crooked police officer, a bartender and a betting teller named George, among others, for one last job before he goes straight and gets married.",
+      "quality": "single-source",
+      "date": "1956-06-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-06-06"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Sterling Hayden, Coleen Gray, Vince Edwards"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/A6VzUPcADZGYdGHlVdWvpMNDF5d.jpg",
+          "alt": "Poster for The Killing",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Killing – TMDB",
+            "url": "https://www.themoviedb.org/movie/247",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/247",
+      "sources": [
+        {
+          "title": "The Killing – TMDB",
+          "url": "https://www.themoviedb.org/movie/247",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3114",
+      "category": "movies",
+      "title": "The Searchers",
+      "summary": "As a Civil War veteran spends years searching for a young niece captured by Indians, his motivation becomes increasingly questionable.",
+      "quality": "single-source",
+      "date": "1956-05-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-05-16"
+        },
+        {
+          "label": "Director",
+          "value": "John Ford"
+        },
+        {
+          "label": "Starring",
+          "value": "John Wayne, Jeffrey Hunter, Vera Miles"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jLBmgW0epNzJ1N9uzaVCjbyT94v.jpg",
+          "alt": "Poster for The Searchers",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Searchers – TMDB",
+            "url": "https://www.themoviedb.org/movie/3114",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3114",
+      "sources": [
+        {
+          "title": "The Searchers – TMDB",
+          "url": "https://www.themoviedb.org/movie/3114",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-574",
+      "category": "movies",
+      "title": "The Man Who Knew Too Much",
+      "summary": "An American doctor and his wife, a former singing star, witness a murder while vacationing in Morocco, and are drawn into a twisting plot of international intrigue when their young son is kidnapped.",
+      "quality": "single-source",
+      "date": "1956-05-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-05-16"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "James Stewart, Doris Day, Brenda De Banzie"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gy8YBRjCQRIT9x9G9F5fpnFD4xw.jpg",
+          "alt": "Poster for The Man Who Knew Too Much",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Man Who Knew Too Much – TMDB",
+            "url": "https://www.themoviedb.org/movie/574",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/574",
+      "sources": [
+        {
+          "title": "The Man Who Knew Too Much – TMDB",
+          "url": "https://www.themoviedb.org/movie/574",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11549",
+      "category": "movies",
+      "title": "Invasion of the Body Snatchers",
+      "summary": "A small-town doctor learns that the population of his community is being replaced by emotionless alien duplicates.",
+      "quality": "single-source",
+      "date": "1956-02-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-02-05"
+        },
+        {
+          "label": "Director",
+          "value": "Don Siegel"
+        },
+        {
+          "label": "Starring",
+          "value": "Kevin McCarthy, Dana Wynter, King Donovan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8BrMQmgwGzIHSyBjCDOLOdi79fJ.jpg",
+          "alt": "Poster for Invasion of the Body Snatchers",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Invasion of the Body Snatchers – TMDB",
+            "url": "https://www.themoviedb.org/movie/11549",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11549",
+      "sources": [
+        {
+          "title": "Invasion of the Body Snatchers – TMDB",
+          "url": "https://www.themoviedb.org/movie/11549",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-830",
+      "category": "movies",
+      "title": "Forbidden Planet",
+      "summary": "Starship C57D travels to planet Altair 4 in search of the crew of spaceship \"Bellerophon,\" a scientific expedition that has been missing for twenty years.",
+      "quality": "single-source",
+      "date": "1956-03-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-03-23"
+        },
+        {
+          "label": "Director",
+          "value": "Fred M. Wilcox"
+        },
+        {
+          "label": "Starring",
+          "value": "Walter Pidgeon, Anne Francis, Leslie Nielsen"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aq0OQfRS7hDDI8vyD0ICbH9eguC.jpg",
+          "alt": "Poster for Forbidden Planet",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Forbidden Planet – TMDB",
+            "url": "https://www.themoviedb.org/movie/830",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/830",
+      "sources": [
+        {
+          "title": "Forbidden Planet – TMDB",
+          "url": "https://www.themoviedb.org/movie/830",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1712",
+      "category": "movies",
+      "title": "Giant",
+      "summary": "Wealthy rancher Bick Benedict and dirt-poor cowboy Jett Rink both woo Leslie Lynnton, a beautiful young woman from Maryland who is new to Texas.",
+      "quality": "single-source",
+      "date": "1956-11-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-11-08"
+        },
+        {
+          "label": "Director",
+          "value": "George Stevens"
+        },
+        {
+          "label": "Starring",
+          "value": "Elizabeth Taylor, Rock Hudson, James Dean"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/h5RRYPVVuHzd7QOJyP5Dsi8J9XZ.jpg",
+          "alt": "Poster for Giant",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Giant – TMDB",
+            "url": "https://www.themoviedb.org/movie/1712",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1712",
+      "sources": [
+        {
+          "title": "Giant – TMDB",
+          "url": "https://www.themoviedb.org/movie/1712",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-15244",
+      "category": "movies",
+      "title": "A Man Escaped",
+      "summary": "A captured French Resistance fighter during World War II engineers a daunting escape from prison.",
+      "quality": "single-source",
+      "date": "1956-11-11",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-11-11"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Bresson"
+        },
+        {
+          "label": "Starring",
+          "value": "François Leterrier, Charles Le Clainche, Maurice Beerblock"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gkoZ8fFib24zhB2DKpjQ09SK9FU.jpg",
+          "alt": "Poster for A Man Escaped",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "A Man Escaped – TMDB",
+            "url": "https://www.themoviedb.org/movie/15244",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/15244",
+      "sources": [
+        {
+          "title": "A Man Escaped – TMDB",
+          "url": "https://www.themoviedb.org/movie/15244",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-22527",
+      "category": "movies",
+      "title": "The Wrong Man",
+      "summary": "In 1953, an innocent man named Christopher Emmanuel \"Manny\" Balestrero is arrested after being mistaken for an armed robber.",
+      "quality": "single-source",
+      "date": "1956-12-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1956-12-22"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Henry Fonda, Vera Miles, Anthony Quayle"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/pO5XR2R56RAbVjdks9gGGn0fbOa.jpg",
+          "alt": "Poster for The Wrong Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Wrong Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/22527",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:52.097Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/22527",
+      "sources": [
+        {
+          "title": "The Wrong Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/22527",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:52.097Z"
+        }
+      ]
+    }
+  ]
+}

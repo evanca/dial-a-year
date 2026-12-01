@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "year": 1967,
+  "topic": "music",
+  "contentVersion": "fb609ef67d10",
+  "generatedAt": "2026-11-07T19:38:53.635Z",
+  "artifacts": [
+    {
+      "id": "mb-9f7a4c28-8fa2-3113-929c-c47a9f7982c3",
+      "category": "music",
+      "title": "Sgt. Pepper’s Lonely Hearts Club Band — The Beatles",
+      "summary": "Album by The Beatles, first released 1967-05-26.",
+      "quality": "partial",
+      "date": "1967-05-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beatles"
+        },
+        {
+          "label": "Released",
+          "value": "1967-05-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3",
+      "sources": [
+        {
+          "title": "Sgt. Pepper’s Lonely Hearts Club Band – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q169226",
+          "url": "https://www.wikidata.org/wiki/Q169226",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6QaVfG1pHYl1z15ZxkvVDW",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0234ef8f7d06cf2fc2146f420a"
+    },
+    {
+      "id": "mb-8ebffd15-06c3-3b88-a761-ec18c5513287",
+      "category": "music",
+      "title": "The Doors — The Doors",
+      "summary": "Album by The Doors, first released 1967-01-04.",
+      "quality": "verified",
+      "date": "1967-01-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Doors"
+        },
+        {
+          "label": "Released",
+          "value": "1967-01-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8ebffd15-06c3-3b88-a761-ec18c5513287",
+      "sources": [
+        {
+          "title": "The Doors – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8ebffd15-06c3-3b88-a761-ec18c5513287",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q201949",
+          "url": "https://www.wikidata.org/wiki/Q201949",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1jWmEhn3ggaL6isoyLfwBn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0200d037dd3dfb578da4692088"
+    },
+    {
+      "id": "mb-6792b6d1-4e65-3c3c-9d20-d08aa1dcfc60",
+      "category": "music",
+      "title": "The Piper at the Gates of Dawn — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1967-07-07.",
+      "quality": "partial",
+      "date": "1967-07-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1967-07-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6792b6d1-4e65-3c3c-9d20-d08aa1dcfc60",
+      "sources": [
+        {
+          "title": "The Piper at the Gates of Dawn – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6792b6d1-4e65-3c3c-9d20-d08aa1dcfc60",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q202714",
+          "url": "https://www.wikidata.org/wiki/Q202714",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0Fke5eiQ6lszQHlwiFygqn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ebf2ba3431fa5fdbffaff684"
+    },
+    {
+      "id": "mb-da40e720-2097-3730-8a7f-0c2ddbff4a96",
+      "category": "music",
+      "title": "Are You Experienced — The Jimi Hendrix Experience",
+      "summary": "Album by The Jimi Hendrix Experience, first released 1967-05-12.",
+      "quality": "verified",
+      "date": "1967-05-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Jimi Hendrix Experience"
+        },
+        {
+          "label": "Released",
+          "value": "1967-05-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/da40e720-2097-3730-8a7f-0c2ddbff4a96",
+      "sources": [
+        {
+          "title": "Are You Experienced – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/da40e720-2097-3730-8a7f-0c2ddbff4a96",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q640397",
+          "url": "https://www.wikidata.org/wiki/Q640397",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7rSZXXHHvIhF4yUFdaOCy9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c9adfbd773852e286faed040"
+    },
+    {
+      "id": "mb-5cbd9d7b-597a-3c5e-bfd1-c2b364215560",
+      "category": "music",
+      "title": "The Velvet Underground & Nico — The Velvet Underground & Nico",
+      "summary": "Album by The Velvet Underground & Nico, first released 1967-03-12.",
+      "quality": "verified",
+      "date": "1967-03-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Velvet Underground & Nico"
+        },
+        {
+          "label": "Released",
+          "value": "1967-03-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5cbd9d7b-597a-3c5e-bfd1-c2b364215560",
+      "sources": [
+        {
+          "title": "The Velvet Underground & Nico – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5cbd9d7b-597a-3c5e-bfd1-c2b364215560",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q259667",
+          "url": "https://www.wikidata.org/wiki/Q259667",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-5db40351-97ed-36a8-88e2-a21a2603cae1",
+      "category": "music",
+      "title": "David Bowie — David Bowie",
+      "summary": "Album by David Bowie, first released 1967-06.",
+      "quality": "partial",
+      "date": "1967-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "David Bowie"
+        },
+        {
+          "label": "Released",
+          "value": "1967-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5db40351-97ed-36a8-88e2-a21a2603cae1",
+      "sources": [
+        {
+          "title": "David Bowie – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5db40351-97ed-36a8-88e2-a21a2603cae1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q1753009",
+          "url": "https://www.wikidata.org/wiki/Q1753009",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7qhsv50p7oe4jl5DxaljKq",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023dfcf2324774bc60a47c9bed"
+    },
+    {
+      "id": "mb-40a087e8-908a-334d-b520-88a820deb09d",
+      "category": "music",
+      "title": "Their Satanic Majesties Request — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1967-12-08.",
+      "quality": "verified",
+      "date": "1967-12-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1967-12-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/40a087e8-908a-334d-b520-88a820deb09d",
+      "sources": [
+        {
+          "title": "Their Satanic Majesties Request – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/40a087e8-908a-334d-b520-88a820deb09d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q240021",
+          "url": "https://www.wikidata.org/wiki/Q240021",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2SE7fs002NlNc3cw3SQLRC",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0263a1d46bf691ebd45e3cb393"
+    },
+    {
+      "id": "mb-aa02a102-f7b5-3584-8d21-bd9c560effb6",
+      "category": "music",
+      "title": "The Who Sell Out — The Who",
+      "summary": "Album by The Who, first released 1967-12-16.",
+      "quality": "partial",
+      "date": "1967-12-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Who"
+        },
+        {
+          "label": "Released",
+          "value": "1967-12-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/aa02a102-f7b5-3584-8d21-bd9c560effb6",
+      "sources": [
+        {
+          "title": "The Who Sell Out – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/aa02a102-f7b5-3584-8d21-bd9c560effb6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q844051",
+          "url": "https://www.wikidata.org/wiki/Q844051",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0EqBOpjJC8G3kLqFYhEUN4",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d4c9aba6d7914f8b8f68a352"
+    },
+    {
+      "id": "mb-34291a49-8df9-304e-bd39-16b11d829d5f",
+      "category": "music",
+      "title": "Songs of Leonard Cohen — Leonard Cohen",
+      "summary": "Album by Leonard Cohen, first released 1967-12-27.",
+      "quality": "verified",
+      "date": "1967-12-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Leonard Cohen"
+        },
+        {
+          "label": "Released",
+          "value": "1967-12-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/34291a49-8df9-304e-bd39-16b11d829d5f",
+      "sources": [
+        {
+          "title": "Songs of Leonard Cohen – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/34291a49-8df9-304e-bd39-16b11d829d5f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q923550",
+          "url": "https://www.wikidata.org/wiki/Q923550",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1D900xwFxLRSUBvVyMhR8c",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021c6d9a5b69a462d9a5d2b796"
+    },
+    {
+      "id": "mb-bbd66e31-ac27-3432-81a7-0d4b4b4c5de5",
+      "category": "music",
+      "title": "Disraeli Gears — Cream",
+      "summary": "Album by Cream, first released 1967-11-02.",
+      "quality": "verified",
+      "date": "1967-11-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Cream"
+        },
+        {
+          "label": "Released",
+          "value": "1967-11-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bbd66e31-ac27-3432-81a7-0d4b4b4c5de5",
+      "sources": [
+        {
+          "title": "Disraeli Gears – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bbd66e31-ac27-3432-81a7-0d4b4b4c5de5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q269211",
+          "url": "https://www.wikidata.org/wiki/Q269211",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-e6440cd2-5e8e-367d-bc49-cc042b5ef524",
+      "category": "music",
+      "title": "Surrealistic Pillow — Jefferson Airplane",
+      "summary": "Album by Jefferson Airplane, first released 1967-02-01.",
+      "quality": "verified",
+      "date": "1967-02-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jefferson Airplane"
+        },
+        {
+          "label": "Released",
+          "value": "1967-02-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e6440cd2-5e8e-367d-bc49-cc042b5ef524",
+      "sources": [
+        {
+          "title": "Surrealistic Pillow – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e6440cd2-5e8e-367d-bc49-cc042b5ef524",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q913092",
+          "url": "https://www.wikidata.org/wiki/Q913092",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6lPb7Eoon6QPbscWbMsk6a",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026a74089537c2dbd548c4a95e"
+    },
+    {
+      "id": "mb-32981714-597a-32dd-9f29-b2f7566fed89",
+      "category": "music",
+      "title": "John Wesley Harding — Bob Dylan",
+      "summary": "Album by Bob Dylan, first released 1967-12-27.",
+      "quality": "verified",
+      "date": "1967-12-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bob Dylan"
+        },
+        {
+          "label": "Released",
+          "value": "1967-12-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/32981714-597a-32dd-9f29-b2f7566fed89",
+      "sources": [
+        {
+          "title": "John Wesley Harding – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/32981714-597a-32dd-9f29-b2f7566fed89",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:38:55.553Z"
+        },
+        {
+          "title": "Wikidata Q740161",
+          "url": "https://www.wikidata.org/wiki/Q740161",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0wfBooQ6QtDm63UIyIcDIj",
+      "spotifyAlbumId": "2KzCDxKpgLqBffHu1IZ7Kn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a0a235ab3ed661554ab786a7"
+    }
+  ]
+}

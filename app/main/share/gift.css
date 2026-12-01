@@ -1,0 +1,39 @@
+/* Gift a birth year: the gift dialog on the invite postcard's paper.
+   The fields and stamps reuse birthday.css and invite.css. */
+.sd-obj--gift { width: min(560px, 100%); }
+.sd-gift-card {
+  position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 26px 28px 18px;
+  background:
+    radial-gradient(ellipse 90% 80% at 50% 45%, transparent 60%, rgba(84, 46, 18, 0.22) 100%),
+    linear-gradient(172deg, #f2ead6, #e7dabd);
+  border-radius: 3px; box-shadow: var(--shadow-deep); transform: rotate(1deg);
+}
+/* invite.css gives the link, the actions and the status a grid-area of the postcard's; this card has no such areas, so they flow in order. */
+.sd-gift-card > * { grid-area: auto; }
+.sd-gift-card h2 { margin: 0 0 8px; font: 400 26px/1.15 var(--font-super); letter-spacing: 0.03em; }
+.sd-gift { display: grid; gap: 2px; min-width: 0; }
+.sd-gift-date {
+  width: 100%; min-height: 44px; padding: 6px 2px 2px; border: 0; border-bottom: 2px dotted rgba(92, 72, 56, 0.7);
+  border-radius: 0; background: transparent; font: 20px/1.4 var(--font-read); color: var(--color-paper-ink);
+}
+/* 7.9:1 on the card. The line's height is reserved so the form does not jump. */
+.sd-error { min-height: 24px; margin: 4px 0 0; font: 700 16px/1.4 var(--font-read); color: var(--color-wax); }
+.sd-gift-card .sd-link:disabled { opacity: 1; -webkit-text-fill-color: currentColor; }
+.sd-gift-card .sd-invite-actions .sd-pencil:last-child { margin-left: auto; }
+.sd-gift-preview[hidden] { display: none; }
+.sd-gift-preview { margin-top: 14px; }
+/* The preview shows the invitation as it will look, standing still: no
+   slide-in each time a letter is typed. */
+.gift-preview { position: relative; width: min(410px, 100%); margin: 0 auto; padding: 8px 0; }
+.gift-preview .sd-moves, .gift-preview .sd-loops { animation: none !important; }
+
+@media (max-width: 760px) {
+  .sd-obj--gift { width: calc(100vw - 28px); }
+  .sd-gift-card { padding: 20px 16px 14px; }
+  .sd-gift-card h2 { font-size: 23px; }
+  .sd-gift-card .sd-invite-actions { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .sd-gift-card .sd-stamp-btn, .sd-gift-card .sd-pencil { width: 100%; min-height: 44px; margin-left: 0 !important; }
+  .sd-gift-card .sd-link { font-size: 15px; }
+  .gift-preview { width: 100%; }
+}
+.share-dialog[data-motion="reduced"] .sd-gift-card { transform: none; }

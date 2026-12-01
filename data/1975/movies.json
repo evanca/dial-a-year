@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1975,
+  "topic": "movies",
+  "contentVersion": "d3186d407aad",
+  "generatedAt": "2026-11-07T19:17:08.450Z",
+  "artifacts": [
+    {
+      "id": "tmdb-578",
+      "category": "movies",
+      "horror": true,
+      "title": "Jaws",
+      "summary": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
+      "quality": "single-source",
+      "date": "1975-06-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-06-20"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Roy Scheider, Robert Shaw, Richard Dreyfuss"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+          "alt": "Poster for Jaws",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Jaws – TMDB",
+            "url": "https://www.themoviedb.org/movie/578",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/578",
+      "sources": [
+        {
+          "title": "Jaws – TMDB",
+          "url": "https://www.themoviedb.org/movie/578",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-510",
+      "category": "movies",
+      "title": "One Flew Over the Cuckoo's Nest",
+      "summary": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison.",
+      "quality": "single-source",
+      "date": "1975-11-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-11-19"
+        },
+        {
+          "label": "Director",
+          "value": "Miloš Forman"
+        },
+        {
+          "label": "Starring",
+          "value": "Jack Nicholson, Brad Dourif, Louise Fletcher"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg",
+          "alt": "Poster for One Flew Over the Cuckoo's Nest",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "One Flew Over the Cuckoo's Nest – TMDB",
+            "url": "https://www.themoviedb.org/movie/510",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/510",
+      "sources": [
+        {
+          "title": "One Flew Over the Cuckoo's Nest – TMDB",
+          "url": "https://www.themoviedb.org/movie/510",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-762",
+      "category": "movies",
+      "title": "Monty Python and the Holy Grail",
+      "summary": "King Arthur, accompanied by his squire, recruits his Knights of the Round Table, including Sir Bedevere the Wise, Sir Lancelot the Brave, Sir Robin the Not-Quite-So-Brave-As-Sir-Lancelot and Sir Galahad the Pure.",
+      "quality": "single-source",
+      "date": "1975-04-03",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-04-03"
+        },
+        {
+          "label": "Director",
+          "value": "Terry Gilliam"
+        },
+        {
+          "label": "Starring",
+          "value": "Graham Chapman, John Cleese, Eric Idle"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/7nTkHjETdGMYK1phHwDbPsrzbYl.jpg",
+          "alt": "Poster for Monty Python and the Holy Grail",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Monty Python and the Holy Grail – TMDB",
+            "url": "https://www.themoviedb.org/movie/762",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/762",
+      "sources": [
+        {
+          "title": "Monty Python and the Holy Grail – TMDB",
+          "url": "https://www.themoviedb.org/movie/762",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-968",
+      "category": "movies",
+      "title": "Dog Day Afternoon",
+      "summary": "Based on the true story of would-be Brooklyn bank robbers John Wojtowicz and Salvatore Naturile.",
+      "quality": "single-source",
+      "date": "1975-09-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-09-21"
+        },
+        {
+          "label": "Director",
+          "value": "Sidney Lumet"
+        },
+        {
+          "label": "Starring",
+          "value": "Al Pacino, John Cazale, Charles Durning"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/mavrhr0ig2aCRR8d48yaxtD5aMQ.jpg",
+          "alt": "Poster for Dog Day Afternoon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dog Day Afternoon – TMDB",
+            "url": "https://www.themoviedb.org/movie/968",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/968",
+      "sources": [
+        {
+          "title": "Dog Day Afternoon – TMDB",
+          "url": "https://www.themoviedb.org/movie/968",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3175",
+      "category": "movies",
+      "title": "Barry Lyndon",
+      "summary": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
+      "quality": "single-source",
+      "date": "1975-12-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-12-16"
+        },
+        {
+          "label": "Director",
+          "value": "Stanley Kubrick"
+        },
+        {
+          "label": "Starring",
+          "value": "Ryan O'Neal, Marisa Berenson, Patrick Magee"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/A0byHUHMwZ7dtBQtfZ44QIgDbjo.jpg",
+          "alt": "Poster for Barry Lyndon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Barry Lyndon – TMDB",
+            "url": "https://www.themoviedb.org/movie/3175",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3175",
+      "sources": [
+        {
+          "title": "Barry Lyndon – TMDB",
+          "url": "https://www.themoviedb.org/movie/3175",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-36685",
+      "category": "movies",
+      "title": "The Rocky Horror Picture Show",
+      "summary": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters.",
+      "quality": "single-source",
+      "date": "1975-08-14",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-08-14"
+        },
+        {
+          "label": "Director",
+          "value": "Jim Sharman"
+        },
+        {
+          "label": "Starring",
+          "value": "Tim Curry, Susan Sarandon, Barry Bostwick"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
+          "alt": "Poster for The Rocky Horror Picture Show",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Rocky Horror Picture Show – TMDB",
+            "url": "https://www.themoviedb.org/movie/36685",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/36685",
+      "sources": [
+        {
+          "title": "The Rocky Horror Picture Show – TMDB",
+          "url": "https://www.themoviedb.org/movie/36685",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-20126",
+      "category": "movies",
+      "title": "Deep Red",
+      "summary": "An English pianist living in Rome witnesses the brutal murder of his psychic neighbor.",
+      "quality": "single-source",
+      "date": "1975-03-07",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-03-07"
+        },
+        {
+          "label": "Director",
+          "value": "Dario Argento"
+        },
+        {
+          "label": "Starring",
+          "value": "David Hemmings, Daria Nicolodi, Gabriele Lavia"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg",
+          "alt": "Poster for Deep Red",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Deep Red – TMDB",
+            "url": "https://www.themoviedb.org/movie/20126",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/20126",
+      "sources": [
+        {
+          "title": "Deep Red – TMDB",
+          "url": "https://www.themoviedb.org/movie/20126",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11963",
+      "category": "movies",
+      "title": "Three Days of the Condor",
+      "summary": "When bookish CIA researcher Joe Turner finds all his co-workers dead, he, together with a woman he has kidnapped, must work together to outwit those responsible until he determines who he can really trust.",
+      "quality": "single-source",
+      "date": "1975-09-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-09-24"
+        },
+        {
+          "label": "Director",
+          "value": "Sydney Pollack"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Redford, Faye Dunaway, Cliff Robertson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/zinwtZqdb7gnc4zMu8dfkK1fMN3.jpg",
+          "alt": "Poster for Three Days of the Condor",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Three Days of the Condor – TMDB",
+            "url": "https://www.themoviedb.org/movie/11963",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11963",
+      "sources": [
+        {
+          "title": "Three Days of the Condor – TMDB",
+          "url": "https://www.themoviedb.org/movie/11963",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1396",
+      "category": "movies",
+      "title": "Mirror",
+      "summary": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
+      "quality": "single-source",
+      "date": "1975-03-07",
+      "country": "SU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-03-07"
+        },
+        {
+          "label": "Director",
+          "value": "Andrei Tarkovsky"
+        },
+        {
+          "label": "Starring",
+          "value": "Margarita Terekhova, Ignat Daniltsev, Larisa Tarkovskaya"
+        },
+        {
+          "label": "Country",
+          "value": "SU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/AttDP5OEsMxtHPPN7Z92p2Ntnmd.jpg",
+          "alt": "Poster for Mirror",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mirror – TMDB",
+            "url": "https://www.themoviedb.org/movie/1396",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1396",
+      "sources": [
+        {
+          "title": "Mirror – TMDB",
+          "url": "https://www.themoviedb.org/movie/1396",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11686",
+      "category": "movies",
+      "title": "Love and Death",
+      "summary": "In czarist Russia, a neurotic soldier and his distant cousin formulate a plot to assassinate Napoleon.",
+      "quality": "single-source",
+      "date": "1975-06-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1975-06-10"
+        },
+        {
+          "label": "Director",
+          "value": "Woody Allen"
+        },
+        {
+          "label": "Starring",
+          "value": "Woody Allen, Diane Keaton, Harold Gould"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/oJXFd1UHZoOQ1UtoLxbyBLGJDox.jpg",
+          "alt": "Poster for Love and Death",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Love and Death – TMDB",
+            "url": "https://www.themoviedb.org/movie/11686",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:17:08.743Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11686",
+      "sources": [
+        {
+          "title": "Love and Death – TMDB",
+          "url": "https://www.themoviedb.org/movie/11686",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:17:08.743Z"
+        }
+      ]
+    }
+  ]
+}

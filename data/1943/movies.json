@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1943,
+  "topic": "movies",
+  "contentVersion": "be4e866b7971",
+  "generatedAt": "2026-11-07T19:09:01.226Z",
+  "artifacts": [
+    {
+      "id": "tmdb-3076",
+      "category": "movies",
+      "horror": true,
+      "title": "Frankenstein Meets the Wolf Man",
+      "summary": "After being resurrected by grave robbers, Larry Talbot searches for Dr. Frankenstein in the hopes of being cured of his lycanthropy.",
+      "quality": "single-source",
+      "date": "1943-03-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-03-12"
+        },
+        {
+          "label": "Director",
+          "value": "Roy William Neill"
+        },
+        {
+          "label": "Starring",
+          "value": "Lon Chaney Jr., Bela Lugosi, Patric Knowles"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/eitxewmvmZXY7qoKpiVhdaFmwMz.jpg",
+          "alt": "Poster for Frankenstein Meets the Wolf Man",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Frankenstein Meets the Wolf Man – TMDB",
+            "url": "https://www.themoviedb.org/movie/3076",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3076",
+      "sources": [
+        {
+          "title": "Frankenstein Meets the Wolf Man – TMDB",
+          "url": "https://www.themoviedb.org/movie/3076",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-289",
+      "category": "movies",
+      "title": "Casablanca",
+      "summary": "In Casablanca, Morocco in December 1941, a cynical American expatriate meets a former lover, with unforeseen complications.",
+      "quality": "single-source",
+      "date": "1943-01-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-01-15"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Curtiz"
+        },
+        {
+          "label": "Starring",
+          "value": "Humphrey Bogart, Ingrid Bergman, Paul Henreid"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg",
+          "alt": "Poster for Casablanca",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Casablanca – TMDB",
+            "url": "https://www.themoviedb.org/movie/289",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/289",
+      "sources": [
+        {
+          "title": "Casablanca – TMDB",
+          "url": "https://www.themoviedb.org/movie/289",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-21734",
+      "category": "movies",
+      "title": "Shadow of a Doubt",
+      "summary": "In sleepy Santa Rosa, restless young Charlie’s world brightens when her sophisticated Uncle Charlie arrives for a long visit.",
+      "quality": "single-source",
+      "date": "1943-01-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-01-15"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Teresa Wright, Joseph Cotten, Macdonald Carey"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ptyWagbWE8jSGyV2tGEzAdVbRCj.jpg",
+          "alt": "Poster for Shadow of a Doubt",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Shadow of a Doubt – TMDB",
+            "url": "https://www.themoviedb.org/movie/21734",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/21734",
+      "sources": [
+        {
+          "title": "Shadow of a Doubt – TMDB",
+          "url": "https://www.themoviedb.org/movie/21734",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-27040",
+      "category": "movies",
+      "title": "Meshes of the Afternoon",
+      "summary": "A woman returning home falls asleep and has vivid dreams that may or may not be happening in reality.",
+      "quality": "single-source",
+      "date": "1943-01-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-01-01"
+        },
+        {
+          "label": "Director",
+          "value": "Maya Deren"
+        },
+        {
+          "label": "Starring",
+          "value": "Maya Deren, Alexander Hammid"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yHjEjRU81RcxKFNU5hhiPYMzlsu.jpg",
+          "alt": "Poster for Meshes of the Afternoon",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Meshes of the Afternoon – TMDB",
+            "url": "https://www.themoviedb.org/movie/27040",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/27040",
+      "sources": [
+        {
+          "title": "Meshes of the Afternoon – TMDB",
+          "url": "https://www.themoviedb.org/movie/27040",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-980",
+      "category": "movies",
+      "title": "The Ox-Bow Incident",
+      "summary": "A posse discovers a trio of men they suspect of murder and cow theft and are split between handing them over to the law or lynching them on the spot.",
+      "quality": "single-source",
+      "date": "1943-03-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-03-11"
+        },
+        {
+          "label": "Director",
+          "value": "William A. Wellman"
+        },
+        {
+          "label": "Starring",
+          "value": "Henry Fonda, Dana Andrews, Mary Beth Hughes"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1rzmL32QaewQbpO1zbhZKMDn5Gz.jpg",
+          "alt": "Poster for The Ox-Bow Incident",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Ox-Bow Incident – TMDB",
+            "url": "https://www.themoviedb.org/movie/980",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/980",
+      "sources": [
+        {
+          "title": "The Ox-Bow Incident – TMDB",
+          "url": "https://www.themoviedb.org/movie/980",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-27130",
+      "category": "movies",
+      "title": "I Walked with a Zombie",
+      "summary": "A nurse in the Caribbean turns to voodoo in hopes of curing her patient, a mindless woman whose husband she's fallen in love with.",
+      "quality": "single-source",
+      "date": "1943-04-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-04-21"
+        },
+        {
+          "label": "Director",
+          "value": "Jacques Tourneur"
+        },
+        {
+          "label": "Starring",
+          "value": "James Ellison, Frances Dee, Tom Conway"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uoyBR8XNxPQRojujtczfG1qJezY.jpg",
+          "alt": "Poster for I Walked with a Zombie",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "I Walked with a Zombie – TMDB",
+            "url": "https://www.themoviedb.org/movie/27130",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/27130",
+      "sources": [
+        {
+          "title": "I Walked with a Zombie – TMDB",
+          "url": "https://www.themoviedb.org/movie/27130",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-29084",
+      "category": "movies",
+      "title": "Le Corbeau",
+      "summary": "Remy Germain is a doctor in a French town who becomes the focus of a vicious smear campaign, as letters accusing him of having an affair and performing unlawful abortions are mailed to village leaders.",
+      "quality": "single-source",
+      "date": "1943-09-28",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-09-28"
+        },
+        {
+          "label": "Director",
+          "value": "Henri-Georges Clouzot"
+        },
+        {
+          "label": "Starring",
+          "value": "Pierre Fresnay, Ginette Leclerc, Micheline Francey"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6Oh4hCD2nni5JJpGGIhD3CutfNI.jpg",
+          "alt": "Poster for Le Corbeau",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Le Corbeau – TMDB",
+            "url": "https://www.themoviedb.org/movie/29084",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/29084",
+      "sources": [
+        {
+          "title": "Le Corbeau – TMDB",
+          "url": "https://www.themoviedb.org/movie/29084",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-25037",
+      "category": "movies",
+      "title": "The Life and Death of Colonel Blimp",
+      "summary": "General Candy, who's overseeing an English squad in 1943, is a veteran leader who doesn't have the respect of the men he's training and is considered out-of-touch with what's needed to win the war.",
+      "quality": "single-source",
+      "date": "1943-07-26",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-07-26"
+        },
+        {
+          "label": "Director",
+          "value": "Michael Powell"
+        },
+        {
+          "label": "Starring",
+          "value": "Roger Livesey, Deborah Kerr, Anton Walbrook"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kgyd5uyndsXiLYKlVgH0sm7Jfkv.jpg",
+          "alt": "Poster for The Life and Death of Colonel Blimp",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Life and Death of Colonel Blimp – TMDB",
+            "url": "https://www.themoviedb.org/movie/25037",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/25037",
+      "sources": [
+        {
+          "title": "The Life and Death of Colonel Blimp – TMDB",
+          "url": "https://www.themoviedb.org/movie/25037",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-5155",
+      "category": "movies",
+      "title": "Obsession",
+      "summary": "Gino, a drifter, begins an affair with inn-owner Giovanna as they plan to get rid of her older husband.",
+      "quality": "single-source",
+      "date": "1943-05-16",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-05-16"
+        },
+        {
+          "label": "Director",
+          "value": "Luchino Visconti"
+        },
+        {
+          "label": "Starring",
+          "value": "Clara Calamai, Massimo Girotti, Dhia Cristiani"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dHB6NdsOxO0dc71ciP2hsv3nTPf.jpg",
+          "alt": "Poster for Obsession",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Obsession – TMDB",
+            "url": "https://www.themoviedb.org/movie/5155",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/5155",
+      "sources": [
+        {
+          "title": "Obsession – TMDB",
+          "url": "https://www.themoviedb.org/movie/5155",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-41391",
+      "category": "movies",
+      "title": "Day of Wrath",
+      "summary": "In a Danish village in the early 1600s, a young woman named Anne, whose mother was thought to be a witch, develops sympathy toward an old woman, Marte, who is accused of witchcraft.",
+      "quality": "single-source",
+      "date": "1943-11-13",
+      "country": "DK",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1943-11-13"
+        },
+        {
+          "label": "Director",
+          "value": "Carl Theodor Dreyer"
+        },
+        {
+          "label": "Starring",
+          "value": "Thorkild Roose, Lisbeth Movin, Preben Lerdorff Rye"
+        },
+        {
+          "label": "Country",
+          "value": "DK"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hC4BQB8afyagjZYCagRwqihERCZ.jpg",
+          "alt": "Poster for Day of Wrath",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Day of Wrath – TMDB",
+            "url": "https://www.themoviedb.org/movie/41391",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:09:01.559Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/41391",
+      "sources": [
+        {
+          "title": "Day of Wrath – TMDB",
+          "url": "https://www.themoviedb.org/movie/41391",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:09:01.559Z"
+        }
+      ]
+    }
+  ]
+}

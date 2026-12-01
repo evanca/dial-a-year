@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "year": 1996,
+  "topic": "events",
+  "contentVersion": "d7808c4d6398",
+  "generatedAt": "2026-11-07T19:24:20.117Z",
+  "artifacts": [
+    {
+      "id": "wp-1996-262d0f9599",
+      "category": "events",
+      "title": "Italy's prime minister, Lamberto Dini, resigns after the failure of all-party talks to confirm him.",
+      "summary": "Italy's prime minister, Lamberto Dini, resigns after the failure of all-party talks to confirm him. New talks are initiated by President Oscar Luigi Scalfaro to form a new government.",
+      "quality": "single-source",
+      "date": "1996-01-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-01-13"
+        },
+        {
+          "label": "About",
+          "value": "Oscar Luigi Scalfaro"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Oscar_Luigi_Scalfaro_portrait.jpg/960px-Oscar_Luigi_Scalfaro_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Oscar Luigi Scalfaro",
+          "rights": "Attribution · Unknown author Unknown author",
+          "source": {
+            "title": "File:Oscar_Luigi_Scalfaro_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOscar_Luigi_Scalfaro_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Attribution"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Oscar_Luigi_Scalfaro",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-0dad5148e6",
+      "category": "events",
+      "title": "Pokémon Red & Green Versions release in Japan for the Game Boy.",
+      "summary": "Pokémon Red & Green Versions release in Japan for the Game Boy.",
+      "quality": "single-source",
+      "date": "1996-02-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-02-27"
+        },
+        {
+          "label": "About",
+          "value": "Game Boy"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Game_Boy",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-6a2cccb2fc",
+      "category": "events",
+      "title": "Sri Lanka wins the Cricket World Cup by beating Australia in the final.",
+      "summary": "Sri Lanka wins the Cricket World Cup by beating Australia in the final.",
+      "quality": "verified",
+      "date": "1996-03-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-03-17"
+        },
+        {
+          "label": "About",
+          "value": "1996 Cricket World Cup final"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1996_Cricket_World_Cup_final",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q14422139",
+          "url": "https://www.wikidata.org/wiki/Q14422139",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-7b34512cfa",
+      "category": "events",
+      "title": "The 68th Academy Awards, hosted by Whoopi Goldberg, are held at the Dorothy Chandler Pavilion in Los Angeles…",
+      "summary": "The 68th Academy Awards, hosted by Whoopi Goldberg, are held at the Dorothy Chandler Pavilion in Los Angeles with Braveheart winning Best Picture.",
+      "quality": "verified",
+      "date": "1996-03-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-03-25"
+        },
+        {
+          "label": "About",
+          "value": "68th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/68th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q903494",
+          "url": "https://www.wikidata.org/wiki/Q903494",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-467d24aeb3",
+      "category": "events",
+      "title": "England hosts the UEFA Euro 1996 football tournament, which is won by Germany.",
+      "summary": "England hosts the UEFA Euro 1996 football tournament, which is won by Germany.",
+      "quality": "verified",
+      "date": "1996-06-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-06-08"
+        },
+        {
+          "label": "About",
+          "value": "UEFA Euro 1996"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_1996",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q180563",
+          "url": "https://www.wikidata.org/wiki/Q180563",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-fc1ce4975d",
+      "category": "events",
+      "title": "The Prince's Trust concert is held in Hyde Park, London, and is attended by 150,000 people.",
+      "summary": "The Prince's Trust concert is held in Hyde Park, London, and is attended by 150,000 people. The Who headlines the event in their first performance since 1989.",
+      "quality": "single-source",
+      "date": "1996-06-29",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-06-29"
+        },
+        {
+          "label": "About",
+          "value": "The Who"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Who",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-18cfe9cb8c",
+      "category": "events",
+      "title": "The Community of Portuguese Language Countries (Comunidade dos Países de Língua Portuguesa) is constituted.",
+      "summary": "The Community of Portuguese Language Countries (Comunidade dos Países de Língua Portuguesa) is constituted.",
+      "quality": "single-source",
+      "date": "1996-07-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-07-17"
+        },
+        {
+          "label": "About",
+          "value": "Community of Portuguese Language Countries"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Community_of_Portuguese_Language_Countries",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-48bf8afeee",
+      "category": "events",
+      "title": "The 1996 Summer Olympics in Atlanta, Georgia, United States, begin.",
+      "summary": "The 1996 Summer Olympics in Atlanta, Georgia, United States, begin.",
+      "quality": "verified",
+      "date": "1996-07-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-07-19"
+        },
+        {
+          "label": "About",
+          "value": "1996 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1996_Summer_Olympics",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q8531",
+          "url": "https://www.wikidata.org/wiki/Q8531",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-2a31a7dd60",
+      "category": "events",
+      "title": "[Former State President of South Africa, F. W. de Klerk, makes an official apology for crimes committed under Apartheid to the Truth…",
+      "summary": "[Former State President of South Africa, F. W. de Klerk, makes an official apology for crimes committed under Apartheid to the Truth and Reconciliation Commission in Cape Town.",
+      "quality": "single-source",
+      "date": "1996-08-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-08-21"
+        },
+        {
+          "label": "About",
+          "value": "Truth and Reconciliation Commission (South Africa)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Africa)",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-397824233f",
+      "category": "events",
+      "title": "1996 United States presidential election: Incumbent Democratic President Bill Clinton defeats his Republican challenger…",
+      "summary": "1996 United States presidential election: Incumbent Democratic President Bill Clinton defeats his Republican challenger, Bob Dole and Reform Party candidate Ross Perot.",
+      "quality": "verified",
+      "date": "1996-11-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-11-05"
+        },
+        {
+          "label": "About",
+          "value": "1996 United States presidential election"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1996_United_States_presidential_election",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        },
+        {
+          "title": "Wikidata Q659166",
+          "url": "https://www.wikidata.org/wiki/Q659166",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-ffaab081ee",
+      "category": "events",
+      "title": "NASA launches the Mars Global Surveyor.",
+      "summary": "NASA launches the Mars Global Surveyor.",
+      "quality": "single-source",
+      "date": "1996-11-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-11-07"
+        },
+        {
+          "label": "About",
+          "value": "Mars Global Surveyor"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars_Global_Surveyor",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1996-6d0c6c9f53",
+      "category": "events",
+      "title": "Taliban forces retake the strategic Bagram Air Base, solidifying their buffer zone around Kabul, Afghanistan.",
+      "summary": "Taliban forces retake the strategic Bagram Air Base, solidifying their buffer zone around Kabul, Afghanistan.",
+      "quality": "single-source",
+      "date": "1996-12-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1996-12-27"
+        },
+        {
+          "label": "About",
+          "value": "Afghanistan"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Afghanistan",
+      "sources": [
+        {
+          "title": "1996 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1996",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:21.069Z"
+        }
+      ]
+    }
+  ]
+}

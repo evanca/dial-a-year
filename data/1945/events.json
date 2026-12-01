@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "year": 1945,
+  "topic": "events",
+  "contentVersion": "7a15e8602b06",
+  "generatedAt": "2026-11-07T19:10:03.618Z",
+  "artifacts": [
+    {
+      "id": "wp-1945-4ab590cbe5",
+      "category": "events",
+      "title": "Adolf Hitler makes his last public speech, on broadcast radio, expressing the belief that Germany will triumph.",
+      "summary": "Adolf Hitler makes his last public speech, on broadcast radio, expressing the belief that Germany will triumph.",
+      "quality": "single-source",
+      "date": "1945-01-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-01-30"
+        },
+        {
+          "label": "About",
+          "value": "Adolf Hitler"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-f75537f580",
+      "category": "events",
+      "title": "The 17th Academy Awards ceremony is held, broadcast via radio in the United States for the first time. Best Picture goes to Going My Way.",
+      "summary": "The 17th Academy Awards ceremony is held, broadcast via radio in the United States for the first time. Best Picture goes to Going My Way.",
+      "quality": "verified",
+      "date": "1945-03-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-03-15"
+        },
+        {
+          "label": "About",
+          "value": "17th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/17th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        },
+        {
+          "title": "Wikidata Q917159",
+          "url": "https://www.wikidata.org/wiki/Q917159",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-e04043ddb8",
+      "category": "events",
+      "title": "The cartoon character Sylvester the cat debuts in Life with Feathers.",
+      "summary": "The cartoon character Sylvester the cat debuts in Life with Feathers.",
+      "quality": "single-source",
+      "date": "1945-03-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-03-24"
+        },
+        {
+          "label": "About",
+          "value": "Life with Feathers"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Life_with_Feathers",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-25cd0c442c",
+      "category": "events",
+      "title": "Founding negotiations for the United Nations begin in San Francisco.",
+      "summary": "Founding negotiations for the United Nations begin in San Francisco.",
+      "quality": "single-source",
+      "date": "1945-04-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-04-25"
+        },
+        {
+          "label": "About",
+          "value": "United Nations"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/960px-Flag_of_the_United_Nations.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "United Nations",
+          "rights": "Public domain · See File history below for details. Denelson83 , Zscout370 ve Madden",
+          "source": {
+            "title": "File:Flag_of_the_United_Nations.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_United_Nations.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-d2217d8733",
+      "category": "events",
+      "title": "Mildred Gillars (\"Axis Sally\") delivers her last propaganda broadcast to Allied troops (the first was on December 11, 1941).",
+      "summary": "Mildred Gillars (\"Axis Sally\") delivers her last propaganda broadcast to Allied troops (the first was on December 11, 1941).",
+      "quality": "single-source",
+      "date": "1945-05-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-05-06"
+        },
+        {
+          "label": "About",
+          "value": "Propaganda"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Propaganda",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-18cdac9481",
+      "category": "events",
+      "title": "U.S.-born Irish-raised William Joyce (\"Lord Haw-Haw\") is captured on the German border.",
+      "summary": "U.S.-born Irish-raised William Joyce (\"Lord Haw-Haw\") is captured on the German border. He is later charged in London with high treason for his earlier English-language wartime broadcasts from German radio, convicted, and then hanged in January 1946.",
+      "quality": "single-source",
+      "date": "1945-05-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-05-28"
+        },
+        {
+          "label": "About",
+          "value": "William Joyce"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_Capture_of_William_Joyce%2C_Germany%2C_1945_BU6910.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "William Joyce",
+          "rights": "Public domain · Hardy, Bert, No 5 Army Film Photographic Unit",
+          "source": {
+            "title": "File:The_Capture_of_William_Joyce,_Germany,_1945_BU6910.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AThe_Capture_of_William_Joyce%2C_Germany%2C_1945_BU6910.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/William_Joyce",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-856bf7f592",
+      "category": "events",
+      "title": "Hirohito surrender broadcast (Gyokuon-hōsō): Emperor Hirohito's announcement of the unconditional surrender of Japan is broadcast…",
+      "summary": "Hirohito surrender broadcast (Gyokuon-hōsō): Emperor Hirohito's announcement of the unconditional surrender of Japan is broadcast on the radio a little after noon (12:00 Japan Standard Time is 03:00 GMT). This is probably the first time an Emperor of Japan has been heard by the common people. Delivered in formal classical Japanese, without directly referring to surrender and following official censorship of the country's weak position, the recorded speech is not immediately easily understood by ordinary people. The Allies call this day Victory over Japan Day (V-J Day). This ends the period of Japanese expansionism, and begins the period of the Occupation of Japan and sets the stage for Korean independence.",
+      "quality": "partial",
+      "date": "1945-08-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-08-15"
+        },
+        {
+          "label": "About",
+          "value": "Surrender of Japan"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender%2C_officially_ending_the_Second_World_War.jpg/960px-Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender%2C_officially_ending_the_Second_World_War.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Surrender of Japan",
+          "rights": "Public domain · Army Signal Corps photographer LT. Stephen E. Korpanty; restored by Adam Cuerden",
+          "source": {
+            "title": "File:Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender,_officially_ending_the_Second_World_War.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMamoru_Shigemitsu_signs_the_Instrument_of_Surrender%2C_officially_ending_the_Second_World_War.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Surrender_of_Japan",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        },
+        {
+          "title": "Wikidata Q6540361",
+          "url": "https://www.wikidata.org/wiki/Q6540361",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-21fb7624d9",
+      "category": "events",
+      "title": "The August Revolution in Vietnam begins, with the Viet Minh taking over the capital Hanoi, taking advantage of the collapse of Japanese…",
+      "summary": "The August Revolution in Vietnam begins, with the Viet Minh taking over the capital Hanoi, taking advantage of the collapse of Japanese power.",
+      "quality": "single-source",
+      "date": "1945-08-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-08-15"
+        },
+        {
+          "label": "About",
+          "value": "Vietnam"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/C%C3%A1ch_m%E1%BA%A1ng_th%C3%A1ng_8_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "August Revolution",
+          "rights": "Public domain · Vũ Năng An",
+          "source": {
+            "title": "File:Cách_mạng_tháng_8_b.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AC%C3%A1ch_m%E1%BA%A1ng_th%C3%A1ng_8_b.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vietnam",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-f18c02010f",
+      "category": "events",
+      "title": "The final official Japanese Instrument of Surrender is accepted by the Supreme Allied Commander, General Douglas MacArthur…",
+      "summary": "The final official Japanese Instrument of Surrender is accepted by the Supreme Allied Commander, General Douglas MacArthur, and Fleet Admiral Chester W. Nimitz for the United States, and delegates from the United Kingdom, Australia, New Zealand, the Netherlands, China, and others from a Japanese delegation led by Mamoru Shigemitsu, on board the American battleship USS Missouri in Tokyo Bay.",
+      "quality": "verified",
+      "date": "1945-09-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-09-02"
+        },
+        {
+          "label": "About",
+          "value": "Japanese Instrument of Surrender"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Surrender_of_Japan_-_USS_Missouri_%28restored%29.jpg/960px-Surrender_of_Japan_-_USS_Missouri_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Japanese Instrument of Surrender",
+          "rights": "Public domain · Army Signal Corps",
+          "source": {
+            "title": "File:Surrender_of_Japan_-_USS_Missouri_(restored).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASurrender_of_Japan_-_USS_Missouri_(restored).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Japanese_Instrument_of_Surrender",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        },
+        {
+          "title": "Wikidata Q665554",
+          "url": "https://www.wikidata.org/wiki/Q665554",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-f940775627",
+      "category": "events",
+      "title": "The Democratic Republic of Vietnam is officially established, by Ho Chi Minh.",
+      "summary": "The Democratic Republic of Vietnam is officially established, by Ho Chi Minh.",
+      "quality": "single-source",
+      "date": "1945-09-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-09-02"
+        },
+        {
+          "label": "About",
+          "value": "North Vietnam"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/North_Vietnam",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-7318a790ff",
+      "category": "events",
+      "title": "Indonesians reject an offer of autonomy from the Dutch.",
+      "summary": "Indonesians reject an offer of autonomy from the Dutch.",
+      "quality": "single-source",
+      "date": "1945-11-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-11-06"
+        },
+        {
+          "label": "About",
+          "value": "Indonesia"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/960px-Flag_of_Indonesia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Indonesia",
+          "rights": "Public domain · Jayakatwang",
+          "source": {
+            "title": "File:Flag_of_Indonesia.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Indonesia.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Indonesia",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1945-71d5743a05",
+      "category": "events",
+      "title": "The foundation of UNESCO (United Nations Educational, Scientific and Cultural Organization) is agreed at a meeting in London.",
+      "summary": "The foundation of UNESCO (United Nations Educational, Scientific and Cultural Organization) is agreed at a meeting in London.",
+      "quality": "single-source",
+      "date": "1945-11-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1945-11-16"
+        },
+        {
+          "label": "About",
+          "value": "UNESCO"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/UNESCO",
+      "sources": [
+        {
+          "title": "1945 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:10:04.261Z"
+        }
+      ]
+    }
+  ]
+}

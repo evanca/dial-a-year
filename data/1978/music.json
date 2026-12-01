@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1978,
+  "topic": "music",
+  "contentVersion": "3f710f60e5d2",
+  "generatedAt": "2026-11-06T18:59:07.373Z",
+  "artifacts": [
+    {
+      "id": "mb-c192ea46-7377-34f0-b332-dd9810edd560",
+      "category": "music",
+      "title": "Jazz — Queen",
+      "summary": "Album by Queen, first released 1978-11-10.",
+      "quality": "verified",
+      "date": "1978-11-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1978-11-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c192ea46-7377-34f0-b332-dd9810edd560",
+      "sources": [
+        {
+          "title": "Jazz – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c192ea46-7377-34f0-b332-dd9810edd560",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q270083",
+          "url": "https://www.wikidata.org/wiki/Q270083",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "21HMAUrbbYSj9NiPPlGumy",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02008b06ec71019afd70153889"
+    },
+    {
+      "id": "mb-624782ae-cc06-3f55-87e4-3c3aeb4e5d59",
+      "category": "music",
+      "title": "An American Prayer — Jim Morrison, music by The Doors",
+      "summary": "Album by Jim Morrison, music by The Doors, first released 1978-11-17.",
+      "quality": "verified",
+      "date": "1978-11-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jim Morrison, music by The Doors"
+        },
+        {
+          "label": "Released",
+          "value": "1978-11-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/624782ae-cc06-3f55-87e4-3c3aeb4e5d59",
+      "sources": [
+        {
+          "title": "An American Prayer – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/624782ae-cc06-3f55-87e4-3c3aeb4e5d59",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q252751",
+          "url": "https://www.wikidata.org/wiki/Q252751",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2VDkE9sdVpQAgEqH5fvTMV",
+      "spotifyAlbumId": "7qj6lZyChZxDGAqzTArHHQ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025ff547366ddaa4cd104388b9"
+    },
+    {
+      "id": "mb-0c9bc273-a9e9-3290-b423-c61b9f8d20bc",
+      "category": "music",
+      "title": "Dire Straits — Dire Straits",
+      "summary": "Album by Dire Straits, first released 1978-06-02.",
+      "quality": "partial",
+      "date": "1978-06-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dire Straits"
+        },
+        {
+          "label": "Released",
+          "value": "1978-06-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0c9bc273-a9e9-3290-b423-c61b9f8d20bc",
+      "sources": [
+        {
+          "title": "Dire Straits – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0c9bc273-a9e9-3290-b423-c61b9f8d20bc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q731870",
+          "url": "https://www.wikidata.org/wiki/Q731870",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2rCS6Xwx32V27pvgFzLzlT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b49d49cc95564aede7998bb8"
+    },
+    {
+      "id": "mb-b44bc358-a28f-3a1f-b07e-604910f12d37",
+      "category": "music",
+      "title": "Some Girls — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1978-06-09.",
+      "quality": "verified",
+      "date": "1978-06-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1978-06-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b44bc358-a28f-3a1f-b07e-604910f12d37",
+      "sources": [
+        {
+          "title": "Some Girls – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b44bc358-a28f-3a1f-b07e-604910f12d37",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q945740",
+          "url": "https://www.wikidata.org/wiki/Q945740",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6FjXxl9VLURGuubdXUn2J3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02517ca507056a999557dd2c25"
+    },
+    {
+      "id": "mb-eb8c8e6c-b554-31d3-bae0-1c4ea64336d0",
+      "category": "music",
+      "title": "Never Say Die! — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1978-09-28.",
+      "quality": "verified",
+      "date": "1978-09-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1978-09-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/eb8c8e6c-b554-31d3-bae0-1c4ea64336d0",
+      "sources": [
+        {
+          "title": "Never Say Die! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/eb8c8e6c-b554-31d3-bae0-1c4ea64336d0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q832539",
+          "url": "https://www.wikidata.org/wiki/Q832539",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2yKSTJ7lG1qUNxlpCVADBo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0249b058a87308ba4daeab8e87"
+    },
+    {
+      "id": "mb-c035f09e-430c-3510-9a4d-7cb33dd56ed8",
+      "category": "music",
+      "title": "Stained Class — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1978-02-10.",
+      "quality": "verified",
+      "date": "1978-02-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1978-02-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c035f09e-430c-3510-9a4d-7cb33dd56ed8",
+      "sources": [
+        {
+          "title": "Stained Class – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c035f09e-430c-3510-9a4d-7cb33dd56ed8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q838220",
+          "url": "https://www.wikidata.org/wiki/Q838220",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0v6FGuCgvRotTNL1KoX297",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a4c79ec8f98d1866d266f5af"
+    },
+    {
+      "id": "mb-43a0e8b5-6059-397f-81e6-b8df5a648496",
+      "category": "music",
+      "title": "Van Halen — Van Halen",
+      "summary": "Album by Van Halen, first released 1978-02-10.",
+      "quality": "verified",
+      "date": "1978-02-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Van Halen"
+        },
+        {
+          "label": "Released",
+          "value": "1978-02-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/43a0e8b5-6059-397f-81e6-b8df5a648496",
+      "sources": [
+        {
+          "title": "Van Halen – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/43a0e8b5-6059-397f-81e6-b8df5a648496",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q264135",
+          "url": "https://www.wikidata.org/wiki/Q264135",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7G2PY8yve3Db0PeGsosb4x",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d0225e4a37f185ebe0885e09"
+    },
+    {
+      "id": "mb-d147e89b-90ca-35b6-9f7b-3e34b8edf63f",
+      "category": "music",
+      "title": "Die Mensch·Maschine — Kraftwerk",
+      "summary": "Album by Kraftwerk, first released 1978-05.",
+      "quality": "verified",
+      "date": "1978-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kraftwerk"
+        },
+        {
+          "label": "Released",
+          "value": "1978-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d147e89b-90ca-35b6-9f7b-3e34b8edf63f",
+      "sources": [
+        {
+          "title": "Die Mensch·Maschine – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d147e89b-90ca-35b6-9f7b-3e34b8edf63f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q535525",
+          "url": "https://www.wikidata.org/wiki/Q535525",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4fWJsx7jSTGDzQWomqVyjb",
+      "spotifyAlbumId": "7uywQiWxD6krusHiYqujtF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a919be1f9ac438c968bb81b0"
+    },
+    {
+      "id": "mb-2b76e8ed-d20b-35a5-b7b9-f6e8e709235e",
+      "category": "music",
+      "title": "Toto — Toto",
+      "summary": "Album by Toto, first released 1978-10-10.",
+      "quality": "verified",
+      "date": "1978-10-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Toto"
+        },
+        {
+          "label": "Released",
+          "value": "1978-10-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2b76e8ed-d20b-35a5-b7b9-f6e8e709235e",
+      "sources": [
+        {
+          "title": "Toto – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2b76e8ed-d20b-35a5-b7b9-f6e8e709235e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q1752989",
+          "url": "https://www.wikidata.org/wiki/Q1752989",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1mnu4hYvdwQgZXcNvtJ3D3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02105ef588df1ef91bfa811f94"
+    },
+    {
+      "id": "mb-484f8923-454e-3efa-8234-9d1b1f296cc8",
+      "category": "music",
+      "title": "Hemispheres — Rush",
+      "summary": "Album by Rush, first released 1978-11.",
+      "quality": "partial",
+      "date": "1978-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rush"
+        },
+        {
+          "label": "Released",
+          "value": "1978-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/484f8923-454e-3efa-8234-9d1b1f296cc8",
+      "sources": [
+        {
+          "title": "Hemispheres – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/484f8923-454e-3efa-8234-9d1b1f296cc8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q168219",
+          "url": "https://www.wikidata.org/wiki/Q168219",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0MRbdpQK1Bpobbw7KOqdYK",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d5ab519dd38f0d599fe8a305"
+    },
+    {
+      "id": "mb-fcd23bde-a71f-3a1e-8c7a-cde4eb427532",
+      "category": "music",
+      "title": "Give ’Em Enough Rope — The Clash",
+      "summary": "Album by The Clash, first released 1978-11-10.",
+      "quality": "verified",
+      "date": "1978-11-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Clash"
+        },
+        {
+          "label": "Released",
+          "value": "1978-11-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fcd23bde-a71f-3a1e-8c7a-cde4eb427532",
+      "sources": [
+        {
+          "title": "Give ’Em Enough Rope – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fcd23bde-a71f-3a1e-8c7a-cde4eb427532",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q1140214",
+          "url": "https://www.wikidata.org/wiki/Q1140214",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3CN0I8WPNJDNStYDMg0aeA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d716978e58df1e4133003054"
+    },
+    {
+      "id": "mb-0879a2d3-f754-398d-8519-2aef7796b94d",
+      "category": "music",
+      "title": "Gene Simmons — Gene Simmons",
+      "summary": "Album by Gene Simmons, first released 1978-09-18.",
+      "quality": "verified",
+      "date": "1978-09-18",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Gene Simmons"
+        },
+        {
+          "label": "Released",
+          "value": "1978-09-18"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0879a2d3-f754-398d-8519-2aef7796b94d",
+      "sources": [
+        {
+          "title": "Gene Simmons – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0879a2d3-f754-398d-8519-2aef7796b94d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:59:10.756Z"
+        },
+        {
+          "title": "Wikidata Q1339604",
+          "url": "https://www.wikidata.org/wiki/Q1339604",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

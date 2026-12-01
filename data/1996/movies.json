@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1996,
+  "topic": "movies",
+  "contentVersion": "ba95ee79ab7a",
+  "generatedAt": "2026-11-07T19:24:20.117Z",
+  "artifacts": [
+    {
+      "id": "tmdb-9100",
+      "category": "movies",
+      "horror": true,
+      "title": "The Craft",
+      "summary": "A Catholic school newcomer falls in with a clique of teen witches who wield their powers against all who dare to cross them -- be they teachers, rivals or meddlesome parents.",
+      "quality": "single-source",
+      "date": "1996-05-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-05-03"
+        },
+        {
+          "label": "Director",
+          "value": "Andrew Fleming"
+        },
+        {
+          "label": "Starring",
+          "value": "Robin Tunney, Fairuza Balk, Neve Campbell"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8bW2RdRkloYtEPhbQZN4wcdmJP4.jpg",
+          "alt": "Poster for The Craft",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Craft – TMDB",
+            "url": "https://www.themoviedb.org/movie/9100",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9100",
+      "sources": [
+        {
+          "title": "The Craft – TMDB",
+          "url": "https://www.themoviedb.org/movie/9100",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-602",
+      "category": "movies",
+      "title": "Independence Day",
+      "summary": "Strange phenomena surface around the globe. The skies ignite.",
+      "quality": "single-source",
+      "date": "1996-07-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-07-02"
+        },
+        {
+          "label": "Director",
+          "value": "Roland Emmerich"
+        },
+        {
+          "label": "Starring",
+          "value": "Will Smith, Bill Pullman, Jeff Goldblum"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/p0BPQGSPoSa8Ml0DAf2mB2kCU0R.jpg",
+          "alt": "Poster for Independence Day",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Independence Day – TMDB",
+            "url": "https://www.themoviedb.org/movie/602",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/602",
+      "sources": [
+        {
+          "title": "Independence Day – TMDB",
+          "url": "https://www.themoviedb.org/movie/602",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-627",
+      "category": "movies",
+      "title": "Trainspotting",
+      "summary": "Heroin addict Mark Renton stumbles through bad ideas and sobriety attempts with his unreliable friends --Sick Boy, Begbie, Spud and Tommy.",
+      "quality": "single-source",
+      "date": "1996-02-23",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-02-23"
+        },
+        {
+          "label": "Director",
+          "value": "Danny Boyle"
+        },
+        {
+          "label": "Starring",
+          "value": "Ewan McGregor, Ewen Bremner, Jonny Lee Miller"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/1jUC02qsqS2NxBMFarbIhcQtazV.jpg",
+          "alt": "Poster for Trainspotting",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Trainspotting – TMDB",
+            "url": "https://www.themoviedb.org/movie/627",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/627",
+      "sources": [
+        {
+          "title": "Trainspotting – TMDB",
+          "url": "https://www.themoviedb.org/movie/627",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-954",
+      "category": "movies",
+      "title": "Mission: Impossible",
+      "summary": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect.",
+      "quality": "single-source",
+      "date": "1996-05-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-05-22"
+        },
+        {
+          "label": "Director",
+          "value": "Brian De Palma"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Cruise, Jon Voight, Emmanuelle Béart"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
+          "alt": "Poster for Mission: Impossible",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mission: Impossible – TMDB",
+            "url": "https://www.themoviedb.org/movie/954",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/954",
+      "sources": [
+        {
+          "title": "Mission: Impossible – TMDB",
+          "url": "https://www.themoviedb.org/movie/954",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-275",
+      "category": "movies",
+      "title": "Fargo",
+      "summary": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out.",
+      "quality": "single-source",
+      "date": "1996-03-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-03-08"
+        },
+        {
+          "label": "Director",
+          "value": "Joel Coen"
+        },
+        {
+          "label": "Starring",
+          "value": "Frances McDormand, William H. Macy, Steve Buscemi"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+          "alt": "Poster for Fargo",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Fargo – TMDB",
+            "url": "https://www.themoviedb.org/movie/275",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/275",
+      "sources": [
+        {
+          "title": "Fargo – TMDB",
+          "url": "https://www.themoviedb.org/movie/275",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-4232",
+      "category": "movies",
+      "title": "Scream",
+      "summary": "A year after the murder of her mother, a teenage girl is terrorized by a masked killer who targets her and her friends by using scary movies as part of a deadly game.",
+      "quality": "single-source",
+      "date": "1996-12-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-12-20"
+        },
+        {
+          "label": "Director",
+          "value": "Wes Craven"
+        },
+        {
+          "label": "Starring",
+          "value": "Neve Campbell, Skeet Ulrich, Rose McGowan"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lr9ZIrmuwVmZhpZuTCW8D9g0ZJe.jpg",
+          "alt": "Poster for Scream",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Scream – TMDB",
+            "url": "https://www.themoviedb.org/movie/4232",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/4232",
+      "sources": [
+        {
+          "title": "Scream – TMDB",
+          "url": "https://www.themoviedb.org/movie/4232",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-755",
+      "category": "movies",
+      "title": "From Dusk Till Dawn",
+      "summary": "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+      "quality": "single-source",
+      "date": "1996-01-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-01-19"
+        },
+        {
+          "label": "Director",
+          "value": "Robert Rodriguez"
+        },
+        {
+          "label": "Starring",
+          "value": "George Clooney, Quentin Tarantino, Harvey Keitel"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sV3kIAmvJ9tPz4Lq5fuf9LLMxte.jpg",
+          "alt": "Poster for From Dusk Till Dawn",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "From Dusk Till Dawn – TMDB",
+            "url": "https://www.themoviedb.org/movie/755",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/755",
+      "sources": [
+        {
+          "title": "From Dusk Till Dawn – TMDB",
+          "url": "https://www.themoviedb.org/movie/755",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-2300",
+      "category": "movies",
+      "title": "Space Jam",
+      "summary": "With their freedom on the line, the Looney Tunes seek the help of NBA superstar Michael Jordan to win a basketball game against a team of moronic aliens.",
+      "quality": "single-source",
+      "date": "1996-11-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-11-15"
+        },
+        {
+          "label": "Director",
+          "value": "Joe Pytka"
+        },
+        {
+          "label": "Starring",
+          "value": "Michael Jordan, Wayne Knight, Theresa Randle"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
+          "alt": "Poster for Space Jam",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Space Jam – TMDB",
+            "url": "https://www.themoviedb.org/movie/2300",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/2300",
+      "sources": [
+        {
+          "title": "Space Jam – TMDB",
+          "url": "https://www.themoviedb.org/movie/2300",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-75",
+      "category": "movies",
+      "title": "Mars Attacks!",
+      "summary": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\"",
+      "quality": "single-source",
+      "date": "1996-12-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-12-13"
+        },
+        {
+          "label": "Director",
+          "value": "Tim Burton"
+        },
+        {
+          "label": "Starring",
+          "value": "Jack Nicholson, Glenn Close, Annette Bening"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg",
+          "alt": "Poster for Mars Attacks!",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mars Attacks! – TMDB",
+            "url": "https://www.themoviedb.org/movie/75",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/75",
+      "sources": [
+        {
+          "title": "Mars Attacks! – TMDB",
+          "url": "https://www.themoviedb.org/movie/75",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10545",
+      "category": "movies",
+      "title": "The Hunchback of Notre Dame",
+      "summary": "Isolated in the bell tower of Notre Dame, Quasimodo longs to experience the world beyond the cathedral walls, despite the wishes of his stern guardian, the Judge of Paris Claude Frollo.",
+      "quality": "single-source",
+      "date": "1996-06-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1996-06-21"
+        },
+        {
+          "label": "Director",
+          "value": "Gary Trousdale"
+        },
+        {
+          "label": "Starring",
+          "value": "Tom Hulce, Demi Moore, Kevin Kline"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/dmMBtXuFzZzLYgeQXkOkg98w2Ak.jpg",
+          "alt": "Poster for The Hunchback of Notre Dame",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Hunchback of Notre Dame – TMDB",
+            "url": "https://www.themoviedb.org/movie/10545",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:24:20.421Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10545",
+      "sources": [
+        {
+          "title": "The Hunchback of Notre Dame – TMDB",
+          "url": "https://www.themoviedb.org/movie/10545",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:24:20.421Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "year": 1953,
+  "topic": "music",
+  "contentVersion": "9958187c0f1d",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-fcc69f03-a3fe-49e2-b96f-ceb41bb65b3f",
+      "category": "music",
+      "title": "The Things That I Used to Do / Well, I Done Got Over It — Guitar Slim",
+      "summary": "Single by Guitar Slim, first released 1953-12.",
+      "quality": "verified",
+      "date": "1953-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Guitar Slim"
+        },
+        {
+          "label": "Released",
+          "value": "1953-12"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fcc69f03-a3fe-49e2-b96f-ceb41bb65b3f",
+      "sources": [
+        {
+          "title": "The Things That I Used to Do / Well, I Done Got Over It – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fcc69f03-a3fe-49e2-b96f-ceb41bb65b3f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q379486",
+          "url": "https://www.wikidata.org/wiki/Q379486",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3NWDb3bbMBTArBblzG4jMX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0284c5a8fdb500987c7ba35fe9"
+    },
+    {
+      "id": "mb-29393845-34a2-40a6-9c8c-6647c83e9c1d",
+      "category": "music",
+      "title": "Miles Davis, Vol. 2 — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1953-10.",
+      "quality": "verified",
+      "date": "1953-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1953-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/29393845-34a2-40a6-9c8c-6647c83e9c1d",
+      "sources": [
+        {
+          "title": "Miles Davis, Vol. 2 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/29393845-34a2-40a6-9c8c-6647c83e9c1d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q3314081",
+          "url": "https://www.wikidata.org/wiki/Q3314081",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-eb7b6b6b-d65f-41ba-a688-be2f86015829",
+      "category": "music",
+      "title": "Mess Around / Funny (But I Still Love You) — Ray Charles and His Orchestra",
+      "summary": "Single by Ray Charles and His Orchestra, first released 1953-06-19.",
+      "quality": "verified",
+      "date": "1953-06-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ray Charles and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1953-06-19"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/eb7b6b6b-d65f-41ba-a688-be2f86015829",
+      "sources": [
+        {
+          "title": "Mess Around / Funny (But I Still Love You) – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/eb7b6b6b-d65f-41ba-a688-be2f86015829",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q2376547",
+          "url": "https://www.wikidata.org/wiki/Q2376547",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7DJsL4jyXA39GDiHFQYQ0t",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f0e951707ca49b533fdbf64e"
+    },
+    {
+      "id": "mb-5e3c8717-2022-4b62-ada8-a9026c35f00d",
+      "category": "music",
+      "title": "Crazy Man, Crazy / Whatcha Gonna Do — Bill Haley with Haley’s Comets",
+      "summary": "Single by Bill Haley with Haley’s Comets, first released 1953-04-25.",
+      "quality": "verified",
+      "date": "1953-04-25",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bill Haley with Haley’s Comets"
+        },
+        {
+          "label": "Released",
+          "value": "1953-04-25"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5e3c8717-2022-4b62-ada8-a9026c35f00d",
+      "sources": [
+        {
+          "title": "Crazy Man, Crazy / Whatcha Gonna Do – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5e3c8717-2022-4b62-ada8-a9026c35f00d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q5183211",
+          "url": "https://www.wikidata.org/wiki/Q5183211",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "7kcCNwFKk7MMk0mxs11qNy",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bfcebff21a0c2f13e4a7ab29"
+    },
+    {
+      "id": "mb-d215f81c-8957-3a84-86c0-a0669d8cea1f",
+      "category": "music",
+      "title": "Jazz at Oberlin — The Dave Brubeck Quartet",
+      "summary": "Album by The Dave Brubeck Quartet, first released 1953.",
+      "quality": "verified",
+      "date": "1953",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Dave Brubeck Quartet"
+        },
+        {
+          "label": "Released",
+          "value": "1953"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d215f81c-8957-3a84-86c0-a0669d8cea1f",
+      "sources": [
+        {
+          "title": "Jazz at Oberlin – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d215f81c-8957-3a84-86c0-a0669d8cea1f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q1243479",
+          "url": "https://www.wikidata.org/wiki/Q1243479",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-a1f80995-e6fb-350d-b845-2ae95ec8fab7",
+      "category": "music",
+      "title": "(How Much Is) That Doggie in the Window? / My Jealous Eyes — Patti Page",
+      "summary": "Single by Patti Page, first released 1953.",
+      "quality": "verified",
+      "date": "1953",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Patti Page"
+        },
+        {
+          "label": "Released",
+          "value": "1953"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a1f80995-e6fb-350d-b845-2ae95ec8fab7",
+      "sources": [
+        {
+          "title": "(How Much Is) That Doggie in the Window? / My Jealous Eyes – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a1f80995-e6fb-350d-b845-2ae95ec8fab7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q4027888",
+          "url": "https://www.wikidata.org/wiki/Q4027888",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "18wOScp6kmJR7JEi0tO29j",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026c5d6d13b8dd365bbf13a935"
+    },
+    {
+      "id": "mb-5eea4528-cff9-402b-a0fe-4eed1f9237fc",
+      "category": "music",
+      "title": "Le Bing - Song Hits of Paris — Bing Crosby",
+      "summary": "Album by Bing Crosby, first released 1953.",
+      "quality": "verified",
+      "date": "1953",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bing Crosby"
+        },
+        {
+          "label": "Released",
+          "value": "1953"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5eea4528-cff9-402b-a0fe-4eed1f9237fc",
+      "sources": [
+        {
+          "title": "Le Bing - Song Hits of Paris – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5eea4528-cff9-402b-a0fe-4eed1f9237fc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q6506550",
+          "url": "https://www.wikidata.org/wiki/Q6506550",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-390d253f-c50b-3674-8a0f-335a6b0dbeda",
+      "category": "music",
+      "title": "The Astaire Story — Fred Astaire",
+      "summary": "Album by Fred Astaire, first released 1953.",
+      "quality": "verified",
+      "date": "1953",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Fred Astaire"
+        },
+        {
+          "label": "Released",
+          "value": "1953"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/390d253f-c50b-3674-8a0f-335a6b0dbeda",
+      "sources": [
+        {
+          "title": "The Astaire Story – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/390d253f-c50b-3674-8a0f-335a6b0dbeda",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q7714739",
+          "url": "https://www.wikidata.org/wiki/Q7714739",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-b69a0ee9-ba1b-4367-8f43-68cddd7f178d",
+      "category": "music",
+      "title": "Gee / I Love You So — The Crows",
+      "summary": "Single by The Crows, first released 1953-03.",
+      "quality": "verified",
+      "date": "1953-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Crows"
+        },
+        {
+          "label": "Released",
+          "value": "1953-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b69a0ee9-ba1b-4367-8f43-68cddd7f178d",
+      "sources": [
+        {
+          "title": "Gee / I Love You So – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b69a0ee9-ba1b-4367-8f43-68cddd7f178d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q574988",
+          "url": "https://www.wikidata.org/wiki/Q574988",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "41tBylRZEmqSCalIcDWaQZ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ed51ba4fe4fbde61e0c98e2b"
+    },
+    {
+      "id": "mb-805b8f38-9f84-4dfb-815f-b2c6fe02035b",
+      "category": "music",
+      "title": "Anita O’Day Collates — Anita O’Day",
+      "summary": "Album by Anita O’Day, first released 1953.",
+      "quality": "verified",
+      "date": "1953",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Anita O’Day"
+        },
+        {
+          "label": "Released",
+          "value": "1953"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/805b8f38-9f84-4dfb-815f-b2c6fe02035b",
+      "sources": [
+        {
+          "title": "Anita O’Day Collates – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/805b8f38-9f84-4dfb-815f-b2c6fe02035b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q4765597",
+          "url": "https://www.wikidata.org/wiki/Q4765597",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-6c9a9801-0dee-3953-b625-a9e630052c97",
+      "category": "music",
+      "title": "Chet Atkins’ Gallopin’ Guitar — Chet Atkins",
+      "summary": "Album by Chet Atkins, first released 1953.",
+      "quality": "verified",
+      "date": "1953",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chet Atkins"
+        },
+        {
+          "label": "Released",
+          "value": "1953"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6c9a9801-0dee-3953-b625-a9e630052c97",
+      "sources": [
+        {
+          "title": "Chet Atkins’ Gallopin’ Guitar – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6c9a9801-0dee-3953-b625-a9e630052c97",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q5094057",
+          "url": "https://www.wikidata.org/wiki/Q5094057",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-5e1cbcdb-26c7-32e9-a711-8a49a4aae2f1",
+      "category": "music",
+      "title": "Sings for Two in Love — Nat ‘King’ Cole",
+      "summary": "Album by Nat ‘King’ Cole, first released 1953-08.",
+      "quality": "verified",
+      "date": "1953-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nat ‘King’ Cole"
+        },
+        {
+          "label": "Released",
+          "value": "1953-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5e1cbcdb-26c7-32e9-a711-8a49a4aae2f1",
+      "sources": [
+        {
+          "title": "Sings for Two in Love – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5e1cbcdb-26c7-32e9-a711-8a49a4aae2f1",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:44.255Z"
+        },
+        {
+          "title": "Wikidata Q6967854",
+          "url": "https://www.wikidata.org/wiki/Q6967854",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1evRgENnDDNYH6KPjIFdQi",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028db55b7cb540f7ab7c344d1b"
+    }
+  ]
+}

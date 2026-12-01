@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "year": 1982,
+  "topic": "music",
+  "contentVersion": "3bc9df0acb09",
+  "generatedAt": "2026-11-06T19:00:49.808Z",
+  "artifacts": [
+    {
+      "id": "mb-f32fab67-77dd-3937-addc-9062e28e4c37",
+      "category": "music",
+      "title": "Thriller — Michael Jackson",
+      "summary": "Album by Michael Jackson, first released 1982-11-30.",
+      "quality": "verified",
+      "date": "1982-11-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Michael Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1982-11-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37",
+      "sources": [
+        {
+          "title": "Thriller – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q44320",
+          "url": "https://www.wikidata.org/wiki/Q44320",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1A1eQ01CbtSZeyxj6489IS",
+      "spotifyAlbumId": "1x6guHfwvOGsIQgRK5v5p1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02230da28b7b53e7a2192e1743"
+    },
+    {
+      "id": "mb-3918b90b-340e-3779-9d7e-ba1593653498",
+      "category": "music",
+      "title": "Hot Space — Queen",
+      "summary": "Album by Queen, first released 1982-05-21.",
+      "quality": "verified",
+      "date": "1982-05-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1982-05-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3918b90b-340e-3779-9d7e-ba1593653498",
+      "sources": [
+        {
+          "title": "Hot Space – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3918b90b-340e-3779-9d7e-ba1593653498",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q275828",
+          "url": "https://www.wikidata.org/wiki/Q275828",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6reTSIf5MoBco62rk8T7Q1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d254ca497999ae980a5a38c5"
+    },
+    {
+      "id": "mb-4ebfe175-e7ed-34cd-8e91-67c7e4a53579",
+      "category": "music",
+      "title": "The Number of the Beast — Iron Maiden",
+      "summary": "Album by Iron Maiden, first released 1982-03-29.",
+      "quality": "partial",
+      "date": "1982-03-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Iron Maiden"
+        },
+        {
+          "label": "Released",
+          "value": "1982-03-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4ebfe175-e7ed-34cd-8e91-67c7e4a53579",
+      "sources": [
+        {
+          "title": "The Number of the Beast – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4ebfe175-e7ed-34cd-8e91-67c7e4a53579",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q223858",
+          "url": "https://www.wikidata.org/wiki/Q223858",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3nlGByvetDcS1uomAoiBmy",
+      "spotifyAlbumId": "6q5MEna6Fg46powSoeZJe3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a633718a1d28f157193bd865"
+    },
+    {
+      "id": "mb-61de0438-6c34-363f-904e-b4d6267c79b9",
+      "category": "music",
+      "title": "Coda — Led Zeppelin",
+      "summary": "Album by Led Zeppelin, first released 1982-11-19.",
+      "quality": "verified",
+      "date": "1982-11-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Led Zeppelin"
+        },
+        {
+          "label": "Released",
+          "value": "1982-11-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/61de0438-6c34-363f-904e-b4d6267c79b9",
+      "sources": [
+        {
+          "title": "Coda – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/61de0438-6c34-363f-904e-b4d6267c79b9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q678221",
+          "url": "https://www.wikidata.org/wiki/Q678221",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "228mANuRrV20jS5DCA0eER",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0203e31c6840aa343b73bbfe84"
+    },
+    {
+      "id": "mb-0214b97e-30de-3c7f-8a00-d2a402e8902d",
+      "category": "music",
+      "title": "A Broken Frame — Depeche Mode",
+      "summary": "Album by Depeche Mode, first released 1982-09-27.",
+      "quality": "verified",
+      "date": "1982-09-27",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Depeche Mode"
+        },
+        {
+          "label": "Released",
+          "value": "1982-09-27"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0214b97e-30de-3c7f-8a00-d2a402e8902d",
+      "sources": [
+        {
+          "title": "A Broken Frame – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0214b97e-30de-3c7f-8a00-d2a402e8902d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q300344",
+          "url": "https://www.wikidata.org/wiki/Q300344",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1aUC6gOkVWSwmWlUNgUbPa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02297d64c09890453b2e1c433b"
+    },
+    {
+      "id": "mb-40f3885e-7158-3154-826d-676f2b79c6fb",
+      "category": "music",
+      "title": "Screaming for Vengeance — Judas Priest",
+      "summary": "Album by Judas Priest, first released 1982-07-17.",
+      "quality": "verified",
+      "date": "1982-07-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judas Priest"
+        },
+        {
+          "label": "Released",
+          "value": "1982-07-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/40f3885e-7158-3154-826d-676f2b79c6fb",
+      "sources": [
+        {
+          "title": "Screaming for Vengeance – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/40f3885e-7158-3154-826d-676f2b79c6fb",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q615075",
+          "url": "https://www.wikidata.org/wiki/Q615075",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1KBCrhaog1gG6PVMdP2H7Q",
+      "spotifyAlbumId": "0V7mTTzioHiYIjfM8ATZBI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a79a10cea4a05ade064a397b"
+    },
+    {
+      "id": "mb-84df033e-49e6-30aa-8331-11e4c0e161b6",
+      "category": "music",
+      "title": "Black Metal — Venom",
+      "summary": "Album by Venom, first released 1982-11-01.",
+      "quality": "verified",
+      "date": "1982-11-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Venom"
+        },
+        {
+          "label": "Released",
+          "value": "1982-11-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/84df033e-49e6-30aa-8331-11e4c0e161b6",
+      "sources": [
+        {
+          "title": "Black Metal – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/84df033e-49e6-30aa-8331-11e4c0e161b6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q804229",
+          "url": "https://www.wikidata.org/wiki/Q804229",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1e6Osda6t8UDFYQ29sFVlV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0261383fe42756b74fb81ed769"
+    },
+    {
+      "id": "mb-935dde7e-8390-39fa-8e0d-1350db96bc3f",
+      "category": "music",
+      "title": "Love Over Gold — Dire Straits",
+      "summary": "Album by Dire Straits, first released 1982-09-20.",
+      "quality": "partial",
+      "date": "1982-09-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dire Straits"
+        },
+        {
+          "label": "Released",
+          "value": "1982-09-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/935dde7e-8390-39fa-8e0d-1350db96bc3f",
+      "sources": [
+        {
+          "title": "Love Over Gold – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/935dde7e-8390-39fa-8e0d-1350db96bc3f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q836697",
+          "url": "https://www.wikidata.org/wiki/Q836697",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0K8tOSa1LE1Ue784z6qwWZ",
+      "spotifyAlbumId": "4sVMaNrLbkffVgd0CMSibC",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025319866a299b65e01bc378f9"
+    },
+    {
+      "id": "mb-0d70d25f-a64a-3eed-8b26-13fe068a4519",
+      "category": "music",
+      "title": "Toto IV — Toto",
+      "summary": "Album by Toto, first released 1982-04-08.",
+      "quality": "verified",
+      "date": "1982-04-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Toto"
+        },
+        {
+          "label": "Released",
+          "value": "1982-04-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0d70d25f-a64a-3eed-8b26-13fe068a4519",
+      "sources": [
+        {
+          "title": "Toto IV – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0d70d25f-a64a-3eed-8b26-13fe068a4519",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q532374",
+          "url": "https://www.wikidata.org/wiki/Q532374",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "62U7xIHcID94o20Of5ea4D",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ebd6d20c0082524244ef83df"
+    },
+    {
+      "id": "mb-b00fbf7c-ebaf-3ec0-91d6-5eaad124d58f",
+      "category": "music",
+      "title": "Blackout — Scorpions",
+      "summary": "Album by Scorpions, first released 1982-04-10.",
+      "quality": "partial",
+      "date": "1982-04-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Scorpions"
+        },
+        {
+          "label": "Released",
+          "value": "1982-04-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b00fbf7c-ebaf-3ec0-91d6-5eaad124d58f",
+      "sources": [
+        {
+          "title": "Blackout – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b00fbf7c-ebaf-3ec0-91d6-5eaad124d58f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q170176",
+          "url": "https://www.wikidata.org/wiki/Q170176",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "15RpfmFhrE5RRkf4vZ6kZu",
+      "spotifyAlbumId": "6x75r5C54z1quun86Bbqbr",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020b0fbaf16e4475ad616b41b8"
+    },
+    {
+      "id": "mb-5a1ee51b-223d-4644-a32d-92a758f37e07",
+      "category": "music",
+      "title": "Creatures of the Night — KISS",
+      "summary": "Album by KISS, first released 1982-10-13.",
+      "quality": "verified",
+      "date": "1982-10-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "KISS"
+        },
+        {
+          "label": "Released",
+          "value": "1982-10-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5a1ee51b-223d-4644-a32d-92a758f37e07",
+      "sources": [
+        {
+          "title": "Creatures of the Night – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5a1ee51b-223d-4644-a32d-92a758f37e07",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q1139397",
+          "url": "https://www.wikidata.org/wiki/Q1139397",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0pd7tyhNtTKOySAvbDDbVV",
+      "spotifyAlbumId": "3W0Q8WxZ6yc1nT7lhZuu9t",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f1e929bb0d493490a6549cdd"
+    },
+    {
+      "id": "mb-1d3fb509-0f93-3d67-9e2a-0d5de5786c7f",
+      "category": "music",
+      "title": "Battle Hymns — Manowar",
+      "summary": "Album by Manowar, first released 1982.",
+      "quality": "verified",
+      "date": "1982",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Manowar"
+        },
+        {
+          "label": "Released",
+          "value": "1982"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1d3fb509-0f93-3d67-9e2a-0d5de5786c7f",
+      "sources": [
+        {
+          "title": "Battle Hymns – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1d3fb509-0f93-3d67-9e2a-0d5de5786c7f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:00:55.226Z"
+        },
+        {
+          "title": "Wikidata Q429765",
+          "url": "https://www.wikidata.org/wiki/Q429765",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1WeQxVMtBkCqVal9AOQC5A",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ab013a7eef1e5aafac5c71b8"
+    }
+  ]
+}

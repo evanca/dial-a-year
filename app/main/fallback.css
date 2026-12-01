@@ -1,0 +1,119 @@
+/* The 2D fallback: no canvas
+   and no 3D dial controls; the year panel (src/fallback/year-form.js) on
+   #020304, under the title card (z-index 2) and the utility cluster
+   (z-index 3). One centred column, 72 px from the top so the cluster never
+   covers it; it scrolls on short screens. The dial panel's tokens. */
+html[data-boot="fallback"] #scene,
+html[data-boot="fallback"] .view-toggle,
+html[data-boot="fallback"] .dial-hit,
+html[data-boot="fallback"] .dial-panel {
+  display: none;
+}
+
+.fb-panel {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: auto;
+  padding: 72px max(20px, calc(50vw - 240px)) 32px;
+  background: #020304;
+  font: 16px/1.5 "Courier Prime", "Special Elite", "Courier New", monospace;
+  color: #c9d6d2;
+}
+
+.fb-panel[hidden],
+.fb-line[hidden],
+.fb-range[hidden],
+.fb-status:empty {
+  display: none;
+}
+
+.fb-room {
+  margin: auto 0 0;
+  font: 17px/1.55 "Atkinson Hyperlegible", system-ui, sans-serif;
+}
+
+.fb-dead {
+  margin: 0;
+  font: 18px/1.5 "Special Elite", "Courier New", monospace;
+  color: #efe6d2;
+}
+
+.fb-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: auto;
+  padding: 18px 20px;
+  background: rgba(14, 9, 22, 0.82);
+  border: 1px solid rgba(239, 227, 198, 0.16);
+  border-radius: 3px;
+}
+
+/* The Operator's line: the panel's first row, as at the 3D dial. */
+.fb-line {
+  margin: 0;
+  font: 20px/1.3 "IM Fell English SC", Georgia, serif;
+  letter-spacing: 0.04em;
+  color: #e9d9c3;
+}
+
+.fb-label {
+  font-size: 15px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #a3b0ad;
+}
+
+.fb-row {
+  display: flex;
+  gap: 8px;
+}
+
+/* The year in lining figures, so 1940 never reads 194o. */
+.fb-input {
+  width: 6ch;
+  min-height: 48px;
+  padding: 0 12px;
+  font: 600 26px/1 "Cormorant Garamond", Georgia, serif;
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0.1em;
+  color: #efe6d2;
+  background: rgba(6, 9, 10, 0.85);
+  border: 1px solid rgba(185, 196, 193, 0.6);
+  border-radius: 2px;
+}
+
+.fb-input[aria-invalid="true"] {
+  border-color: #e2b6ad;
+}
+
+.fb-call {
+  min-height: 48px;
+}
+
+.fb-input:focus-visible,
+.fb-call:focus-visible {
+  outline: 2px solid #d8e2df;
+  outline-offset: 3px;
+}
+
+.fb-call[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.fb-range,
+.fb-status {
+  margin: 0;
+  font-size: 15px;
+}
+
+.fb-status {
+  color: #e2b6ad;
+}

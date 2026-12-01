@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "topic": "people",
+  "contentVersion": "60568ebaf8b9",
+  "generatedAt": "2026-11-07T19:33:38.808Z",
+  "artifacts": [
+    {
+      "id": "wd-q9682",
+      "category": "people",
+      "title": "Elizabeth II",
+      "summary": "Elizabeth II (Elizabeth Alexandra Mary; 21 April 1926 – 8 September 2022) was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022. She was queen regnant of 32 sovereign states during her lifetime and was the monarch of 15 realms at her death. Her reign of 70 years and 214 days is the longest of any British monarch, the second-longest of any sovereign state, and the longest of any queen regnant in history.",
+      "quality": "verified",
+      "date": "2022-09-08",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-09-08"
+        },
+        {
+          "label": "Born",
+          "value": "1926"
+        },
+        {
+          "label": "Known as",
+          "value": "Queen of the United Kingdom from 1952 to 2022 (1926–2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Elizabeth II",
+          "rights": "Public domain · Donald McKague",
+          "source": {
+            "title": "File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AQueen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Elizabeth_II",
+      "sources": [
+        {
+          "title": "Wikidata Q9682",
+          "url": "https://www.wikidata.org/wiki/Q9682",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Elizabeth II – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q30487",
+      "category": "people",
+      "title": "Mikhail Gorbachev",
+      "summary": "Mikhail Sergeyevich Gorbachev (2 March 1931 – 30 August 2022) was a Soviet and Russian politician who was the last leader of the Soviet Union from 1985 until the country's dissolution in 1991. He served as General Secretary of the Communist Party from 1985, and additionally as head of state from 1988. Ideologically, he initially adhered to Marxism–Leninism, but moved towards social democracy by the early 1990s.",
+      "quality": "verified",
+      "date": "2022-08-30",
+      "country": "RU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-08-30"
+        },
+        {
+          "label": "Born",
+          "value": "1931"
+        },
+        {
+          "label": "Known as",
+          "value": "leader of the Soviet Union from 1985 to 1991 (1931–2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mikhail Gorbachev",
+          "rights": "CC BY-SA 3.0 · RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev.jpg : Vladimir Vyatkin / Владимир Вяткин derivative work: Jbarta",
+          "source": {
+            "title": "File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+      "sources": [
+        {
+          "title": "Wikidata Q30487",
+          "url": "https://www.wikidata.org/wiki/Q30487",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Mikhail Gorbachev – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q2494",
+      "category": "people",
+      "title": "Benedict XVI",
+      "summary": "Pope Benedict XVI (born Joseph Alois Ratzinger; 16 April 1927 – 31 December 2022) was the head of the Catholic Church and sovereign of the Vatican City from 2005 until his resignation in 2013. Following his resignation, he chose to be known as \"pope emeritus\", a title he held until his death on 31 December 2022. In addition to this, he was an important philosopher and theologian of the 20th and early 21st centuries.",
+      "quality": "verified",
+      "date": "2022-12-31",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-12-31"
+        },
+        {
+          "label": "Born",
+          "value": "1927"
+        },
+        {
+          "label": "Known as",
+          "value": "265 th pope of the Catholic Church (2005–2013)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Benedykt_XVI_%282010-10-17%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pope Benedict XVI",
+          "rights": "GFDL 1.2 · Kancelaria Prezydenta RP",
+          "source": {
+            "title": "File:Benedykt_XVI_(2010-10-17)_2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABenedykt_XVI_(2010-10-17)_2.jpg",
+            "publisher": "Wikimedia",
+            "license": "GFDL 1.2"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI",
+      "sources": [
+        {
+          "title": "Wikidata Q2494",
+          "url": "https://www.wikidata.org/wiki/Q2494",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Pope Benedict XVI – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q12897",
+      "category": "people",
+      "title": "Pelé",
+      "summary": "Edson Arantes do Nascimento (23 October 1940 – 29 December 2022), better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward. Widely regarded as one of the greatest players in history, he was among the most successful and popular sports figures of the 20th century. His 1,279 goals in 1,363 games, which includes exhibition games, is recognised as a Guinness World Record.",
+      "quality": "verified",
+      "date": "2022-12-29",
+      "country": "BR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-12-29"
+        },
+        {
+          "label": "Born",
+          "value": "1940"
+        },
+        {
+          "label": "Known as",
+          "value": "Brazilian footballer (1940–2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Pelé",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Pele_con_brasil_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APele_con_brasil_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "sources": [
+        {
+          "title": "Wikidata Q12897",
+          "url": "https://www.wikidata.org/wiki/Q12897",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Pelé – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q132345",
+      "category": "people",
+      "title": "Shinzō Abe",
+      "summary": "Shinzo Abe (21 September 1954 – 8 July 2022) was a Japanese statesman and politician who served as Prime Minister of Japan and President of the Liberal Democratic Party (LDP) from 2006 to 2007 and again from 2012 to 2020. He was the longest-serving prime minister in Japanese history, serving for nearly nine years in total. Abe was born in Tokyo into the prominent Satō–Kishi–Abe family, the son of LDP politician Shintaro Abe and grandson of prime minister Nobusuke Kishi.",
+      "quality": "verified",
+      "date": "2022-07-08",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-07-08"
+        },
+        {
+          "label": "Born",
+          "value": "1954"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime Minister of Japan from 2006–2007 and 2012–2020 (1954–2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shinz%C5%8D_Abe_20120501.jpg/960px-Shinz%C5%8D_Abe_20120501.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Shinzo Abe",
+          "rights": "CC BY 4.0 · Prime Minister of Japan Official",
+          "source": {
+            "title": "File:Shinzō_Abe_20120501.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AShinz%C5%8D_Abe_20120501.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Shinzo_Abe",
+      "sources": [
+        {
+          "title": "Wikidata Q132345",
+          "url": "https://www.wikidata.org/wiki/Q132345",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Shinzo Abe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shinzo_Abe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q174438",
+      "category": "people",
+      "title": "Madeleine Albright",
+      "summary": "Madeleine Jana Korbel Albright (born Marie Jana Körbelová; May 15, 1937 – March 23, 2022) was an American diplomat and political scientist who served as the 64th United States secretary of state under President Bill Clinton from 1997 to 2001. A member of the Democratic Party, she was the first woman to hold the position. Born in Prague, Czechoslovakia, Albright immigrated to the United States after the 1948 communist coup d'état when she was eleven years old.",
+      "quality": "verified",
+      "date": "2022-03-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-03-23"
+        },
+        {
+          "label": "Born",
+          "value": "1937"
+        },
+        {
+          "label": "Known as",
+          "value": "United States Secretary of State from 1997 to 2001"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Secalbright.jpg/960px-Secalbright.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Madeleine Albright",
+          "rights": "Public domain · United States Department of State",
+          "source": {
+            "title": "File:Secalbright.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASecalbright.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Madeleine_Albright",
+      "sources": [
+        {
+          "title": "Wikidata Q174438",
+          "url": "https://www.wikidata.org/wiki/Q174438",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Madeleine Albright – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Madeleine_Albright",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q104049",
+      "category": "people",
+      "title": "Sidney Poitier",
+      "summary": "Sidney Poitier ( PWAH-tyay; February 20, 1927 – January 6, 2022) was a Bahamian-American actor, film director, activist, and diplomat. In 1964, he was the first black male actor and first Bahamian to win the Academy Award for Best Actor. Among his other accolades are two competitive Golden Globe Awards, a BAFTA Award and a Grammy Award, in addition to nominations for two Emmy Awards and a Tony Award.",
+      "quality": "verified",
+      "date": "2022-01-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-01-06"
+        },
+        {
+          "label": "Born",
+          "value": "1927"
+        },
+        {
+          "label": "Known as",
+          "value": "Bahamian and American actor and diplomat (1927–2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sidney_Poitier_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Sidney Poitier",
+          "rights": "Public domain · Unknown photographer",
+          "source": {
+            "title": "File:Sidney_Poitier_1968.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASidney_Poitier_1968.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Sidney_Poitier",
+      "sources": [
+        {
+          "title": "Wikidata Q104049",
+          "url": "https://www.wikidata.org/wiki/Q104049",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Sidney Poitier – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sidney_Poitier",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q16597",
+      "category": "people",
+      "title": "Jiang Zemin",
+      "summary": "Jiang Zemin (17 August 1926 – 30 November 2022) was a Chinese politician who served as the general secretary of the Chinese Communist Party (CCP) and the fourth paramount leader of China from 1989 to 2002, as the chairman of the Central Military Commission from 1989 to 2004, and as the president of China from 1993 to 2003. He was the core leader of the third generation of Chinese leadership, one of four core leaders alongside Mao Zedong, Deng Xiaoping, and Xi Jinping. Born in Yangzhou, Jiangsu, Jiang grew up during the years of Japanese occupation.",
+      "quality": "verified",
+      "date": "2022-11-30",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-11-30"
+        },
+        {
+          "label": "Born",
+          "value": "1926"
+        },
+        {
+          "label": "Known as",
+          "value": "former General Secretary of the Chinese Communist Party (1926–2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/President_Jiang_Zemin_2002.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jiang Zemin",
+          "rights": "CC BY 4.0 · The Presidential Press and Information Office",
+          "source": {
+            "title": "File:President_Jiang_Zemin_2002.png",
+            "url": "https://commons.wikimedia.org/wiki/File%3APresident_Jiang_Zemin_2002.png",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jiang_Zemin",
+      "sources": [
+        {
+          "title": "Wikidata Q16597",
+          "url": "https://www.wikidata.org/wiki/Q16597",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Jiang Zemin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jiang_Zemin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q53001",
+      "category": "people",
+      "title": "Jean-Luc Godard",
+      "summary": "Jean-Luc Godard (3 December 1930 – 13 September 2022) was a French and Swiss film director, screenwriter, and film critic. He rose to prominence as a pioneer of the French New Wave film movement of the 1960s, alongside such filmmakers as François Truffaut, Agnès Varda, Éric Rohmer and Jacques Demy. He was arguably the most influential French filmmaker of the post-war era.",
+      "quality": "verified",
+      "date": "2022-09-13",
+      "country": "CH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-09-13"
+        },
+        {
+          "label": "Born",
+          "value": "1930"
+        },
+        {
+          "label": "Known as",
+          "value": "French and Swiss film director (1930–2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Jean-Luc_Godard_at_Berkeley%2C_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jean-Luc Godard",
+          "rights": "CC BY 2.0 · Gary Stevens",
+          "source": {
+            "title": "File:Jean-Luc_Godard_at_Berkeley,_1968.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJean-Luc_Godard_at_Berkeley%2C_1968.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jean-Luc_Godard",
+      "sources": [
+        {
+          "title": "Wikidata Q53001",
+          "url": "https://www.wikidata.org/wiki/Q53001",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Jean-Luc Godard – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean-Luc_Godard",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q34580",
+      "category": "people",
+      "title": "Ichirō Mizuki",
+      "summary": "Toshio Hayakawa (早川 俊夫, Hayakawa Toshio; January 7, 1948 – December 6, 2022), better known by his stage name Ichirou Mizuki (水木 一郎, Mizuki Ichirō), was a Japanese singer, lyricist, composer, voice actor and actor best known for his work on theme songs for anime and tokusatsu. For over 50 years, he had recorded over 1,200 songs for Japanese film, television, video and video games. He was referred to by fans and fellow performers alike as the Aniki (アニキ, \"big brother\") of the anison, or anime music genre.",
+      "quality": "verified",
+      "date": "2022-12-06",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-12-06"
+        },
+        {
+          "label": "Born",
+          "value": "1948"
+        },
+        {
+          "label": "Known as",
+          "value": "Japanese singer, voice actor (1948-2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Ichiro_Mizuki_20070706_Japan_Expo_03.jpg/960px-Ichiro_Mizuki_20070706_Japan_Expo_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ichirou Mizuki",
+          "rights": "CC BY-SA 3.0 · Georges Seguin ( Okki )",
+          "source": {
+            "title": "File:Ichiro_Mizuki_20070706_Japan_Expo_03.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIchiro_Mizuki_20070706_Japan_Expo_03.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ichirou_Mizuki",
+      "sources": [
+        {
+          "title": "Wikidata Q34580",
+          "url": "https://www.wikidata.org/wiki/Q34580",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Ichirou Mizuki – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ichirou_Mizuki",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q186316",
+      "category": "people",
+      "title": "Ayman al-Zawahiri",
+      "summary": "Ayman Mohammed Rabie al-Zawahiri (19 June 1951 – 31 July 2022) was an Egyptian-born pan-Islamist militant and physician who served as the second general emir of al-Qaeda from June 2011 until his death in July 2022. He is best known for being one of the main orchestrators of the September 11 attacks. Al-Zawahiri graduated from Cairo University with a degree in medicine and a master's degree in surgery and was a surgeon by profession.",
+      "quality": "verified",
+      "date": "2022-07-31",
+      "country": "EG",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-07-31"
+        },
+        {
+          "label": "Born",
+          "value": "1951"
+        },
+        {
+          "label": "Known as",
+          "value": "al-Qaeda terrorist leader (1951–2022), Muslim jurist and theologian (Sunni), surgeon"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hamid_Mir_interviewing_Osama_bin_Laden_and_Ayman_al-Zawahiri_2001_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ayman al-Zawahiri",
+          "rights": "CC BY-SA 3.0 · Hamid Mir",
+          "source": {
+            "title": "File:Hamid_Mir_interviewing_Osama_bin_Laden_and_Ayman_al-Zawahiri_2001_(3x4_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHamid_Mir_interviewing_Osama_bin_Laden_and_Ayman_al-Zawahiri_2001_(3x4_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ayman_al-Zawahiri",
+      "sources": [
+        {
+          "title": "Wikidata Q186316",
+          "url": "https://www.wikidata.org/wiki/Q186316",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Ayman al-Zawahiri – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ayman_al-Zawahiri",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q156347",
+      "category": "people",
+      "title": "Lata Mangeshkar",
+      "summary": "Lata Deenanath Mangeshkar (born Hemalata Deenanath Mangeshkar; 28 September 1929 – 6 February 2022) was an Indian playback singer and occasional music composer. She is considered to be one of the greatest and most influential singers of the Indian subcontinent. Her contribution to the Indian music industry in a career spanning eight decades gained her honorific titles such as the \"Queen of Melody\" and \"Voice of the Millennium\".",
+      "quality": "verified",
+      "date": "2022-02-06",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2022-02-06"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "Indian singer (1929–2022)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Lata_Mangeshkar_-_still_29065_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Lata Mangeshkar",
+          "rights": "CC BY 3.0 · Bollywood Hungama",
+          "source": {
+            "title": "File:Lata_Mangeshkar_-_still_29065_crop.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALata_Mangeshkar_-_still_29065_crop.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+      "sources": [
+        {
+          "title": "Wikidata Q156347",
+          "url": "https://www.wikidata.org/wiki/Q156347",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:34:13.451Z"
+        },
+        {
+          "title": "Lata Mangeshkar – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

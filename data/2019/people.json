@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2019,
+  "topic": "people",
+  "contentVersion": "6dfdda94de58",
+  "generatedAt": "2026-11-07T19:32:11.019Z",
+  "artifacts": [
+    {
+      "id": "wd-q10707",
+      "category": "people",
+      "title": "Robert Mugabe",
+      "summary": "Robert Gabriel Mugabe (21 February 1924 – 6 September 2019) was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017. He served as the country's first prime minister from 1980 to 1987 and as its second president from 1987 to 2017. He also led the Zimbabwe African National Union (ZANU) from 1975 to 1980 and then its successor political party, the ZANU – Patriotic Front (ZANU–PF), from 1980 to 2017.",
+      "quality": "verified",
+      "date": "2019-09-06",
+      "country": "ZW",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-09-06"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "2nd President of Zimbabwe from 1987 to 2017"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Robert_Mugabe_Official_Portrait_%284x5_cropped%29.jpg/960px-Robert_Mugabe_Official_Portrait_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Robert Mugabe",
+          "rights": "Public domain · Government of Zimbabwe, taken by Joseph Nyadzayo as Presidential Photographer",
+          "source": {
+            "title": "File:Robert_Mugabe_Official_Portrait_(4x5_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARobert_Mugabe_Official_Portrait_(4x5_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+      "sources": [
+        {
+          "title": "Wikidata Q10707",
+          "url": "https://www.wikidata.org/wiki/Q10707",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Robert Mugabe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q72334",
+      "category": "people",
+      "title": "Toni Morrison",
+      "summary": "Chloe Anthony Wofford \"Toni\" Morrison (born Chloe Ardelia Wofford; February 18, 1931 – August 5, 2019) was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+      "quality": "verified",
+      "date": "2019-08-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-08-05"
+        },
+        {
+          "label": "Born",
+          "value": "1931"
+        },
+        {
+          "label": "Known as",
+          "value": "African American novelist, essayist, and academic (1931–2019)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Toni_Morrison.jpg/960px-Toni_Morrison.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Toni Morrison",
+          "rights": "CC BY-SA 2.0 · John Mathew Smith ( celebrity-photos.com )",
+          "source": {
+            "title": "File:Toni_Morrison.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AToni_Morrison.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Toni_Morrison",
+      "sources": [
+        {
+          "title": "Wikidata Q72334",
+          "url": "https://www.wikidata.org/wiki/Q72334",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Toni Morrison – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Toni_Morrison",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q4631",
+      "category": "people",
+      "title": "Mohamed Morsi",
+      "summary": "Mohamed Mohamed Morsi Eissa Al-Ayyat (; Arabic: مُحَمَّد مُحَمَّد مُرْسِي عِيسَى العَيَّاط, romanized: Muḥammad Muḥammad Mursī ʿĪsā al-ʿAyyāṭ, IPA: [mæˈħæmmæd ˈmoɾsi ˈʕiːsæ (ʔe)l.ʕɑjˈjɑːtˤ]; 8 August 1951 – 17 June 2019) was an Egyptian politician, engineer, and professor who served as the fifth president of Egypt from 2012 to 2013, when General Abdel Fattah el-Sisi removed him from office in a coup d'état after protests in June. Affiliated with the Muslim Brotherhood organization, Morsi led the Freedom and Justice Party from 2011 to 2012. Morsi was born in El Adwah, Sharqia Governorate, before studying metallurgical engineering at Cairo University and then materials science at the University of Southern California.",
+      "quality": "verified",
+      "date": "2019-06-17",
+      "country": "EG",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-06-17"
+        },
+        {
+          "label": "Born",
+          "value": "1951"
+        },
+        {
+          "label": "Known as",
+          "value": "president of Egypt from 2012 to 2013"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mohamed_Morsi-05-2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mohamed Morsi",
+          "rights": "CC BY 3.0 br · Wilson Dias/ABr",
+          "source": {
+            "title": "File:Mohamed_Morsi-05-2013.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMohamed_Morsi-05-2013.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0 br"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mohamed_Morsi",
+      "sources": [
+        {
+          "title": "Wikidata Q4631",
+          "url": "https://www.wikidata.org/wiki/Q4631",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Mohamed Morsi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohamed_Morsi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q104372",
+      "category": "people",
+      "title": "Doris Day",
+      "summary": "Doris Day (born Doris Mary Anne Kappelhoff; April 3, 1922 – May 13, 2019) was an American actress and singer. With an entertainment career that spanned 75 years, Day was one of the most popular and acclaimed female singers of the 1940s and 1950s, with a parallel career as a leading actress in Hollywood films, where she became one of the biggest box-office stars of the 1960s. She was known for her on-screen girl next door image and her distinctive singing voice.",
+      "quality": "verified",
+      "date": "2019-05-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-05-13"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "American actress and singer (1922–2019)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/DorisDay-midnightlace-full.jpg/960px-DorisDay-midnightlace-full.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Doris Day",
+          "rights": "Public domain · Universal Pictures",
+          "source": {
+            "title": "File:DorisDay-midnightlace-full.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADorisDay-midnightlace-full.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Doris_Day",
+      "sources": [
+        {
+          "title": "Wikidata Q104372",
+          "url": "https://www.wikidata.org/wiki/Q104372",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Doris Day – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Doris_Day",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q46868",
+      "category": "people",
+      "title": "I. M. Pei",
+      "summary": "Ieoh Ming Pei (YOH ming PAY; pinyin: Bèi Yùmíng; April 26, 1917 – May 16, 2019) was a Chinese-American architect. Born in Guangzhou into a Chinese family, Pei drew inspiration at an early age from the garden villas at Suzhou, the traditional retreat of the scholar-gentry to which his family belonged. In 1935, he moved to the United States and enrolled in the University of Pennsylvania's architecture school, but quickly transferred to the Massachusetts Institute of Technology.",
+      "quality": "verified",
+      "date": "2019-05-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-05-16"
+        },
+        {
+          "label": "Born",
+          "value": "1917"
+        },
+        {
+          "label": "Known as",
+          "value": "Chinese-American architect (1917–2019)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_%2803124v%29_%28cropped%29.jpg/960px-Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_%2803124v%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "I. M. Pei",
+          "rights": "Public domain · Bernard Gotfryd",
+          "source": {
+            "title": "File:Itzhak_Perlman_with_I.M._Pei,_architect,_looking_at_model_of_NYC_Convention_Center_(03124v)_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AItzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_(03124v)_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/I._M._Pei",
+      "sources": [
+        {
+          "title": "Wikidata Q46868",
+          "url": "https://www.wikidata.org/wiki/Q46868",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "I. M. Pei – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/I._M._Pei",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q172840",
+      "category": "people",
+      "title": "Murray Gell-Mann",
+      "summary": "Murray Gell-Mann (September 15, 1929 – May 24, 2019) was an American theoretical physicist who played a preeminent role in the development of the theory of elementary particles. Gell-Mann introduced the concept of quarks as the fundamental building blocks of the strongly interacting particles, and the renormalization group as a foundational element of quantum field theory and statistical mechanics. He received the 1969 Nobel Prize in Physics for his contributions and discoveries concerning the classification of elementary particles and their interactions.",
+      "quality": "verified",
+      "date": "2019-05-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-05-24"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist (1929–2019)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_%28cropped%29.jpg/960px-Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Murray Gell-Mann",
+          "rights": "CC BY-SA 2.0 · World Economic Forum",
+          "source": {
+            "title": "File:Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMurray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Murray_Gell-Mann",
+      "sources": [
+        {
+          "title": "Wikidata Q172840",
+          "url": "https://www.wikidata.org/wiki/Q172840",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Murray Gell-Mann – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Murray_Gell-Mann",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q154269",
+      "category": "people",
+      "title": "Alexey Leonov",
+      "summary": "Alexei Arkhipovich Leonov (30 May 1934 – 11 October 2019) was a Soviet and Russian cosmonaut and aviator, Air Force major general, writer, and artist. On 18 March 1965, he became the first person to conduct a spacewalk, exiting the capsule during the Voskhod 2 mission for 12 minutes and 9 seconds. He was also selected to be the first Soviet person to land on the Moon although the project was eventually cancelled.",
+      "quality": "verified",
+      "date": "2019-10-11",
+      "country": "RU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-10-11"
+        },
+        {
+          "label": "Born",
+          "value": "1934"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet-Russian pilot and cosmonaut, first human to conduct a spacewalk (1934–2019)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Alexei_Leonov.jpg/960px-Alexei_Leonov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Alexei Leonov",
+          "rights": "Public domain · This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: S74-20824 .",
+          "source": {
+            "title": "File:Alexei_Leonov.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlexei_Leonov.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alexei_Leonov",
+      "sources": [
+        {
+          "title": "Wikidata Q154269",
+          "url": "https://www.wikidata.org/wiki/Q154269",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Alexei Leonov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexei_Leonov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q204487",
+      "category": "people",
+      "title": "Zine El Abidine Ben Ali",
+      "summary": "Zine El Abidine Ben Ali (3 September 1936 – 19 September 2019), commonly known as Ben Ali or Ezzine, was a Tunisian politician, military officer and dictator who served as the second president of Tunisia from 1987 to 2011. In that year, during the Tunisian revolution, he was overthrown and fled to Saudi Arabia. Ben Ali was appointed Prime Minister in October 1987.",
+      "quality": "verified",
+      "date": "2019-09-19",
+      "country": "TN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-09-19"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "Tunisian politician"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Zine_El_Abidine_Ben_Ali_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Zine El Abidine Ben Ali",
+          "rights": "CC BY 2.0 · No mention",
+          "source": {
+            "title": "File:Zine_El_Abidine_Ben_Ali_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AZine_El_Abidine_Ben_Ali_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zine_El_Abidine_Ben_Ali",
+      "sources": [
+        {
+          "title": "Wikidata Q204487",
+          "url": "https://www.wikidata.org/wiki/Q204487",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Zine El Abidine Ben Ali – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zine_El_Abidine_Ben_Ali",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76716",
+      "category": "people",
+      "title": "Karl Lagerfeld",
+      "summary": "Karl Otto Lagerfeld (10 September 1933 – 19 February 2019) was a German fashion designer, photographer, and creative director. Lagerfeld began his career in fashion in the 1950s, working for several top fashion houses including Balmain, Patou, and Chloé before joining Chanel in 1983. As the creative director of Chanel from 1983 until his death, he oversaw all aspects of the fashion house's creative output, from designing collections to photographing advertising campaigns and arranging store displays.",
+      "quality": "verified",
+      "date": "2019-02-19",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-02-19"
+        },
+        {
+          "label": "Born",
+          "value": "1933"
+        },
+        {
+          "label": "Known as",
+          "value": "German fashion designer (1933–2019)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fendi_store_opening_-_Karl_Lagerfeld_%2814091153382%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Karl Lagerfeld",
+          "rights": "CC BY-SA 2.0 · Christopher William Adach from Mexico",
+          "source": {
+            "title": "File:Fendi_store_opening_-_Karl_Lagerfeld_(14091153382)_crop.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFendi_store_opening_-_Karl_Lagerfeld_(14091153382)_crop.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Karl_Lagerfeld",
+      "sources": [
+        {
+          "title": "Wikidata Q76716",
+          "url": "https://www.wikidata.org/wiki/Q76716",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Karl Lagerfeld – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl_Lagerfeld",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q183279",
+      "category": "people",
+      "title": "Zhores Alferov",
+      "summary": "Zhores Ivanovich Alferov (15 March 1930 – 1 March 2019) was a Soviet and Russian physicist who contributed significantly to the creation of modern heterostructure physics and electronics. In 2000, Alferov shared the Nobel Prize in Physics for the development of the semiconductor heterojunction for optoelectronics. He also became a politician in his later life, serving in the State Duma as a member of the Communist Party from 1999.",
+      "quality": "verified",
+      "date": "2019-03-01",
+      "country": "RU",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-03-01"
+        },
+        {
+          "label": "Born",
+          "value": "1930"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet-Russian physicist (1930–2019)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Zhores_Alferov_April_2016.jpg/960px-Zhores_Alferov_April_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Zhores Alferov",
+          "rights": "CC BY 4.0 · Рустем Кадыров",
+          "source": {
+            "title": "File:Zhores_Alferov_April_2016.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AZhores_Alferov_April_2016.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zhores_Alferov",
+      "sources": [
+        {
+          "title": "Wikidata Q183279",
+          "url": "https://www.wikidata.org/wiki/Q183279",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Zhores Alferov – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zhores_Alferov",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q76156",
+      "category": "people",
+      "title": "B. J. Habibie",
+      "summary": "Bacharuddin Jusuf Habibie (25 June 1936 – 11 September 2019) was an Indonesian statesman, engineer, scientist and inventor who served as the third president of Indonesia from 1998 to 1999. A little over two months after his inauguration as the seventh vice president in March 1998, he succeeded Suharto, who resigned after 32 years in office, thereby being the country's first vice president to assume the presidency intra-term. Originating from Sulawesi with Bugis-Gorontalese and Javanese ancestry, his presidency was seen as a landmark and transition to the Reform era.",
+      "quality": "verified",
+      "date": "2019-09-11",
+      "country": "ID",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-09-11"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "3rd President of Indonesia (1998—1999) and 7th Vice President of Indonesia (1998)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/B._J._Habibie%2C_President_of_Indonesia_portrait.jpg/960px-B._J._Habibie%2C_President_of_Indonesia_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "B. J. Habibie",
+          "rights": "Public domain · Office of the Vice President The Republic of Indonesia",
+          "source": {
+            "title": "File:B._J._Habibie,_President_of_Indonesia_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AB._J._Habibie%2C_President_of_Indonesia_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/B._J._Habibie",
+      "sources": [
+        {
+          "title": "Wikidata Q76156",
+          "url": "https://www.wikidata.org/wiki/Q76156",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "B. J. Habibie – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/B._J._Habibie",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q78489",
+      "category": "people",
+      "title": "Niki Lauda",
+      "summary": "Andreas Nikolaus \"Niki\" Lauda (22 February 1949 – 20 May 2019) was an Austrian racing driver, motorsport executive, and aviation entrepreneur, who competed in Formula One from 1971 to 1979 and from 1982 to 1985. Lauda won three Formula One World Drivers' Championship titles and—at the time of his retirement—held the record for most podium finishes (54); he won 25 Grands Prix across 13 seasons, and remains the only driver to have won a World Drivers' Championship with both Ferrari and McLaren. Born and raised in Vienna, Lauda was the grandson of local industrialist Hans Lauda.",
+      "quality": "verified",
+      "date": "2019-05-20",
+      "country": "AT",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2019-05-20"
+        },
+        {
+          "label": "Born",
+          "value": "1949"
+        },
+        {
+          "label": "Known as",
+          "value": "Austrian former Formula 1 driver (1949–2019)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lauda_at_1982_Dutch_Grand_Prix.jpg/960px-Lauda_at_1982_Dutch_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Niki Lauda",
+          "rights": "CC0 · Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2315",
+          "source": {
+            "title": "File:Lauda_at_1982_Dutch_Grand_Prix.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALauda_at_1982_Dutch_Grand_Prix.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Niki_Lauda",
+      "sources": [
+        {
+          "title": "Wikidata Q78489",
+          "url": "https://www.wikidata.org/wiki/Q78489",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:20.613Z"
+        },
+        {
+          "title": "Niki Lauda – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Niki_Lauda",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

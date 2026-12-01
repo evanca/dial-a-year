@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "year": 2017,
+  "topic": "people",
+  "contentVersion": "0ff310f94336",
+  "generatedAt": "2026-11-07T19:30:51.312Z",
+  "artifacts": [
+    {
+      "id": "wd-q2518",
+      "category": "people",
+      "title": "Helmut Kohl",
+      "summary": "Helmut Josef Michael Kohl (3 April 1930 – 16 June 2017) was a German politician who served as chancellor of Germany from 1982 to 1998. He was leader of the Christian Democratic Union (CDU) from 1973 to 1998 and oversaw the end of the Cold War, German reunification, and the creation of the European Union (EU). Kohl's 16-year tenure is the longest in German post-war history, lasting just nine days longer than Angela Merkel's tenure, and is the longest for any elected chancellor of Germany.",
+      "quality": "verified",
+      "date": "2017-06-16",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-06-16"
+        },
+        {
+          "label": "Born",
+          "value": "1930"
+        },
+        {
+          "label": "Known as",
+          "value": "Chancellor of West Germany and reunified Germany (1982–1998)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Helmut_Kohl_%281996%29_cropped_%282%29.jpg/960px-Helmut_Kohl_%281996%29_cropped_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Helmut Kohl",
+          "rights": "CC BY 4.0 · Christian Lambiotte",
+          "source": {
+            "title": "File:Helmut_Kohl_(1996)_cropped_(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHelmut_Kohl_(1996)_cropped_(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Helmut_Kohl",
+      "sources": [
+        {
+          "title": "Wikidata Q2518",
+          "url": "https://www.wikidata.org/wiki/Q2518",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Helmut Kohl – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Helmut_Kohl",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q41617",
+      "category": "people",
+      "title": "Liu Xiaobo",
+      "summary": "Liu Xiaobo (pinyin: Liú Xiǎobō; 28 December 1955 – 13 July 2017) was a Chinese literary critic, human rights activist, philosopher and Nobel Peace Prize laureate who called for political reforms and was involved in campaigns to end Chinese Communist Party one-party rule in China. He was arrested numerous times, and was described as China's most prominent dissident and the country's most famous political prisoner. On 26 June 2017, he was granted medical parole after being diagnosed with liver cancer; he died a few weeks later on 13 July 2017.",
+      "quality": "verified",
+      "date": "2017-07-13",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-07-13"
+        },
+        {
+          "label": "Born",
+          "value": "1955"
+        },
+        {
+          "label": "Known as",
+          "value": "Chinese literary critic, writer, professor, and human rights activist (1955–2017)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Liu_Xiaobo",
+      "sources": [
+        {
+          "title": "Wikidata Q41617",
+          "url": "https://www.wikidata.org/wiki/Q41617",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Liu Xiaobo – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Liu_Xiaobo",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q5921",
+      "category": "people",
+      "title": "Chuck Berry",
+      "summary": "Charles Edward Anderson Berry (October 18, 1926 – March 18, 2017) was an American guitarist, singer, and songwriter who was one of the pioneers of rock and roll. Nicknamed the \"Father of Rock and Roll\", he refined and developed rhythm and blues into the major elements that made rock and roll distinctive with songs such as \"Maybellene\" (1955), \"Roll Over Beethoven\" (1956), \"Rock and Roll Music\" (1957), and \"Johnny B. Goode\" (1958). Writing lyrics that focused on teenage life, consumerism, and music itself, and developing a music style that included guitar solos and showmanship, Berry was a major influence on subsequent rock music.",
+      "quality": "verified",
+      "date": "2017-03-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-03-18"
+        },
+        {
+          "label": "Born",
+          "value": "1926"
+        },
+        {
+          "label": "Known as",
+          "value": "American musician (1926–2017)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chuck_Berry_1957.jpg/960px-Chuck_Berry_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Chuck Berry",
+          "rights": "Public domain · Universal Attractions (management)",
+          "source": {
+            "title": "File:Chuck_Berry_1957.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AChuck_Berry_1957.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Chuck_Berry",
+      "sources": [
+        {
+          "title": "Wikidata Q5921",
+          "url": "https://www.wikidata.org/wiki/Q5921",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Chuck Berry – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chuck_Berry",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q19198",
+      "category": "people",
+      "title": "Chester Bennington",
+      "summary": "Chester Charles Bennington (March 20, 1976 – July 20, 2017) was an American singer and songwriter. He was best known as the lead vocalist of the American rock band Linkin Park. He was also the lead vocalist of Grey Daze, Dead by Sunrise, and Stone Temple Pilots at various points in his career.",
+      "quality": "verified",
+      "date": "2017-07-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-07-20"
+        },
+        {
+          "label": "Born",
+          "value": "1976"
+        },
+        {
+          "label": "Known as",
+          "value": "American singer, songwriter and musician (1976–2017)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Linkin_Park-Rock_im_Park_2014-_by_2eight_3SC0327.jpg/960px-Linkin_Park-Rock_im_Park_2014-_by_2eight_3SC0327.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Chester Bennington",
+          "rights": "CC BY-SA 3.0 · Stefan Brending ( 2eight )",
+          "source": {
+            "title": "File:Linkin_Park-Rock_im_Park_2014-_by_2eight_3SC0327.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALinkin_Park-Rock_im_Park_2014-_by_2eight_3SC0327.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Chester_Bennington",
+      "sources": [
+        {
+          "title": "Wikidata Q19198",
+          "url": "https://www.wikidata.org/wiki/Q19198",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Chester Bennington – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chester_Bennington",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q134333",
+      "category": "people",
+      "title": "Roger Moore",
+      "summary": "Sir Roger George Moore (14 October 1927 – 23 May 2017) was an English actor. He was the third actor to portray Ian Fleming's fictional secret agent James Bond in the Eon Productions/MGM Studios film series, playing the character in seven feature films: Live and Let Die (1973), The Man with the Golden Gun (1974), The Spy Who Loved Me (1977), Moonraker (1979), For Your Eyes Only (1981), Octopussy (1983) and A View to a Kill (1985). Moore's seven appearances as Bond are the most of any actor in the Eon-produced entries.",
+      "quality": "verified",
+      "date": "2017-05-23",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-05-23"
+        },
+        {
+          "label": "Born",
+          "value": "1927"
+        },
+        {
+          "label": "Known as",
+          "value": "English actor (1927–2017)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sir_Roger_Moore_3_b.jpg/960px-Sir_Roger_Moore_3_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Roger Moore",
+          "rights": "CC BY-SA 3.0 · Allan warren",
+          "source": {
+            "title": "File:Sir_Roger_Moore_3_b.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASir_Roger_Moore_3_b.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Roger_Moore",
+      "sources": [
+        {
+          "title": "Wikidata Q134333",
+          "url": "https://www.wikidata.org/wiki/Q134333",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Roger Moore – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roger_Moore",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1771279",
+      "category": "people",
+      "title": "Maryam Mirzakhani",
+      "summary": "Maryam Mirzakhani (12 May 1977 – 14 July 2017) was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology. In 2014, she was awarded the Fields Medal for her work in \"the dynamics and geometry of Riemann surfaces and their moduli spaces\", becoming the first woman and the first Iranian citizen to win the prize.",
+      "quality": "verified",
+      "date": "2017-07-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-07-14"
+        },
+        {
+          "label": "Born",
+          "value": "1977"
+        },
+        {
+          "label": "Known as",
+          "value": "Iranian mathematician (1977–2017)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+      "sources": [
+        {
+          "title": "Wikidata Q1771279",
+          "url": "https://www.wikidata.org/wiki/Q1771279",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Maryam Mirzakhani – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q132701",
+      "category": "people",
+      "title": "Derek Walcott",
+      "summary": "Sir Derek Alton Walcott (23 January 1930 – 17 March 2017) was a Saint Lucian poet and playwright. He received the 1992 Nobel Prize in Literature. His works include the Homeric epic poem Omeros (1990), which many critics view \"as Walcott's major achievement.\" In addition to winning the Nobel Prize, Walcott received many literary awards over the course of his career, including the Guinness Award for Poetry in 1961 for his poem \"A Sea-Chantey\", the WH Smith Literary Award, an Obie Award in 1971 for his play Dream on Monkey Mountain, a MacArthur Foundation \"genius\" award, a Royal Society of Literature Award, the Queen's Medal for Poetry, the inaugural OCM Bocas Prize for Caribbean Literature, the 2010 T. S. Eliot Prize for his book of poetry White Egrets and the Griffin Trust For Excellence in Poetry Lifetime Recognition Award in 2015.",
+      "quality": "verified",
+      "date": "2017-03-17",
+      "country": "LC",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-03-17"
+        },
+        {
+          "label": "Born",
+          "value": "1930"
+        },
+        {
+          "label": "Known as",
+          "value": "Saint Lucian–Trinidadian poet and playwright (1930–2017)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Derek_Walcott.jpg/960px-Derek_Walcott.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Derek Walcott",
+          "rights": "CC BY-SA 3.0 · Bert Nienhuis",
+          "source": {
+            "title": "File:Derek_Walcott.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADerek_Walcott.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Derek_Walcott",
+      "sources": [
+        {
+          "title": "Wikidata Q132701",
+          "url": "https://www.wikidata.org/wiki/Q132701",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Derek Walcott – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Derek_Walcott",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q294641",
+      "category": "people",
+      "title": "Martin Landau",
+      "summary": "Martin James Landau (June 20, 1928 – July 15, 2017) was an American actor. His career began in the late 1950s, with early film appearances including a supporting role in Alfred Hitchcock's North by Northwest (1959). His career breakthrough came with leading roles in the television series Mission: Impossible (1966–1969) and Space: 1999 (1975–1977).",
+      "quality": "verified",
+      "date": "2017-07-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-07-15"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "American actor (1928–2017)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Landau-2823_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Martin Landau",
+          "rights": "CC BY 2.0 · Los Angeles County Arboretum",
+          "source": {
+            "title": "File:Landau-2823_(Cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ALandau-2823_(Cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Martin_Landau",
+      "sources": [
+        {
+          "title": "Wikidata Q294641",
+          "url": "https://www.wikidata.org/wiki/Q294641",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Martin Landau – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Landau",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q294927",
+      "category": "people",
+      "title": "Jerry Lewis",
+      "summary": "Jerry Lewis (born Joseph Levitch; March 16, 1926 – August 20, 2017) was an American comedian, actor, singer, filmmaker and humanitarian. Known as \"The King of Comedy\", \"The Total Filmmaker\" and in France as \"Le Roi du Crazy\" across his seven-decade career, Lewis was regarded as one of the greatest comedians of the 20th century. Rising to prominence with singer Dean Martin, billed as Martin and Lewis, in 1946, the two did a series of sixteen buddy-comedy films, their televised run on The Colgate Comedy Hour, live stage performances, guest spots on other shows and a radio series until their split in 1956.",
+      "quality": "verified",
+      "date": "2017-08-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-08-20"
+        },
+        {
+          "label": "Born",
+          "value": "1926"
+        },
+        {
+          "label": "Known as",
+          "value": "American comedian, actor and film director (1926–2017)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Jerry_Lewis_%28Paramount_photo_by_Bud_Fraker%29.jpg/960px-Jerry_Lewis_%28Paramount_photo_by_Bud_Fraker%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Jerry Lewis",
+          "rights": "Public domain · According to Bonhams, the reverse side was stamped with \" Paramount Photo by Bud Fraker\". According to mptvimages.com , Fraker was born in 1916, died in 2002, and worked as Director of Still Photography at Columbia and later Paramount.",
+          "source": {
+            "title": "File:Jerry_Lewis_(Paramount_photo_by_Bud_Fraker).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJerry_Lewis_(Paramount_photo_by_Bud_Fraker).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jerry_Lewis",
+      "sources": [
+        {
+          "title": "Wikidata Q294927",
+          "url": "https://www.wikidata.org/wiki/Q294927",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Jerry Lewis – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Lewis",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q483672",
+      "category": "people",
+      "title": "Ali Abdullah Saleh",
+      "summary": "Ali Abdullah Saleh (21 March 1947 – 4 December 2017) was a Yemeni military officer and politician who served as the first president of the Republic of Yemen from the Yemeni unification in 1990 until his resignation in 2012, following the Yemeni revolution. Previously, he had served as the fifth and last President of the Yemen Arab Republic (North Yemen), from July 1978 to 22 May 1990, after the assassination of President Ahmad al-Ghashmi. al-Ghashmi had earlier appointed Saleh as military governor in Taiz.",
+      "quality": "verified",
+      "date": "2017-12-04",
+      "country": "YE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-12-04"
+        },
+        {
+          "label": "Born",
+          "value": "1947"
+        },
+        {
+          "label": "Known as",
+          "value": "President of North Yemen (1978–1990) and Yemen (1990–2012)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Nicole_Fontaine_and_Ali_Abdullah_Saleh%2C_2000_%281%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Ali Abdullah Saleh",
+          "rights": "European Parliament · European Union",
+          "source": {
+            "title": "File:Nicole_Fontaine_and_Ali_Abdullah_Saleh,_2000_(1)_(cropped2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ANicole_Fontaine_and_Ali_Abdullah_Saleh%2C_2000_(1)_(cropped2).jpg",
+            "publisher": "Wikimedia",
+            "license": "European Parliament"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ali_Abdullah_Saleh",
+      "sources": [
+        {
+          "title": "Wikidata Q483672",
+          "url": "https://www.wikidata.org/wiki/Q483672",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Ali Abdullah Saleh – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ali_Abdullah_Saleh",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q186111",
+      "category": "people",
+      "title": "Akbar Hashemi Rafsanjani",
+      "summary": "Ali Akbar Hashemi Bahramani Rafsanjani (né Bahramani; 25 August 1934 – 8 January 2017) was an Iranian Shia cleric and politician who was the president of Iran from 1989 to 1997. One of the founding fathers of the Islamic Republic of Iran, Rafsanjani was the head of the Assembly of Experts from 2007 until 2011 when he decided not to nominate himself for the post. He was also the chairman of the Expediency Discernment Council.",
+      "quality": "verified",
+      "date": "2017-01-08",
+      "country": "IR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-01-08"
+        },
+        {
+          "label": "Born",
+          "value": "1934"
+        },
+        {
+          "label": "Known as",
+          "value": "Iranian politician (1934–2017)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Akbar_Hashemi_Rafsanjani_by_Fars_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Akbar Hashemi Rafsanjani",
+          "rights": "CC BY 4.0 · Fars News Agency",
+          "source": {
+            "title": "File:Akbar_Hashemi_Rafsanjani_by_Fars_01_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAkbar_Hashemi_Rafsanjani_by_Fars_01_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Akbar_Hashemi_Rafsanjani",
+      "sources": [
+        {
+          "title": "Wikidata Q186111",
+          "url": "https://www.wikidata.org/wiki/Q186111",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Akbar Hashemi Rafsanjani – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Akbar_Hashemi_Rafsanjani",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q188128",
+      "category": "people",
+      "title": "Alexei Abrikosov",
+      "summary": "Alexei Alexeyevich Abrikosov (June 25, 1928 – March 29, 2017) was a Russian-American theoretical physicist whose main contributions are in the field of condensed matter physics. He was the co-recipient of the 2003 Nobel Prize in Physics, with Vitaly Ginzburg and Anthony James Leggett, for theories about how matter can behave at extremely low temperatures.",
+      "quality": "verified",
+      "date": "2017-03-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2017-03-29"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "Soviet, Russian and American theoretical physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/AA_Abrikosov_ANL1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Alexei Abrikosov (physicist)",
+          "rights": "Public domain · AA_Abrikosov_and_VL_Ginzburg_ANL.jpg : ANL.gov derivative work: Materialscientist",
+          "source": {
+            "title": "File:AA_Abrikosov_ANL1.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAA_Abrikosov_ANL1.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alexei_Abrikosov_(physicist)",
+      "sources": [
+        {
+          "title": "Wikidata Q188128",
+          "url": "https://www.wikidata.org/wiki/Q188128",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:31:42.840Z"
+        },
+        {
+          "title": "Alexei Abrikosov (physicist) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexei_Abrikosov_(physicist)",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

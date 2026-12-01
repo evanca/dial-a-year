@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "year": 1965,
+  "topic": "news",
+  "contentVersion": "42314f353a9b",
+  "generatedAt": "2026-11-07T19:14:39.471Z",
+  "artifacts": [
+    {
+      "id": "hl-1965-678ec986e6",
+      "category": "news",
+      "title": "State Funeral of Sir Winston Churchill Takes Place in London",
+      "summary": "The state funeral of Sir Winston Churchill takes place in London with the largest assembly of dignitaries in the world until the 2005 funeral of Pope John Paul II.",
+      "quality": "verified",
+      "date": "1965-01-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-01-30"
+        },
+        {
+          "label": "Byline",
+          "value": "January 30, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "Death and state funeral of Winston Churchill"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Winston_Churchill",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        },
+        {
+          "title": "Wikidata Q60766993",
+          "url": "https://www.wikidata.org/wiki/Q60766993",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-e5d4f570b0",
+      "category": "news",
+      "title": "Malcolm X Gunned Down While Giving a Speech at the Audubon Ballroom",
+      "summary": "Malcolm X is gunned down while giving a speech at the Audubon Ballroom in Harlem.",
+      "quality": "verified",
+      "date": "1965-02-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-02-21"
+        },
+        {
+          "label": "Byline",
+          "value": "February 21, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "Assassination of Malcolm X"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Assassination_of_Malcolm_X",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        },
+        {
+          "title": "Wikidata Q10858954",
+          "url": "https://www.wikidata.org/wiki/Q10858954",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-4fd0206435",
+      "category": "news",
+      "title": "Cosmonaut Alexei Leonov Leaves His Voskhod 2 Spacecraft for 12 Minutes",
+      "summary": "Cosmonaut Alexei Leonov leaves his Voskhod 2 spacecraft for 12 minutes, becoming the first person to walk in space.",
+      "quality": "verified",
+      "date": "1965-03-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-03-18"
+        },
+        {
+          "label": "Byline",
+          "value": "March 18, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "Voskhod 2"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Voskhod_2",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        },
+        {
+          "title": "Wikidata Q722791",
+          "url": "https://www.wikidata.org/wiki/Q722791",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-2380421bef",
+      "category": "news",
+      "title": "The Intelsat I Communications Satellite Launched",
+      "summary": "The Intelsat I (\"Early Bird\") communications satellite is launched. It becomes operational May 2 and is placed in commercial service in June.",
+      "quality": "single-source",
+      "date": "1965-04-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-04-06"
+        },
+        {
+          "label": "Byline",
+          "value": "April 6, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "Intelsat I"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Intelsat_I",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-5e2e2bfb6e",
+      "category": "news",
+      "title": "U.S. Spacecraft Mariner 4 Flies by Mars",
+      "summary": "U.S. spacecraft Mariner 4 flies by Mars, becoming the first spacecraft to return images from the Red Planet.",
+      "quality": "single-source",
+      "date": "1965-07-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-07-14"
+        },
+        {
+          "label": "Byline",
+          "value": "July 14, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "Mars"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mars",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-6099f24b9b",
+      "category": "news",
+      "title": "NASA Launches Gemini 5 on the First 1-week Space Flight",
+      "summary": "NASA launches Gemini 5 (Gordon Cooper, Pete Conrad) on the first 1-week space flight, as well as the first test of fuel cells for electrical power on such a mission.",
+      "quality": "single-source",
+      "date": "1965-08-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-08-21"
+        },
+        {
+          "label": "Byline",
+          "value": "August 21, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "Gemini 5"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gemini_5",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-35c028c6d7",
+      "category": "news",
+      "title": "The Indonesian Army Crushes an Alleged Communist Coup Attempt",
+      "summary": "The Indonesian army, led by General Suharto, crushes an alleged communist coup attempt (see Transition to the New Order and 30 September Movement).",
+      "quality": "verified",
+      "date": "1965-09-30",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-09-30"
+        },
+        {
+          "label": "Byline",
+          "value": "September 30, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "30 September Movement"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/30_September_Movement",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        },
+        {
+          "title": "Wikidata Q1643006",
+          "url": "https://www.wikidata.org/wiki/Q1643006",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-8052e8e032",
+      "category": "news",
+      "title": "The University of California, Irvine Opens Its Doors",
+      "summary": "The University of California, Irvine opens its doors.",
+      "quality": "verified",
+      "date": "1965-10-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-10-04"
+        },
+        {
+          "label": "Byline",
+          "value": "October 4, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "University of California, Irvine"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/University_of_California%2C_Irvine",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        },
+        {
+          "title": "Wikidata Q868421",
+          "url": "https://www.wikidata.org/wiki/Q868421",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-b7e538ec6e",
+      "category": "news",
+      "title": "A UN Security Council Resolution Recommends that Other Countries Not Recognize Independent Rhodesia",
+      "summary": "A UN Security Council resolution (voted 10–0) recommends that other countries not recognize independent Rhodesia.",
+      "quality": "single-source",
+      "date": "1965-11-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-11-12"
+        },
+        {
+          "label": "Byline",
+          "value": "November 12, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "United Nations Security Council Resolution 216"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_216",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1965-dc63d7c285",
+      "category": "news",
+      "title": "Gemini 6 and Gemini 7 Perform the First Controlled Rendezvous in Earth Orbit",
+      "summary": "Gemini 6 and Gemini 7 perform the first controlled rendezvous in Earth orbit.",
+      "quality": "single-source",
+      "date": "1965-12-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-12-15"
+        },
+        {
+          "label": "Byline",
+          "value": "December 15, 1965 · Wikipedia, events of 1965"
+        },
+        {
+          "label": "About",
+          "value": "Gemini 7"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gemini_7",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    }
+  ]
+}

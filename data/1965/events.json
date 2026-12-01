@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "year": 1965,
+  "topic": "events",
+  "contentVersion": "9bad01163934",
+  "generatedAt": "2026-11-07T19:14:39.471Z",
+  "artifacts": [
+    {
+      "id": "wp-1965-d59c4059ce",
+      "category": "events",
+      "title": "The maple leaf is adopted as the flag of Canada, replacing the Canadian Red Ensign flag.",
+      "summary": "The maple leaf is adopted as the flag of Canada, replacing the Canadian Red Ensign flag.",
+      "quality": "single-source",
+      "date": "1965-02-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-02-15"
+        },
+        {
+          "label": "About",
+          "value": "Flag of Canada"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/960px-Flag_of_Canada_%28Pantone%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Flag of Canada",
+          "rights": "Public domain · Original: George F. G. Stanley Modified by: The original uploader was Illegitimate Barrister at Wikimedia Commons . The current SVG encoding is a rewrite performed by MapGrid .",
+          "source": {
+            "title": "File:Flag_of_Canada_(Pantone).svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_Canada_(Pantone).svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Flag_of_Canada",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-02bb7a50b3",
+      "category": "events",
+      "title": "The Gambia becomes independent from the United Kingdom.",
+      "summary": "The Gambia becomes independent from the United Kingdom.",
+      "quality": "single-source",
+      "date": "1965-02-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-02-18"
+        },
+        {
+          "label": "About",
+          "value": "The Gambia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Gambia",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-6e0c581489",
+      "category": "events",
+      "title": "\"Poupée de cire, poupée de son\", sung by France Gall (music and lyrics by Serge Gainsbourg), wins the Eurovision Song Contest 1965…",
+      "summary": "\"Poupée de cire, poupée de son\", sung by France Gall (music and lyrics by Serge Gainsbourg), wins the Eurovision Song Contest 1965 (staged in Naples) for Luxembourg.",
+      "quality": "verified",
+      "date": "1965-03-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-03-20"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 1965"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESC_1965_Map_2.svg/960px-ESC_1965_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 1965",
+          "rights": "CC0 · Sims2aholic8",
+          "source": {
+            "title": "File:ESC_1965_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_1965_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1965",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        },
+        {
+          "title": "Wikidata Q203975",
+          "url": "https://www.wikidata.org/wiki/Q203975",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-89bde58fb1",
+      "category": "events",
+      "title": "The Indo-Pakistani War of 1965 begins.",
+      "summary": "The Indo-Pakistani War of 1965 begins.",
+      "quality": "partial",
+      "date": "1965-03-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-03-20"
+        },
+        {
+          "label": "About",
+          "value": "India–Pakistan war of 1965"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/1965_Indo-Pak_War_DestroyedShermanTank.jpg/960px-1965_Indo-Pak_War_DestroyedShermanTank.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "India–Pakistan war of 1965",
+          "rights": "Public domain · Abhinayrathore at English Wikipedia",
+          "source": {
+            "title": "File:1965_Indo-Pak_War_DestroyedShermanTank.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3A1965_Indo-Pak_War_DestroyedShermanTank.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1965",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        },
+        {
+          "title": "Wikidata Q233583",
+          "url": "https://www.wikidata.org/wiki/Q233583",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-1396878372",
+      "category": "events",
+      "title": "At the 37th Academy Awards, My Fair Lady wins 8 Academy Awards, including Best Picture and Best Director.",
+      "summary": "At the 37th Academy Awards, My Fair Lady wins 8 Academy Awards, including Best Picture and Best Director. Rex Harrison wins an Oscar for Best Actor. Mary Poppins takes home 5 Oscars. Julie Andrews wins an Academy Award for Best Actress for her performance in the title role. Sherman Brothers receives 2 Oscars including Best Song, \"Chim Chim Cher-ee\".",
+      "quality": "verified",
+      "date": "1965-04-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-04-05"
+        },
+        {
+          "label": "About",
+          "value": "37th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/37th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        },
+        {
+          "title": "Wikidata Q917138",
+          "url": "https://www.wikidata.org/wiki/Q917138",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-c853d864f8",
+      "category": "events",
+      "title": "Pianist Vladimir Horowitz returns to the stage after a 12-year absence, performing a legendary concert in Carnegie Hall in New York.",
+      "summary": "Pianist Vladimir Horowitz returns to the stage after a 12-year absence, performing a legendary concert in Carnegie Hall in New York.",
+      "quality": "single-source",
+      "date": "1965-05-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-05-09"
+        },
+        {
+          "label": "About",
+          "value": "Vladimir Horowitz"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/HorowitzBain.jpg/960px-HorowitzBain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Vladimir Horowitz",
+          "rights": "Public domain · Bain News Service",
+          "source": {
+            "title": "File:HorowitzBain.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHorowitzBain.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Vladimir_Horowitz",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-6ce2df673a",
+      "category": "events",
+      "title": "Tunku Abdul Rahman, Prime Minister of Malaysia, recommends the expulsion of Singapore from the Federation of Malaysia…",
+      "summary": "Tunku Abdul Rahman, Prime Minister of Malaysia, recommends the expulsion of Singapore from the Federation of Malaysia following a deterioration of PAP–UMNO relations, negotiating its separation with Lee Kuan Yew, Prime Minister of Singapore.",
+      "quality": "single-source",
+      "date": "1965-08-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-08-07"
+        },
+        {
+          "label": "About",
+          "value": "Singapore"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Singapore",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-e8631dfa7f",
+      "category": "events",
+      "title": "|August 15]] – The Beatles performed at Shea Stadium in New York City, making the first stadium concert in the US.",
+      "summary": "|August 15]] – The Beatles performed at Shea Stadium in New York City, making the first stadium concert in the US.",
+      "quality": "single-source",
+      "date": "1965-08-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-08-11"
+        },
+        {
+          "label": "About",
+          "value": "The Beatles"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Beatles",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-31e7f0db2a",
+      "category": "events",
+      "title": "Prime minister Ian Smith of Rhodesia and Arthur Bottomley of the Commonwealth of Nations begin negotiations in London.",
+      "summary": "Prime minister Ian Smith of Rhodesia and Arthur Bottomley of the Commonwealth of Nations begin negotiations in London.",
+      "quality": "single-source",
+      "date": "1965-10-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-10-04"
+        },
+        {
+          "label": "About",
+          "value": "Rhodesia"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rhodesia",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-23880115e8",
+      "category": "events",
+      "title": "The International Olympic Committee admits East Germany as a member.",
+      "summary": "The International Olympic Committee admits East Germany as a member.",
+      "quality": "single-source",
+      "date": "1965-10-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-10-08"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Flag_of_the_German_Democratic_Republic.svg/960px-Flag_of_the_German_Democratic_Republic.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "East Germany",
+          "rights": "Public domain · Deutsche Demokratische Republik Flaggenentwurf: Fritz Behrendt",
+          "source": {
+            "title": "File:Flag_of_the_German_Democratic_Republic.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_German_Democratic_Republic.svg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-751be5acbd",
+      "category": "events",
+      "title": "Venera program: The Soviet Union launches the Venera 3 space probe from Baikonur…",
+      "summary": "Venera program: The Soviet Union launches the Venera 3 space probe from Baikonur, Kazakhstan toward Venus (on March 1, 1966, it becomes the first spacecraft to reach the surface of another planet).",
+      "quality": "single-source",
+      "date": "1965-11-16",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-11-16"
+        },
+        {
+          "label": "About",
+          "value": "Venera 3"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Venera_3",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1965-f3a92bc9aa",
+      "category": "events",
+      "title": "A new 1-hour German-American production of the ballet The Nutcracker, with an international cast that includes Edward Villella…",
+      "summary": "A new 1-hour German-American production of the ballet The Nutcracker, with an international cast that includes Edward Villella in the title role, makes its U.S. television debut. It is repeated annually by CBS over the next 3 years but after that is virtually forgotten until issued on DVD in 2009 by Warner Archive.",
+      "quality": "single-source",
+      "date": "1965-12-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1965-12-21"
+        },
+        {
+          "label": "About",
+          "value": "The Nutcracker"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Nutcracker",
+      "sources": [
+        {
+          "title": "1965 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1965",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:14:40.449Z"
+        }
+      ]
+    }
+  ]
+}

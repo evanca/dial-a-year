@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "year": 1998,
+  "topic": "events",
+  "contentVersion": "36a5619dd95b",
+  "generatedAt": "2026-11-07T19:24:45.763Z",
+  "artifacts": [
+    {
+      "id": "wp-1998-e495cfcd40",
+      "category": "events",
+      "title": "The Lunar Prospector spacecraft is launched into orbit around the Moon, and later finds evidence for frozen water…",
+      "summary": "The Lunar Prospector spacecraft is launched into orbit around the Moon, and later finds evidence for frozen water, in soil in permanently shadowed craters near the Moon's poles.",
+      "quality": "single-source",
+      "date": "1998-01-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-01-06"
+        },
+        {
+          "label": "About",
+          "value": "Lunar Prospector"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lunar_Prospector",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-e59c674d0c",
+      "category": "events",
+      "title": "The 1998 Winter Olympics are held in Nagano, Japan.",
+      "summary": "The 1998 Winter Olympics are held in Nagano, Japan.",
+      "quality": "verified",
+      "date": "1998-02-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-02-07"
+        },
+        {
+          "label": "About",
+          "value": "1998 Winter Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1998_Winter_Olympics",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q9664",
+          "url": "https://www.wikidata.org/wiki/Q9664",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-6450adf2e7",
+      "category": "events",
+      "title": "The 70th Academy Awards ceremony, hosted for the 6th time by Billy Crystal, is held at the Shrine Auditorium in Los Angeles, California.",
+      "summary": "The 70th Academy Awards ceremony, hosted for the 6th time by Billy Crystal, is held at the Shrine Auditorium in Los Angeles, California. Titanic wins 11 Oscars including Best Picture.",
+      "quality": "verified",
+      "date": "1998-03-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-03-23"
+        },
+        {
+          "label": "About",
+          "value": "70th Academy Awards"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/70th_Academy_Awards",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q536749",
+          "url": "https://www.wikidata.org/wiki/Q536749",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-0635d9d7ea",
+      "category": "events",
+      "title": "In Japan, the Akashi Kaikyō Bridge linking Shikoku with Honshū and costing about US$3.6 billion, opens to traffic…",
+      "summary": "In Japan, the Akashi Kaikyō Bridge linking Shikoku with Honshū and costing about US$3.6 billion, opens to traffic, becoming the largest suspension bridge in the world.",
+      "quality": "single-source",
+      "date": "1998-04-05",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-04-05"
+        },
+        {
+          "label": "About",
+          "value": "Akashi Kaikyo Bridge"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-3dfd44452f",
+      "category": "events",
+      "title": "The Windows 98 operating system is released to manufacturing.",
+      "summary": "The Windows 98 operating system is released to manufacturing.",
+      "quality": "single-source",
+      "date": "1998-05-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-05-15"
+        },
+        {
+          "label": "About",
+          "value": "Windows 98"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Windows_98",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-5c736ffb85",
+      "category": "events",
+      "title": "The 1998 FIFA World Cup in France: France beats Brazil 3–0 in the FIFA World Cup Final.",
+      "summary": "The 1998 FIFA World Cup in France: France beats Brazil 3–0 in the FIFA World Cup Final.",
+      "quality": "verified",
+      "date": "1998-06-10",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-06-10"
+        },
+        {
+          "label": "About",
+          "value": "1998 FIFA World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q101730",
+          "url": "https://www.wikidata.org/wiki/Q101730",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-d65622d7be",
+      "category": "events",
+      "title": "Puntland State leaders in Somalia declare the territory an autonomous state; the capital is the city of Garoowe in the Nugal region.",
+      "summary": "Puntland State leaders in Somalia declare the territory an autonomous state; the capital is the city of Garoowe in the Nugal region.",
+      "quality": "single-source",
+      "date": "1998-08-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-08-01"
+        },
+        {
+          "label": "About",
+          "value": "Puntland"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Puntland",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-79966a4de0",
+      "category": "events",
+      "title": "The Second Congo War begins; 5.4 million people die before it ends in 2003, making it the bloodiest war, to date, since World War II.",
+      "summary": "The Second Congo War begins; 5.4 million people die before it ends in 2003, making it the bloodiest war, to date, since World War II.",
+      "quality": "partial",
+      "date": "1998-08-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-08-04"
+        },
+        {
+          "label": "About",
+          "value": "Second Congo War"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/DRC_raped_women.jpg/960px-DRC_raped_women.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Second Congo War",
+          "rights": "Public domain · L. Werchick / USAID",
+          "source": {
+            "title": "File:DRC_raped_women.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADRC_raped_women.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Second_Congo_War",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        },
+        {
+          "title": "Wikidata Q75756",
+          "url": "https://www.wikidata.org/wiki/Q75756",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-c84c496cbf",
+      "category": "events",
+      "title": "Google, Inc. is founded in Menlo Park, California, by Stanford University PhD candidates Larry Page and Sergey Brin.",
+      "summary": "Google, Inc. is founded in Menlo Park, California, by Stanford University PhD candidates Larry Page and Sergey Brin.",
+      "quality": "single-source",
+      "date": "1998-09-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-09-04"
+        },
+        {
+          "label": "About",
+          "value": "Google"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Google",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-af5023b26c",
+      "category": "events",
+      "title": "Valve Corporation releases their first-person shooter video game Half-Life to critical acclaim.",
+      "summary": "Valve Corporation releases their first-person shooter video game Half-Life to critical acclaim. The game would be deemed one of the most influential titles of its genre, and one of the greatest video games of all time.",
+      "quality": "single-source",
+      "date": "1998-11-19",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-11-19"
+        },
+        {
+          "label": "About",
+          "value": "Valve Corporation"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Valve_Corporation",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-c6902fa1bb",
+      "category": "events",
+      "title": "A declassified report by Swiss International Olympic Committee official Marc Hodler reveals that bribes had been used to bring the 2002…",
+      "summary": "A declassified report by Swiss International Olympic Committee official Marc Hodler reveals that bribes had been used to bring the 2002 Winter Olympics to Salt Lake City during bidding process in 1995. The IOC, the Salt Lake Organizing Committee, the United States Olympic Committee and the United States Department of Justice immediately launch an investigation into the scandal.",
+      "quality": "single-source",
+      "date": "1998-11-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-11-24"
+        },
+        {
+          "label": "About",
+          "value": "International Olympic Committee"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Olympic_Committee",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1998-ba504797d3",
+      "category": "events",
+      "title": "The Space Shuttle Endeavour launches the first U.S.-built component to the International Space Station…",
+      "summary": "The Space Shuttle Endeavour launches the first U.S.-built component to the International Space Station, the 25,600 lb Unity module on STS-88. It docks with Zarya two days later.",
+      "quality": "single-source",
+      "date": "1998-12-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1998-12-04"
+        },
+        {
+          "label": "About",
+          "value": "International Space Station"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/S99_03776.jpg/960px-S99_03776.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "STS-88",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:S99_03776.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AS99_03776.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Space_Station",
+      "sources": [
+        {
+          "title": "1998 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:24:46.768Z"
+        }
+      ]
+    }
+  ]
+}

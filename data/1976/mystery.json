@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "year": 1976,
+  "topic": "mystery",
+  "contentVersion": "3960ab38561c",
+  "generatedAt": "2026-11-06T07:17:00.861Z",
+  "artifacts": [
+    {
+      "id": "ufo-1976-tehran-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "1976 Tehran UFO incident",
+      "summary": "A radar and visual sighting of a UFO over the capital of Iran, during early morning hours. Two Imperial Iranian Air Force F-4 Phantom II jet interceptors reported losing instrumentation and communications as they approached the object.",
+      "quality": "single-source",
+      "date": "1976-09-17",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1976-09-17"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Iran; Tehran, Tehran province"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1976_Tehran_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "1976 Tehran UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1976_Tehran_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mystery-owlman",
+      "category": "mystery",
+      "kind": "mystery",
+      "title": "Owlman",
+      "summary": "In Cornish folklore, the Owlman, also known as the Cornish Owlman or Owlman of Mawnan, is an owl-like humanoid creature reportedly sighted in 1976 in the village of Mawnan, Cornwall, United Kingdom. The reported sightings of the creature flying above the local church tower have been interpreted by some as misidentifications of a barn owl, a species known to nest in churches and similar structures.",
+      "quality": "partial",
+      "date": "1976",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1976"
+        },
+        {
+          "label": "What",
+          "value": "Unexplained"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Owlman",
+      "sources": [
+        {
+          "title": "Owlman – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Owlman",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:13:30.389Z"
+        }
+      ]
+    }
+  ]
+}

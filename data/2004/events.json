@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "year": 2004,
+  "topic": "events",
+  "contentVersion": "df453a28ed61",
+  "generatedAt": "2026-11-07T19:26:11.281Z",
+  "artifacts": [
+    {
+      "id": "wp-2004-5cca937bdd",
+      "category": "events",
+      "title": "An insurgency breaks out in southern Thailand.",
+      "summary": "An insurgency breaks out in southern Thailand.",
+      "quality": "partial",
+      "date": "2004-01-04",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-01-04"
+        },
+        {
+          "label": "About",
+          "value": "Southern Thailand insurgency"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Southern_Thailand_insurgency",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        },
+        {
+          "title": "Wikidata Q1094356",
+          "url": "https://www.wikidata.org/wiki/Q1094356",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-7395e881a6",
+      "category": "events",
+      "title": "Janet Jackson suffers a wardrobe malfunction during the halftime show of Super Bowl XXXVIII.",
+      "summary": "Janet Jackson suffers a wardrobe malfunction during the halftime show of Super Bowl XXXVIII.",
+      "quality": "verified",
+      "date": "2004-02-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-02-01"
+        },
+        {
+          "label": "About",
+          "value": "Super Bowl XXXVIII"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Super_Bowl_XXXVIII",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        },
+        {
+          "title": "Wikidata Q1049630",
+          "url": "https://www.wikidata.org/wiki/Q1049630",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-ec5b969efb",
+      "category": "events",
+      "title": "The European Space Agency launches the Rosetta space probe.",
+      "summary": "The European Space Agency launches the Rosetta space probe.",
+      "quality": "single-source",
+      "date": "2004-03-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-03-02"
+        },
+        {
+          "label": "About",
+          "value": "Rosetta (spacecraft)"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rosetta_(spacecraft)",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-a2f5552a79",
+      "category": "events",
+      "title": "Vladimir Putin is reelected president of Russia with 71.2 percent of the vote.",
+      "summary": "Vladimir Putin is reelected president of Russia with 71.2 percent of the vote.",
+      "quality": "verified",
+      "date": "2004-03-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-03-14"
+        },
+        {
+          "label": "About",
+          "value": "2004 Russian presidential election"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Vladimir_Putin_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "2004 Russian presidential election",
+          "rights": "CC BY 4.0 · Presidential Press and Information Office",
+          "source": {
+            "title": "File:Vladimir_Putin_(1).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AVladimir_Putin_(1).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2004_Russian_presidential_election",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        },
+        {
+          "title": "Wikidata Q1505420",
+          "url": "https://www.wikidata.org/wiki/Q1505420",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-5e5d065b8a",
+      "category": "events",
+      "title": "Google launches Gmail.",
+      "summary": "Google launches Gmail.",
+      "quality": "single-source",
+      "date": "2004-04-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-04-01"
+        },
+        {
+          "label": "About",
+          "value": "Gmail"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Gmail",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-a3781056b6",
+      "category": "events",
+      "title": "The Gherkin opens in London.",
+      "summary": "The Gherkin opens in London.",
+      "quality": "single-source",
+      "date": "2004-04-28",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-04-28"
+        },
+        {
+          "label": "About",
+          "value": "The Gherkin"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/The_Gherkin",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-e9af2d0c79",
+      "category": "events",
+      "title": "The Eurovision Song Contest 2004 takes place in Istanbul, Turkey, and is won by Ukrainian entrant Ruslana with the song \"Wild Dances\".",
+      "summary": "The Eurovision Song Contest 2004 takes place in Istanbul, Turkey, and is won by Ukrainian entrant Ruslana with the song \"Wild Dances\".",
+      "quality": "verified",
+      "date": "2004-05-12",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-05-12"
+        },
+        {
+          "label": "About",
+          "value": "Eurovision Song Contest 2004"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/ESC_2004_Map_2.svg/960px-ESC_2004_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Eurovision Song Contest 2004",
+          "rights": "CC BY-SA 4.0 · ImStevan",
+          "source": {
+            "title": "File:ESC_2004_Map_2.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AESC_2004_Map_2.svg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2004",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        },
+        {
+          "title": "Wikidata Q10150",
+          "url": "https://www.wikidata.org/wiki/Q10150",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-600197e8c7",
+      "category": "events",
+      "title": "NASA's MESSENGER space probe is launched, with its primary mission being the study of Mercury.",
+      "summary": "NASA's MESSENGER space probe is launched, with its primary mission being the study of Mercury.",
+      "quality": "single-source",
+      "date": "2004-08-03",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-08-03"
+        },
+        {
+          "label": "About",
+          "value": "MESSENGER"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg/960px-MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "MESSENGER",
+          "rights": "Public domain · NASA / JHU/APL",
+          "source": {
+            "title": "File:MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/MESSENGER",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-7f54c6ad4c",
+      "category": "events",
+      "title": "The 2004 Summer Olympics are held in Athens, Greece.",
+      "summary": "The 2004 Summer Olympics are held in Athens, Greece.",
+      "quality": "verified",
+      "date": "2004-08-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-08-13"
+        },
+        {
+          "label": "About",
+          "value": "2004 Summer Olympics"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2004_Summer_Olympics",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        },
+        {
+          "title": "Wikidata Q8558",
+          "url": "https://www.wikidata.org/wiki/Q8558",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-e3337c389d",
+      "category": "events",
+      "title": "Russia launches the Soyuz TMA-5 mission.",
+      "summary": "Russia launches the Soyuz TMA-5 mission.",
+      "quality": "single-source",
+      "date": "2004-10-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-10-14"
+        },
+        {
+          "label": "About",
+          "value": "Soyuz TMA-5"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Soyuz_TMA-5_launch.jpg/960px-Soyuz_TMA-5_launch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Soyuz TMA-5",
+          "rights": "Public domain · Bill Ingalls",
+          "source": {
+            "title": "File:Soyuz_TMA-5_launch.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASoyuz_TMA-5_launch.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Soyuz_TMA-5",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-b8f98284cc",
+      "category": "events",
+      "title": "Nintendo releases the Nintendo DS handheld game console in North America.",
+      "summary": "Nintendo releases the Nintendo DS handheld game console in North America.",
+      "quality": "single-source",
+      "date": "2004-11-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-11-21"
+        },
+        {
+          "label": "About",
+          "value": "Nintendo DS"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nintendo_DS",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-2004-9a94f2a5ef",
+      "category": "events",
+      "title": "The Orange Revolution begins, following a disputed presidential election in Ukraine where Viktor Yanukovych won against Viktor Yushchenko…",
+      "summary": "The Orange Revolution begins, following a disputed presidential election in Ukraine where Viktor Yanukovych won against Viktor Yushchenko amid accusations of electoral fraud. A revote results in Yushchenko being declared the winner.",
+      "quality": "verified",
+      "date": "2004-11-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2004-11-22"
+        },
+        {
+          "label": "About",
+          "value": "Orange Revolution"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Morning_first_day_of_Orange_Revolution.jpg/960px-Morning_first_day_of_Orange_Revolution.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Orange Revolution",
+          "rights": "CC BY-SA 3.0 · Serhiy",
+          "source": {
+            "title": "File:Morning_first_day_of_Orange_Revolution.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMorning_first_day_of_Orange_Revolution.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Orange_Revolution",
+      "sources": [
+        {
+          "title": "2004 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2004",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:26:12.473Z"
+        },
+        {
+          "title": "Wikidata Q836386",
+          "url": "https://www.wikidata.org/wiki/Q836386",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

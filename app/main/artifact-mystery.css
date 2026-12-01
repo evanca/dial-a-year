@@ -1,0 +1,61 @@
+/* The panel's mystery objects: the sighting report (a reported UFO
+   sighting: a grainy night photo over a crimson "Reported sighting" stamp)
+   and the case file (any other unexplained case: a manila folder stamped
+   "Unexplained"), plus the movies sleeve's "Horror pick" stamp.
+   Text sits on the object's own fill:
+   ink #2b1f17 on manila #dcc48e 9.1, muted #5c4838 on it 4.9, the stamps
+   7.9 and up. */
+.obj-sighting .obj-front, .obj-casefile .obj-front {
+  position: relative; display: flex; flex-direction: column; gap: 6px; padding: 7% 7% 8%;
+  color: var(--color-paper-ink);
+}
+.obj-sighting .obj-front { background: #ece2cb; }
+.obj-casefile .obj-front {
+  background: linear-gradient(170deg, #e4cf9c, #dcc48e 60%, #d4b97f);
+  border-top: 14px solid #cdb176; border-radius: 3px 14px 3px 3px;
+}
+
+/* A grainy night photo: the drawn scene, or the mirrored picture. */
+.sighting-photo { aspect-ratio: 4 / 3; border: 6px solid #f6efdf; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35); }
+/* Paper placeholder while image loads. */
+.sighting-photo.is-loading { background: #ece2cb; }
+.sighting-photo::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: overlay; opacity: 0.55;
+  background:
+    repeating-radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.35) 0 0.6px, transparent 0.6px 2.2px),
+    radial-gradient(ellipse at 50% 45%, transparent 40%, rgba(0, 0, 0, 0.7));
+}
+.sighting-photo svg { display: block; width: 100%; height: 100%; }
+.ufo-art__sky { fill: #120a1c; }
+.ufo-art__star { fill: #efe3c6; }
+.ufo-art__beam { fill: rgba(255, 214, 140, 0.22); }
+.ufo-art__glow { fill: rgba(255, 176, 102, 0.28); }
+.ufo-art__dome { fill: #b9c7d9; }
+.ufo-art__hull { fill: #6d737d; }
+.ufo-art__light { fill: #ffb066; }
+.ufo-art__hills { fill: #07030a; }
+
+/* The case file's tab: a magnifier over a question mark. */
+.casefile-tab { width: 34%; align-self: flex-end; margin: -2% -2% 0 0; }
+.case-art { display: block; width: 100%; overflow: visible; }
+.case-art__mark { fill: none; stroke: #7a1410; stroke-width: 5; stroke-linecap: round; }
+.case-art__dot { fill: #7a1410; }
+.case-art__lens { fill: rgba(246, 239, 223, 0.35); stroke: #2b1f17; stroke-width: 3.5; }
+.case-art__handle { stroke: #2b1f17; stroke-width: 5; stroke-linecap: round; }
+
+/* The stamp: crimson ink on the card, or cream on crimson for a sighting. */
+.mystery-stamp {
+  align-self: flex-start; padding: 2px 8px; rotate: -4deg; border: 2px solid #7a1410; border-radius: 3px;
+  font: 700 15px/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: #7a1410;
+}
+.mystery-stamp--ufo { margin-top: -18px; position: relative; background: #7a1410; color: #f6efdf; }
+.casefile-title { font: 700 16px/1.25 var(--font-read); }
+.obj-hero .casefile-title { font-size: 24px; }
+
+/* The year's horror pick: a crimson stamp over the sleeve, its art lit red. */
+.horror-stamp {
+  position: absolute; z-index: 3; top: 8px; left: 8px; padding: 2px 8px; rotate: -5deg; border-radius: 2px;
+  font: 700 15px/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase;
+  color: #f6efdf; background: #9e1b14; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+}
+.obj-vhs:has(.horror-stamp) :is(.vhs-art, .vhs-poster) { box-shadow: inset 0 0 60px rgba(200, 30, 20, 0.65); }

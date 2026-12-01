@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1976,
+  "topic": "people",
+  "contentVersion": "01f7f893938b",
+  "generatedAt": "2026-11-07T19:17:50.833Z",
+  "artifacts": [
+    {
+      "id": "wd-q5816",
+      "category": "people",
+      "title": "Mao Zedong",
+      "summary": "Mao Zedong (26 December 1893 – 9 September 1976) was a Chinese revolutionary and political theorist who founded the People's Republic of China (PRC) and was its paramount leader from 1949 until his death in 1976. Most political control he exercised came through his position as Chairman of the Chinese Communist Party (CCP). His political philosophy, known as Mao Zedong Thought, was promoted as a Chinese adaptation of Marxism–Leninism, and has influenced communist political movements and organizations worldwide.",
+      "quality": "verified",
+      "date": "1976-09-09",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-09-09"
+        },
+        {
+          "label": "Born",
+          "value": "1893"
+        },
+        {
+          "label": "Known as",
+          "value": "1st chairman of the Chinese Communist Party and founder of the People's Republic of China (1893–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mao_Zedong_1950_Portrait_%283x4_cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Mao Zedong",
+          "rights": "Public domain · Chen Zhengqing (1917–1966)",
+          "source": {
+            "title": "File:Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Mao_Zedong",
+      "sources": [
+        {
+          "title": "Wikidata Q5816",
+          "url": "https://www.wikidata.org/wiki/Q5816",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Mao Zedong – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mao_Zedong",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q35064",
+      "category": "people",
+      "title": "Agatha Christie",
+      "summary": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan (née Miller, 15 September 1890 – 12 January 1976), usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections, particularly those revolving around fictional detectives Hercule Poirot (with the novel debut being The Mysterious Affair at Styles in 1920), Tommy and Tuppence (with the novel debut being The Secret Adversary in 1922), and Miss Marple (with the novel debut being The Murder at the Vicarage in 1930). She is widely regarded as one of the greatest writers of all time, particularly in the mystery genre. A writer during the \"Golden Age of Detective Fiction\", Christie has been called the \"Queen of Crime\"—a nickname now trademarked by her estate—or the \"Queen of Mystery\".",
+      "quality": "verified",
+      "date": "1976-01-12",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-01-12"
+        },
+        {
+          "label": "Born",
+          "value": "1890"
+        },
+        {
+          "label": "Known as",
+          "value": "English mystery and detective writer (1890–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/960px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Agatha Christie",
+          "rights": "CC0 · Joop van Bilsen for Anefo",
+          "source": {
+            "title": "File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAgatha_Christie_in_Nederland_(detectiveschrijfster)%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Agatha_Christie",
+      "sources": [
+        {
+          "title": "Wikidata Q35064",
+          "url": "https://www.wikidata.org/wiki/Q35064",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Agatha Christie – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agatha_Christie",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q48301",
+      "category": "people",
+      "title": "Martin Heidegger",
+      "summary": "Martin Heidegger (26 September 1889 – 26 May 1976) was a German philosopher whose work was central to the development of phenomenology, hermeneutics, and existentialism. He has had significant influence within subsequent philosophy, social sciences and humanities, and theology. Heidegger's magnum opus, Being and Time (1927), is widely considered one of the most significant works of modern philosophy.",
+      "quality": "verified",
+      "date": "1976-05-26",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-05-26"
+        },
+        {
+          "label": "Born",
+          "value": "1889"
+        },
+        {
+          "label": "Known as",
+          "value": "German philosopher (1889–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Freiburg%2C_Z%C3%A4hringen-_Jahnhalle%2C_Prof._Martin_Heidegger_w%C3%A4hrend_eines_Vortrags_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._023740f_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Martin Heidegger",
+          "rights": "CC BY 4.0 · Willy Pragher",
+          "source": {
+            "title": "File:Freiburg,_Zähringen-_Jahnhalle,_Prof._Martin_Heidegger_während_eines_Vortrags_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._023740f_(cropped).jpeg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFreiburg%2C_Z%C3%A4hringen-_Jahnhalle%2C_Prof._Martin_Heidegger_w%C3%A4hrend_eines_Vortrags_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._023740f_(cropped).jpeg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Martin_Heidegger",
+      "sources": [
+        {
+          "title": "Wikidata Q48301",
+          "url": "https://www.wikidata.org/wiki/Q48301",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Martin Heidegger – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Heidegger",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q40904",
+      "category": "people",
+      "title": "Werner Heisenberg",
+      "summary": "Werner Karl Heisenberg (5 December 1901 – 1 February 1976) was a German theoretical physicist, one of the main pioneers of the theory of quantum mechanics and a principal scientist in the German nuclear program during World War II. Heisenberg published his Umdeutung paper in 1925, a major reinterpretation of old quantum theory. In the subsequent series of papers with Max Born and Pascual Jordan, during the same year, his matrix formulation of quantum mechanics was substantially elaborated. He is known for the uncertainty principle, which he published in 1927.",
+      "quality": "verified",
+      "date": "1976-02-01",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-02-01"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "German theoretical physicist and nobel prize winner (1901–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/960px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Werner Heisenberg",
+          "rights": "CC BY-SA 3.0 de · Unknown author Unknown author",
+          "source": {
+            "title": "File:Werner_Heisenberg_Portrait_(3x4_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AWerner_Heisenberg_Portrait_(3x4_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 de"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+      "sources": [
+        {
+          "title": "Wikidata Q40904",
+          "url": "https://www.wikidata.org/wiki/Q40904",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Werner Heisenberg – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q17410",
+      "category": "people",
+      "title": "Zhou Enlai",
+      "summary": "Zhou Enlai (pinyin: Zhōu Ēnlái; Wade–Giles: Chou1 Ên1-lai2; 5 March 1898 – 8 January 1976) was a Chinese statesman, diplomat, and revolutionary who served as the first Premier of the People's Republic of China from October 1949 until his death in January 1976. Zhou was among the Chinese Communist Party's earliest leaders, though he was subordinate to Mao Zedong following the Zunyi Conference. After the founding of the PRC, he helped Mao consolidate party power and shape foreign policy, while striving to maintain state operations amid tumultuous politics.",
+      "quality": "verified",
+      "date": "1976-01-08",
+      "country": "CN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-01-08"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "1st Premier of the People's Republic of China"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Premier_Chou_En-Lai_in_the_Great_Hall_of_the_People%27s_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Zhou Enlai",
+          "rights": "Public domain · President (1969-1974 : Nixon). White House Photo Office. 1969-1974; General Services Administration. National Archives and Records Service. Office of Presidential Libraries. Office of Presidential Papers. 1/20/1969-ca. 12/1974",
+          "source": {
+            "title": "File:Premier_Chou_En-Lai_in_the_Great_Hall_of_the_People's_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APremier_Chou_En-Lai_in_the_Great_Hall_of_the_People's_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Zhou_Enlai",
+      "sources": [
+        {
+          "title": "Wikidata Q17410",
+          "url": "https://www.wikidata.org/wiki/Q17410",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Zhou Enlai – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zhou_Enlai",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q151164",
+      "category": "people",
+      "title": "André Malraux",
+      "summary": "Georges André Malraux (mal-ROH; 3 November 1901 – 23 November 1976) was a French novelist, member of the French Resistance, art theorist, and minister of cultural affairs. Malraux's 1933 novel La Condition Humaine (Man's Fate) is set during the 1927 Shanghai uprising and won the Prix Goncourt; L'Espoir (Man's Hope), written in 1937, arose from his experiences during the Spanish Civil War. After the Second World War he abandoned fiction and wrote several works on art history, collected as La Psychologie de l'Art (The Voices of Silence, 1953).",
+      "quality": "verified",
+      "date": "1976-11-23",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-11-23"
+        },
+        {
+          "label": "Born",
+          "value": "1901"
+        },
+        {
+          "label": "Known as",
+          "value": "French novelist, art theorist, and statesman (1901–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Andr%C3%A9_Malraux%2C_Pic%2C_22.jpg/960px-Andr%C3%A9_Malraux%2C_Pic%2C_22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "André Malraux",
+          "rights": "Public domain · Roger Pic",
+          "source": {
+            "title": "File:André_Malraux,_Pic,_22.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAndr%C3%A9_Malraux%2C_Pic%2C_22.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Andr%C3%A9_Malraux",
+      "sources": [
+        {
+          "title": "Wikidata Q151164",
+          "url": "https://www.wikidata.org/wiki/Q151164",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "André Malraux – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Malraux",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q82840",
+      "category": "people",
+      "title": "Alvar Aalto",
+      "summary": "Hugo Alvar Henrik Aalto (3 February 1898 – 11 May 1976) was a Finnish architect and designer. His work includes architecture, furniture, textiles and glassware, as well as sculptures and paintings. He never regarded himself as an artist, seeing painting and sculpture as \"branches of the tree whose trunk is architecture.\" Aalto's early career ran in parallel with the rapid economic growth and industrialization of Finland during the first half of the 20th century.",
+      "quality": "verified",
+      "date": "1976-05-11",
+      "country": "FI",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-05-11"
+        },
+        {
+          "label": "Born",
+          "value": "1898"
+        },
+        {
+          "label": "Known as",
+          "value": "Finnish architect and designer (1898–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Alvar_Aalto1.jpg/960px-Alvar_Aalto1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Alvar Aalto",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Alvar_Aalto1.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAlvar_Aalto1.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Alvar_Aalto",
+      "sources": [
+        {
+          "title": "Wikidata Q82840",
+          "url": "https://www.wikidata.org/wiki/Q82840",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Alvar Aalto – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alvar_Aalto",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q23842",
+      "category": "people",
+      "title": "Jean Gabin",
+      "summary": "Jean Gabin Alexis Moncorgé (born Jean-Alexis Moncorgé), known as Jean Gabin (17 May 1904 – 15 November 1976), was a French actor and singer. Considered a key figure in French cinema, he starred in several classic films, including Pépé le Moko (1937), La grande illusion (1937), Le Quai des brumes (1938), La bête humaine (1938), Le jour se lève (1939), and Le plaisir (1952). During his career, he twice won the Silver Bear for Best Actor from the Berlin International Film Festival and the Volpi Cup for Best Actor from the Venice Film Festival, respectively.",
+      "quality": "single-source",
+      "date": "1976-11-15",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-11-15"
+        },
+        {
+          "label": "Born",
+          "value": "1904"
+        },
+        {
+          "label": "Known as",
+          "value": "French actor and singer (1904–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Jean_Gabin_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jean Gabin",
+          "rights": "Public domain · Unknown (Mondadori Publishers), published in Grazia magazine",
+          "source": {
+            "title": "File:Jean_Gabin_1958.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJean_Gabin_1958.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jean_Gabin",
+      "sources": [
+        {
+          "title": "Wikidata Q23842",
+          "url": "https://www.wikidata.org/wiki/Q23842",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Jean Gabin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean_Gabin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q131326",
+      "category": "people",
+      "title": "Eyvind Johnson",
+      "summary": "Eyvind Johnson (29 July 1900 – 25 August 1976) was a Swedish novelist and short story writer. Regarded as the most groundbreaking novelist in modern Swedish literature he became a member of the Swedish Academy in 1957 and shared the 1974 Nobel Prize in Literature with Harry Martinson with the citation: for a narrative art, far-seeing in lands and ages, in the service of freedom.",
+      "quality": "verified",
+      "date": "1976-08-25",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-08-25"
+        },
+        {
+          "label": "Born",
+          "value": "1900"
+        },
+        {
+          "label": "Known as",
+          "value": "Swedish writer (1900–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Eyvind.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Eyvind Johnson",
+          "rights": "Public domain · Meyere de, Jan",
+          "source": {
+            "title": "File:Eyvind.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AEyvind.JPG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Eyvind_Johnson",
+      "sources": [
+        {
+          "title": "Wikidata Q131326",
+          "url": "https://www.wikidata.org/wiki/Q131326",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Eyvind Johnson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eyvind_Johnson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q152025",
+      "category": "people",
+      "title": "Bernard Montgomery",
+      "summary": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein (17 November 1887 – 24 March 1976), was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War. Montgomery first saw action in the First World War as a junior officer of the Royal Warwickshire Regiment. At Méteren, near the Belgian border at Bailleul, he was shot through the right lung by a sniper during the First Battle of Ypres.",
+      "quality": "verified",
+      "date": "1976-03-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-03-24"
+        },
+        {
+          "label": "Born",
+          "value": "1887"
+        },
+        {
+          "label": "Known as",
+          "value": "British Army officer (1887–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/General_Sir_Bernard_Montgomery_in_England%2C_1943_TR1036_%28cropped%29.jpg/960px-General_Sir_Bernard_Montgomery_in_England%2C_1943_TR1036_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Bernard Montgomery",
+          "rights": "Public domain · Possibly Edward George William Malindine",
+          "source": {
+            "title": "File:General_Sir_Bernard_Montgomery_in_England,_1943_TR1036_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeneral_Sir_Bernard_Montgomery_in_England%2C_1943_TR1036_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+      "sources": [
+        {
+          "title": "Wikidata Q152025",
+          "url": "https://www.wikidata.org/wiki/Q152025",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Bernard Montgomery – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q189081",
+      "category": "people",
+      "title": "Howard Hughes",
+      "summary": "Howard Robard Hughes Jr. (December 24, 1905 – April 5, 1976) was an American aviator, aerospace engineer, business magnate, film producer, and an investor. He was one of the richest and most influential people in the world during his lifetime.",
+      "quality": "verified",
+      "date": "1976-04-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-04-05"
+        },
+        {
+          "label": "Born",
+          "value": "1905"
+        },
+        {
+          "label": "Known as",
+          "value": "American aviator, engineer, industrialist, and film producer (1905–1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Howard_Hughes_1938.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Howard Hughes",
+          "rights": "Public domain · Acme Newspictures",
+          "source": {
+            "title": "File:Howard_Hughes_1938.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AHoward_Hughes_1938.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Howard_Hughes",
+      "sources": [
+        {
+          "title": "Wikidata Q189081",
+          "url": "https://www.wikidata.org/wiki/Q189081",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Howard Hughes – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Howard_Hughes",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q231402",
+      "category": "people",
+      "title": "Jacques Monod",
+      "summary": "Jacques Lucien Monod (9 February 1910 – 31 May 1976) was a French biochemist. He shared the 1965 Nobel Prize in Physiology or Medicine with François Jacob and André Lwoff \"for their discoveries concerning genetic control of enzyme and virus synthesis\" Monod and Jacob became famous for their work on the E. coli lac operon, which encodes proteins necessary for the transport and breakdown of the sugar lactose (lac). From their own work and the work of others, they came up with a model for how the levels of some proteins in a cell are controlled.",
+      "quality": "verified",
+      "date": "1976-05-31",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1976-05-31"
+        },
+        {
+          "label": "Born",
+          "value": "1910"
+        },
+        {
+          "label": "Known as",
+          "value": "French biologist and biochemist, Nobel laureate (1910-1976)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Jacques_Monod_nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Jacques Monod",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Jacques_Monod_nobel.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJacques_Monod_nobel.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Jacques_Monod",
+      "sources": [
+        {
+          "title": "Wikidata Q231402",
+          "url": "https://www.wikidata.org/wiki/Q231402",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:17:52.807Z"
+        },
+        {
+          "title": "Jacques Monod – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jacques_Monod",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

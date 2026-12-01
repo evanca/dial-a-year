@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "year": 1943,
+  "topic": "music",
+  "contentVersion": "ef539d523139",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-d6603675-74b0-4a50-9fa8-3cb9e77c476f",
+      "category": "music",
+      "title": "Oklahoma! — Rodgers & Hammerstein",
+      "summary": "Album by Rodgers & Hammerstein, first released 1943-12-01.",
+      "quality": "verified",
+      "date": "1943-12-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rodgers & Hammerstein"
+        },
+        {
+          "label": "Released",
+          "value": "1943-12-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/d6603675-74b0-4a50-9fa8-3cb9e77c476f",
+      "sources": [
+        {
+          "title": "Oklahoma! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d6603675-74b0-4a50-9fa8-3cb9e77c476f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:10.382Z"
+        },
+        {
+          "title": "Wikidata Q134377471",
+          "url": "https://www.wikidata.org/wiki/Q134377471",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2KpffM3oEvBZdzk76FjLCt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e70058759e17ddfa1be06fc0"
+    },
+    {
+      "id": "mb-53aefd8d-30a7-4009-a18c-dbde60fd44d8",
+      "category": "music",
+      "title": "Second Souvenir Album — Judy Garland",
+      "summary": "Album by Judy Garland, first released 1943-05-20.",
+      "quality": "verified",
+      "date": "1943-05-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judy Garland"
+        },
+        {
+          "label": "Released",
+          "value": "1943-05-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/53aefd8d-30a7-4009-a18c-dbde60fd44d8",
+      "sources": [
+        {
+          "title": "Second Souvenir Album – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/53aefd8d-30a7-4009-a18c-dbde60fd44d8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:10.382Z"
+        },
+        {
+          "title": "Wikidata Q117464884",
+          "url": "https://www.wikidata.org/wiki/Q117464884",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-2445f843-c6f7-349b-8f08-d6cc0e86e5be",
+      "category": "music",
+      "title": "I'll Be Home for Christmas (If Only in My Dreams) / Danny Boy — Bing Crosby with John Scott Trotter and his Orchestra",
+      "summary": "Single by Bing Crosby with John Scott Trotter and his Orchestra, first released 1943-11.",
+      "quality": "verified",
+      "date": "1943-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bing Crosby with John Scott Trotter and his Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1943-11"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2445f843-c6f7-349b-8f08-d6cc0e86e5be",
+      "sources": [
+        {
+          "title": "I'll Be Home for Christmas (If Only in My Dreams) / Danny Boy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2445f843-c6f7-349b-8f08-d6cc0e86e5be",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:10.382Z"
+        },
+        {
+          "title": "Wikidata Q59643576",
+          "url": "https://www.wikidata.org/wiki/Q59643576",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0O7vJlbhpXJw66irSWtSp7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cf171ac047c517ffc8e14fca"
+    }
+  ]
+}

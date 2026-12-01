@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "year": 1994,
+  "topic": "music",
+  "contentVersion": "719fa1d81d49",
+  "generatedAt": "2026-11-06T19:46:39.780Z",
+  "artifacts": [
+    {
+      "id": "mb-90878b63-f639-3c8b-aefb-190bdf3d1790",
+      "category": "music",
+      "title": "The Division Bell — Pink Floyd",
+      "summary": "Album by Pink Floyd, first released 1994-03-28.",
+      "quality": "partial",
+      "date": "1994-03-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Pink Floyd"
+        },
+        {
+          "label": "Released",
+          "value": "1994-03-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/90878b63-f639-3c8b-aefb-190bdf3d1790",
+      "sources": [
+        {
+          "title": "The Division Bell – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/90878b63-f639-3c8b-aefb-190bdf3d1790",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q208521",
+          "url": "https://www.wikidata.org/wiki/Q208521",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7wzStEU2keGohEu8jpVMZW",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d067828a6bcc3c1c9fa5f43f"
+    },
+    {
+      "id": "mb-314cffd4-daa5-3337-85e5-e54165a96113",
+      "category": "music",
+      "title": "Dookie — Green Day",
+      "summary": "Album by Green Day, first released 1994-01-28.",
+      "quality": "partial",
+      "date": "1994-01-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Green Day"
+        },
+        {
+          "label": "Released",
+          "value": "1994-01-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/314cffd4-daa5-3337-85e5-e54165a96113",
+      "sources": [
+        {
+          "title": "Dookie – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/314cffd4-daa5-3337-85e5-e54165a96113",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q211292",
+          "url": "https://www.wikidata.org/wiki/Q211292",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4uG8q3GPuWHQlRbswMIRS6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02db89b08034de626ebee6823d"
+    },
+    {
+      "id": "mb-fb3770f6-83fb-32b7-85c4-1f522a92287e",
+      "category": "music",
+      "title": "MTV Unplugged in New York — Nirvana",
+      "summary": "Album by Nirvana, first released 1994-10-31.",
+      "quality": "partial",
+      "date": "1994-10-31",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nirvana"
+        },
+        {
+          "label": "Released",
+          "value": "1994-10-31"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fb3770f6-83fb-32b7-85c4-1f522a92287e",
+      "sources": [
+        {
+          "title": "MTV Unplugged in New York – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fb3770f6-83fb-32b7-85c4-1f522a92287e",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q212326",
+          "url": "https://www.wikidata.org/wiki/Q212326",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1To7kv722A8SpZF789MZy7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0236c5417732e53e23cb219246"
+    },
+    {
+      "id": "mb-665372d2-de13-3ef1-886d-be41fd229ade",
+      "category": "music",
+      "title": "Kylie Minogue — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 1994-09-19.",
+      "quality": "verified",
+      "date": "1994-09-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "1994-09-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/665372d2-de13-3ef1-886d-be41fd229ade",
+      "sources": [
+        {
+          "title": "Kylie Minogue – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/665372d2-de13-3ef1-886d-be41fd229ade",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q726663",
+          "url": "https://www.wikidata.org/wiki/Q726663",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6w4rV3jRx64zOGE84pxHsd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0232f9edb368bb57d39397a01e"
+    },
+    {
+      "id": "mb-451dca98-c118-32e1-9244-c47ca9c3c0f9",
+      "category": "music",
+      "title": "Definitely Maybe — Oasis",
+      "summary": "Album by Oasis, first released 1994-08-30.",
+      "quality": "partial",
+      "date": "1994-08-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Oasis"
+        },
+        {
+          "label": "Released",
+          "value": "1994-08-30"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/451dca98-c118-32e1-9244-c47ca9c3c0f9",
+      "sources": [
+        {
+          "title": "Definitely Maybe – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/451dca98-c118-32e1-9244-c47ca9c3c0f9",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q328993",
+          "url": "https://www.wikidata.org/wiki/Q328993",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4wXjHwpYza7sCw1vKKSfOm",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0286dc8247386a1d2d19d3629c"
+    },
+    {
+      "id": "mb-b3c83c83-4280-363f-8ecc-9cb453a8ea18",
+      "category": "music",
+      "title": "Bedtime Stories — Madonna",
+      "summary": "Album by Madonna, first released 1994-10-24.",
+      "quality": "partial",
+      "date": "1994-10-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1994-10-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b3c83c83-4280-363f-8ecc-9cb453a8ea18",
+      "sources": [
+        {
+          "title": "Bedtime Stories – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b3c83c83-4280-363f-8ecc-9cb453a8ea18",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q478311",
+          "url": "https://www.wikidata.org/wiki/Q478311",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1saoZHjleM0tAQQoCvpMrB",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0240cbf5330f808105d7ba9a44"
+    },
+    {
+      "id": "mb-676ab2e6-17e6-32e8-9060-191a931ea7b2",
+      "category": "music",
+      "title": "Awake — Dream Theater",
+      "summary": "Album by Dream Theater, first released 1994-10-04.",
+      "quality": "verified",
+      "date": "1994-10-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dream Theater"
+        },
+        {
+          "label": "Released",
+          "value": "1994-10-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/676ab2e6-17e6-32e8-9060-191a931ea7b2",
+      "sources": [
+        {
+          "title": "Awake – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/676ab2e6-17e6-32e8-9060-191a931ea7b2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q258671",
+          "url": "https://www.wikidata.org/wiki/Q258671",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4jP59Kwqvy3n09eUe1Cge7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0273ffeb140dc8c7d2497d83ef"
+    },
+    {
+      "id": "mb-aa08a002-2777-39cf-a554-e0988fc68030",
+      "category": "music",
+      "title": "Korn — Korn",
+      "summary": "Album by Korn, first released 1994-10-11.",
+      "quality": "partial",
+      "date": "1994-10-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Korn"
+        },
+        {
+          "label": "Released",
+          "value": "1994-10-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/aa08a002-2777-39cf-a554-e0988fc68030",
+      "sources": [
+        {
+          "title": "Korn – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/aa08a002-2777-39cf-a554-e0988fc68030",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q646645",
+          "url": "https://www.wikidata.org/wiki/Q646645",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5VFYjUyD9ozFS1vB2HQuLD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c3550a4a97ed34f817e60977"
+    },
+    {
+      "id": "mb-8300fe9c-0022-3c55-8a3e-8dc61f282e8c",
+      "category": "music",
+      "title": "Superunknown — Soundgarden",
+      "summary": "Album by Soundgarden, first released 1994-03-07.",
+      "quality": "partial",
+      "date": "1994-03-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Soundgarden"
+        },
+        {
+          "label": "Released",
+          "value": "1994-03-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8300fe9c-0022-3c55-8a3e-8dc61f282e8c",
+      "sources": [
+        {
+          "title": "Superunknown – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8300fe9c-0022-3c55-8a3e-8dc61f282e8c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q739924",
+          "url": "https://www.wikidata.org/wiki/Q739924",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6shF79BmasRYo0ktqAvmXz",
+      "spotifyAlbumId": "4K8bxkPDa5HENw0TK7WxJh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025124ed45a94033830b320500"
+    },
+    {
+      "id": "mb-5afcfeac-118a-35e6-af0d-35ec9003354d",
+      "category": "music",
+      "title": "Ready to Die — The Notorious B.I.G.",
+      "summary": "Album by The Notorious B.I.G., first released 1994-09-13.",
+      "quality": "verified",
+      "date": "1994-09-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Notorious B.I.G."
+        },
+        {
+          "label": "Released",
+          "value": "1994-09-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5afcfeac-118a-35e6-af0d-35ec9003354d",
+      "sources": [
+        {
+          "title": "Ready to Die – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5afcfeac-118a-35e6-af0d-35ec9003354d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q529999",
+          "url": "https://www.wikidata.org/wiki/Q529999",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3UQAKY0SUEonxneROvv4jy",
+      "spotifyAlbumId": "2HTbQ0RHwukKVXAlTmCZP2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020f51e29700232d57fe8a0830"
+    },
+    {
+      "id": "mb-ea885664-bf25-3e52-8ce0-15a84aed4a83",
+      "category": "music",
+      "title": "Merry Christmas — Mariah Carey",
+      "summary": "Album by Mariah Carey, first released 1994-10-29.",
+      "quality": "partial",
+      "date": "1994-10-29",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mariah Carey"
+        },
+        {
+          "label": "Released",
+          "value": "1994-10-29"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ea885664-bf25-3e52-8ce0-15a84aed4a83",
+      "sources": [
+        {
+          "title": "Merry Christmas – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ea885664-bf25-3e52-8ce0-15a84aed4a83",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q913561",
+          "url": "https://www.wikidata.org/wiki/Q913561",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3IHHgu4yckplK0XcoJampX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0269abfc0a2ef7220d65826b67"
+    },
+    {
+      "id": "mb-28298e2c-4d70-3eed-a0f5-a3280c662b3d",
+      "category": "music",
+      "title": "Illmatic — Nas",
+      "summary": "Album by Nas, first released 1994-04-15.",
+      "quality": "partial",
+      "date": "1994-04-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nas"
+        },
+        {
+          "label": "Released",
+          "value": "1994-04-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/28298e2c-4d70-3eed-a0f5-a3280c662b3d",
+      "sources": [
+        {
+          "title": "Illmatic – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/28298e2c-4d70-3eed-a0f5-a3280c662b3d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:06:18.387Z"
+        },
+        {
+          "title": "Wikidata Q847541",
+          "url": "https://www.wikidata.org/wiki/Q847541",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3kEtdS2pH6hKcMU9Wioob1",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0271d840defb002ed3b180f7cd"
+    }
+  ]
+}

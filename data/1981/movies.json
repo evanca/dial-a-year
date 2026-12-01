@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1981,
+  "topic": "movies",
+  "contentVersion": "838ad60cc74d",
+  "generatedAt": "2026-11-07T19:19:04.594Z",
+  "artifacts": [
+    {
+      "id": "tmdb-11281",
+      "category": "movies",
+      "horror": true,
+      "title": "Halloween II",
+      "summary": "After failing to kill stubborn survivor Laurie and taking a bullet or six from former psychiatrist Dr. Sam Loomis, Michael Myers has followed Laurie to the Haddonfield Memorial Hospital, where she's been admitted for Myers' attempt on her life.",
+      "quality": "single-source",
+      "date": "1981-10-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-10-30"
+        },
+        {
+          "label": "Director",
+          "value": "Rick Rosenthal"
+        },
+        {
+          "label": "Starring",
+          "value": "Jamie Lee Curtis, Donald Pleasence, Lance Guest"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/3nX5HHGgOKaVMxXwMLT9DHO1Ne6.jpg",
+          "alt": "Poster for Halloween II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Halloween II – TMDB",
+            "url": "https://www.themoviedb.org/movie/11281",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11281",
+      "sources": [
+        {
+          "title": "Halloween II – TMDB",
+          "url": "https://www.themoviedb.org/movie/11281",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-85",
+      "category": "movies",
+      "title": "Raiders of the Lost Ark",
+      "summary": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
+      "quality": "single-source",
+      "date": "1981-06-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-06-12"
+        },
+        {
+          "label": "Director",
+          "value": "Steven Spielberg"
+        },
+        {
+          "label": "Starring",
+          "value": "Harrison Ford, Karen Allen, Paul Freeman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+          "alt": "Poster for Raiders of the Lost Ark",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Raiders of the Lost Ark – TMDB",
+            "url": "https://www.themoviedb.org/movie/85",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/85",
+      "sources": [
+        {
+          "title": "Raiders of the Lost Ark – TMDB",
+          "url": "https://www.themoviedb.org/movie/85",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8810",
+      "category": "movies",
+      "title": "Mad Max 2",
+      "summary": "Max Rockatansky returns as the heroic loner who drives the dusty roads of a postapocalyptic Australian Outback in an unending search for gasoline.",
+      "quality": "single-source",
+      "date": "1981-12-24",
+      "country": "AU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-12-24"
+        },
+        {
+          "label": "Director",
+          "value": "George Miller"
+        },
+        {
+          "label": "Starring",
+          "value": "Mel Gibson, Bruce Spence, Michael Preston"
+        },
+        {
+          "label": "Country",
+          "value": "AU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/l1KVEhkGDpWRzQ0VqIhZqDDuOim.jpg",
+          "alt": "Poster for Mad Max 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Mad Max 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/8810",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8810",
+      "sources": [
+        {
+          "title": "Mad Max 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/8810",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1103",
+      "category": "movies",
+      "title": "Escape from New York",
+      "summary": "In a world ravaged by crime, the entire island of Manhattan has been converted into a walled prison where brutal prisoners roam free.",
+      "quality": "single-source",
+      "date": "1981-05-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-05-23"
+        },
+        {
+          "label": "Director",
+          "value": "John Carpenter"
+        },
+        {
+          "label": "Starring",
+          "value": "Kurt Russell, Lee Van Cleef, Ernest Borgnine"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vH9llaphjAssRGi0k7e75tD40Ce.jpg",
+          "alt": "Poster for Escape from New York",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Escape from New York – TMDB",
+            "url": "https://www.themoviedb.org/movie/1103",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1103",
+      "sources": [
+        {
+          "title": "Escape from New York – TMDB",
+          "url": "https://www.themoviedb.org/movie/1103",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10948",
+      "category": "movies",
+      "title": "The Fox and the Hound",
+      "summary": "When a feisty little fox named Tod is adopted into a farm family, he quickly becomes friends with a fun and adorable hound puppy named Copper.",
+      "quality": "single-source",
+      "date": "1981-07-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-07-10"
+        },
+        {
+          "label": "Director",
+          "value": "Richard Rich"
+        },
+        {
+          "label": "Starring",
+          "value": "Mickey Rooney, Kurt Russell, Pearl Bailey"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/bbPEYD1z1DN13UJMr9sjhMh8DJx.jpg",
+          "alt": "Poster for The Fox and the Hound",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Fox and the Hound – TMDB",
+            "url": "https://www.themoviedb.org/movie/10948",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10948",
+      "sources": [
+        {
+          "title": "The Fox and the Hound – TMDB",
+          "url": "https://www.themoviedb.org/movie/10948",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-814",
+      "category": "movies",
+      "title": "An American Werewolf in London",
+      "summary": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors.",
+      "quality": "single-source",
+      "date": "1981-08-21",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-08-21"
+        },
+        {
+          "label": "Director",
+          "value": "John Landis"
+        },
+        {
+          "label": "Starring",
+          "value": "David Naughton, Griffin Dunne, Jenny Agutter"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hVEqUASJmCQaolkKFEySCHZ8uKG.jpg",
+          "alt": "Poster for An American Werewolf in London",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "An American Werewolf in London – TMDB",
+            "url": "https://www.themoviedb.org/movie/814",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/814",
+      "sources": [
+        {
+          "title": "An American Werewolf in London – TMDB",
+          "url": "https://www.themoviedb.org/movie/814",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-387",
+      "category": "movies",
+      "title": "Das Boot",
+      "summary": "A German submarine hunts allied ships during the Second World War, but it soon becomes the hunted.",
+      "quality": "single-source",
+      "date": "1981-09-17",
+      "country": "DE",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-09-17"
+        },
+        {
+          "label": "Director",
+          "value": "Wolfgang Petersen"
+        },
+        {
+          "label": "Starring",
+          "value": "Jürgen Prochnow, Herbert Grönemeyer, Klaus Wennemann"
+        },
+        {
+          "label": "Country",
+          "value": "DE"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/hNfAYNCMRthp9iruF5Q6S1z4bVA.jpg",
+          "alt": "Poster for Das Boot",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Das Boot – TMDB",
+            "url": "https://www.themoviedb.org/movie/387",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/387",
+      "sources": [
+        {
+          "title": "Das Boot – TMDB",
+          "url": "https://www.themoviedb.org/movie/387",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-699",
+      "category": "movies",
+      "title": "For Your Eyes Only",
+      "summary": "A British spy ship has sunk and on board was a hi-tech encryption device.",
+      "quality": "single-source",
+      "date": "1981-06-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-06-24"
+        },
+        {
+          "label": "Director",
+          "value": "John Glen"
+        },
+        {
+          "label": "Starring",
+          "value": "Roger Moore, Carole Bouquet, Chaim Topol"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xV4Nnr6DjjERlqNikqDQX8LUgua.jpg",
+          "alt": "Poster for For Your Eyes Only",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "For Your Eyes Only – TMDB",
+            "url": "https://www.themoviedb.org/movie/699",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/699",
+      "sources": [
+        {
+          "title": "For Your Eyes Only – TMDB",
+          "url": "https://www.themoviedb.org/movie/699",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-9725",
+      "category": "movies",
+      "title": "Friday the 13th Part 2",
+      "summary": "Five years after the horrible bloodbath at Camp Crystal Lake, new counselors roam the area, not sensing the ominous lurking presence that proves that the grisly legend is real.",
+      "quality": "single-source",
+      "date": "1981-05-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-05-01"
+        },
+        {
+          "label": "Director",
+          "value": "Steve Miner"
+        },
+        {
+          "label": "Starring",
+          "value": "Amy Steel, John Furey, Adrienne King"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/92rGctBMTv4uaSlIBVnhz01kRWL.jpg",
+          "alt": "Poster for Friday the 13th Part 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Friday the 13th Part 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/9725",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/9725",
+      "sources": [
+        {
+          "title": "Friday the 13th Part 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/9725",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11644",
+      "category": "movies",
+      "title": "Blow Out",
+      "summary": "While recording sound effects for a slasher flick, Jack Terry stumbles upon a real-life horror: a car careening off a bridge and into a river.",
+      "quality": "single-source",
+      "date": "1981-07-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1981-07-24"
+        },
+        {
+          "label": "Director",
+          "value": "Brian De Palma"
+        },
+        {
+          "label": "Starring",
+          "value": "John Travolta, Nancy Allen, John Lithgow"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uFzMscVLDrTaYd6KXOXlr6dly7w.jpg",
+          "alt": "Poster for Blow Out",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Blow Out – TMDB",
+            "url": "https://www.themoviedb.org/movie/11644",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:19:04.884Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11644",
+      "sources": [
+        {
+          "title": "Blow Out – TMDB",
+          "url": "https://www.themoviedb.org/movie/11644",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:19:04.884Z"
+        }
+      ]
+    }
+  ]
+}

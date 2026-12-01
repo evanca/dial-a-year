@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "year": 1944,
+  "topic": "music",
+  "contentVersion": "4d64149f8b8a",
+  "generatedAt": "2026-11-06T19:24:09.860Z",
+  "artifacts": [
+    {
+      "id": "mb-7962c6fd-a781-4002-a5f4-2ff96077d45a",
+      "category": "music",
+      "title": "Benny Goodman Sextet — Benny Goodman Sextet",
+      "summary": "Album by Benny Goodman Sextet, first released 1944.",
+      "quality": "verified",
+      "date": "1944",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Benny Goodman Sextet"
+        },
+        {
+          "label": "Released",
+          "value": "1944"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/7962c6fd-a781-4002-a5f4-2ff96077d45a",
+      "sources": [
+        {
+          "title": "Benny Goodman Sextet – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7962c6fd-a781-4002-a5f4-2ff96077d45a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:17.792Z"
+        },
+        {
+          "title": "Wikidata Q134577742",
+          "url": "https://www.wikidata.org/wiki/Q134577742",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-6151402b-aaaa-4b9b-b259-5aaeff506c87",
+      "category": "music",
+      "title": "The King Cole Trio — The King Cole Trio",
+      "summary": "Album by The King Cole Trio, first released 1944-10.",
+      "quality": "verified",
+      "date": "1944-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The King Cole Trio"
+        },
+        {
+          "label": "Released",
+          "value": "1944-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6151402b-aaaa-4b9b-b259-5aaeff506c87",
+      "sources": [
+        {
+          "title": "The King Cole Trio – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6151402b-aaaa-4b9b-b259-5aaeff506c87",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:17.792Z"
+        },
+        {
+          "title": "Wikidata Q56676149",
+          "url": "https://www.wikidata.org/wiki/Q56676149",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-5ab4e1cb-1b28-4574-9219-cb43fbcadc2f",
+      "category": "music",
+      "title": "Girl Crazy — Mickey Rooney ★ Judy Garland",
+      "summary": "Album by Mickey Rooney ★ Judy Garland, first released 1944-04-06.",
+      "quality": "verified",
+      "date": "1944-04-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Mickey Rooney ★ Judy Garland"
+        },
+        {
+          "label": "Released",
+          "value": "1944-04-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/5ab4e1cb-1b28-4574-9219-cb43fbcadc2f",
+      "sources": [
+        {
+          "title": "Girl Crazy – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5ab4e1cb-1b28-4574-9219-cb43fbcadc2f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:17.792Z"
+        },
+        {
+          "title": "Wikidata Q130693793",
+          "url": "https://www.wikidata.org/wiki/Q130693793",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6UikVsEL54HSWUKUdGowch",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0238430849bad1e72121e31f80"
+    },
+    {
+      "id": "mb-3b29423d-838a-3eaa-872e-1ce561ded208",
+      "category": "music",
+      "title": "Meet Me in St. Louis — Judy Garland",
+      "summary": "Album by Judy Garland, first released 1944-11-02.",
+      "quality": "verified",
+      "date": "1944-11-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Judy Garland"
+        },
+        {
+          "label": "Released",
+          "value": "1944-11-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3b29423d-838a-3eaa-872e-1ce561ded208",
+      "sources": [
+        {
+          "title": "Meet Me in St. Louis – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3b29423d-838a-3eaa-872e-1ce561ded208",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:17.792Z"
+        },
+        {
+          "title": "Wikidata Q65052589",
+          "url": "https://www.wikidata.org/wiki/Q65052589",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1owtCiTnAkCB4vKJ5FD0ki",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027a4455634c11f5b75d6e2999"
+    },
+    {
+      "id": "mb-3343dc58-2866-4422-9765-9148ec969789",
+      "category": "music",
+      "title": "Going My Way / Swinging on a Star — Bing Crosby with John Scott Trotter and His Orchestra",
+      "summary": "Single by Bing Crosby with John Scott Trotter and His Orchestra, first released 1944-02-07.",
+      "quality": "verified",
+      "date": "1944-02-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bing Crosby with John Scott Trotter and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1944-02-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/3343dc58-2866-4422-9765-9148ec969789",
+      "sources": [
+        {
+          "title": "Going My Way / Swinging on a Star – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3343dc58-2866-4422-9765-9148ec969789",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:34:17.792Z"
+        },
+        {
+          "title": "Wikidata Q99979990",
+          "url": "https://www.wikidata.org/wiki/Q99979990",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1WIXjOihsDiDSYEs2G3GWz",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ff21d3f5f774216ad86adabe"
+    }
+  ]
+}

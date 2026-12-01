@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 1991,
+  "topic": "people",
+  "contentVersion": "4085a896fc62",
+  "generatedAt": "2026-11-07T19:22:24.622Z",
+  "artifacts": [
+    {
+      "id": "wd-q15869",
+      "category": "people",
+      "title": "Freddie Mercury",
+      "summary": "Freddie Mercury (born Farrokh Bulsara; 5 September 1946 – 24 November 1991) was a British singer and songwriter who achieved global fame as the lead vocalist and pianist of the rock band Queen. Regarded as one of the greatest singers in the history of rock music, he is known for his flamboyant stage persona and four-octave vocal range. Mercury defied the conventions of a rock frontman with his theatrical style, influencing the artistic direction of Queen.",
+      "quality": "verified",
+      "date": "1991-11-24",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-11-24"
+        },
+        {
+          "label": "Born",
+          "value": "1946"
+        },
+        {
+          "label": "Known as",
+          "value": "British singer, songwriter and musician, frontman of the rock band Queen (1946–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg/960px-Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Freddie Mercury",
+          "rights": "CC BY-SA 3.0 · Carl Lender",
+          "source": {
+            "title": "File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFreddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+      "sources": [
+        {
+          "title": "Wikidata Q15869",
+          "url": "https://www.wikidata.org/wiki/Q15869",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Freddie Mercury – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q75612",
+      "category": "people",
+      "title": "Isaac Bashevis Singer",
+      "summary": "Isaac Bashevis Singer (November 11, 1903 – July 24, 1991) was a Polish-born Jewish American novelist, short-story writer, memoirist, essayist, and translator in the United States. Some of his works were adapted for the theater. He wrote and published first in Yiddish and later translated his own works into English with the help of editors and collaborators.",
+      "quality": "verified",
+      "date": "1991-07-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-07-24"
+        },
+        {
+          "label": "Born",
+          "value": "1904"
+        },
+        {
+          "label": "Known as",
+          "value": "Polish-American writer (1904–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Isaac_Bashevis_Singer_%28Gotfryd%29.jpg/960px-Isaac_Bashevis_Singer_%28Gotfryd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Isaac Bashevis Singer",
+          "rights": "Public domain · Bernard Gotfryd",
+          "source": {
+            "title": "File:Isaac_Bashevis_Singer_(Gotfryd).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AIsaac_Bashevis_Singer_(Gotfryd).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Isaac_Bashevis_Singer",
+      "sources": [
+        {
+          "title": "Wikidata Q75612",
+          "url": "https://www.wikidata.org/wiki/Q75612",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Isaac Bashevis Singer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isaac_Bashevis_Singer",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q128560",
+      "category": "people",
+      "title": "Graham Greene",
+      "summary": "Henry Graham Greene (2 October 1904 – 3 April 1991) was an English writer and journalist regarded by many as one of the leading novelists of the 20th century. Combining literary acclaim with widespread popularity, Greene acquired a reputation early in his lifetime as a major writer, both of serious Catholic novels, and of thrillers (or \"entertainments\" as he termed them). He was shortlisted for the Nobel Prize in Literature several times.",
+      "quality": "verified",
+      "date": "1991-04-03",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-04-03"
+        },
+        {
+          "label": "Born",
+          "value": "1904"
+        },
+        {
+          "label": "Known as",
+          "value": "British writer, playwright and literary critic (1904–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Graham_Greene_angol_%C3%ADr%C3%B3%2C_1975_Fortepan_84697.jpg/960px-Graham_Greene_angol_%C3%ADr%C3%B3%2C_1975_Fortepan_84697.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Graham Greene",
+          "rights": "CC BY-SA 3.0 · FOTO:Fortepan — ID 84697 : Adományozó/Donor: Magyar Hírek folyóirat. archive copy at the Wayback Machine",
+          "source": {
+            "title": "File:Graham_Greene_angol_író,_1975_Fortepan_84697.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGraham_Greene_angol_%C3%ADr%C3%B3%2C_1975_Fortepan_84697.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Graham_Greene",
+      "sources": [
+        {
+          "title": "Wikidata Q128560",
+          "url": "https://www.wikidata.org/wiki/Q128560",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Graham Greene – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Graham_Greene",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q4593",
+      "category": "people",
+      "title": "Rajiv Gandhi",
+      "summary": "Rajiv Ratna Gandhi (20 August 1944 – 21 May 1991) was an Indian aircraft pilot, technocrat and statesman who served as the prime minister of India from 1984 to 1989 for two terms. He took office after the assassination of his mother, then–prime minister Indira Gandhi, to become the youngest Indian prime minister at the age of 40. He served until his defeat at the 1989 election, and then became Leader of the Opposition in Lok Sabha, resigning in December 1990, six months before his own assassination.",
+      "quality": "verified",
+      "date": "1991-05-21",
+      "country": "IN",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-05-21"
+        },
+        {
+          "label": "Born",
+          "value": "1944"
+        },
+        {
+          "label": "Known as",
+          "value": "Prime Minister of India (1984-1989)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rajiv_Gandhi_%281987%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Rajiv Gandhi",
+          "rights": "CC BY-SA 3.0 nl · Bart Molendijk / Anefo",
+          "source": {
+            "title": "File:Rajiv_Gandhi_(1987).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARajiv_Gandhi_(1987).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 nl"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Rajiv_Gandhi",
+      "sources": [
+        {
+          "title": "Wikidata Q4593",
+          "url": "https://www.wikidata.org/wiki/Q4593",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Rajiv Gandhi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q93341",
+      "category": "people",
+      "title": "Miles Davis",
+      "summary": "Miles Dewey Davis III (May 26, 1926 – September 28, 1991) was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music. In a career spanning nearly five decades, Davis was at the forefront of several major stylistic developments in jazz, including bebop, cool jazz, hard bop, third stream, modal jazz, avant-garde jazz and jazz fusion.",
+      "quality": "verified",
+      "date": "1991-09-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-09-28"
+        },
+        {
+          "label": "Born",
+          "value": "1926"
+        },
+        {
+          "label": "Known as",
+          "value": "American jazz trumpeter, bandleader, and composer (1926–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Miles_Davis_by_Palumbo_cropped.jpg/960px-Miles_Davis_by_Palumbo_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Miles Davis",
+          "rights": "CC BY-SA 2.0 · Tom Palumbo from New York City, USA",
+          "source": {
+            "title": "File:Miles_Davis_by_Palumbo_cropped.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AMiles_Davis_by_Palumbo_cropped.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Miles_Davis",
+      "sources": [
+        {
+          "title": "Wikidata Q93341",
+          "url": "https://www.wikidata.org/wiki/Q93341",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Miles Davis – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Miles_Davis",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q949",
+      "category": "people",
+      "title": "John Bardeen",
+      "summary": "John Bardeen (May 23, 1908 – January 30, 1991) was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the transistor; and again in 1972 with Leon Cooper and John Robert Schrieffer for their microscopic theory of superconductivity, known as the BCS theory. Born and raised in Wisconsin, Bardeen earned both his bachelor's and master's degrees in electrical engineering from the University of Wisconsin, before receiving a Ph.D. in physics from Princeton University.",
+      "quality": "verified",
+      "date": "1991-01-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-01-30"
+        },
+        {
+          "label": "Born",
+          "value": "1908"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist and engineer (1908–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bardeen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "John Bardeen",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Bardeen.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABardeen.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_Bardeen",
+      "sources": [
+        {
+          "title": "Wikidata Q949",
+          "url": "https://www.wikidata.org/wiki/Q949",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "John Bardeen – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Bardeen",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q169366",
+      "category": "people",
+      "title": "Carl David Anderson",
+      "summary": "Carl David Anderson (September 3, 1905 – January 11, 1991) was an American experimental physicist who shared the 1936 Nobel Prize in Physics with Victor Hess for his discovery of the positron, which confirmed the existence of antimatter.",
+      "quality": "verified",
+      "date": "1991-01-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-01-11"
+        },
+        {
+          "label": "Born",
+          "value": "1905"
+        },
+        {
+          "label": "Known as",
+          "value": "American physicist"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Carl_David_Anderson.jpg/960px-Carl_David_Anderson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Carl David Anderson",
+          "rights": "No restrictions · Smithsonian Institution",
+          "source": {
+            "title": "File:Carl_David_Anderson.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACarl_David_Anderson.jpg",
+            "publisher": "Wikimedia",
+            "license": "No restrictions"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Carl_David_Anderson",
+      "sources": [
+        {
+          "title": "Wikidata Q169366",
+          "url": "https://www.wikidata.org/wiki/Q169366",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Carl David Anderson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carl_David_Anderson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q51492",
+      "category": "people",
+      "title": "Frank Capra",
+      "summary": "Frank Russell Capra (born Francesco Rosario Capra; May 18, 1897 – September 3, 1991) was an Italian-born American film director, producer, and screenwriter who was the creative force behind several major award-winning films of the 1930s and 1940s. Born in Italy and raised in Los Angeles from the age of five, his rags-to-riches story has led film historians such as Ian Freer to consider him the \"American Dream personified\". Capra became one of America's most influential directors during the 1930s, winning three Academy Awards for Best Director from six nominations.",
+      "quality": "verified",
+      "date": "1991-09-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-09-03"
+        },
+        {
+          "label": "Born",
+          "value": "1897"
+        },
+        {
+          "label": "Known as",
+          "value": "Italian-born American film director (1897–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Frank_Capra.jpg/960px-Frank_Capra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Frank Capra",
+          "rights": "Public domain · Columbia Pictures",
+          "source": {
+            "title": "File:Frank_Capra.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFrank_Capra.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Frank_Capra",
+      "sources": [
+        {
+          "title": "Wikidata Q51492",
+          "url": "https://www.wikidata.org/wiki/Q51492",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Frank Capra – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frank_Capra",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q298685",
+      "category": "people",
+      "title": "Dr. Seuss",
+      "summary": "Theodor Seuss Geisel ( sooss GHY-zəl, zoyss -⁠; March 2, 1904 – September 24, 1991) was an American children's author, illustrator, animator, and cartoonist. He is known for his work writing and illustrating more than 60 books under the pen name Dr. Seuss ( sooss, zooss).",
+      "quality": "verified",
+      "date": "1991-09-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-09-24"
+        },
+        {
+          "label": "Born",
+          "value": "1904"
+        },
+        {
+          "label": "Known as",
+          "value": "American children's author and cartoonist (1904–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Theodor_Seuss_Geisel_%2801037v%29.jpg/960px-Theodor_Seuss_Geisel_%2801037v%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Dr. Seuss",
+          "rights": "Public domain · Al Ravenna",
+          "source": {
+            "title": "File:Theodor_Seuss_Geisel_(01037v).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ATheodor_Seuss_Geisel_(01037v).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dr._Seuss",
+      "sources": [
+        {
+          "title": "Wikidata Q298685",
+          "url": "https://www.wikidata.org/wiki/Q298685",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Dr. Seuss – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dr._Seuss",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q106057",
+      "category": "people",
+      "title": "Yves Montand",
+      "summary": "Ivo Livi (13 October 1921 – 9 November 1991), better known as Yves Montand, was an Italian-born French actor and singer. Montand has been described as one of France's greatest 20th-century artists.",
+      "quality": "verified",
+      "date": "1991-11-09",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-11-09"
+        },
+        {
+          "label": "Born",
+          "value": "1921"
+        },
+        {
+          "label": "Known as",
+          "value": "French-Italian actor and singer (1921–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Yves_Montand_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Yves Montand",
+          "rights": "Public domain · Studio Harcourt",
+          "source": {
+            "title": "File:Yves_Montand_1958.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AYves_Montand_1958.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Yves_Montand",
+      "sources": [
+        {
+          "title": "Wikidata Q106057",
+          "url": "https://www.wikidata.org/wiki/Q106057",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Yves Montand – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yves_Montand",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q115483",
+      "category": "people",
+      "title": "Max Frisch",
+      "summary": "Max Rudolf Frisch (15 May 1911 – 4 April 1991) was a Swiss playwright and novelist. Frisch's works focused on problems of identity, individuality, responsibility, morality, and political commitment. The use of irony is a significant feature of his post-war output.",
+      "quality": "verified",
+      "date": "1991-04-04",
+      "country": "CH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-04-04"
+        },
+        {
+          "label": "Born",
+          "value": "1911"
+        },
+        {
+          "label": "Known as",
+          "value": "Swiss playwrighter and novelist (1911–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ETH-BIB-Max_Frisch-Com_C20-015-023-001.jpg/960px-ETH-BIB-Max_Frisch-Com_C20-015-023-001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Max Frisch",
+          "rights": "CC BY-SA 4.0 · Comet Photo AG (Zürich)",
+          "source": {
+            "title": "File:ETH-BIB-Max_Frisch-Com_C20-015-023-001.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AETH-BIB-Max_Frisch-Com_C20-015-023-001.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Max_Frisch",
+      "sources": [
+        {
+          "title": "Wikidata Q115483",
+          "url": "https://www.wikidata.org/wiki/Q115483",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Max Frisch – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Max_Frisch",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1698",
+      "category": "people",
+      "title": "Serge Gainsbourg",
+      "summary": "Serge Gainsbourg (French: [sɛʁʒ(ə) ɡɛ̃zbuʁ] ; born Lucien Ginsburg; 2 April 1928 – 2 March 1991) was a French singer-songwriter, actor, composer, and director. Regarded as one of the most important figures in French pop, he was renowned for often provocative releases which caused uproar in France, dividing public opinion. His artistic output ranged from his early work in jazz, chanson, and yé-yé to later efforts in rock, zouk, funk, reggae, and electronica.",
+      "quality": "verified",
+      "date": "1991-03-02",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1991-03-02"
+        },
+        {
+          "label": "Born",
+          "value": "1928"
+        },
+        {
+          "label": "Known as",
+          "value": "French singer, songwriter, composer, writer, actor and director (1928–1991)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg/960px-Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Serge Gainsbourg",
+          "rights": "CC BY-SA 3.0 · Claude TRUONG-NGOC",
+          "source": {
+            "title": "File:Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ASerge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Serge_Gainsbourg",
+      "sources": [
+        {
+          "title": "Wikidata Q1698",
+          "url": "https://www.wikidata.org/wiki/Q1698",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:23:02.577Z"
+        },
+        {
+          "title": "Serge Gainsbourg – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Serge_Gainsbourg",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1958,
+  "topic": "music",
+  "contentVersion": "3354dfff80a6",
+  "generatedAt": "2026-11-06T18:39:57.894Z",
+  "artifacts": [
+    {
+      "id": "mb-12349ce8-2087-3d16-93da-70cd65621774",
+      "category": "music",
+      "title": "Blue Train — John Coltrane",
+      "summary": "Album by John Coltrane, first released 1958-02.",
+      "quality": "partial",
+      "date": "1958-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "John Coltrane"
+        },
+        {
+          "label": "Released",
+          "value": "1958-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/12349ce8-2087-3d16-93da-70cd65621774",
+      "sources": [
+        {
+          "title": "Blue Train – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/12349ce8-2087-3d16-93da-70cd65621774",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q258596",
+          "url": "https://www.wikidata.org/wiki/Q258596",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3zIuHdD8dkh1vPxQu334T7",
+      "spotifyAlbumId": "2Z11cXWEa2qqYQBGkJrCga",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02611ea3fb281f7956ffd33b77"
+    },
+    {
+      "id": "mb-00da4796-a49b-370f-8ac9-88cd90a4a5ac",
+      "category": "music",
+      "title": "The Fabulous Johnny Cash — Johnny Cash",
+      "summary": "Album by Johnny Cash, first released 1958-11-03.",
+      "quality": "verified",
+      "date": "1958-11-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Johnny Cash"
+        },
+        {
+          "label": "Released",
+          "value": "1958-11-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/00da4796-a49b-370f-8ac9-88cd90a4a5ac",
+      "sources": [
+        {
+          "title": "The Fabulous Johnny Cash – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/00da4796-a49b-370f-8ac9-88cd90a4a5ac",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q1581332",
+          "url": "https://www.wikidata.org/wiki/Q1581332",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5WpICBkPVpU9un8ZBtHnPE",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025190837214f411e572267b50"
+    },
+    {
+      "id": "mb-89896a3e-e309-3ed3-a1a9-36be29ae76b0",
+      "category": "music",
+      "title": "Milestones — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1958-09-02.",
+      "quality": "verified",
+      "date": "1958-09-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1958-09-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/89896a3e-e309-3ed3-a1a9-36be29ae76b0",
+      "sources": [
+        {
+          "title": "Milestones – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/89896a3e-e309-3ed3-a1a9-36be29ae76b0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q1754368",
+          "url": "https://www.wikidata.org/wiki/Q1754368",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "56I4vUYWQ4aXLiyfo8XuZv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025e10a5aca3763224e2050016"
+    },
+    {
+      "id": "mb-495c22f5-90b3-3e87-8be1-2c55aef3ed82",
+      "category": "music",
+      "title": "Somethin’ Else — Cannonball Adderley",
+      "summary": "Album by Cannonball Adderley, first released 1958.",
+      "quality": "verified",
+      "date": "1958",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Cannonball Adderley"
+        },
+        {
+          "label": "Released",
+          "value": "1958"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/495c22f5-90b3-3e87-8be1-2c55aef3ed82",
+      "sources": [
+        {
+          "title": "Somethin’ Else – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/495c22f5-90b3-3e87-8be1-2c55aef3ed82",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q1931410",
+          "url": "https://www.wikidata.org/wiki/Q1931410",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1vdPJJMQyAAU5bnSPMccts",
+      "spotifyAlbumId": "3Wu0chxAm4GxSeRnIIf2Om",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020f81ed1bf84b3585a8492d3d"
+    },
+    {
+      "id": "mb-15e3760c-1163-359f-a6a9-a998dbb8ac81",
+      "category": "music",
+      "title": "Elvis’ Golden Records — Elvis Presley",
+      "summary": "Album by Elvis Presley, first released 1958-03-21.",
+      "quality": "verified",
+      "date": "1958-03-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elvis Presley"
+        },
+        {
+          "label": "Released",
+          "value": "1958-03-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/15e3760c-1163-359f-a6a9-a998dbb8ac81",
+      "sources": [
+        {
+          "title": "Elvis’ Golden Records – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/15e3760c-1163-359f-a6a9-a998dbb8ac81",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q1755507",
+          "url": "https://www.wikidata.org/wiki/Q1755507",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0C3t1htEDTFKcg7F2rNbek",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0265e7f92b6667ac6cbb239845"
+    },
+    {
+      "id": "mb-9fe02f36-1afd-34b5-bc01-752c614371b4",
+      "category": "music",
+      "title": "One Dozen Berrys — Chuck Berry",
+      "summary": "Album by Chuck Berry, first released 1958-03-01.",
+      "quality": "verified",
+      "date": "1958-03-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chuck Berry"
+        },
+        {
+          "label": "Released",
+          "value": "1958-03-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9fe02f36-1afd-34b5-bc01-752c614371b4",
+      "sources": [
+        {
+          "title": "One Dozen Berrys – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9fe02f36-1afd-34b5-bc01-752c614371b4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q901643",
+          "url": "https://www.wikidata.org/wiki/Q901643",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-78e08fd8-6e52-3712-bcba-99f0312fe7bd",
+      "category": "music",
+      "title": "Come Fly With Me — Frank Sinatra with Billy May and His Orchestra",
+      "summary": "Album by Frank Sinatra with Billy May and His Orchestra, first released 1958-01-06.",
+      "quality": "verified",
+      "date": "1958-01-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra with Billy May and His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1958-01-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/78e08fd8-6e52-3712-bcba-99f0312fe7bd",
+      "sources": [
+        {
+          "title": "Come Fly With Me – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/78e08fd8-6e52-3712-bcba-99f0312fe7bd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q767123",
+          "url": "https://www.wikidata.org/wiki/Q767123",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2YNLQSEOtijlfgQQReP6hR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0246ab198eb5fbd2f25ff7f164"
+    },
+    {
+      "id": "mb-01522dff-0f0a-4540-a4d3-b9d22b0c12e5",
+      "category": "music",
+      "title": "Buddy Holly — Buddy Holly",
+      "summary": "Album by Buddy Holly, first released 1958-07.",
+      "quality": "partial",
+      "date": "1958-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Buddy Holly"
+        },
+        {
+          "label": "Released",
+          "value": "1958-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/01522dff-0f0a-4540-a4d3-b9d22b0c12e5",
+      "sources": [
+        {
+          "title": "Buddy Holly – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/01522dff-0f0a-4540-a4d3-b9d22b0c12e5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q1957053",
+          "url": "https://www.wikidata.org/wiki/Q1957053",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4Qy0SOU9Jg7Td10K68SanP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0258816b5b546bdc2c0e7f6416"
+    },
+    {
+      "id": "mb-460f9e2e-1124-3f70-8164-35e7440ab524",
+      "category": "music",
+      "title": "Jerry Lee Lewis — Jerry Lee Lewis",
+      "summary": "Album by Jerry Lee Lewis, first released 1958-05.",
+      "quality": "verified",
+      "date": "1958-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Jerry Lee Lewis"
+        },
+        {
+          "label": "Released",
+          "value": "1958-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/460f9e2e-1124-3f70-8164-35e7440ab524",
+      "sources": [
+        {
+          "title": "Jerry Lee Lewis – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/460f9e2e-1124-3f70-8164-35e7440ab524",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q6183964",
+          "url": "https://www.wikidata.org/wiki/Q6183964",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0bYHJzC8D2Enq87echmQYN",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021acc8a8dba505db0a25a5c6b"
+    },
+    {
+      "id": "mb-53580c94-a469-338d-8293-41bc64accaca",
+      "category": "music",
+      "title": "Lollipop / Baby Come-A Back-A — The Chordettes",
+      "summary": "Single by The Chordettes, first released 1958-02.",
+      "quality": "verified",
+      "date": "1958-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Chordettes"
+        },
+        {
+          "label": "Released",
+          "value": "1958-02"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/53580c94-a469-338d-8293-41bc64accaca",
+      "sources": [
+        {
+          "title": "Lollipop / Baby Come-A Back-A – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/53580c94-a469-338d-8293-41bc64accaca",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q6668953",
+          "url": "https://www.wikidata.org/wiki/Q6668953",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2aK831vDilPQtP3y4XcAsI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b0f84193efda250afc528ef4"
+    },
+    {
+      "id": "mb-f1cedb26-816f-3815-8489-c317ede4cae0",
+      "category": "music",
+      "title": "Bo Diddley — Bo Diddley",
+      "summary": "Album by Bo Diddley, first released 1958.",
+      "quality": "verified",
+      "date": "1958",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bo Diddley"
+        },
+        {
+          "label": "Released",
+          "value": "1958"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f1cedb26-816f-3815-8489-c317ede4cae0",
+      "sources": [
+        {
+          "title": "Bo Diddley – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f1cedb26-816f-3815-8489-c317ede4cae0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q4931076",
+          "url": "https://www.wikidata.org/wiki/Q4931076",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1cbtDEwxCjMhglb49OgNBR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dcd1d02a2b91f0842ad105ed"
+    },
+    {
+      "id": "mb-cf7bc239-a3ba-3d87-80e5-261f750cb560",
+      "category": "music",
+      "title": "Lady in Satin — Billie Holiday",
+      "summary": "Album by Billie Holiday, first released 1958-06.",
+      "quality": "verified",
+      "date": "1958-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Billie Holiday"
+        },
+        {
+          "label": "Released",
+          "value": "1958-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cf7bc239-a3ba-3d87-80e5-261f750cb560",
+      "sources": [
+        {
+          "title": "Lady in Satin – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cf7bc239-a3ba-3d87-80e5-261f750cb560",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:40:01.788Z"
+        },
+        {
+          "title": "Wikidata Q285175",
+          "url": "https://www.wikidata.org/wiki/Q285175",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4LrLP7DM1KBj8r2Sc098JA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026b917d120363bb90f578cf02"
+    }
+  ]
+}

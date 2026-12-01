@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1953,
+  "topic": "movies",
+  "contentVersion": "5f0d2c2a807f",
+  "generatedAt": "2026-11-07T19:12:20.655Z",
+  "artifacts": [
+    {
+      "id": "tmdb-18573",
+      "category": "movies",
+      "horror": true,
+      "title": "House of Wax",
+      "summary": "A sculptor opens a wax museum to showcase the likenesses of famous historical figures, but quickly runs into trouble when his business partner demands the exhibits become more extreme in order to increase profits.",
+      "quality": "single-source",
+      "date": "1953-04-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-04-16"
+        },
+        {
+          "label": "Director",
+          "value": "André de Toth"
+        },
+        {
+          "label": "Starring",
+          "value": "Vincent Price, Frank Lovejoy, Phyllis Kirk"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/5Di30K5NzAtYMjBSAABwgZHV0Ro.jpg",
+          "alt": "Poster for House of Wax",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "House of Wax – TMDB",
+            "url": "https://www.themoviedb.org/movie/18573",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/18573",
+      "sources": [
+        {
+          "title": "House of Wax – TMDB",
+          "url": "https://www.themoviedb.org/movie/18573",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10693",
+      "category": "movies",
+      "title": "Peter Pan",
+      "summary": "Leaving the safety of their nursery behind, Wendy, Michael and John follow Peter Pan to a magical world where childhood lasts forever.",
+      "quality": "single-source",
+      "date": "1953-02-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-02-05"
+        },
+        {
+          "label": "Director",
+          "value": "Clyde Geronimi"
+        },
+        {
+          "label": "Starring",
+          "value": "Bobby Driscoll, Kathryn Beaumont, Hans Conried"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg",
+          "alt": "Poster for Peter Pan",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Peter Pan – TMDB",
+            "url": "https://www.themoviedb.org/movie/10693",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10693",
+      "sources": [
+        {
+          "title": "Peter Pan – TMDB",
+          "url": "https://www.themoviedb.org/movie/10693",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-804",
+      "category": "movies",
+      "title": "Roman Holiday",
+      "summary": "Overwhelmed by her suffocating schedule, touring European princess Ann takes off for a night while in Rome.",
+      "quality": "single-source",
+      "date": "1953-08-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-08-26"
+        },
+        {
+          "label": "Director",
+          "value": "William Wyler"
+        },
+        {
+          "label": "Starring",
+          "value": "Gregory Peck, Audrey Hepburn, Eddie Albert"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8lI9dmz1RH20FAqltkGelY1v4BE.jpg",
+          "alt": "Poster for Roman Holiday",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Roman Holiday – TMDB",
+            "url": "https://www.themoviedb.org/movie/804",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/804",
+      "sources": [
+        {
+          "title": "Roman Holiday – TMDB",
+          "url": "https://www.themoviedb.org/movie/804",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-18148",
+      "category": "movies",
+      "title": "Tokyo Story",
+      "summary": "The elderly Shukishi and his wife, Tomi, take the long journey from their small seaside village to visit their adult children in Tokyo.",
+      "quality": "single-source",
+      "date": "1953-11-03",
+      "country": "JP",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-11-03"
+        },
+        {
+          "label": "Director",
+          "value": "Yasujirō Ozu"
+        },
+        {
+          "label": "Starring",
+          "value": "Chishū Ryū, Chieko Higashiyama, Setsuko Hara"
+        },
+        {
+          "label": "Country",
+          "value": "JP"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/g2YbTYKpY7N2yDSk7BfXZ18I5QV.jpg",
+          "alt": "Poster for Tokyo Story",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Tokyo Story – TMDB",
+            "url": "https://www.themoviedb.org/movie/18148",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/18148",
+      "sources": [
+        {
+          "title": "Tokyo Story – TMDB",
+          "url": "https://www.themoviedb.org/movie/18148",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-204",
+      "category": "movies",
+      "title": "The Wages of Fear",
+      "summary": "In a run-down South American town, four men are paid to drive trucks loaded with nitroglycerin into the jungle through to the oil field.",
+      "quality": "single-source",
+      "date": "1953-04-22",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-04-22"
+        },
+        {
+          "label": "Director",
+          "value": "Henri-Georges Clouzot"
+        },
+        {
+          "label": "Starring",
+          "value": "Yves Montand, Charles Vanel, Peter van Eyck"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sNOvIp4X0fmCMfgEs2ww5IyMgFm.jpg",
+          "alt": "Poster for The Wages of Fear",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Wages of Fear – TMDB",
+            "url": "https://www.themoviedb.org/movie/204",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/204",
+      "sources": [
+        {
+          "title": "The Wages of Fear – TMDB",
+          "url": "https://www.themoviedb.org/movie/204",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-759",
+      "category": "movies",
+      "title": "Gentlemen Prefer Blondes",
+      "summary": "Lorelei Lee is a beautiful showgirl engaged to be married to the wealthy Gus Esmond, much to the disapproval of Gus' rich father, Esmond Sr., who thinks that Lorelei is just after his money.",
+      "quality": "single-source",
+      "date": "1953-07-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-07-15"
+        },
+        {
+          "label": "Director",
+          "value": "Howard Hawks"
+        },
+        {
+          "label": "Starring",
+          "value": "Jane Russell, Marilyn Monroe, Charles Coburn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/fDozhst5HVJJcd3BM8ZOsKniO7Q.jpg",
+          "alt": "Poster for Gentlemen Prefer Blondes",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gentlemen Prefer Blondes – TMDB",
+            "url": "https://www.themoviedb.org/movie/759",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/759",
+      "sources": [
+        {
+          "title": "Gentlemen Prefer Blondes – TMDB",
+          "url": "https://www.themoviedb.org/movie/759",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-12548",
+      "category": "movies",
+      "title": "I Vitelloni",
+      "summary": "Five young men dream of success as they drift lazily through life in a small Italian village.",
+      "quality": "single-source",
+      "date": "1953-09-17",
+      "country": "IT",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-09-17"
+        },
+        {
+          "label": "Director",
+          "value": "Federico Fellini"
+        },
+        {
+          "label": "Starring",
+          "value": "Franco Interlenghi, Alberto Sordi, Franco Fabrizi"
+        },
+        {
+          "label": "Country",
+          "value": "IT"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/boqcM6bhQICnNue4pkgmauj9JN3.jpg",
+          "alt": "Poster for I Vitelloni",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "I Vitelloni – TMDB",
+            "url": "https://www.themoviedb.org/movie/12548",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/12548",
+      "sources": [
+        {
+          "title": "I Vitelloni – TMDB",
+          "url": "https://www.themoviedb.org/movie/12548",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11426",
+      "category": "movies",
+      "title": "From Here to Eternity",
+      "summary": "In 1941 Hawaii, a private is cruelly punished for not boxing on his unit's team, while his captain's wife and second in command are falling in love.",
+      "quality": "single-source",
+      "date": "1953-08-28",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-08-28"
+        },
+        {
+          "label": "Director",
+          "value": "Fred Zinnemann"
+        },
+        {
+          "label": "Starring",
+          "value": "Burt Lancaster, Montgomery Clift, Deborah Kerr"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sP3T6hTkTMCksUXb0wzzOgbXIfk.jpg",
+          "alt": "Poster for From Here to Eternity",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "From Here to Eternity – TMDB",
+            "url": "https://www.themoviedb.org/movie/11426",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11426",
+      "sources": [
+        {
+          "title": "From Here to Eternity – TMDB",
+          "url": "https://www.themoviedb.org/movie/11426",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8974",
+      "category": "movies",
+      "title": "The War of the Worlds",
+      "summary": "The residents of a small town are excited when a flaming meteor lands in the hills, until they discover it is the first of many transport devices from Mars bringing an army of invaders invincible to any man-made weapon, even the atomic bomb.",
+      "quality": "single-source",
+      "date": "1953-04-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-04-03"
+        },
+        {
+          "label": "Director",
+          "value": "Byron Haskin"
+        },
+        {
+          "label": "Starring",
+          "value": "Gene Barry, Ann Robinson, Lewis Martin"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/gzc75Za4ArqfXIIr7STNnIE5rnA.jpg",
+          "alt": "Poster for The War of the Worlds",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The War of the Worlds – TMDB",
+            "url": "https://www.themoviedb.org/movie/8974",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/8974",
+      "sources": [
+        {
+          "title": "The War of the Worlds – TMDB",
+          "url": "https://www.themoviedb.org/movie/8974",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3110",
+      "category": "movies",
+      "title": "Shane",
+      "summary": "A weary gunfighter attempts to settle down with a homestead family, but a smouldering settler and rancher conflict forces him to act.",
+      "quality": "single-source",
+      "date": "1953-04-23",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1953-04-23"
+        },
+        {
+          "label": "Director",
+          "value": "George Stevens"
+        },
+        {
+          "label": "Starring",
+          "value": "Alan Ladd, Jean Arthur, Van Heflin"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/svr5ADpjXTCOQv8hmuJnB7I14Qv.jpg",
+          "alt": "Poster for Shane",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Shane – TMDB",
+            "url": "https://www.themoviedb.org/movie/3110",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:12:20.949Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3110",
+      "sources": [
+        {
+          "title": "Shane – TMDB",
+          "url": "https://www.themoviedb.org/movie/3110",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:12:20.949Z"
+        }
+      ]
+    }
+  ]
+}

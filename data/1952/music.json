@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "year": 1952,
+  "topic": "music",
+  "contentVersion": "54ab88672745",
+  "generatedAt": "2026-11-06T18:37:13.266Z",
+  "artifacts": [
+    {
+      "id": "mb-56e9e877-c52c-3a7e-950f-8184ce4f717a",
+      "category": "music",
+      "title": "Juke / Can’t Hold On Much Longer — Little Walter",
+      "summary": "Single by Little Walter, first released 1952-07.",
+      "quality": "verified",
+      "date": "1952-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Little Walter"
+        },
+        {
+          "label": "Released",
+          "value": "1952-07"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/56e9e877-c52c-3a7e-950f-8184ce4f717a",
+      "sources": [
+        {
+          "title": "Juke / Can’t Hold On Much Longer – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/56e9e877-c52c-3a7e-950f-8184ce4f717a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q1711590",
+          "url": "https://www.wikidata.org/wiki/Q1711590",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "57W5o6ojTFtydDMZ0mDDB3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0220f3de1822791b066e563a2d"
+    },
+    {
+      "id": "mb-069a4693-1752-36da-9707-d98b47a57146",
+      "category": "music",
+      "title": "Bird and Diz — Charlie Parker & Dizzy Gillespie",
+      "summary": "Album by Charlie Parker & Dizzy Gillespie, first released 1952.",
+      "quality": "verified",
+      "date": "1952",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Charlie Parker & Dizzy Gillespie"
+        },
+        {
+          "label": "Released",
+          "value": "1952"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/069a4693-1752-36da-9707-d98b47a57146",
+      "sources": [
+        {
+          "title": "Bird and Diz – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/069a4693-1752-36da-9707-d98b47a57146",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q865074",
+          "url": "https://www.wikidata.org/wiki/Q865074",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-af2ce34f-bda1-4fd7-9a0d-ab050c25d93b",
+      "category": "music",
+      "title": "Tennessee Waltz — Patti Page",
+      "summary": "Album by Patti Page, first released 1952.",
+      "quality": "verified",
+      "date": "1952",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Patti Page"
+        },
+        {
+          "label": "Released",
+          "value": "1952"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/af2ce34f-bda1-4fd7-9a0d-ab050c25d93b",
+      "sources": [
+        {
+          "title": "Tennessee Waltz – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/af2ce34f-bda1-4fd7-9a0d-ab050c25d93b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q2743256",
+          "url": "https://www.wikidata.org/wiki/Q2743256",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2b7KtDenGqZcB3Z6VF7uRe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021eacbb2a044a980ad9b0cb7a"
+    },
+    {
+      "id": "mb-093a3235-7271-46d5-9c94-c092edf1fb25",
+      "category": "music",
+      "title": "Young Man With a Horn — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1952.",
+      "quality": "verified",
+      "date": "1952",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1952"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/093a3235-7271-46d5-9c94-c092edf1fb25",
+      "sources": [
+        {
+          "title": "Young Man With a Horn – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/093a3235-7271-46d5-9c94-c092edf1fb25",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q4023057",
+          "url": "https://www.wikidata.org/wiki/Q4023057",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-b7c8c951-8b66-361a-9156-ba9805bedbd5",
+      "category": "music",
+      "title": "Genius of Modern Music, Volume 2 — Thelonious Monk",
+      "summary": "Album by Thelonious Monk, first released 1952.",
+      "quality": "verified",
+      "date": "1952",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Thelonious Monk"
+        },
+        {
+          "label": "Released",
+          "value": "1952"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b7c8c951-8b66-361a-9156-ba9805bedbd5",
+      "sources": [
+        {
+          "title": "Genius of Modern Music, Volume 2 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b7c8c951-8b66-361a-9156-ba9805bedbd5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q6549609",
+          "url": "https://www.wikidata.org/wiki/Q6549609",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-2453da77-ac54-4624-9eb4-40b22f06df52",
+      "category": "music",
+      "title": "Because of You — Tony Bennett",
+      "summary": "Album by Tony Bennett, first released 1952-09.",
+      "quality": "verified",
+      "date": "1952-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Tony Bennett"
+        },
+        {
+          "label": "Released",
+          "value": "1952-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2453da77-ac54-4624-9eb4-40b22f06df52",
+      "sources": [
+        {
+          "title": "Because of You – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2453da77-ac54-4624-9eb4-40b22f06df52",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q4878506",
+          "url": "https://www.wikidata.org/wiki/Q4878506",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4aBifVheuFNdL7bajzX283",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d2cef2d1229a5711fd39b18e"
+    },
+    {
+      "id": "mb-9b32ec2d-fa6c-31e0-9a18-cd836548df71",
+      "category": "music",
+      "title": "Nº1 : Georges Brassens chante… les chansons poétiques (… et souvent gaillardes) de… Georges Brassens — Georges Brassens",
+      "summary": "Album by Georges Brassens, first released 1952-11.",
+      "quality": "verified",
+      "date": "1952-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Georges Brassens"
+        },
+        {
+          "label": "Released",
+          "value": "1952-11"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/9b32ec2d-fa6c-31e0-9a18-cd836548df71",
+      "sources": [
+        {
+          "title": "Nº1 : Georges Brassens chante… les chansons poétiques (… et souvent gaillardes) de… Georges Brassens – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9b32ec2d-fa6c-31e0-9a18-cd836548df71",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q3210637",
+          "url": "https://www.wikidata.org/wiki/Q3210637",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-35d58f8f-ffa3-4071-baf6-407ecbc0fded",
+      "category": "music",
+      "title": "Top Pops — Nat King Cole",
+      "summary": "Album by Nat King Cole, first released 1952.",
+      "quality": "verified",
+      "date": "1952",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nat King Cole"
+        },
+        {
+          "label": "Released",
+          "value": "1952"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/35d58f8f-ffa3-4071-baf6-407ecbc0fded",
+      "sources": [
+        {
+          "title": "Top Pops – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/35d58f8f-ffa3-4071-baf6-407ecbc0fded",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q7824585",
+          "url": "https://www.wikidata.org/wiki/Q7824585",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-8a8a135a-b743-348c-9840-d286f815889a",
+      "category": "music",
+      "title": "Wizard of the Vibes — Milt Jackson",
+      "summary": "Album by Milt Jackson, first released 1952.",
+      "quality": "verified",
+      "date": "1952",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Milt Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1952"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/8a8a135a-b743-348c-9840-d286f815889a",
+      "sources": [
+        {
+          "title": "Wizard of the Vibes – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8a8a135a-b743-348c-9840-d286f815889a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q8028754",
+          "url": "https://www.wikidata.org/wiki/Q8028754",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-845b990f-b458-4522-8d6e-27ad331e008a",
+      "category": "music",
+      "title": "リンゴ追分／リンゴ園の少女 — 美空ひばり",
+      "summary": "Single by 美空ひばり, first released 1952-05-01.",
+      "quality": "verified",
+      "date": "1952-05-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "美空ひばり"
+        },
+        {
+          "label": "Released",
+          "value": "1952-05-01"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/845b990f-b458-4522-8d6e-27ad331e008a",
+      "sources": [
+        {
+          "title": "リンゴ追分／リンゴ園の少女 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/845b990f-b458-4522-8d6e-27ad331e008a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q4048318",
+          "url": "https://www.wikidata.org/wiki/Q4048318",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-db6202f7-d26c-497b-98d4-e5d04eeeaa58",
+      "category": "music",
+      "title": "Yves Montand chante … — Yves Montand",
+      "summary": "Album by Yves Montand, first released 1952.",
+      "quality": "verified",
+      "date": "1952",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Yves Montand"
+        },
+        {
+          "label": "Released",
+          "value": "1952"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/db6202f7-d26c-497b-98d4-e5d04eeeaa58",
+      "sources": [
+        {
+          "title": "Yves Montand chante … – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/db6202f7-d26c-497b-98d4-e5d04eeeaa58",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q3573864",
+          "url": "https://www.wikidata.org/wiki/Q3573864",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-6cbd163a-74e8-4399-b7e3-0a21f47e6218",
+      "category": "music",
+      "title": "Harmony Encores — The Chordettes",
+      "summary": "Album by The Chordettes, first released 1952-08-22.",
+      "quality": "verified",
+      "date": "1952-08-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Chordettes"
+        },
+        {
+          "label": "Released",
+          "value": "1952-08-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6cbd163a-74e8-4399-b7e3-0a21f47e6218",
+      "sources": [
+        {
+          "title": "Harmony Encores – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6cbd163a-74e8-4399-b7e3-0a21f47e6218",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:37:17.372Z"
+        },
+        {
+          "title": "Wikidata Q5659483",
+          "url": "https://www.wikidata.org/wiki/Q5659483",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

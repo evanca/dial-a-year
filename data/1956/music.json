@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "year": 1956,
+  "topic": "music",
+  "contentVersion": "48bf28d41638",
+  "generatedAt": "2026-11-07T19:37:01.507Z",
+  "artifacts": [
+    {
+      "id": "mb-2ebeec96-6ef7-3d4d-943c-0b4a2af1d7cc",
+      "category": "music",
+      "title": "Elvis Presley — Elvis Presley",
+      "summary": "Album by Elvis Presley, first released 1956-03-13.",
+      "quality": "partial",
+      "date": "1956-03-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elvis Presley"
+        },
+        {
+          "label": "Released",
+          "value": "1956-03-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2ebeec96-6ef7-3d4d-943c-0b4a2af1d7cc",
+      "sources": [
+        {
+          "title": "Elvis Presley – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2ebeec96-6ef7-3d4d-943c-0b4a2af1d7cc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q610926",
+          "url": "https://www.wikidata.org/wiki/Q610926",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7GXP5OhYyPVLmcVfO9Iqin",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e93d2246d92c8dd3e3edef7f"
+    },
+    {
+      "id": "mb-12421e82-3ca1-39c5-bbcf-bba54ba251e5",
+      "category": "music",
+      "title": "Songs for Swingin’ Lovers! — Frank Sinatra",
+      "summary": "Album by Frank Sinatra, first released 1956-03-05.",
+      "quality": "verified",
+      "date": "1956-03-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Frank Sinatra"
+        },
+        {
+          "label": "Released",
+          "value": "1956-03-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/12421e82-3ca1-39c5-bbcf-bba54ba251e5",
+      "sources": [
+        {
+          "title": "Songs for Swingin’ Lovers! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/12421e82-3ca1-39c5-bbcf-bba54ba251e5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q1041548",
+          "url": "https://www.wikidata.org/wiki/Q1041548",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4kca7vXd1Wo5GE2DMafvMc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d7720a6a8b713b833313f396"
+    },
+    {
+      "id": "mb-07a044c3-bda9-3a57-9ccd-dbef5507c4f0",
+      "category": "music",
+      "title": "Why Do Fools Fall in Love / Please Be Mine — The Teenagers featuring Frankie Lymon",
+      "summary": "Single by The Teenagers featuring Frankie Lymon, first released 1956-01-10.",
+      "quality": "verified",
+      "date": "1956-01-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Teenagers featuring Frankie Lymon"
+        },
+        {
+          "label": "Released",
+          "value": "1956-01-10"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/07a044c3-bda9-3a57-9ccd-dbef5507c4f0",
+      "sources": [
+        {
+          "title": "Why Do Fools Fall in Love / Please Be Mine – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/07a044c3-bda9-3a57-9ccd-dbef5507c4f0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q1807009",
+          "url": "https://www.wikidata.org/wiki/Q1807009",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-c7af2ab6-81b0-3f92-8253-9417d00f1361",
+      "category": "music",
+      "title": "Ellington at Newport — Duke Ellington & His Orchestra",
+      "summary": "Album by Duke Ellington & His Orchestra, first released 1956-09.",
+      "quality": "verified",
+      "date": "1956-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Duke Ellington & His Orchestra"
+        },
+        {
+          "label": "Released",
+          "value": "1956-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c7af2ab6-81b0-3f92-8253-9417d00f1361",
+      "sources": [
+        {
+          "title": "Ellington at Newport – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c7af2ab6-81b0-3f92-8253-9417d00f1361",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q1332214",
+          "url": "https://www.wikidata.org/wiki/Q1332214",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-ed32cd49-5a77-449f-abdb-2170fb1938de",
+      "category": "music",
+      "title": "Tenor Madness — Sonny Rollins Quartet",
+      "summary": "Album by Sonny Rollins Quartet, first released 1956.",
+      "quality": "verified",
+      "date": "1956",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Sonny Rollins Quartet"
+        },
+        {
+          "label": "Released",
+          "value": "1956"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ed32cd49-5a77-449f-abdb-2170fb1938de",
+      "sources": [
+        {
+          "title": "Tenor Madness – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ed32cd49-5a77-449f-abdb-2170fb1938de",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q1540649",
+          "url": "https://www.wikidata.org/wiki/Q1540649",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "31f8YOm9OSXmdE9BvIhzEa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029605b8b6534a166127e711ba"
+    },
+    {
+      "id": "mb-6a8ec885-544e-3b31-859a-a73289a01421",
+      "category": "music",
+      "title": "Ella and Louis — Ella Fitzgerald & Louis Armstrong",
+      "summary": "Album by Ella Fitzgerald & Louis Armstrong, first released 1956-10.",
+      "quality": "verified",
+      "date": "1956-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ella Fitzgerald & Louis Armstrong"
+        },
+        {
+          "label": "Released",
+          "value": "1956-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6a8ec885-544e-3b31-859a-a73289a01421",
+      "sources": [
+        {
+          "title": "Ella and Louis – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6a8ec885-544e-3b31-859a-a73289a01421",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q905624",
+          "url": "https://www.wikidata.org/wiki/Q905624",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1rP6GkPbp6DvIW59005PnR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c44fd6c7bce08b332584f89f"
+    },
+    {
+      "id": "mb-e984cd67-c053-386f-a912-a873c4fc9ded",
+      "category": "music",
+      "title": "Calypso — Harry Belafonte",
+      "summary": "Album by Harry Belafonte, first released 1956-05.",
+      "quality": "verified",
+      "date": "1956-05",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Harry Belafonte"
+        },
+        {
+          "label": "Released",
+          "value": "1956-05"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e984cd67-c053-386f-a912-a873c4fc9ded",
+      "sources": [
+        {
+          "title": "Calypso – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e984cd67-c053-386f-a912-a873c4fc9ded",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q1403177",
+          "url": "https://www.wikidata.org/wiki/Q1403177",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5cBYisZzEb84qxMwXVfcT3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022753988fe3669f9dd213cd27"
+    },
+    {
+      "id": "mb-c4d4589f-c6d0-31d1-a9cd-38e31e7cfa70",
+      "category": "music",
+      "title": "Pithecanthropus Erectus — Charles Mingus",
+      "summary": "Album by Charles Mingus, first released 1956-07.",
+      "quality": "verified",
+      "date": "1956-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Charles Mingus"
+        },
+        {
+          "label": "Released",
+          "value": "1956-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c4d4589f-c6d0-31d1-a9cd-38e31e7cfa70",
+      "sources": [
+        {
+          "title": "Pithecanthropus Erectus – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c4d4589f-c6d0-31d1-a9cd-38e31e7cfa70",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q1503712",
+          "url": "https://www.wikidata.org/wiki/Q1503712",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5OuCD8MmzWauClIKQU29CY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c7901fb847103a8d01898f2a"
+    },
+    {
+      "id": "mb-22033c4c-6d85-4398-b98d-4359810c627c",
+      "category": "music",
+      "title": "Smokestack Lightning / You Can’t Be Beat — Howlin’ Wolf",
+      "summary": "Single by Howlin’ Wolf, first released 1956-02.",
+      "quality": "partial",
+      "date": "1956-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Howlin’ Wolf"
+        },
+        {
+          "label": "Released",
+          "value": "1956-02"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/22033c4c-6d85-4398-b98d-4359810c627c",
+      "sources": [
+        {
+          "title": "Smokestack Lightning / You Can’t Be Beat – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/22033c4c-6d85-4398-b98d-4359810c627c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q7545947",
+          "url": "https://www.wikidata.org/wiki/Q7545947",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3lwEtkVzupZYlETPzvnqy6",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cd99a3c8f60ff918ab080ae7"
+    },
+    {
+      "id": "mb-2978c580-9123-3ca5-bf60-6a6e45ad2c4a",
+      "category": "music",
+      "title": "Blue Haze — Miles Davis",
+      "summary": "Album by Miles Davis, first released 1956-10.",
+      "quality": "verified",
+      "date": "1956-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Miles Davis"
+        },
+        {
+          "label": "Released",
+          "value": "1956-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/2978c580-9123-3ca5-bf60-6a6e45ad2c4a",
+      "sources": [
+        {
+          "title": "Blue Haze – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2978c580-9123-3ca5-bf60-6a6e45ad2c4a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q2522649",
+          "url": "https://www.wikidata.org/wiki/Q2522649",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3U5G2lWekDfRUvWJaNP8id",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f6ef1b7107424a47bc43cc80"
+    },
+    {
+      "id": "mb-192b4c43-167e-4846-9d69-6a7709b2ab2a",
+      "category": "music",
+      "title": "You Can’t Catch Me / Havana Moon — Chuck Berry",
+      "summary": "Single by Chuck Berry, first released 1956-11.",
+      "quality": "verified",
+      "date": "1956-11",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Chuck Berry"
+        },
+        {
+          "label": "Released",
+          "value": "1956-11"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/192b4c43-167e-4846-9d69-6a7709b2ab2a",
+      "sources": [
+        {
+          "title": "You Can’t Catch Me / Havana Moon – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/192b4c43-167e-4846-9d69-6a7709b2ab2a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q4022964",
+          "url": "https://www.wikidata.org/wiki/Q4022964",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "2LqlFFdnXyKky01Y2WKnFH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f0fe75b9bf8fa935e1a9c795"
+    },
+    {
+      "id": "mb-72641bf6-4da9-3cbc-8a11-2e4f03b571ec",
+      "category": "music",
+      "title": "Concert by the Sea — Erroll Garner",
+      "summary": "Album by Erroll Garner, first released 1956.",
+      "quality": "verified",
+      "date": "1956",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Erroll Garner"
+        },
+        {
+          "label": "Released",
+          "value": "1956"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/72641bf6-4da9-3cbc-8a11-2e4f03b571ec",
+      "sources": [
+        {
+          "title": "Concert by the Sea – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/72641bf6-4da9-3cbc-8a11-2e4f03b571ec",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:37:06.092Z"
+        },
+        {
+          "title": "Wikidata Q187590",
+          "url": "https://www.wikidata.org/wiki/Q187590",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

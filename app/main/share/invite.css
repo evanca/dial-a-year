@@ -1,0 +1,133 @@
+/* Invite: a Halloween postcard you hand over. The picture side lies under the
+   written side; the link is typed on the address line; Copy and Share… are
+   rubber stamps. The birthday controls
+   between the message and the link are in birthday.css. */
+.sd-obj--invite { display: flex; align-items: center; width: min(920px, 100%); }
+
+.sd-picture {
+  flex: 0 0 380px; margin: 0 -44px 40px 0; padding: 11px 11px 40px;
+  position: relative; background: #f3ead6; border-radius: 2px;
+  box-shadow: var(--shadow-deep); transform: rotate(-7deg);
+}
+.sd-picture img { display: block; width: 100%; height: auto; }
+.sd-greet {
+  position: absolute; left: 24px; top: 20px;
+  font: 22px/1 var(--font-hand); color: #f2d9b5;
+  text-shadow: 0 2px 0 #0b0406, 0 0 12px rgba(11, 4, 6, 0.9);
+}
+.sd-greet b {
+  display: block; margin-top: 2px; font: 600 54px/1 var(--font-date); font-variant-numeric: lining-nums;
+  color: #ffb066; text-shadow: 0 3px 0 #0b0406, 0 0 18px rgba(236, 81, 9, 0.6);
+}
+.sd-caption {
+  position: absolute; left: 14px; right: 14px; bottom: 9px; margin: 0; text-align: center;
+  font: 17px/1 var(--font-hand); color: var(--color-paper-muted);
+}
+
+.sd-postcard {
+  position: relative; z-index: 1; flex: 1 1 auto; min-width: 0;
+  display: grid; grid-template-columns: 1fr 190px; grid-template-areas: "msg post" "bday bday" "addr addr" "acts acts" "status status";
+  column-gap: 26px; padding: 26px 28px 18px;
+  background:
+    radial-gradient(ellipse 90% 80% at 50% 45%, transparent 60%, rgba(84, 46, 18, 0.22) 100%),
+    linear-gradient(172deg, #f2ead6, #e7dabd);
+  border-radius: 3px; box-shadow: var(--shadow-deep); transform: rotate(2deg);
+}
+.sd-postcard-msg { grid-area: msg; padding-right: 22px; border-right: 1.5px solid rgba(92, 72, 56, 0.35); }
+.sd-postcard h2 { margin: 0; font: 400 26px/1.15 var(--font-super); letter-spacing: 0.03em; }
+.sd-postcard .sd-year {
+  display: block; font: 600 64px/1 var(--font-date); font-variant-numeric: lining-nums; letter-spacing: 0.02em;
+  text-shadow: 3px 2px 0 rgba(74, 42, 122, 0.22);
+}
+.sd-postcard .sd-hand {
+  margin: 10px 0 4px; font: 19px/1.35 var(--font-hand); color: var(--color-paper-muted); transform: rotate(-1.5deg);
+}
+
+.sd-postcard-post { grid-area: post; position: relative; min-height: 150px; }
+.sd-post-stamp {
+  position: absolute; right: 0; top: 0; width: 84px; height: 100px; transform: rotate(4deg);
+  filter: drop-shadow(0 2px 2px rgba(20, 8, 2, 0.35));
+  /* perforated edge */
+  -webkit-mask: radial-gradient(circle 3.4px at 50% 50%, transparent 98%, #000) -4px -4px / 8px 8px round, linear-gradient(#000, #000) 4px 4px / calc(100% - 8px) calc(100% - 8px) no-repeat;
+  mask: radial-gradient(circle 3.4px at 50% 50%, transparent 98%, #000) -4px -4px / 8px 8px round, linear-gradient(#000, #000) 4px 4px / calc(100% - 8px) calc(100% - 8px) no-repeat;
+}
+.sd-post-stamp img { display: block; width: 100%; height: 100%; }
+.sd-postmark { position: absolute; right: 40px; top: 30px; width: 170px; height: auto; transform: rotate(-8deg); }
+
+/* The link, typed on the address line. */
+.sd-link {
+  grid-area: addr; width: 100%; min-height: 44px; margin: 16px 0 0; padding: 6px 2px 4px;
+  border: 0; border-bottom: 1.5px solid rgba(92, 72, 56, 0.55); border-radius: 0; background: transparent;
+  font: 17px/1.2 var(--font-ui); color: var(--color-paper-ink); text-overflow: ellipsis;
+}
+
+.sd-invite-actions { grid-area: acts; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 18px; }
+.sd-invite-actions .sd-pencil { margin-left: auto; }
+
+/* Rubber stamps: violet ink, a speckled impression. 8.0:1 on the card. */
+.sd-stamp-btn {
+  min-height: 46px; padding: 10px 16px; cursor: pointer;
+  font: 700 16px/1 var(--font-ui); letter-spacing: 0.09em; text-transform: uppercase;
+  color: var(--color-stamp); background: rgba(74, 42, 122, 0.05);
+  border: 2.5px solid currentColor; border-radius: 5px;
+  -webkit-mask: url("ink.svg") 0 0 / 160px 160px; mask: url("ink.svg") 0 0 / 160px 160px;
+  transform: rotate(-2.5deg); transition: transform 120ms var(--ease-out), background-color 120ms;
+}
+.sd-stamp-btn--primary { box-shadow: inset 0 0 0 2.5px #efe6d0, inset 0 0 0 4.5px currentColor; padding: 12px 18px; }
+.sd-stamp-btn + .sd-stamp-btn { transform: rotate(1.8deg); }
+.sd-stamp-btn:hover { background: rgba(74, 42, 122, 0.12); }
+.sd-stamp-btn:active { transform: rotate(-2.5deg) translateY(2px) scale(0.98); }
+.sd-stamp-btn + .sd-stamp-btn:active { transform: rotate(1.8deg) translateY(2px) scale(0.98); }
+/* The ink mask would also clip the focus ring, so a focused stamp drops it. */
+.sd-stamp-btn:focus-visible { -webkit-mask: none; mask: none; }
+
+/* The status, stamped under the stamps; its height is reserved. */
+.sd-status {
+  grid-area: status; min-height: 24px; margin: 10px 0 0;
+  font: 700 16px/1.4 var(--font-ui); color: var(--color-stamp); letter-spacing: 0.04em;
+}
+.sd-status-text { display: inline-block; transform-origin: left center; }
+
+/* Motion: handed over from the right; the picture side trails by 90 ms. */
+.sd-postcard.sd-moves { animation: sd-hand-over 700ms var(--ease-out) both; }
+.sd-picture.sd-moves { animation: sd-hand-over-pic 700ms var(--ease-out) 90ms both; }
+@keyframes sd-hand-over {
+  0% { opacity: 0; transform: translate(60vw, 40px) rotate(14deg); }
+  20% { opacity: 1; }
+  75% { transform: translate(-6px, -3px) rotate(1.4deg); }
+  100% { transform: rotate(2deg); }
+}
+@keyframes sd-hand-over-pic {
+  0% { opacity: 0; transform: translate(70vw, 60px) rotate(10deg); }
+  20% { opacity: 1; }
+  100% { transform: rotate(-7deg); }
+}
+@keyframes sd-hand-over-phone {
+  0% { opacity: 0; transform: translate(80vw, 30px) rotate(12deg); }
+  20% { opacity: 1; }
+  75% { transform: translate(-4px, -2px) rotate(0.6deg); }
+  100% { transform: rotate(1deg); }
+}
+
+@media (max-width: 760px) {
+  .sd-obj--invite { flex-direction: column; width: calc(100vw - 28px); }
+  .sd-picture { flex: none; width: 76%; margin: 0 0 -54px -10%; padding: 8px 8px 30px; }
+  .sd-greet { left: 18px; top: 14px; font-size: 18px; }
+  .sd-greet b { font-size: 42px; }
+  .sd-caption { font-size: 15px; bottom: 7px; }
+  .sd-postcard {
+    width: 100%; grid-template-columns: 1fr; grid-template-areas: "msg" "bday" "addr" "acts" "status";
+    padding: 22px 18px 14px; transform: rotate(1deg);
+  }
+  .sd-postcard-msg { padding-right: 86px; border-right: 0; }
+  .sd-postcard-post { grid-area: auto; position: absolute; right: 14px; top: 16px; width: 64px; min-height: 0; }
+  .sd-post-stamp { position: relative; display: block; width: 64px; height: 76px; }
+  .sd-postmark { right: 18px; top: 46px; width: 120px; }
+  .sd-postcard h2 { font-size: 23px; }
+  .sd-postcard .sd-year { font-size: 56px; }
+  .sd-postcard .sd-hand { font-size: 17px; }
+  .sd-link { font-size: 15px; }
+  .sd-invite-actions { gap: 12px; }
+  .sd-stamp-btn { font-size: 15px; padding: 10px 12px; }
+  .sd-postcard.sd-moves { animation-name: sd-hand-over-phone; }
+}

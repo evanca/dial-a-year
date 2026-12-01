@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "year": 1994,
+  "topic": "mystery",
+  "contentVersion": "140030ad6a70",
+  "generatedAt": "2026-11-06T07:17:08.917Z",
+  "artifacts": [
+    {
+      "id": "ufo-ariel-school-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Ariel School UFO incident",
+      "summary": "Over sixty students reported seeing a silver craft land in a field near the school. They described occupants dressed in all black that exited the silver object.",
+      "quality": "single-source",
+      "date": "1994-09-16",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1994-09-16"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Zimbabwe; Ruwa"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ariel_School_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Ariel School UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ariel_School_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

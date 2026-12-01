@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 1989,
+  "topic": "music",
+  "contentVersion": "08ad8d095d01",
+  "generatedAt": "2026-11-06T19:03:59.206Z",
+  "artifacts": [
+    {
+      "id": "mb-f1afec0b-26dd-3db5-9aa1-c91229a74a24",
+      "category": "music",
+      "title": "Bleach — Nirvana",
+      "summary": "Album by Nirvana, first released 1989-08-08.",
+      "quality": "partial",
+      "date": "1989-08-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nirvana"
+        },
+        {
+          "label": "Released",
+          "value": "1989-08-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f1afec0b-26dd-3db5-9aa1-c91229a74a24",
+      "sources": [
+        {
+          "title": "Bleach – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f1afec0b-26dd-3db5-9aa1-c91229a74a24",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q218513",
+          "url": "https://www.wikidata.org/wiki/Q218513",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1KVGLuPtrMrLlyy4Je6df7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0297507fd22fb690cb9085a864"
+    },
+    {
+      "id": "mb-0c3067cd-0fc6-34fa-8611-cf3324b29c8a",
+      "category": "music",
+      "title": "The Miracle — Queen",
+      "summary": "Album by Queen, first released 1989-05-22.",
+      "quality": "verified",
+      "date": "1989-05-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Queen"
+        },
+        {
+          "label": "Released",
+          "value": "1989-05-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0c3067cd-0fc6-34fa-8611-cf3324b29c8a",
+      "sources": [
+        {
+          "title": "The Miracle – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0c3067cd-0fc6-34fa-8611-cf3324b29c8a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q390295",
+          "url": "https://www.wikidata.org/wiki/Q390295",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0LJrrshEU2COo7N0mKyw8u",
+      "spotifyAlbumId": "3h6SV9wHJtNL1YswZUJs8V",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0227fda1adf296f242416b4230"
+    },
+    {
+      "id": "mb-1f75a8df-176c-3d23-8f1f-b0c8935682ec",
+      "category": "music",
+      "title": "Like a Prayer — Madonna",
+      "summary": "Album by Madonna, first released 1989-03-20.",
+      "quality": "partial",
+      "date": "1989-03-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "1989-03-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1f75a8df-176c-3d23-8f1f-b0c8935682ec",
+      "sources": [
+        {
+          "title": "Like a Prayer – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1f75a8df-176c-3d23-8f1f-b0c8935682ec",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q252447",
+          "url": "https://www.wikidata.org/wiki/Q252447",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1z3ugFmUKoCzGsI6jdY4Ci",
+      "spotifyAlbumId": "48AGkmM7iO4jrELRnNZGPV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02744ce5f9db16330eb4027f26"
+    },
+    {
+      "id": "mb-a73f5707-e5a3-3dbd-94b3-bd84ccc828d8",
+      "category": "music",
+      "title": "Mother’s Milk — Red Hot Chili Peppers",
+      "summary": "Album by Red Hot Chili Peppers, first released 1989-08-22.",
+      "quality": "verified",
+      "date": "1989-08-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Red Hot Chili Peppers"
+        },
+        {
+          "label": "Released",
+          "value": "1989-08-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a73f5707-e5a3-3dbd-94b3-bd84ccc828d8",
+      "sources": [
+        {
+          "title": "Mother’s Milk – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a73f5707-e5a3-3dbd-94b3-bd84ccc828d8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q638409",
+          "url": "https://www.wikidata.org/wiki/Q638409",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1oOkcBu5bgkUzZTvKD1m8z",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0279ac84696fa8624e97684d27"
+    },
+    {
+      "id": "mb-37302ce5-6ce0-336e-8b9d-9c73930a7bea",
+      "category": "music",
+      "title": "When Dream and Day Unite — Dream Theater",
+      "summary": "Album by Dream Theater, first released 1989-03-06.",
+      "quality": "verified",
+      "date": "1989-03-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dream Theater"
+        },
+        {
+          "label": "Released",
+          "value": "1989-03-06"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/37302ce5-6ce0-336e-8b9d-9c73930a7bea",
+      "sources": [
+        {
+          "title": "When Dream and Day Unite – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/37302ce5-6ce0-336e-8b9d-9c73930a7bea",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q752237",
+          "url": "https://www.wikidata.org/wiki/Q752237",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1AznpOdGM8OcHYmqOUBXy3",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d8b9a06bd4402fc48e8a0fa6"
+    },
+    {
+      "id": "mb-e3ce0bde-2ccf-3817-8cde-5579f1cd8dc6",
+      "category": "music",
+      "title": "Enjoy Yourself — Kylie Minogue",
+      "summary": "Album by Kylie Minogue, first released 1989-10-09.",
+      "quality": "verified",
+      "date": "1989-10-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kylie Minogue"
+        },
+        {
+          "label": "Released",
+          "value": "1989-10-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e3ce0bde-2ccf-3817-8cde-5579f1cd8dc6",
+      "sources": [
+        {
+          "title": "Enjoy Yourself – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e3ce0bde-2ccf-3817-8cde-5579f1cd8dc6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q756309",
+          "url": "https://www.wikidata.org/wiki/Q756309",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6hkyHkAO27W5dDX9HZ0qJD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e029511c7c07e8a4bb660f59"
+    },
+    {
+      "id": "mb-230fa643-0fdf-34a4-b6e4-3cf8563dcf11",
+      "category": "music",
+      "title": "Headless Cross — Black Sabbath",
+      "summary": "Album by Black Sabbath, first released 1989-06-07.",
+      "quality": "partial",
+      "date": "1989-06-07",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Black Sabbath"
+        },
+        {
+          "label": "Released",
+          "value": "1989-06-07"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/230fa643-0fdf-34a4-b6e4-3cf8563dcf11",
+      "sources": [
+        {
+          "title": "Headless Cross – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/230fa643-0fdf-34a4-b6e4-3cf8563dcf11",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q679742",
+          "url": "https://www.wikidata.org/wiki/Q679742",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0dDDO3bLsl4Tbh5TkvQjDk",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022e8fed0229735542d18b8177"
+    },
+    {
+      "id": "mb-4f2e9695-245c-3024-87ac-32c18c1a427f",
+      "category": "music",
+      "title": "Another Day in Paradise — Phil Collins",
+      "summary": "Single by Phil Collins, first released 1989-10-30.",
+      "quality": "partial",
+      "date": "1989-10-30",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Phil Collins"
+        },
+        {
+          "label": "Released",
+          "value": "1989-10-30"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4f2e9695-245c-3024-87ac-32c18c1a427f",
+      "sources": [
+        {
+          "title": "Another Day in Paradise – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4f2e9695-245c-3024-87ac-32c18c1a427f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q568004",
+          "url": "https://www.wikidata.org/wiki/Q568004",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0gOpqt2rzjshvqBzRdQoqR",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027624d538b596bfdf565184a6"
+    },
+    {
+      "id": "mb-494bf606-d2f7-36d0-8340-eadad8601d2b",
+      "category": "music",
+      "title": "Disintegration — The Cure",
+      "summary": "Album by The Cure, first released 1989-05-01.",
+      "quality": "partial",
+      "date": "1989-05-01",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Cure"
+        },
+        {
+          "label": "Released",
+          "value": "1989-05-01"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/494bf606-d2f7-36d0-8340-eadad8601d2b",
+      "sources": [
+        {
+          "title": "Disintegration – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/494bf606-d2f7-36d0-8340-eadad8601d2b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q939505",
+          "url": "https://www.wikidata.org/wiki/Q939505",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "10O3KS7jokVfPltgVDphRb",
+      "spotifyAlbumId": "0H6TddUF2M63ZSHGvhk5yy",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c6e47e1240c011b60691559c"
+    },
+    {
+      "id": "mb-88b86fe0-26f5-3949-817a-8082145e704d",
+      "category": "music",
+      "title": "The Stone Roses — The Stone Roses",
+      "summary": "Album by The Stone Roses, first released 1989-04.",
+      "quality": "partial",
+      "date": "1989-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Stone Roses"
+        },
+        {
+          "label": "Released",
+          "value": "1989-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/88b86fe0-26f5-3949-817a-8082145e704d",
+      "sources": [
+        {
+          "title": "The Stone Roses – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/88b86fe0-26f5-3949-817a-8082145e704d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q300932",
+          "url": "https://www.wikidata.org/wiki/Q300932",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0um9FI6BLBldL5POP4D4Cw",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cf1f6466a493eb73d6d9d280"
+    },
+    {
+      "id": "mb-20aaac17-e4e8-373c-99cc-211321b82832",
+      "category": "music",
+      "title": "Rhythm Nation 1814 — Janet Jackson",
+      "summary": "Album by Janet Jackson, first released 1989-09-15.",
+      "quality": "verified",
+      "date": "1989-09-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Janet Jackson"
+        },
+        {
+          "label": "Released",
+          "value": "1989-09-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/20aaac17-e4e8-373c-99cc-211321b82832",
+      "sources": [
+        {
+          "title": "Rhythm Nation 1814 – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/20aaac17-e4e8-373c-99cc-211321b82832",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q928863",
+          "url": "https://www.wikidata.org/wiki/Q928863",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4OD3LU6001esAtFshDX46M",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0271511473d9e34fcdc13d90ef"
+    },
+    {
+      "id": "mb-ef78739b-ea31-32e2-a927-58fe228c7354",
+      "category": "music",
+      "title": "Steel Wheels — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1989-08-28.",
+      "quality": "partial",
+      "date": "1989-08-28",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1989-08-28"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/ef78739b-ea31-32e2-a927-58fe228c7354",
+      "sources": [
+        {
+          "title": "Steel Wheels – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ef78739b-ea31-32e2-a927-58fe228c7354",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:04:04.220Z"
+        },
+        {
+          "title": "Wikidata Q1137354",
+          "url": "https://www.wikidata.org/wiki/Q1137354",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4L8G26CzKSHxHD29qnMwXh",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028d4f4374a3a5269f772aac49"
+    }
+  ]
+}

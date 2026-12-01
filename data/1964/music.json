@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 1964,
+  "topic": "music",
+  "contentVersion": "a73a11e0486b",
+  "generatedAt": "2026-11-06T18:42:45.103Z",
+  "artifacts": [
+    {
+      "id": "mb-06281c4d-112d-33b0-a25b-df63b420eae7",
+      "category": "music",
+      "title": "A Hard Day’s Night — The Beatles",
+      "summary": "Album by The Beatles, first released 1964-06-26.",
+      "quality": "partial",
+      "date": "1964-06-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beatles"
+        },
+        {
+          "label": "Released",
+          "value": "1964-06-26"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/06281c4d-112d-33b0-a25b-df63b420eae7",
+      "sources": [
+        {
+          "title": "A Hard Day’s Night – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/06281c4d-112d-33b0-a25b-df63b420eae7",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q182518",
+          "url": "https://www.wikidata.org/wiki/Q182518",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6wCttLq0ADzkPgtRnUihLV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e230f303815e82a86713eedd"
+    },
+    {
+      "id": "mb-919b8534-f40f-3a07-be48-0a9095ab5ada",
+      "category": "music",
+      "title": "England’s Newest Hit Makers — The Rolling Stones",
+      "summary": "Album by The Rolling Stones, first released 1964-04-17.",
+      "quality": "partial",
+      "date": "1964-04-17",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Rolling Stones"
+        },
+        {
+          "label": "Released",
+          "value": "1964-04-17"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/919b8534-f40f-3a07-be48-0a9095ab5ada",
+      "sources": [
+        {
+          "title": "England’s Newest Hit Makers – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/919b8534-f40f-3a07-be48-0a9095ab5ada",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q591855",
+          "url": "https://www.wikidata.org/wiki/Q591855",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5uS6pMwpbNgsnzNanhr6t5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e7477bdecb815ff396a3916d"
+    },
+    {
+      "id": "mb-b18ef710-0e47-3c10-ab0b-6631533549ee",
+      "category": "music",
+      "title": "Another Side of Bob Dylan — Bob Dylan",
+      "summary": "Album by Bob Dylan, first released 1964-08-08.",
+      "quality": "verified",
+      "date": "1964-08-08",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Bob Dylan"
+        },
+        {
+          "label": "Released",
+          "value": "1964-08-08"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b18ef710-0e47-3c10-ab0b-6631533549ee",
+      "sources": [
+        {
+          "title": "Another Side of Bob Dylan – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b18ef710-0e47-3c10-ab0b-6631533549ee",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q568104",
+          "url": "https://www.wikidata.org/wiki/Q568104",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3q1W9iVdyuwVOGKn696Oh0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0225c549de2a2ddcc4ecb62f4a"
+    },
+    {
+      "id": "mb-6c21abaf-2962-3037-836f-842431587949",
+      "category": "music",
+      "title": "Wednesday Morning, 3 A.M. — Simon & Garfunkel",
+      "summary": "Album by Simon & Garfunkel, first released 1964-10-19.",
+      "quality": "verified",
+      "date": "1964-10-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Simon & Garfunkel"
+        },
+        {
+          "label": "Released",
+          "value": "1964-10-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6c21abaf-2962-3037-836f-842431587949",
+      "sources": [
+        {
+          "title": "Wednesday Morning, 3 A.M. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6c21abaf-2962-3037-836f-842431587949",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q769180",
+          "url": "https://www.wikidata.org/wiki/Q769180",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "0AM6Pr3eFJHraLKkhL9FTv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f7617de7e01d90fdf92b1552"
+    },
+    {
+      "id": "mb-0d423b3e-e03a-309b-a90d-539d77008551",
+      "category": "music",
+      "title": "You Really Got Me / It’s All Right — The Kinks",
+      "summary": "Single by The Kinks, first released 1964-08-04.",
+      "quality": "verified",
+      "date": "1964-08-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Kinks"
+        },
+        {
+          "label": "Released",
+          "value": "1964-08-04"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/0d423b3e-e03a-309b-a90d-539d77008551",
+      "sources": [
+        {
+          "title": "You Really Got Me / It’s All Right – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0d423b3e-e03a-309b-a90d-539d77008551",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q572709",
+          "url": "https://www.wikidata.org/wiki/Q572709",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6tZdL3Zp8JgrfDbsSeSV1S",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023b662e4bab01440eb4f31793"
+    },
+    {
+      "id": "mb-6b66f366-bdae-3450-898c-794e65d6703f",
+      "category": "music",
+      "title": "All Summer Long — The Beach Boys",
+      "summary": "Album by The Beach Boys, first released 1964-07-13.",
+      "quality": "verified",
+      "date": "1964-07-13",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Beach Boys"
+        },
+        {
+          "label": "Released",
+          "value": "1964-07-13"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6b66f366-bdae-3450-898c-794e65d6703f",
+      "sources": [
+        {
+          "title": "All Summer Long – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6b66f366-bdae-3450-898c-794e65d6703f",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q654109",
+          "url": "https://www.wikidata.org/wiki/Q654109",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2rKjflTNIpLUOtWWcqwbEc",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0250ea7582e5ad0879b14ecfeb"
+    },
+    {
+      "id": "mb-fc053924-49c9-3738-baa0-8029cf1a11e5",
+      "category": "music",
+      "title": "Pretty Woman / Yo te amo Maria — Roy Orbison",
+      "summary": "Single by Roy Orbison, first released 1964-08-26.",
+      "quality": "verified",
+      "date": "1964-08-26",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Roy Orbison"
+        },
+        {
+          "label": "Released",
+          "value": "1964-08-26"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/fc053924-49c9-3738-baa0-8029cf1a11e5",
+      "sources": [
+        {
+          "title": "Pretty Woman / Yo te amo Maria – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fc053924-49c9-3738-baa0-8029cf1a11e5",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q1472773",
+          "url": "https://www.wikidata.org/wiki/Q1472773",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1cSb92qZ95Kp9TqCI0caPx",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e6a6533b78910c2a5383cd33"
+    },
+    {
+      "id": "mb-b248d212-aace-3c3e-a23d-e13aaac1f87a",
+      "category": "music",
+      "title": "Getz / Gilberto — Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
+      "summary": "Album by Stan Getz / João Gilberto featuring Antônio Carlos Jobim, first released 1964-03.",
+      "quality": "verified",
+      "date": "1964-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim"
+        },
+        {
+          "label": "Released",
+          "value": "1964-03"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b248d212-aace-3c3e-a23d-e13aaac1f87a",
+      "sources": [
+        {
+          "title": "Getz / Gilberto – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b248d212-aace-3c3e-a23d-e13aaac1f87a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q1010134",
+          "url": "https://www.wikidata.org/wiki/Q1010134",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2W6Hvrtg2Zpc9dW4aBDbdP",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02417cc363d7286a88489dee3c"
+    },
+    {
+      "id": "mb-c0d00f9c-0e9c-3ac9-ac6a-7102b46ea0a8",
+      "category": "music",
+      "title": "You've Lost That Lovin' Feelin' / There's a Woman — The Righteous Brothers",
+      "summary": "Single by The Righteous Brothers, first released 1964-12.",
+      "quality": "partial",
+      "date": "1964-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Righteous Brothers"
+        },
+        {
+          "label": "Released",
+          "value": "1964-12"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c0d00f9c-0e9c-3ac9-ac6a-7102b46ea0a8",
+      "sources": [
+        {
+          "title": "You've Lost That Lovin' Feelin' / There's a Woman – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c0d00f9c-0e9c-3ac9-ac6a-7102b46ea0a8",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q1487396",
+          "url": "https://www.wikidata.org/wiki/Q1487396",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5GMw6X6BbCDGO9gApQYRSa",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021682e25596b8ecccb47644d1"
+    },
+    {
+      "id": "mb-87cd2a8c-200d-4bec-991c-4138a305f5b2",
+      "category": "music",
+      "title": "Roustabout — Elvis Presley",
+      "summary": "Album by Elvis Presley, first released 1964-10-20.",
+      "quality": "verified",
+      "date": "1964-10-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Elvis Presley"
+        },
+        {
+          "label": "Released",
+          "value": "1964-10-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/87cd2a8c-200d-4bec-991c-4138a305f5b2",
+      "sources": [
+        {
+          "title": "Roustabout – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/87cd2a8c-200d-4bec-991c-4138a305f5b2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q1756999",
+          "url": "https://www.wikidata.org/wiki/Q1756999",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7wxRGT2I9DKlMUo62cLuoV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0282bed1f11fbdf4822396ca81"
+    },
+    {
+      "id": "mb-c03fb04e-ce31-3986-af9f-633aae074727",
+      "category": "music",
+      "title": "Five Live Yardbirds — The Yardbirds",
+      "summary": "Album by The Yardbirds, first released 1964-12-04.",
+      "quality": "verified",
+      "date": "1964-12-04",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Yardbirds"
+        },
+        {
+          "label": "Released",
+          "value": "1964-12-04"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c03fb04e-ce31-3986-af9f-633aae074727",
+      "sources": [
+        {
+          "title": "Five Live Yardbirds – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c03fb04e-ce31-3986-af9f-633aae074727",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q2470820",
+          "url": "https://www.wikidata.org/wiki/Q2470820",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5Qg6GfU2mla1hDALm2zc5u",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e029210784ddbbc0aa8a5fab265"
+    },
+    {
+      "id": "mb-4cc266aa-4c78-358b-a59a-5a6119aabab4",
+      "category": "music",
+      "title": "The Third Album — Barbra Streisand",
+      "summary": "Album by Barbra Streisand, first released 1964-02.",
+      "quality": "verified",
+      "date": "1964-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Barbra Streisand"
+        },
+        {
+          "label": "Released",
+          "value": "1964-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4cc266aa-4c78-358b-a59a-5a6119aabab4",
+      "sources": [
+        {
+          "title": "The Third Album – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4cc266aa-4c78-358b-a59a-5a6119aabab4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T18:42:46.992Z"
+        },
+        {
+          "title": "Wikidata Q2037303",
+          "url": "https://www.wikidata.org/wiki/Q2037303",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3QeF5lQgfUziDHhsYEupjD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025c8269f72b3085a651157650"
+    }
+  ]
+}

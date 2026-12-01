@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "year": 1983,
+  "topic": "events",
+  "contentVersion": "9174f372a496",
+  "generatedAt": "2026-11-07T19:19:49.526Z",
+  "artifacts": [
+    {
+      "id": "wp-1983-49c158e113",
+      "category": "events",
+      "title": "IRAS is launched from Vandenberg AFB, to conduct the world's first all-sky infrared survey from space.",
+      "summary": "IRAS is launched from Vandenberg AFB, to conduct the world's first all-sky infrared survey from space.",
+      "quality": "single-source",
+      "date": "1983-01-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-01-25"
+        },
+        {
+          "label": "About",
+          "value": "IRAS"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/IRAS",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-cf43f0c12a",
+      "category": "events",
+      "title": "The Balearic Islands and Madrid become Autonomous communities of Spain.",
+      "summary": "The Balearic Islands and Madrid become Autonomous communities of Spain.",
+      "quality": "single-source",
+      "date": "1983-03-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-03-01"
+        },
+        {
+          "label": "About",
+          "value": "Community of Madrid"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_the_Community_of_Madrid.svg/960px-Flag_of_the_Community_of_Madrid.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Community of Madrid",
+          "rights": "CC0 · See file history",
+          "source": {
+            "title": "File:Flag_of_the_Community_of_Madrid.svg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Community_of_Madrid.svg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Community_of_Madrid",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-4d8e9bdc94",
+      "category": "events",
+      "title": "Tokyo Disneyland opens to the public.",
+      "summary": "Tokyo Disneyland opens to the public.",
+      "quality": "single-source",
+      "date": "1983-04-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-04-15"
+        },
+        {
+          "label": "About",
+          "value": "Tokyo Disneyland"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Tokyo_Disneyland",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-a96928ac34",
+      "category": "events",
+      "title": "The Disney Channel launches in the United States.",
+      "summary": "The Disney Channel launches in the United States.",
+      "quality": "single-source",
+      "date": "1983-04-18",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-04-18"
+        },
+        {
+          "label": "About",
+          "value": "Disney Channel"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Disney_Channel",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-2b04c37884",
+      "category": "events",
+      "title": "Stern magazine publishes the \"Hitler Diaries\" (which are later found to be forgeries).",
+      "summary": "Stern magazine publishes the \"Hitler Diaries\" (which are later found to be forgeries).",
+      "quality": "single-source",
+      "date": "1983-05-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-05-06"
+        },
+        {
+          "label": "About",
+          "value": "Hitler Diaries"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Hitler_Diaries",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-c5db5b23be",
+      "category": "events",
+      "title": "Two separate research groups led by Robert Gallo and Luc Montagnier independently declare…",
+      "summary": "Two separate research groups led by Robert Gallo and Luc Montagnier independently declare that a novel retrovirus may have been infecting people with HIV/AIDS, and publish their findings in the same issue of the journal Science.",
+      "quality": "single-source",
+      "date": "1983-05-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-05-20"
+        },
+        {
+          "label": "About",
+          "value": "HIV/AIDS"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/HIV%2FAIDS",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-7673437dea",
+      "category": "events",
+      "title": "The 1983 Cricket World Cup is held in England with India defeating West Indies in the final.",
+      "summary": "The 1983 Cricket World Cup is held in England with India defeating West Indies in the final.",
+      "quality": "verified",
+      "date": "1983-06-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-06-09"
+        },
+        {
+          "label": "About",
+          "value": "1983 Cricket World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        },
+        {
+          "title": "Wikidata Q1139931",
+          "url": "https://www.wikidata.org/wiki/Q1139931",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-4de71253ed",
+      "category": "events",
+      "title": "India wins the Cricket World Cup, defeating the West Indies by 43 runs.",
+      "summary": "India wins the Cricket World Cup, defeating the West Indies by 43 runs.",
+      "quality": "single-source",
+      "date": "1983-06-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-06-25"
+        },
+        {
+          "label": "About",
+          "value": "Cricket World Cup"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cricket_World_Cup",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-3f8d47a369",
+      "category": "events",
+      "title": "Nintendo's Family Computer, also known as the Famicom, goes on sale in Japan.",
+      "summary": "Nintendo's Family Computer, also known as the Famicom, goes on sale in Japan.",
+      "quality": "single-source",
+      "date": "1983-07-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-07-15"
+        },
+        {
+          "label": "About",
+          "value": "Nintendo"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Nintendo",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-35a6c88857",
+      "category": "events",
+      "title": "The mass burial of around 700,000 unsold Atari video game cartridges, consoles, and computers occurs in Alamogordo, New Mexico.",
+      "summary": "The mass burial of around 700,000 unsold Atari video game cartridges, consoles, and computers occurs in Alamogordo, New Mexico.",
+      "quality": "verified",
+      "date": "1983-09-26",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-09-26"
+        },
+        {
+          "label": "About",
+          "value": "Atari video game burial"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Atari_video_game_burial",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        },
+        {
+          "title": "Wikidata Q550412",
+          "url": "https://www.wikidata.org/wiki/Q550412",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-5a885c49d0",
+      "category": "events",
+      "title": "The GNU Project is announced publicly on the net.unix-wizards and net.usoft newsgroups.",
+      "summary": "The GNU Project is announced publicly on the net.unix-wizards and net.usoft newsgroups.",
+      "quality": "single-source",
+      "date": "1983-09-27",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-09-27"
+        },
+        {
+          "label": "About",
+          "value": "GNU Project"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/GNU_Project",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    },
+    {
+      "id": "wp-1983-b216b7ba95",
+      "category": "events",
+      "title": "Word processor software Multi-Tool Word, soon to become Microsoft Word, is released in the United States.",
+      "summary": "Word processor software Multi-Tool Word, soon to become Microsoft Word, is released in the United States. It is primarily the work of programmers Richard Brodie and Charles Simonyi. Free demonstration copies on disk are distributed with the November issue of PC World magazine.",
+      "quality": "single-source",
+      "date": "1983-10-25",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1983-10-25"
+        },
+        {
+          "label": "About",
+          "value": "Microsoft Word"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Microsoft_Word",
+      "sources": [
+        {
+          "title": "1983 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:19:50.325Z"
+        }
+      ]
+    }
+  ]
+}

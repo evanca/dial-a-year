@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 2012,
+  "topic": "music",
+  "contentVersion": "452d1fadff8d",
+  "generatedAt": "2026-11-06T19:15:29.562Z",
+  "artifacts": [
+    {
+      "id": "mb-101d1723-bf41-4e22-bd0b-5ad980ef4808",
+      "category": "music",
+      "title": "Gangnam Style (강남스타일) — PSY",
+      "summary": "Single by PSY, first released 2012-10-12.",
+      "quality": "partial",
+      "date": "2012-10-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "PSY"
+        },
+        {
+          "label": "Released",
+          "value": "2012-10-12"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/101d1723-bf41-4e22-bd0b-5ad980ef4808",
+      "sources": [
+        {
+          "title": "Gangnam Style (강남스타일) – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/101d1723-bf41-4e22-bd0b-5ad980ef4808",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q890",
+          "url": "https://www.wikidata.org/wiki/Q890",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1R2SZUOGJqqBiLuvwKOT2Y",
+      "spotifyAlbumId": "2oKzsLJeOGZ5bMXDPuWCxe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026afd7dd459958ef559e9f248"
+    },
+    {
+      "id": "mb-a73cecde-0923-40ad-aad1-e8c24ba6c3d2",
+      "category": "music",
+      "title": "Red — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2012-08-10.",
+      "quality": "partial",
+      "date": "2012-08-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2012-08-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/a73cecde-0923-40ad-aad1-e8c24ba6c3d2",
+      "sources": [
+        {
+          "title": "Red – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a73cecde-0923-40ad-aad1-e8c24ba6c3d2",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q858750",
+          "url": "https://www.wikidata.org/wiki/Q858750",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4yBEU0askBZzE2XEVdEwmx",
+      "spotifyAlbumId": "1KVKqWeRuXsJDLTW0VuD29",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02254c8a09649551438b20f4c0"
+    },
+    {
+      "id": "mb-af682b63-021e-4806-afac-9aa4380fc6bd",
+      "category": "music",
+      "title": "Living Things — Linkin Park",
+      "summary": "Album by Linkin Park, first released 2012-06-20.",
+      "quality": "partial",
+      "date": "2012-06-20",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2012-06-20"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/af682b63-021e-4806-afac-9aa4380fc6bd",
+      "sources": [
+        {
+          "title": "Living Things – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/af682b63-021e-4806-afac-9aa4380fc6bd",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q13172",
+          "url": "https://www.wikidata.org/wiki/Q13172",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4XHIjbhjRmqWlosjj5rqSI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02987fb4c5ec8790e9f637a4a4"
+    },
+    {
+      "id": "mb-e7acb0ae-b60b-4ed1-94d0-bc15ddd632e4",
+      "category": "music",
+      "title": "MDNA — Madonna",
+      "summary": "Album by Madonna, first released 2012-03-23.",
+      "quality": "verified",
+      "date": "2012-03-23",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Madonna"
+        },
+        {
+          "label": "Released",
+          "value": "2012-03-23"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/e7acb0ae-b60b-4ed1-94d0-bc15ddd632e4",
+      "sources": [
+        {
+          "title": "MDNA – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e7acb0ae-b60b-4ed1-94d0-bc15ddd632e4",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q235340",
+          "url": "https://www.wikidata.org/wiki/Q235340",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2trAegxlPgPnZHfYrUNvp0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a1e03980266fb9fa105cbc51"
+    },
+    {
+      "id": "mb-1ab3ba95-bc96-46f4-bc6d-1e57bc6ad1a0",
+      "category": "music",
+      "title": "Unapologetic — Rihanna",
+      "summary": "Album by Rihanna, first released 2012-11-19.",
+      "quality": "verified",
+      "date": "2012-11-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Rihanna"
+        },
+        {
+          "label": "Released",
+          "value": "2012-11-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1ab3ba95-bc96-46f4-bc6d-1e57bc6ad1a0",
+      "sources": [
+        {
+          "title": "Unapologetic – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1ab3ba95-bc96-46f4-bc6d-1e57bc6ad1a0",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q45367",
+          "url": "https://www.wikidata.org/wiki/Q45367",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4XBfFj0WYyh5mBtU61EdyY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026ede83cf8307a1d0174029ac"
+    },
+    {
+      "id": "mb-422cd8ac-8599-4356-b874-4da79a06abac",
+      "category": "music",
+      "title": "The 2nd Law — Muse",
+      "summary": "Album by Muse, first released 2012-09-24.",
+      "quality": "partial",
+      "date": "2012-09-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Muse"
+        },
+        {
+          "label": "Released",
+          "value": "2012-09-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/422cd8ac-8599-4356-b874-4da79a06abac",
+      "sources": [
+        {
+          "title": "The 2nd Law – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/422cd8ac-8599-4356-b874-4da79a06abac",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q745712",
+          "url": "https://www.wikidata.org/wiki/Q745712",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "3KuXEGcqLcnEYWnn3OEGy0",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fc192c54d1823a04ffb6c8c9"
+    },
+    {
+      "id": "mb-4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc",
+      "category": "music",
+      "title": "Born to Die — Lana Del Rey",
+      "summary": "Album by Lana Del Rey, first released 2012-01-24.",
+      "quality": "partial",
+      "date": "2012-01-24",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lana Del Rey"
+        },
+        {
+          "label": "Released",
+          "value": "2012-01-24"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc",
+      "sources": [
+        {
+          "title": "Born to Die – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q37148",
+          "url": "https://www.wikidata.org/wiki/Q37148",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "3SGt2Nj9TV5QBewTfCr8qx",
+      "spotifyAlbumId": "4F5dVhgk569Du5cLfal3t5",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d9f65b386758b99b283f1d93"
+    },
+    {
+      "id": "mb-1174aa3d-1c9e-4745-be8d-e21a61b1a22d",
+      "category": "music",
+      "title": "Take Me Home — One Direction",
+      "summary": "Album by One Direction, first released 2012-11-09.",
+      "quality": "partial",
+      "date": "2012-11-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "One Direction"
+        },
+        {
+          "label": "Released",
+          "value": "2012-11-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/1174aa3d-1c9e-4745-be8d-e21a61b1a22d",
+      "sources": [
+        {
+          "title": "Take Me Home – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1174aa3d-1c9e-4745-be8d-e21a61b1a22d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q391503",
+          "url": "https://www.wikidata.org/wiki/Q391503",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2sWX3HYnZjPZ9MrH6MFsBt",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024e31e0d38b89b8fb239d4fbf"
+    },
+    {
+      "id": "mb-df46f245-7f62-4982-9d2c-e83d7be91cbf",
+      "category": "music",
+      "title": "Believe — Justin Bieber",
+      "summary": "Album by Justin Bieber, first released 2012-01-19.",
+      "quality": "partial",
+      "date": "2012-01-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Justin Bieber"
+        },
+        {
+          "label": "Released",
+          "value": "2012-01-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/df46f245-7f62-4982-9d2c-e83d7be91cbf",
+      "sources": [
+        {
+          "title": "Believe – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/df46f245-7f62-4982-9d2c-e83d7be91cbf",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q815612",
+          "url": "https://www.wikidata.org/wiki/Q815612",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "5cxMa6oLINJzmZ8lF7wWQN",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f1d02a6cec967f8b6b78f76e"
+    },
+    {
+      "id": "mb-499c19c8-0dab-4824-884b-6191d145e95b",
+      "category": "music",
+      "title": "good kid, m.A.A.d city — Kendrick Lamar",
+      "summary": "Album by Kendrick Lamar, first released 2012-10-22.",
+      "quality": "verified",
+      "date": "2012-10-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kendrick Lamar"
+        },
+        {
+          "label": "Released",
+          "value": "2012-10-22"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/499c19c8-0dab-4824-884b-6191d145e95b",
+      "sources": [
+        {
+          "title": "good kid, m.A.A.d city – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/499c19c8-0dab-4824-884b-6191d145e95b",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q1930676",
+          "url": "https://www.wikidata.org/wiki/Q1930676",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "748dZDqSZy6aPXKcI9H80u",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0278de8b28de36a74afc0348b5"
+    },
+    {
+      "id": "mb-6a0f0991-7af2-4dec-b623-6672051be668",
+      "category": "music",
+      "title": "¡Uno! — Green Day",
+      "summary": "Album by Green Day, first released 2012-09-21.",
+      "quality": "verified",
+      "date": "2012-09-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Green Day"
+        },
+        {
+          "label": "Released",
+          "value": "2012-09-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/6a0f0991-7af2-4dec-b623-6672051be668",
+      "sources": [
+        {
+          "title": "¡Uno! – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6a0f0991-7af2-4dec-b623-6672051be668",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q205603",
+          "url": "https://www.wikidata.org/wiki/Q205603",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6AFJIZmd1zWQDBBwHyeo9w",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ce8443b89b042130a2e6115b"
+    },
+    {
+      "id": "mb-78a4ac64-298f-45ec-ac69-832a68830a6a",
+      "category": "music",
+      "title": "Pink Friday: Roman Reloaded — Nicki Minaj",
+      "summary": "Album by Nicki Minaj, first released 2012-04-02.",
+      "quality": "verified",
+      "date": "2012-04-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Nicki Minaj"
+        },
+        {
+          "label": "Released",
+          "value": "2012-04-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/78a4ac64-298f-45ec-ac69-832a68830a6a",
+      "sources": [
+        {
+          "title": "Pink Friday: Roman Reloaded – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/78a4ac64-298f-45ec-ac69-832a68830a6a",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:15:43.928Z"
+        },
+        {
+          "title": "Wikidata Q558993",
+          "url": "https://www.wikidata.org/wiki/Q558993",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6rSKziXTjfVEcC1ss0M8bd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e020a083c77e39a8cc99e0ccc37"
+    }
+  ]
+}

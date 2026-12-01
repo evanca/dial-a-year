@@ -1,0 +1,39 @@
+/* The Day_Card: a plain paper under the birthday cake card, listing up
+   to three dated items near the Birth_Date. One skin-neutral look. The wide
+   seat was approved by the owner. */
+.yb {
+  & .day-card {
+    padding: 10px 12px; rotate: -2deg; background: var(--color-paper); box-shadow: var(--shadow-obj);
+    color: var(--color-paper-ink); font-family: var(--font-read, var(--font-ui));
+  }
+  & .day-card__head { margin: 0 0 6px; font: 700 15px/1.2 var(--font-ui); overflow-wrap: break-word; text-wrap: balance; }
+  & .day-card__list { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  & .day-card__item { display: grid; font-size: 13px; line-height: 1.3; min-width: 0; }
+  & .day-card__title, & .day-card__exact { overflow-wrap: break-word; hyphens: auto; }
+  & .day-card__date { opacity: 0.8; }
+
+  /* Wide: in the right gutter, between the "Don't do it" note and the
+     envelope (the left gutter is too short at 1280x800). Type stays 12 px or
+     more, with the date and "on the day" on one line to save height. */
+  @media (min-width: 1024px) and (min-height: 640px) {
+    & .slot--day-card { --x: 81.6; --y: 21.2; --w: 18; --h: 34; }
+    & .day-card { padding: 6px 6px 4px; rotate: -1deg; }
+    & .day-card__head { margin-bottom: 2px; font-size: 12px; line-height: 1.15; }
+    & .day-card__list { gap: 3px; }
+    & .day-card__item { display: flex; flex-wrap: wrap; column-gap: 6px; font-size: 12px; line-height: 1.15; }
+    & .day-card__title { flex-basis: 100%; }
+  }
+  /* Tall: beside the year card, in the row's grid. */
+  @media not ((min-width: 1024px) and (min-height: 640px)) {
+    & .slot--day-card { align-self: center; max-width: 260px; }
+  }
+  /* Phone: half the row. */
+  @media (max-width: 600px) {
+    & .slot--day-card { grid-column: span 3; }
+    & .day-card { padding: 8px; }
+  }
+  /* Wider phones: two thirds of the row, so long titles take fewer lines. */
+  @media (min-width: 361px) and (max-width: 600px) {
+    & .slot--day-card { grid-column: span 4; }
+  }
+}

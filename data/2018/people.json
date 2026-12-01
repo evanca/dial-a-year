@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "year": 2018,
+  "topic": "people",
+  "contentVersion": "16b9846e2e69",
+  "generatedAt": "2026-11-07T19:31:46.678Z",
+  "artifacts": [
+    {
+      "id": "wd-q17714",
+      "category": "people",
+      "title": "Stephen Hawking",
+      "summary": "Stephen William Hawking (8 January 1942 – 14 March 2018) was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge. Between 1979 and 2009, he was the Lucasian Professor of Mathematics at Cambridge, widely viewed as one of the most prestigious academic posts in the world. Hawking was born in Oxford into a family of physicians.",
+      "quality": "verified",
+      "date": "2018-03-14",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-03-14"
+        },
+        {
+          "label": "Born",
+          "value": "1942"
+        },
+        {
+          "label": "Known as",
+          "value": "British theoretical physicist, cosmologist and author (1942–2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stephen_Hawking.StarChild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Stephen Hawking",
+          "rights": "Public domain · NASA",
+          "source": {
+            "title": "File:Stephen_Hawking.StarChild.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStephen_Hawking.StarChild.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+      "sources": [
+        {
+          "title": "Wikidata Q17714",
+          "url": "https://www.wikidata.org/wiki/Q17714",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Stephen Hawking – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q23505",
+      "category": "people",
+      "title": "George H. W. Bush",
+      "summary": "George Herbert Walker Bush (June 12, 1924 – November 30, 2018) was the 41st president of the United States from 1989 to 1993. A member of the Republican Party, he served as Ronald Reagan's vice president from 1981 to 1989. Bush was a pragmatist with myriad political experience, having previously held the offices of Director of Central Intelligence, Chair of the Republican National Committee, and U.S. Ambassador to China and the United Nations.",
+      "quality": "verified",
+      "date": "2018-11-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-11-30"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "41st President of the United States (1989–1993)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/George_H._W._Bush_presidential_portrait_%28cropped%29_%282%29.jpg/960px-George_H._W._Bush_presidential_portrait_%28cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "George H. W. Bush",
+          "rights": "Public domain · David Valdez",
+          "source": {
+            "title": "File:George_H._W._Bush_presidential_portrait_(cropped)_(2).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeorge_H._W._Bush_presidential_portrait_(cropped)_(2).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/George_H._W._Bush",
+      "sources": [
+        {
+          "title": "Wikidata Q23505",
+          "url": "https://www.wikidata.org/wiki/Q23505",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "George H. W. Bush – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_H._W._Bush",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1254",
+      "category": "people",
+      "title": "Kofi Annan",
+      "summary": "Kofi Atta Annan (8 April 1938 – 18 August 2018) was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006. Annan and the UN were the co-recipients of the 2001 Nobel Peace Prize. He was the founder and chairman of the Kofi Annan Foundation, as well as chairman of The Elders, an international organisation founded by Nelson Mandela.",
+      "quality": "verified",
+      "date": "2018-08-18",
+      "country": "GH",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-08-18"
+        },
+        {
+          "label": "Born",
+          "value": "1938"
+        },
+        {
+          "label": "Known as",
+          "value": "7th Secretary-General of the United Nations (1938-2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Kofi_Annan_2012_%28cropped%29.jpg/960px-Kofi_Annan_2012_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Kofi Annan",
+          "rights": "Public domain · US Mission in Geneva",
+          "source": {
+            "title": "File:Kofi_Annan_2012_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AKofi_Annan_2012_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Kofi_Annan",
+      "sources": [
+        {
+          "title": "Wikidata Q1254",
+          "url": "https://www.wikidata.org/wiki/Q1254",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Kofi Annan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kofi_Annan",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q10390",
+      "category": "people",
+      "title": "John McCain",
+      "summary": "John Sidney McCain III (August 29, 1936 – August 25, 2018) was an American politician and naval officer who represented Arizona in the United States Congress for over 35 years, first as a U.S. representative from 1983 to 1987, then as a U.S. senator from 1987 until his death in 2018. A member of the Republican Party, he was the party's nominee in the 2008 presidential election. Born into the prominent McCain family in the Panama Canal Zone, McCain graduated from the U.S. Naval Academy in 1958 and received a commission in the U.S. Navy.",
+      "quality": "verified",
+      "date": "2018-08-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-08-25"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "American politician (1936–2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/John_McCain_official_portrait_2009_%283x4_cropped%29.jpg/960px-John_McCain_official_portrait_2009_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "John McCain",
+          "rights": "Public domain · United States Congress",
+          "source": {
+            "title": "File:John_McCain_official_portrait_2009_(3x4_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJohn_McCain_official_portrait_2009_(3x4_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/John_McCain",
+      "sources": [
+        {
+          "title": "Wikidata Q10390",
+          "url": "https://www.wikidata.org/wiki/Q10390",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "John McCain – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_McCain",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q125121",
+      "category": "people",
+      "title": "Aretha Franklin",
+      "summary": "Aretha Louise Franklin ( ə-REE-thə; March 25, 1942 – August 16, 2018) was an American singer-songwriter and pianist. Regarded as the \"Queen of Soul\", she was twice named by Rolling Stone magazine as the greatest singer of all time. As a child, Franklin was noticed for her gospel singing at New Bethel Baptist Church in Detroit, Michigan, where her father, C. L. Franklin, was a minister.",
+      "quality": "verified",
+      "date": "2018-08-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-08-16"
+        },
+        {
+          "label": "Born",
+          "value": "1942"
+        },
+        {
+          "label": "Known as",
+          "value": "American singer, songwriter, and pianist (1942–2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aretha_Franklin_1968.jpg/960px-Aretha_Franklin_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Aretha Franklin",
+          "rights": "Public domain · Atlantic Records (Life time: Published before 1978 without a copyright notice)",
+          "source": {
+            "title": "File:Aretha_Franklin_1968.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAretha_Franklin_1968.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+      "sources": [
+        {
+          "title": "Wikidata Q125121",
+          "url": "https://www.wikidata.org/wiki/Q125121",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Aretha Franklin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q181659",
+      "category": "people",
+      "title": "Ursula K. Le Guin",
+      "summary": "Ursula Kroeber Le Guin ( KROH-bər lə GWIN; née Kroeber; October 21, 1929 – January 22, 2018) was an American author. She is best known for her works of speculative fiction, including science fiction works set in her Hainish universe and the fantasy series Earthsea. Her work was first published in 1959, and her literary career spanned nearly sixty years, producing more than twenty novels and more than a hundred short stories, in addition to poetry, literary criticism, translations, and children's books.",
+      "quality": "verified",
+      "date": "2018-01-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-01-22"
+        },
+        {
+          "label": "Born",
+          "value": "1929"
+        },
+        {
+          "label": "Known as",
+          "value": "American fantasy and science fiction author (1929–2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ursula_Le_Guin_%283551195631%29_-_Restoration.jpg/960px-Ursula_Le_Guin_%283551195631%29_-_Restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Ursula K. Le Guin",
+          "rights": "CC BY-SA 2.0 · Marian Wood Kolisch, Oregon State University Restored by Adam Cuerden",
+          "source": {
+            "title": "File:Ursula_Le_Guin_(3551195631)_-_Restoration.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AUrsula_Le_Guin_(3551195631)_-_Restoration.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Ursula_K._Le_Guin",
+      "sources": [
+        {
+          "title": "Wikidata Q181659",
+          "url": "https://www.wikidata.org/wiki/Q181659",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Ursula K. Le Guin – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ursula_K._Le_Guin",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q44593",
+      "category": "people",
+      "title": "V. S. Naipaul",
+      "summary": "Sir Vidiadhar Surajprasad Naipaul (17 August 1932 – 11 August 2018) was a Trinidad and Tobago-born British writer known for his works of fiction and nonfiction in English. He is known for his comic early novels set in Trinidad, his bleaker novels of alienation in the wider world, and his vigilant chronicles of life and travels. He wrote in prose that was widely admired, but his views sometimes aroused controversy.",
+      "quality": "verified",
+      "date": "2018-08-11",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-08-11"
+        },
+        {
+          "label": "Born",
+          "value": "1932"
+        },
+        {
+          "label": "Known as",
+          "value": "Trinidadian-British writer (1932–2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/VS_Naipaul_2016_Dhaka.jpg/960px-VS_Naipaul_2016_Dhaka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "V. S. Naipaul",
+          "rights": "CC BY-SA 4.0 · Faizul Latif Chowdhury",
+          "source": {
+            "title": "File:VS_Naipaul_2016_Dhaka.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AVS_Naipaul_2016_Dhaka.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+      "sources": [
+        {
+          "title": "Wikidata Q44593",
+          "url": "https://www.wikidata.org/wiki/Q44593",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "V. S. Naipaul – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q181900",
+      "category": "people",
+      "title": "Stan Lee",
+      "summary": "Stan Lee (born Stanley Martin Lieber ; December 28, 1922 – November 12, 2018) was an American comic book writer, editor, publisher, and producer. He rose through the ranks of a family-run business called Timely Comics, which later became Marvel Comics. Lee was Marvel's primary creative leader for two decades, expanding it from a small publishing house division to a prominent multimedia corporation that dominated the comics and film industries.",
+      "quality": "verified",
+      "date": "2018-11-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-11-12"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "American comic book writer, editor, publisher, and producer (1922–2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Stan_Lee_2007_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Stan Lee",
+          "rights": "CC BY-SA 2.0 · Edward Liu",
+          "source": {
+            "title": "File:Stan_Lee_2007_(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStan_Lee_2007_(cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Stan_Lee",
+      "sources": [
+        {
+          "title": "Wikidata Q181900",
+          "url": "https://www.wikidata.org/wiki/Q181900",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Stan Lee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stan_Lee",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q1785",
+      "category": "people",
+      "title": "Charles Aznavour",
+      "summary": "Charles Aznavour (AZ-nə-VOOR; born Shahnur Vaghinak Aznavourian; 22 May 1924 – 1 October 2018) was a French and Armenian singer-songwriter, actor, and diplomat. Aznavour was known for his distinctive vibrato tenor voice: clear and ringing in its upper reaches, with gravelly and profound low notes. In a career as a singer and songwriter, spanning over 70 years, he recorded more than 1,200 songs, in various languages.",
+      "quality": "verified",
+      "date": "2018-10-01",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-10-01"
+        },
+        {
+          "label": "Born",
+          "value": "1924"
+        },
+        {
+          "label": "Known as",
+          "value": "Armenian-French singer and diplomat (1924-2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Charles_Aznavour_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Charles Aznavour",
+          "rights": "CC0 · Joop van Bilsen for Anefo",
+          "source": {
+            "title": "File:Charles_Aznavour_1961.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACharles_Aznavour_1961.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Charles_Aznavour",
+      "sources": [
+        {
+          "title": "Wikidata Q1785",
+          "url": "https://www.wikidata.org/wiki/Q1785",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Charles Aznavour – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_Aznavour",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q426582",
+      "category": "people",
+      "title": "Anthony Bourdain",
+      "summary": "Anthony Michael Bourdain ( bor-DAYN; June 25, 1956 – June 8, 2018) was an American celebrity chef, author, and travel documentarian. He starred in programs focusing on the exploration of international culture, cuisine, and the human condition. Bourdain graduated from the Culinary Institute of America in 1978.",
+      "quality": "verified",
+      "date": "2018-06-08",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-06-08"
+        },
+        {
+          "label": "Born",
+          "value": "1956"
+        },
+        {
+          "label": "Known as",
+          "value": "American chef and television personality (1956-2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Anthony_Bourdain_Peabody_2014b.jpg/960px-Anthony_Bourdain_Peabody_2014b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Anthony Bourdain",
+          "rights": "CC BY 2.0 · Peabody Awards",
+          "source": {
+            "title": "File:Anthony_Bourdain_Peabody_2014b.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAnthony_Bourdain_Peabody_2014b.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 2.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+      "sources": [
+        {
+          "title": "Wikidata Q426582",
+          "url": "https://www.wikidata.org/wiki/Q426582",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Anthony Bourdain – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q187019",
+      "category": "people",
+      "title": "Philip Roth",
+      "summary": "Philip Milton Roth (March 19, 1933 – May 22, 2018) was an American novelist and short-story writer. Roth's fiction—often set in his birthplace of Newark, New Jersey—is known for its intensely autobiographical character, sexual humor, philosophical and formal blurring of the distinction between reality and fiction, \"sensual, ingenious style\", and provocative explorations of Jewish and American identity. Roth first gained attention with the 1959 short story collection Goodbye, Columbus, which won the U.S. National Book Award for Fiction.",
+      "quality": "verified",
+      "date": "2018-05-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-05-22"
+        },
+        {
+          "label": "Born",
+          "value": "1933"
+        },
+        {
+          "label": "Known as",
+          "value": "American novelist (1933–2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Philip_Roth%2C_Author_2020732799_3x4.jpg/960px-Philip_Roth%2C_Author_2020732799_3x4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Philip Roth",
+          "rights": "Public domain · Gotfryd, Bernard, photographer",
+          "source": {
+            "title": "File:Philip_Roth,_Author_2020732799_3x4.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APhilip_Roth%2C_Author_2020732799_3x4.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Philip_Roth",
+      "sources": [
+        {
+          "title": "Wikidata Q187019",
+          "url": "https://www.wikidata.org/wiki/Q187019",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Philip Roth – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Philip_Roth",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q505476",
+      "category": "people",
+      "title": "Avicii",
+      "summary": "Tim Bergling (8 September 1989 – 20 April 2018), known professionally as Avicii, was a Swedish DJ, remixer, and record producer. His music consisted primarily of pop-oriented house music, often blended with other genres such as folk, country, bluegrass, soul, and blues. He is considered one of the most popular and successful electronic dance music (EDM) artists of all time, and was credited with \"leading EDM into the mainstream\" by Variety.",
+      "quality": "verified",
+      "date": "2018-04-20",
+      "country": "SE",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "2018-04-20"
+        },
+        {
+          "label": "Born",
+          "value": "1989"
+        },
+        {
+          "label": "Known as",
+          "value": "Swedish electronic music producer (1989–2018)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Avicii_2014_003cr.jpg/960px-Avicii_2014_003cr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Avicii",
+          "rights": "CC BY 3.0 · The Perfect World Foundation",
+          "source": {
+            "title": "File:Avicii_2014_003cr.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AAvicii_2014_003cr.jpg",
+            "publisher": "Wikimedia",
+            "license": "CC BY 3.0"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Avicii",
+      "sources": [
+        {
+          "title": "Wikidata Q505476",
+          "url": "https://www.wikidata.org/wiki/Q505476",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:32:04.341Z"
+        },
+        {
+          "title": "Avicii – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Avicii",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "topic": "movies",
+  "contentVersion": "6d1bf1f3e678",
+  "generatedAt": "2026-11-07T19:34:41.497Z",
+  "artifacts": [
+    {
+      "id": "tmdb-933260",
+      "category": "movies",
+      "horror": true,
+      "title": "The Substance",
+      "summary": "A fading celebrity decides to use a black market drug, a cell-replicating substance that temporarily creates a younger, better version of herself.",
+      "quality": "single-source",
+      "date": "2024-09-18",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-09-18"
+        },
+        {
+          "label": "Director",
+          "value": "Coralie Fargeat"
+        },
+        {
+          "label": "Starring",
+          "value": "Demi Moore, Margaret Qualley, Dennis Quaid"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/lqoMzCcZYEFK729d6qzt349fB4o.jpg",
+          "alt": "Poster for The Substance",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Substance – TMDB",
+            "url": "https://www.themoviedb.org/movie/933260",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/933260",
+      "sources": [
+        {
+          "title": "The Substance – TMDB",
+          "url": "https://www.themoviedb.org/movie/933260",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-533535",
+      "category": "movies",
+      "title": "Deadpool & Wolverine",
+      "summary": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him.",
+      "quality": "single-source",
+      "date": "2024-07-24",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-07-24"
+        },
+        {
+          "label": "Director",
+          "value": "Shawn Levy"
+        },
+        {
+          "label": "Starring",
+          "value": "Ryan Reynolds, Hugh Jackman, Emma Corrin"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+          "alt": "Poster for Deadpool & Wolverine",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Deadpool & Wolverine – TMDB",
+            "url": "https://www.themoviedb.org/movie/533535",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/533535",
+      "sources": [
+        {
+          "title": "Deadpool & Wolverine – TMDB",
+          "url": "https://www.themoviedb.org/movie/533535",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-693134",
+      "category": "movies",
+      "title": "Dune: Part Two",
+      "summary": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family.",
+      "quality": "single-source",
+      "date": "2024-02-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-02-27"
+        },
+        {
+          "label": "Director",
+          "value": "Denis Villeneuve"
+        },
+        {
+          "label": "Starring",
+          "value": "Timothée Chalamet, Zendaya, Rebecca Ferguson"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+          "alt": "Poster for Dune: Part Two",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Dune: Part Two – TMDB",
+            "url": "https://www.themoviedb.org/movie/693134",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/693134",
+      "sources": [
+        {
+          "title": "Dune: Part Two – TMDB",
+          "url": "https://www.themoviedb.org/movie/693134",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1022789",
+      "category": "movies",
+      "title": "Inside Out 2",
+      "summary": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions!",
+      "quality": "single-source",
+      "date": "2024-06-11",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-06-11"
+        },
+        {
+          "label": "Director",
+          "value": "Kelsey Mann"
+        },
+        {
+          "label": "Starring",
+          "value": "Amy Poehler, Maya Hawke, Kensington Tallman"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+          "alt": "Poster for Inside Out 2",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Inside Out 2 – TMDB",
+            "url": "https://www.themoviedb.org/movie/1022789",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1022789",
+      "sources": [
+        {
+          "title": "Inside Out 2 – TMDB",
+          "url": "https://www.themoviedb.org/movie/1022789",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1184918",
+      "category": "movies",
+      "title": "The Wild Robot",
+      "summary": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island.",
+      "quality": "single-source",
+      "date": "2024-09-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-09-12"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Sanders"
+        },
+        {
+          "label": "Starring",
+          "value": "Lupita Nyong'o, Pedro Pascal, Kit Connor"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+          "alt": "Poster for The Wild Robot",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Wild Robot – TMDB",
+            "url": "https://www.themoviedb.org/movie/1184918",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/1184918",
+      "sources": [
+        {
+          "title": "The Wild Robot – TMDB",
+          "url": "https://www.themoviedb.org/movie/1184918",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-786892",
+      "category": "movies",
+      "title": "Furiosa: A Mad Max Saga",
+      "summary": "As the world falls, young Furiosa is snatched from the Green Place of Many Mothers into the hands of a great biker horde led by the warlord Dementus.",
+      "quality": "single-source",
+      "date": "2024-05-22",
+      "country": "AU",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-05-22"
+        },
+        {
+          "label": "Director",
+          "value": "George Miller"
+        },
+        {
+          "label": "Starring",
+          "value": "Anya Taylor-Joy, Chris Hemsworth, Tom Burke"
+        },
+        {
+          "label": "Country",
+          "value": "AU"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+          "alt": "Poster for Furiosa: A Mad Max Saga",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Furiosa: A Mad Max Saga – TMDB",
+            "url": "https://www.themoviedb.org/movie/786892",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/786892",
+      "sources": [
+        {
+          "title": "Furiosa: A Mad Max Saga – TMDB",
+          "url": "https://www.themoviedb.org/movie/786892",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-945961",
+      "category": "movies",
+      "title": "Alien: Romulus",
+      "summary": "While scavenging the deep ends of a derelict space station, a group of young space colonizers come face to face with the most terrifying life form in the universe.",
+      "quality": "single-source",
+      "date": "2024-08-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-08-13"
+        },
+        {
+          "label": "Director",
+          "value": "Fede Álvarez"
+        },
+        {
+          "label": "Starring",
+          "value": "Cailee Spaeny, David Jonsson, Archie Renaux"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2uSWRTtCG336nuBiG8jOTEUKSy8.jpg",
+          "alt": "Poster for Alien: Romulus",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Alien: Romulus – TMDB",
+            "url": "https://www.themoviedb.org/movie/945961",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/945961",
+      "sources": [
+        {
+          "title": "Alien: Romulus – TMDB",
+          "url": "https://www.themoviedb.org/movie/945961",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-823464",
+      "category": "movies",
+      "title": "Godzilla x Kong: The New Empire",
+      "summary": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within our world, challenging their very existence – and our own.",
+      "quality": "single-source",
+      "date": "2024-03-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-03-27"
+        },
+        {
+          "label": "Director",
+          "value": "Adam Wingard"
+        },
+        {
+          "label": "Starring",
+          "value": "Rebecca Hall, Brian Tyree Henry, Dan Stevens"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/z1p34vh7dEOnLDmyCrlUVLuoDzd.jpg",
+          "alt": "Poster for Godzilla x Kong: The New Empire",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Godzilla x Kong: The New Empire – TMDB",
+            "url": "https://www.themoviedb.org/movie/823464",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/823464",
+      "sources": [
+        {
+          "title": "Godzilla x Kong: The New Empire – TMDB",
+          "url": "https://www.themoviedb.org/movie/823464",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-558449",
+      "category": "movies",
+      "title": "Gladiator II",
+      "summary": "Years after witnessing the death of the revered hero Maximus at the hands of his uncle, Lucius is forced to enter the Colosseum after his home is conquered by the tyrannical Emperors who now lead Rome with an iron fist.",
+      "quality": "single-source",
+      "date": "2024-11-13",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-11-13"
+        },
+        {
+          "label": "Director",
+          "value": "Ridley Scott"
+        },
+        {
+          "label": "Starring",
+          "value": "Paul Mescal, Denzel Washington, Pedro Pascal"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
+          "alt": "Poster for Gladiator II",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gladiator II – TMDB",
+            "url": "https://www.themoviedb.org/movie/558449",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/558449",
+      "sources": [
+        {
+          "title": "Gladiator II – TMDB",
+          "url": "https://www.themoviedb.org/movie/558449",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-929590",
+      "category": "movies",
+      "title": "Civil War",
+      "summary": "In the near future, a group of war journalists attempt to survive while reporting the truth as the United States stands on the brink of civil war.",
+      "quality": "single-source",
+      "date": "2024-04-10",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2024-04-10"
+        },
+        {
+          "label": "Director",
+          "value": "Alex Garland"
+        },
+        {
+          "label": "Starring",
+          "value": "Kirsten Dunst, Wagner Moura, Cailee Spaeny"
+        },
+        {
+          "label": "Country",
+          "value": "GB"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
+          "alt": "Poster for Civil War",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Civil War – TMDB",
+            "url": "https://www.themoviedb.org/movie/929590",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:34:41.821Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/929590",
+      "sources": [
+        {
+          "title": "Civil War – TMDB",
+          "url": "https://www.themoviedb.org/movie/929590",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:34:41.821Z"
+        }
+      ]
+    }
+  ]
+}

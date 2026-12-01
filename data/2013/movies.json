@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2013,
+  "topic": "movies",
+  "contentVersion": "ab97375a6b6b",
+  "generatedAt": "2026-11-07T19:29:03.893Z",
+  "artifacts": [
+    {
+      "id": "tmdb-138843",
+      "category": "movies",
+      "horror": true,
+      "title": "The Conjuring",
+      "summary": "Paranormal investigators Ed and Lorraine Warren work to help a family terrorized by a dark presence in their farmhouse.",
+      "quality": "single-source",
+      "date": "2013-07-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-07-18"
+        },
+        {
+          "label": "Director",
+          "value": "James Wan"
+        },
+        {
+          "label": "Starring",
+          "value": "Vera Farmiga, Patrick Wilson, Lili Taylor"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
+          "alt": "Poster for The Conjuring",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Conjuring – TMDB",
+            "url": "https://www.themoviedb.org/movie/138843",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/138843",
+      "sources": [
+        {
+          "title": "The Conjuring – TMDB",
+          "url": "https://www.themoviedb.org/movie/138843",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-106646",
+      "category": "movies",
+      "title": "The Wolf of Wall Street",
+      "summary": "A New York stockbroker refuses to cooperate in a large securities fraud case involving corruption on Wall Street, corporate banking world and mob infiltration.",
+      "quality": "single-source",
+      "date": "2013-12-25",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-12-25"
+        },
+        {
+          "label": "Director",
+          "value": "Martin Scorsese"
+        },
+        {
+          "label": "Starring",
+          "value": "Leonardo DiCaprio, Jonah Hill, Margot Robbie"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
+          "alt": "Poster for The Wolf of Wall Street",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Wolf of Wall Street – TMDB",
+            "url": "https://www.themoviedb.org/movie/106646",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/106646",
+      "sources": [
+        {
+          "title": "The Wolf of Wall Street – TMDB",
+          "url": "https://www.themoviedb.org/movie/106646",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-68721",
+      "category": "movies",
+      "title": "Iron Man 3",
+      "summary": "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution.",
+      "quality": "single-source",
+      "date": "2013-04-18",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-04-18"
+        },
+        {
+          "label": "Director",
+          "value": "Shane Black"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Downey Jr., Gwyneth Paltrow, Don Cheadle"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
+          "alt": "Poster for Iron Man 3",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Iron Man 3 – TMDB",
+            "url": "https://www.themoviedb.org/movie/68721",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/68721",
+      "sources": [
+        {
+          "title": "Iron Man 3 – TMDB",
+          "url": "https://www.themoviedb.org/movie/68721",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-101299",
+      "category": "movies",
+      "title": "The Hunger Games: Catching Fire",
+      "summary": "After surviving the Hunger Games, Katniss and Peeta struggle with the consequences of their victory as unrest spreads across Panem.",
+      "quality": "single-source",
+      "date": "2013-11-15",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-11-15"
+        },
+        {
+          "label": "Director",
+          "value": "Francis Lawrence"
+        },
+        {
+          "label": "Starring",
+          "value": "Jennifer Lawrence, Josh Hutcherson, Liam Hemsworth"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg",
+          "alt": "Poster for The Hunger Games: Catching Fire",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Hunger Games: Catching Fire – TMDB",
+            "url": "https://www.themoviedb.org/movie/101299",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/101299",
+      "sources": [
+        {
+          "title": "The Hunger Games: Catching Fire – TMDB",
+          "url": "https://www.themoviedb.org/movie/101299",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-76338",
+      "category": "movies",
+      "title": "Thor: The Dark World",
+      "summary": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness.",
+      "quality": "single-source",
+      "date": "2013-10-30",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-10-30"
+        },
+        {
+          "label": "Director",
+          "value": "Alan Taylor"
+        },
+        {
+          "label": "Starring",
+          "value": "Chris Hemsworth, Natalie Portman, Tom Hiddleston"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+          "alt": "Poster for Thor: The Dark World",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Thor: The Dark World – TMDB",
+            "url": "https://www.themoviedb.org/movie/76338",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/76338",
+      "sources": [
+        {
+          "title": "Thor: The Dark World – TMDB",
+          "url": "https://www.themoviedb.org/movie/76338",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-109445",
+      "category": "movies",
+      "title": "Frozen",
+      "summary": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa’s coronation.",
+      "quality": "single-source",
+      "date": "2013-11-20",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-11-20"
+        },
+        {
+          "label": "Director",
+          "value": "Chris Buck"
+        },
+        {
+          "label": "Starring",
+          "value": "Kristen Bell, Idina Menzel, Jonathan Groff"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+          "alt": "Poster for Frozen",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Frozen – TMDB",
+            "url": "https://www.themoviedb.org/movie/109445",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/109445",
+      "sources": [
+        {
+          "title": "Frozen – TMDB",
+          "url": "https://www.themoviedb.org/movie/109445",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-75656",
+      "category": "movies",
+      "title": "Now You See Me",
+      "summary": "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money.",
+      "quality": "single-source",
+      "date": "2013-05-29",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-05-29"
+        },
+        {
+          "label": "Director",
+          "value": "Louis Leterrier"
+        },
+        {
+          "label": "Starring",
+          "value": "Jesse Eisenberg, Woody Harrelson, Isla Fisher"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg",
+          "alt": "Poster for Now You See Me",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Now You See Me – TMDB",
+            "url": "https://www.themoviedb.org/movie/75656",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/75656",
+      "sources": [
+        {
+          "title": "Now You See Me – TMDB",
+          "url": "https://www.themoviedb.org/movie/75656",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-72190",
+      "category": "movies",
+      "title": "World War Z",
+      "summary": "Life for former United Nations investigator Gerry Lane and his family seems content.",
+      "quality": "single-source",
+      "date": "2013-06-19",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-06-19"
+        },
+        {
+          "label": "Director",
+          "value": "Marc Forster"
+        },
+        {
+          "label": "Starring",
+          "value": "Brad Pitt, Mireille Enos, Daniella Kertesz"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+          "alt": "Poster for World War Z",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "World War Z – TMDB",
+            "url": "https://www.themoviedb.org/movie/72190",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/72190",
+      "sources": [
+        {
+          "title": "World War Z – TMDB",
+          "url": "https://www.themoviedb.org/movie/72190",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-49047",
+      "category": "movies",
+      "title": "Gravity",
+      "summary": "Dr Ryan Stone, an engineer on her first space mission, and Matt Kowalski, an astronaut on his final expedition, have to survive in space after they are hit by debris while spacewalking.",
+      "quality": "single-source",
+      "date": "2013-10-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-10-03"
+        },
+        {
+          "label": "Director",
+          "value": "Alfonso Cuarón"
+        },
+        {
+          "label": "Starring",
+          "value": "Sandra Bullock, George Clooney, Ed Harris"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
+          "alt": "Poster for Gravity",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Gravity – TMDB",
+            "url": "https://www.themoviedb.org/movie/49047",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/49047",
+      "sources": [
+        {
+          "title": "Gravity – TMDB",
+          "url": "https://www.themoviedb.org/movie/49047",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-49521",
+      "category": "movies",
+      "title": "Man of Steel",
+      "summary": "A young boy learns that he has extraordinary powers and is not of this earth.",
+      "quality": "single-source",
+      "date": "2013-06-12",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "2013-06-12"
+        },
+        {
+          "label": "Director",
+          "value": "Zack Snyder"
+        },
+        {
+          "label": "Starring",
+          "value": "Henry Cavill, Amy Adams, Michael Shannon"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/8GFtkImmK0K1VaUChR0n9O61CFU.jpg",
+          "alt": "Poster for Man of Steel",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Man of Steel – TMDB",
+            "url": "https://www.themoviedb.org/movie/49521",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:29:04.206Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/49521",
+      "sources": [
+        {
+          "title": "Man of Steel – TMDB",
+          "url": "https://www.themoviedb.org/movie/49521",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:29:04.206Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "year": 2007,
+  "topic": "news",
+  "contentVersion": "2bd544f54d4d",
+  "generatedAt": "2026-11-07T19:27:11.727Z",
+  "artifacts": [
+    {
+      "id": "hl-2007-13abea3619",
+      "category": "news",
+      "title": "Russian Oil Supplies to Poland, Germany",
+      "summary": "Russian oil supplies to Poland, Germany, and Ukraine are cut as the Russia–Belarus energy dispute escalates; they are restored three days later.",
+      "quality": "verified",
+      "date": "2007-01-08",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-01-08"
+        },
+        {
+          "label": "Byline",
+          "value": "January 8, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "2007 Russia–Belarus energy dispute"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2007_Russia%E2%80%93Belarus_energy_dispute",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q515627",
+          "url": "https://www.wikidata.org/wiki/Q515627",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-766d7a8917",
+      "category": "news",
+      "title": "The IPCC Publishes Its Fourth Assessment Report",
+      "summary": "The IPCC publishes its fourth assessment report, having concluded that global climate change is \"very likely\" to have a predominantly human cause.",
+      "quality": "single-source",
+      "date": "2007-02-02",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-02-02"
+        },
+        {
+          "label": "Byline",
+          "value": "February 2, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "Climate change"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Climate_change",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-f8a1dc9d29",
+      "category": "news",
+      "title": "Fourth International Polar Year Launched in Paris",
+      "summary": "The fourth International Polar Year, a $1.73 billion research program to study both the North Pole and South Pole, is launched in Paris.",
+      "quality": "verified",
+      "date": "2007-03-01",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-03-01"
+        },
+        {
+          "label": "Byline",
+          "value": "March 1, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "International Polar Year"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/International_Polar_Year",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q784374",
+          "url": "https://www.wikidata.org/wiki/Q784374",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-30a1635447",
+      "category": "news",
+      "title": "Gliese 581c Discovered in the Constellation Libra",
+      "summary": "Gliese 581c, a potentially Earth-like extrasolar planet habitable for life, is discovered in the constellation Libra.",
+      "quality": "single-source",
+      "date": "2007-04-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-04-24"
+        },
+        {
+          "label": "Byline",
+          "value": "April 24, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "Constellation"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Constellation",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-a03afa1be6",
+      "category": "news",
+      "title": "The 2007 Ellie Tornado Becomes the Only F5 Tornado Recorded",
+      "summary": "The 2007 Ellie tornado becomes the only F5 tornado recorded under the use of the Fujita scale in Canada, reaching windspeeds up to 320 mph (510 km/h).",
+      "quality": "verified",
+      "date": "2007-06-22",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-06-22"
+        },
+        {
+          "label": "Byline",
+          "value": "June 22, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "2007 Elie tornado"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2007_Elie_tornado",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q3277151",
+          "url": "https://www.wikidata.org/wiki/Q3277151",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-b13a80a44b",
+      "category": "news",
+      "title": "Dwarf Planet Gonggong Discovered by Astronomers Megan Schwamb, Michael Brown",
+      "summary": "The dwarf planet Gonggong is discovered by astronomers Megan Schwamb, Michael Brown, and David Rabinowitz from the Palomar Observatory.{{cite web",
+      "quality": "single-source",
+      "date": "2007-07-17",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-07-17"
+        },
+        {
+          "label": "Byline",
+          "value": "July 17, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "Dwarf planet"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Dwarf_planet",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-1b51d21e93",
+      "category": "news",
+      "title": "Anti-Government Protests in Myanmar Suppressed by Ruling Junta",
+      "summary": "Anti-government protests in Myanmar suppressed by ruling junta.",
+      "quality": "verified",
+      "date": "2007-08-15",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-08-15"
+        },
+        {
+          "label": "Byline",
+          "value": "August 15, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "Saffron Revolution"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Saffron_Revolution",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q843962",
+          "url": "https://www.wikidata.org/wiki/Q843962",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-d0de0f427a",
+      "category": "news",
+      "title": "The Universal Forum of Cultures Opens in Monterrey, Mexico",
+      "summary": "The Universal Forum of Cultures opens in Monterrey, Mexico.",
+      "quality": "verified",
+      "date": "2007-09-20",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-09-20"
+        },
+        {
+          "label": "Byline",
+          "value": "September 20, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "2007 Universal Forum of Cultures"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2007_Universal_Forum_of_Cultures",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q3306414",
+          "url": "https://www.wikidata.org/wiki/Q3306414",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-8f40829d2b",
+      "category": "news",
+      "title": "Finnish Racing Driver Kimi Räikkönen Won His First Formula One World Championship",
+      "summary": "Finnish racing driver Kimi Räikkönen won his first Formula One World Championship, driving for Scuderia Ferrari at the Brazilian Grand Prix.",
+      "quality": "verified",
+      "date": "2007-10-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-10-21"
+        },
+        {
+          "label": "Byline",
+          "value": "October 21, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "2007 Brazilian Grand Prix"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/2007_Brazilian_Grand_Prix",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q54430",
+          "url": "https://www.wikidata.org/wiki/Q54430",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-2007-dab1cb6897",
+      "category": "news",
+      "title": "The Treaty of Lisbon Signed by Members States of European Union",
+      "summary": "The Treaty of Lisbon is signed by members states of European Union.",
+      "quality": "verified",
+      "date": "2007-12-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "2007-12-13"
+        },
+        {
+          "label": "Byline",
+          "value": "December 13, 2007 · Wikipedia, events of 2007"
+        },
+        {
+          "label": "About",
+          "value": "Treaty of Lisbon"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Treaty_of_Lisbon",
+      "sources": [
+        {
+          "title": "2007 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2007",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:27:12.584Z"
+        },
+        {
+          "title": "Wikidata Q52843",
+          "url": "https://www.wikidata.org/wiki/Q52843",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    }
+  ]
+}

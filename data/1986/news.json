@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "year": 1986,
+  "topic": "news",
+  "contentVersion": "b30bf2c18876",
+  "generatedAt": "2026-11-07T19:20:21.511Z",
+  "artifacts": [
+    {
+      "id": "hl-1986-18cb97ac1f",
+      "category": "news",
+      "title": "The Voyager 2 Space Probe Makes Its First Encounter with Uranus",
+      "summary": "The Voyager 2 space probe makes its first encounter with Uranus.",
+      "quality": "single-source",
+      "date": "1986-01-24",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-01-24"
+        },
+        {
+          "label": "Byline",
+          "value": "January 24, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "Uranus"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Uranus",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-ac1d946381",
+      "category": "news",
+      "title": "Snap Presidential Election in the Philippines Earlier Announced",
+      "summary": "The snap presidential election in the Philippines earlier announced by President Ferdinand Marcos is held amidst controversy, that paves the way for a chain of protests, culminating in the People Power Revolution.",
+      "quality": "partial",
+      "date": "1986-02-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-02-07"
+        },
+        {
+          "label": "Byline",
+          "value": "February 7, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "People Power Revolution"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/People_Power_Revolution",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        },
+        {
+          "title": "Wikidata Q1274389",
+          "url": "https://www.wikidata.org/wiki/Q1274389",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-d91128a028",
+      "category": "news",
+      "title": "Microsoft Corporation Holds Its Initial Public Offering of Stock Shares",
+      "summary": "Microsoft Corporation holds its initial public offering of stock shares.",
+      "quality": "single-source",
+      "date": "1986-03-13",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-03-13"
+        },
+        {
+          "label": "Byline",
+          "value": "March 13, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "Microsoft"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Microsoft",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-0c242ade4c",
+      "category": "news",
+      "title": "Lorimar-Telepictures Launches as a Mass Media Company",
+      "summary": "Lorimar-Telepictures launches as a mass media company.",
+      "quality": "single-source",
+      "date": "1986-04-21",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-04-21"
+        },
+        {
+          "label": "Byline",
+          "value": "April 21, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "Lorimar-Telepictures"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Lorimar-Telepictures",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-f4cd8bcfd1",
+      "category": "news",
+      "title": "Eric Thomas Develops LISTSERV, the First Email List Management Software",
+      "summary": "Eric Thomas develops LISTSERV, the first email list management software.",
+      "quality": "single-source",
+      "date": "1986-06-23",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-06-23"
+        },
+        {
+          "label": "Byline",
+          "value": "June 23, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "LISTSERV"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/LISTSERV",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-e6038d57a2",
+      "category": "news",
+      "title": "The New Zealand Homosexual Law Reform Act Decriminalizes Consensual Sex Between Men",
+      "summary": "The New Zealand Homosexual Law Reform Act decriminalizes consensual sex between men from the age of 16.",
+      "quality": "verified",
+      "date": "1986-07-11",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-07-11"
+        },
+        {
+          "label": "Byline",
+          "value": "July 11, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "Homosexual Law Reform Act 1986"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Homosexual_Law_Reform_Act_1986",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        },
+        {
+          "title": "Wikidata Q5891687",
+          "url": "https://www.wikidata.org/wiki/Q5891687",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-26e833590d",
+      "category": "news",
+      "title": "Desmond Tutu Becomes the First Black Anglican Church Bishop in South Africa",
+      "summary": "Desmond Tutu becomes the first black Anglican Church bishop in South Africa.",
+      "quality": "single-source",
+      "date": "1986-09-07",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-09-07"
+        },
+        {
+          "label": "Byline",
+          "value": "September 7, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "Desmond Tutu"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-38880369ae",
+      "category": "news",
+      "title": "News Corporation Completes Its Acquisition of the Metromedia Group of Companies",
+      "summary": "News Corporation completes its acquisition of the Metromedia group of companies, thereby launching the Fox Broadcasting Company.",
+      "quality": "single-source",
+      "date": "1986-10-09",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-10-09"
+        },
+        {
+          "label": "Byline",
+          "value": "October 9, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "Fox Broadcasting Company"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Fox_Broadcasting_Company",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-ca5a8e842c",
+      "category": "news",
+      "title": "Alex Ferguson Appointed as the New Manager of Manchester United",
+      "summary": "Alex Ferguson is appointed as the new manager of Manchester United.",
+      "quality": "single-source",
+      "date": "1986-11-06",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-11-06"
+        },
+        {
+          "label": "Byline",
+          "value": "November 6, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "Manchester United F.C."
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    },
+    {
+      "id": "hl-1986-a17e19d426",
+      "category": "news",
+      "title": "Rutan Voyager Begins Its Flight Around the World",
+      "summary": "Rutan Voyager, an experimental aircraft designed by Burt Rutan and piloted by Dick Rutan and Jeana Yeager, begins its flight around the world from Edwards Air Force Base in the United States.",
+      "quality": "single-source",
+      "date": "1986-12-14",
+      "facts": [
+        {
+          "label": "Date",
+          "value": "1986-12-14"
+        },
+        {
+          "label": "Byline",
+          "value": "December 14, 1986 · Wikipedia, events of 1986"
+        },
+        {
+          "label": "About",
+          "value": "Aircraft"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Aircraft",
+      "sources": [
+        {
+          "title": "1986 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-07T19:20:22.655Z"
+        }
+      ]
+    }
+  ]
+}

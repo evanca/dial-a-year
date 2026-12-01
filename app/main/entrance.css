@@ -1,0 +1,36 @@
+/* S01 entrance: the black the room rises out
+   of and Skip Intro. The title card has its own sheet (title-card.css).
+   Paper objects on the dark, in the share dialogs' and exit slip's language
+   (tokens from artifact-panel.css, share/dialogs.css, exit/exit.css).
+   Everything sits under the utility cluster (z-index 3), so Mute and
+   Settings stay in reach. */
+
+/* ---- The black: over the canvas, catching clicks while S01 runs ---- */
+.en-dark {
+  position: fixed; inset: 0; z-index: 2; background: #000; outline: none;
+  pointer-events: none;
+}
+body.at-entrance .en-dark { pointer-events: auto; }
+body.at-entrance .view-toggle,
+body.at-entrance .whisper { visibility: hidden; }
+
+/* ---- Skip Intro: a paper tab pinned top left ---- */
+.en-skip {
+  position: fixed; top: 20px; left: 20px; z-index: 3;
+  min-width: 44px; min-height: 44px; padding: 10px 16px 10px 26px; cursor: pointer;
+  font: 16px/1.2 var(--font-ui); color: var(--color-paper-ink);
+  background: linear-gradient(var(--color-slip, #f5edda), var(--color-paper));
+  border: 0; border-radius: 2px; box-shadow: var(--shadow-obj); transform: rotate(-1.5deg);
+}
+/* The pin that holds it. */
+.en-skip::before {
+  content: ""; position: absolute; left: 10px; top: 50%; width: 8px; height: 8px; margin-top: -4px;
+  border-radius: 50%; background: var(--color-wax, #7a1410); box-shadow: 0 1px 1px rgba(8, 3, 2, 0.6);
+}
+.en-skip:hover { background: var(--color-slip, #f5edda); }
+.en-skip:active { transform: rotate(-1.5deg) translateY(1px); }
+.en-skip:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+
+@media (orientation: portrait) {
+  .en-skip { top: 16px; left: 16px; }
+}

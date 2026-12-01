@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "year": 1942,
+  "topic": "news",
+  "contentVersion": "f1e4edddde22",
+  "generatedAt": "2026-11-20T12:05:47.981Z",
+  "artifacts": [
+    {
+      "id": "loc-sn82015425-1942-01-01-1",
+      "category": "news",
+      "title": "Atlanta Daily World, January 1, 1942",
+      "summary": "Front page of Atlanta Daily World (Atlanta, Ga.) for January 1, 1942, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1942-01-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Atlanta Daily World"
+        },
+        {
+          "label": "Place",
+          "value": "Atlanta, Ga."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn82015425/1942-01-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Atlanta daily world, 1942-01-01",
+          "url": "https://www.loc.gov/resource/sn82015425/1942-01-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn85034357-1942-02-06-1",
+      "category": "news",
+      "title": "Clinch Valley News, February 6, 1942",
+      "summary": "Front page of Clinch Valley News (Jeffersonville, Va.) for February 6, 1942, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1942-02-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Clinch Valley News"
+        },
+        {
+          "label": "Place",
+          "value": "Jeffersonville, Va."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn85034357/1942-02-06/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Clinch Valley news, 1942-02-06",
+          "url": "https://www.loc.gov/resource/sn85034357/1942-02-06/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn90052158-1942-03-05-1",
+      "category": "news",
+      "title": "The Wiregrass Farmer And Stockman, March 5, 1942",
+      "summary": "Front page of The Wiregrass Farmer And Stockman (Ashburn, Ga.) for March 5, 1942, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1942-03-05",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The Wiregrass Farmer And Stockman"
+        },
+        {
+          "label": "Place",
+          "value": "Ashburn, Ga."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn90052158/1942-03-05/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The Wiregrass farmer and stockman, 1942-03-05",
+          "url": "https://www.loc.gov/resource/sn90052158/1942-03-05/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn83035189-1942-04-02-1",
+      "category": "news",
+      "title": "The People's Defender, April 2, 1942",
+      "summary": "Front page of The People's Defender (West Union, Adams County, Ohio) for April 2, 1942, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1942-04-02",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "The People's Defender"
+        },
+        {
+          "label": "Place",
+          "value": "West Union, Adams County, Ohio"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn83035189/1942-04-02/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "The people's defender, 1942-04-02",
+          "url": "https://www.loc.gov/resource/sn83035189/1942-04-02/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn95047217-1942-05-07-1",
+      "category": "news",
+      "title": "Miami Citizen, May 7, 1942",
+      "summary": "Front page of Miami Citizen for May 7, 1942, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1942-05-07",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Miami Citizen"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn95047217/1942-05-07/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Miami citizen, 1942-05-07",
+          "url": "https://www.loc.gov/resource/sn95047217/1942-05-07/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn84025955-1942-06-06-1",
+      "category": "news",
+      "title": "Tanforan Totalizer, June 6, 1942",
+      "summary": "Front page of Tanforan Totalizer for June 6, 1942, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1942-06-06",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Tanforan Totalizer"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn84025955/1942-06-06/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Tanforan totalizer, 1942-06-06",
+          "url": "https://www.loc.gov/resource/sn84025955/1942-06-06/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn85055101-1942-07-01-1",
+      "category": "news",
+      "title": "Amerikanski Srbobran, July 1, 1942",
+      "summary": "Front page of Amerikanski Srbobran for July 1, 1942, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1942-07-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Amerikanski Srbobran"
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn85055101/1942-07-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Amerikanski srbobran, 1942-07-01",
+          "url": "https://www.loc.gov/resource/sn85055101/1942-07-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-sn87062084-1942-09-01-1",
+      "category": "news",
+      "title": "Press Bulletin, September 1, 1942",
+      "summary": "Front page of Press Bulletin (Poston, Ariz.) for September 1, 1942, digitized for Chronicling America.",
+      "quality": "single-source",
+      "date": "1942-09-01",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Newspaper",
+          "value": "Press Bulletin"
+        },
+        {
+          "label": "Place",
+          "value": "Poston, Ariz."
+        },
+        {
+          "label": "Page",
+          "value": "Front page"
+        }
+      ],
+      "externalUrl": "https://www.loc.gov/resource/sn87062084/1942-09-01/ed-1/?sp=1",
+      "sources": [
+        {
+          "title": "Press bulletin, 1942-09-01",
+          "url": "https://www.loc.gov/resource/sn87062084/1942-09-01/ed-1/?sp=1",
+          "publisher": "Library of Congress, Chronicling America",
+          "rights": "Believed public domain by the Library of Congress, but may contain copyrighted third-party material; reuse needs an independent rights check.",
+          "retrievedAt": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

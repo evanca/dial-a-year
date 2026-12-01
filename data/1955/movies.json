@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 1955,
+  "topic": "movies",
+  "contentVersion": "704e73288389",
+  "generatedAt": "2026-11-07T19:05:04.797Z",
+  "artifacts": [
+    {
+      "id": "tmdb-40761",
+      "category": "movies",
+      "horror": true,
+      "title": "Revenge of the Creature",
+      "summary": "In a tributary of the Amazon, a monster – half-man, half-fish – is captured and placed in a reservoir in a Florida national park to be observed by scientists.",
+      "quality": "single-source",
+      "date": "1955-01-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-01-17"
+        },
+        {
+          "label": "Director",
+          "value": "Jack Arnold"
+        },
+        {
+          "label": "Starring",
+          "value": "John Agar, Lori Nelson, John Bromfield"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/z5Jhrhs9Uu3HBA7nA4V9sb432S6.jpg",
+          "alt": "Poster for Revenge of the Creature",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Revenge of the Creature – TMDB",
+            "url": "https://www.themoviedb.org/movie/40761",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/40761",
+      "sources": [
+        {
+          "title": "Revenge of the Creature – TMDB",
+          "url": "https://www.themoviedb.org/movie/40761",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10340",
+      "category": "movies",
+      "title": "Lady and the Tramp",
+      "summary": "Lady, a golden cocker spaniel, meets up with a mongrel dog who calls himself the Tramp.",
+      "quality": "single-source",
+      "date": "1955-06-22",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-06-22"
+        },
+        {
+          "label": "Director",
+          "value": "Hamilton Luske"
+        },
+        {
+          "label": "Starring",
+          "value": "Barbara Luddy, Larry Roberts, Peggy Lee"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/340NcWz9SQXWQyf4oicMxjbrLOb.jpg",
+          "alt": "Poster for Lady and the Tramp",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Lady and the Tramp – TMDB",
+            "url": "https://www.themoviedb.org/movie/10340",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10340",
+      "sources": [
+        {
+          "title": "Lady and the Tramp – TMDB",
+          "url": "https://www.themoviedb.org/movie/10340",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-3112",
+      "category": "movies",
+      "title": "The Night of the Hunter",
+      "summary": "In Depression-era West Virginia, a serial-killing preacher hunts two young children who know the whereabouts of a stash of money.",
+      "quality": "single-source",
+      "date": "1955-07-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-07-26"
+        },
+        {
+          "label": "Director",
+          "value": "Charles Laughton"
+        },
+        {
+          "label": "Starring",
+          "value": "Robert Mitchum, Shelley Winters, Lillian Gish"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/rBka0nFWiHxabHRLr0KfIA8Yiaq.jpg",
+          "alt": "Poster for The Night of the Hunter",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Night of the Hunter – TMDB",
+            "url": "https://www.themoviedb.org/movie/3112",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/3112",
+      "sources": [
+        {
+          "title": "The Night of the Hunter – TMDB",
+          "url": "https://www.themoviedb.org/movie/3112",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-221",
+      "category": "movies",
+      "title": "Rebel Without a Cause",
+      "summary": "After moving to a new town, troublemaking teen Jim Stark is supposed to have a clean slate, although being the new kid in town brings its own problems.",
+      "quality": "single-source",
+      "date": "1955-10-27",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-10-27"
+        },
+        {
+          "label": "Director",
+          "value": "Nicholas Ray"
+        },
+        {
+          "label": "Starring",
+          "value": "James Dean, Natalie Wood, Sal Mineo"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/yHStsC8rRRfIjqRN38BQsLh6S7k.jpg",
+          "alt": "Poster for Rebel Without a Cause",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rebel Without a Cause – TMDB",
+            "url": "https://www.themoviedb.org/movie/221",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/221",
+      "sources": [
+        {
+          "title": "Rebel Without a Cause – TMDB",
+          "url": "https://www.themoviedb.org/movie/221",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-381",
+      "category": "movies",
+      "title": "To Catch a Thief",
+      "summary": "When a string of jewel robberies hits the French Riviera, suspicion falls on retired thief John “The Cat” Robie.",
+      "quality": "single-source",
+      "date": "1955-08-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-08-03"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "Cary Grant, Grace Kelly, Jessie Royce Landis"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/cPy05z52PbFsAvfO5zbp0ebGhIj.jpg",
+          "alt": "Poster for To Catch a Thief",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "To Catch a Thief – TMDB",
+            "url": "https://www.themoviedb.org/movie/381",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/381",
+      "sources": [
+        {
+          "title": "To Catch a Thief – TMDB",
+          "url": "https://www.themoviedb.org/movie/381",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-827",
+      "category": "movies",
+      "title": "Diabolique",
+      "summary": "The cruel and abusive headmaster of a boarding school, Michel Delassalle, is murdered by an unlikely duo -- his meek wife and the mistress he brazenly flaunts.",
+      "quality": "single-source",
+      "date": "1955-01-29",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-01-29"
+        },
+        {
+          "label": "Director",
+          "value": "Henri-Georges Clouzot"
+        },
+        {
+          "label": "Starring",
+          "value": "Véra Clouzot, Simone Signoret, Paul Meurisse"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/jE8ygUYBUGyUcM4sR6iinPqYeDK.jpg",
+          "alt": "Poster for Diabolique",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Diabolique – TMDB",
+            "url": "https://www.themoviedb.org/movie/827",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/827",
+      "sources": [
+        {
+          "title": "Diabolique – TMDB",
+          "url": "https://www.themoviedb.org/movie/827",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-10653",
+      "category": "movies",
+      "title": "The Seven Year Itch",
+      "summary": "When his family goes away for summer vacation, a hitherto faithful publishing executive with an overactive imagination is tempted by an attractive new neighbor.",
+      "quality": "single-source",
+      "date": "1955-06-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-06-03"
+        },
+        {
+          "label": "Director",
+          "value": "Billy Wilder"
+        },
+        {
+          "label": "Starring",
+          "value": "Marilyn Monroe, Tom Ewell, Evelyn Keyes"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/4oLqx0QbjWFzWtkxRmDLGH47CUJ.jpg",
+          "alt": "Poster for The Seven Year Itch",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Seven Year Itch – TMDB",
+            "url": "https://www.themoviedb.org/movie/10653",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/10653",
+      "sources": [
+        {
+          "title": "The Seven Year Itch – TMDB",
+          "url": "https://www.themoviedb.org/movie/10653",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-11219",
+      "category": "movies",
+      "title": "The Trouble with Harry",
+      "summary": "In a quiet Vermont village, a corpse creates unexpected chaos as several townspeople each believe they may be to blame.",
+      "quality": "single-source",
+      "date": "1955-10-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-10-03"
+        },
+        {
+          "label": "Director",
+          "value": "Alfred Hitchcock"
+        },
+        {
+          "label": "Starring",
+          "value": "John Forsythe, Shirley MacLaine, Edmund Gwenn"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/uUXLq7fEG3hI46ZFMZzgHj11S6S.jpg",
+          "alt": "Poster for The Trouble with Harry",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "The Trouble with Harry – TMDB",
+            "url": "https://www.themoviedb.org/movie/11219",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/11219",
+      "sources": [
+        {
+          "title": "The Trouble with Harry – TMDB",
+          "url": "https://www.themoviedb.org/movie/11219",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-220",
+      "category": "movies",
+      "title": "East of Eden",
+      "summary": "In the Salinas Valley in and around World War I, Cal Trask feels he must compete against overwhelming odds with his brother for the love of their father.",
+      "quality": "single-source",
+      "date": "1955-04-10",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-04-10"
+        },
+        {
+          "label": "Director",
+          "value": "Elia Kazan"
+        },
+        {
+          "label": "Starring",
+          "value": "James Dean, Julie Harris, Raymond Massey"
+        },
+        {
+          "label": "Country",
+          "value": "US"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/xv1MZVIop0SQqwLUymgE5eb2LFl.jpg",
+          "alt": "Poster for East of Eden",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "East of Eden – TMDB",
+            "url": "https://www.themoviedb.org/movie/220",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/220",
+      "sources": [
+        {
+          "title": "East of Eden – TMDB",
+          "url": "https://www.themoviedb.org/movie/220",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-934",
+      "category": "movies",
+      "title": "Rififi",
+      "summary": "Out of prison after a five-year stretch, jewel thief Tony turns down a quick job his friend Jo offers him, until he discovers that his old girlfriend Mado has become the lover of local gangster Pierre Grutter during Tony's absence.",
+      "quality": "single-source",
+      "date": "1955-04-13",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Released",
+          "value": "1955-04-13"
+        },
+        {
+          "label": "Director",
+          "value": "Jules Dassin"
+        },
+        {
+          "label": "Starring",
+          "value": "Jean Servais, Carl Möhner, Robert Manuel"
+        },
+        {
+          "label": "Country",
+          "value": "FR"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://image.tmdb.org/t/p/w500/heVdAFNZUxXVmO6jiJcEHCvI5lK.jpg",
+          "alt": "Poster for Rififi",
+          "rights": "Poster © its studio or rights holder, via TMDB; credit TMDB, non-commercial use only.",
+          "source": {
+            "title": "Rififi – TMDB",
+            "url": "https://www.themoviedb.org/movie/934",
+            "publisher": "TMDB",
+            "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+            "retrievedAt": "2026-11-07T19:05:05.403Z"
+          }
+        }
+      ],
+      "externalUrl": "https://www.themoviedb.org/movie/934",
+      "sources": [
+        {
+          "title": "Rififi – TMDB",
+          "url": "https://www.themoviedb.org/movie/934",
+          "publisher": "TMDB",
+          "license": "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.",
+          "retrievedAt": "2026-11-07T19:05:05.403Z"
+        }
+      ]
+    }
+  ]
+}

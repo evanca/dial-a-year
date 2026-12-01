@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "year": 1979,
+  "topic": "mystery",
+  "contentVersion": "fc963365b755",
+  "generatedAt": "2026-11-06T07:17:03.859Z",
+  "artifacts": [
+    {
+      "id": "ufo-val-johnson-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Val Johnson incident",
+      "summary": "At 1:40 a.m. in August 1979, in Marshall County, Minnesota, Deputy Sheriff Val Johnson was on duty and driving close to the North Dakota border when his patrol car was struck by a blinding ball of light. Johnson was knocked unconscious, and his patrol car was damaged.",
+      "quality": "single-source",
+      "date": "1979-08-27",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1979-08-27"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Stephen, Minnesota"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Val_Johnson_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings in the United States – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings_in_the_United_States",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.447Z"
+        },
+        {
+          "title": "Val Johnson incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Val_Johnson_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-manises-ufo-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Manises UFO incident",
+      "summary": "En route to Las Palmas, commercial pilot Francisco Javier Lerdo de Tejada radioed air traffic control regarding a pair of red lights approaching his TAE Supercaravelle. Neither air traffic control in Barcelona nor the military identified the object.",
+      "quality": "single-source",
+      "date": "1979-11-11",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1979-11-11"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "Spain; Valencia, Valencian Community"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Manises_UFO_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Manises UFO incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manises_UFO_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ufo-robert-taylor-incident",
+      "category": "mystery",
+      "kind": "ufo",
+      "title": "Robert Taylor incident",
+      "summary": "Forestry worker Robert Taylor was walking near Dechmont Law when he said that he saw a flying dome descend, was approached by floating spheres, smelled a foul odor similar to \"burning brakes\", and blacked out. Ufologists erected a plaque at the site.",
+      "quality": "single-source",
+      "date": "1979-11-09",
+      "facts": [
+        {
+          "label": "Reported",
+          "value": "1979-11-09"
+        },
+        {
+          "label": "What",
+          "value": "Reported sighting"
+        },
+        {
+          "label": "Where",
+          "value": "United Kingdom; Livingston, West Lothian, Scotland"
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Robert_Taylor_incident",
+      "sources": [
+        {
+          "title": "List of reported UFO sightings – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-11-06T07:07:57.084Z"
+        },
+        {
+          "title": "Robert Taylor incident – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Taylor_incident",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 2017,
+  "topic": "music",
+  "contentVersion": "20607d947c87",
+  "generatedAt": "2026-11-18T18:08:15.425Z",
+  "artifacts": [
+    {
+      "id": "mb-f060c8fd-bec9-426e-800e-8efc040a71e6",
+      "category": "music",
+      "title": "reputation — Taylor Swift",
+      "summary": "Album by Taylor Swift, first released 2017-11-10.",
+      "quality": "verified",
+      "date": "2017-11-10",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Taylor Swift"
+        },
+        {
+          "label": "Released",
+          "value": "2017-11-10"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f060c8fd-bec9-426e-800e-8efc040a71e6",
+      "sources": [
+        {
+          "title": "reputation – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f060c8fd-bec9-426e-800e-8efc040a71e6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q37814092",
+          "url": "https://www.wikidata.org/wiki/Q37814092",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "6DEjYFkNZh67HP7R9PSZvv",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02da5d5aeeabacacc1263c0f4b"
+    },
+    {
+      "id": "mb-c4c16161-d211-4c71-99af-cc344d99c69d",
+      "category": "music",
+      "title": "Shape of You — Ed Sheeran",
+      "summary": "Single by Ed Sheeran, first released 2017-01-06.",
+      "quality": "verified",
+      "date": "2017-01-06",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Ed Sheeran"
+        },
+        {
+          "label": "Released",
+          "value": "2017-01-06"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/c4c16161-d211-4c71-99af-cc344d99c69d",
+      "sources": [
+        {
+          "title": "Shape of You – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/c4c16161-d211-4c71-99af-cc344d99c69d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q28132505",
+          "url": "https://www.wikidata.org/wiki/Q28132505",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "0FE9t6xYkqWXU2ahLh6D8X",
+      "spotifyAlbumId": "7oJa8bPFKVbq4c7NswXHw8",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0283e9b06ccd219248b5301264"
+    },
+    {
+      "id": "mb-bded1701-baf2-4066-b76a-49384de006b6",
+      "category": "music",
+      "title": "Witness — Katy Perry",
+      "summary": "Album by Katy Perry, first released 2017-06-09.",
+      "quality": "verified",
+      "date": "2017-06-09",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Katy Perry"
+        },
+        {
+          "label": "Released",
+          "value": "2017-06-09"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/bded1701-baf2-4066-b76a-49384de006b6",
+      "sources": [
+        {
+          "title": "Witness – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bded1701-baf2-4066-b76a-49384de006b6",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q29948806",
+          "url": "https://www.wikidata.org/wiki/Q29948806",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "6EzuVdWmzgOBmqHpzbbzfQ",
+      "spotifyAlbumId": "0UlbGi4oAth8s6rwaGSU8Z",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cce6bab1f59b165133175d88"
+    },
+    {
+      "id": "mb-b976c959-d13e-487c-85d7-cab70ed7c842",
+      "category": "music",
+      "title": "One More Light — Linkin Park",
+      "summary": "Album by Linkin Park, first released 2017-05-19.",
+      "quality": "verified",
+      "date": "2017-05-19",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Linkin Park"
+        },
+        {
+          "label": "Released",
+          "value": "2017-05-19"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b976c959-d13e-487c-85d7-cab70ed7c842",
+      "sources": [
+        {
+          "title": "One More Light – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b976c959-d13e-487c-85d7-cab70ed7c842",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q28790391",
+          "url": "https://www.wikidata.org/wiki/Q28790391",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "5mvBULQmmnCYlUVTPt5cEU",
+      "spotifyAlbumId": "5Eevxp2BCbWq25ZdiXRwYd",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02145e1cf12538f5666511237d"
+    },
+    {
+      "id": "mb-cfc62e61-686c-46cd-a453-608979646f71",
+      "category": "music",
+      "title": "Revival — Eminem",
+      "summary": "Album by Eminem, first released 2017-12-15.",
+      "quality": "verified",
+      "date": "2017-12-15",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Eminem"
+        },
+        {
+          "label": "Released",
+          "value": "2017-12-15"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/cfc62e61-686c-46cd-a453-608979646f71",
+      "sources": [
+        {
+          "title": "Revival – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/cfc62e61-686c-46cd-a453-608979646f71",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q42565390",
+          "url": "https://www.wikidata.org/wiki/Q42565390",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "mb-b88655ba-7469-48b8-a296-b9011ab73ef3",
+      "category": "music",
+      "title": "DAMN. — Kendrick Lamar",
+      "summary": "Album by Kendrick Lamar, first released 2017-04-14.",
+      "quality": "verified",
+      "date": "2017-04-14",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Kendrick Lamar"
+        },
+        {
+          "label": "Released",
+          "value": "2017-04-14"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/b88655ba-7469-48b8-a296-b9011ab73ef3",
+      "sources": [
+        {
+          "title": "DAMN. – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b88655ba-7469-48b8-a296-b9011ab73ef3",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q29349514",
+          "url": "https://www.wikidata.org/wiki/Q29349514",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "4eLPsYPBmXABThSJ821sqY",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028b52c6b9bc4e43d873869699"
+    },
+    {
+      "id": "mb-05e6b686-b590-472a-9924-e623b223cb6d",
+      "category": "music",
+      "title": "Harry Styles — Harry Styles",
+      "summary": "Album by Harry Styles, first released 2017-05-12.",
+      "quality": "verified",
+      "date": "2017-05-12",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Harry Styles"
+        },
+        {
+          "label": "Released",
+          "value": "2017-05-12"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/05e6b686-b590-472a-9924-e623b223cb6d",
+      "sources": [
+        {
+          "title": "Harry Styles – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/05e6b686-b590-472a-9924-e623b223cb6d",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q29391051",
+          "url": "https://www.wikidata.org/wiki/Q29391051",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "1FZKIm3JVDCxTchXDo5jOV",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e023f8b8a9c71b2bd2f3019940b"
+    },
+    {
+      "id": "mb-93747376-b698-4610-a023-d256de075460",
+      "category": "music",
+      "title": "Dua Lipa — Dua Lipa",
+      "summary": "Album by Dua Lipa, first released 2017-06-02.",
+      "quality": "verified",
+      "date": "2017-06-02",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Dua Lipa"
+        },
+        {
+          "label": "Released",
+          "value": "2017-06-02"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/93747376-b698-4610-a023-d256de075460",
+      "sources": [
+        {
+          "title": "Dua Lipa – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/93747376-b698-4610-a023-d256de075460",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q28128723",
+          "url": "https://www.wikidata.org/wiki/Q28128723",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "01sfgrNbnnPUEyz6GZYlt9",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025966dfc026a261d899bc9d54"
+    },
+    {
+      "id": "mb-4f2ec6cd-b15f-4c53-af6e-f8848811b902",
+      "category": "music",
+      "title": "Lust for Life — Lana Del Rey",
+      "summary": "Album by Lana Del Rey, first released 2017-07-21.",
+      "quality": "verified",
+      "date": "2017-07-21",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lana Del Rey"
+        },
+        {
+          "label": "Released",
+          "value": "2017-07-21"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/4f2ec6cd-b15f-4c53-af6e-f8848811b902",
+      "sources": [
+        {
+          "title": "Lust for Life – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/4f2ec6cd-b15f-4c53-af6e-f8848811b902",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q29051953",
+          "url": "https://www.wikidata.org/wiki/Q29051953",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "4L7Y2OAPiY2I2GndZjAs5K",
+      "spotifyAlbumId": "7xYiTrbTL57QO0bb4hXIKo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0295e2fd1accb339fa14878190"
+    },
+    {
+      "id": "mb-02b26199-03d0-4c64-bffd-84155db3c003",
+      "category": "music",
+      "title": "Something Just Like This — The Chainsmokers & Coldplay",
+      "summary": "Single by The Chainsmokers & Coldplay, first released 2017-02-22.",
+      "quality": "verified",
+      "date": "2017-02-22",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "The Chainsmokers & Coldplay"
+        },
+        {
+          "label": "Released",
+          "value": "2017-02-22"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/02b26199-03d0-4c64-bffd-84155db3c003",
+      "sources": [
+        {
+          "title": "Something Just Like This – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/02b26199-03d0-4c64-bffd-84155db3c003",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q28824109",
+          "url": "https://www.wikidata.org/wiki/Q28824109",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "7IzpJkWQqgz1BTutQvSitX",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f79b7f08426e2899a832d3e6",
+      "spotifyTrackId": "1dNIEtp7AY3oDAKCGg2XkH"
+    },
+    {
+      "id": "mb-668e80e0-b35e-4471-9788-0a3d797fe42c",
+      "category": "music",
+      "title": "Melodrama — Lorde",
+      "summary": "Album by Lorde, first released 2017-06-16.",
+      "quality": "verified",
+      "date": "2017-06-16",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Lorde"
+        },
+        {
+          "label": "Released",
+          "value": "2017-06-16"
+        },
+        {
+          "label": "Type",
+          "value": "Album"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/668e80e0-b35e-4471-9788-0a3d797fe42c",
+      "sources": [
+        {
+          "title": "Melodrama – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/668e80e0-b35e-4471-9788-0a3d797fe42c",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q28864303",
+          "url": "https://www.wikidata.org/wiki/Q28864303",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyAlbumId": "2B87zXm9bOWvAJdkJBTpzF",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f8553e18a11209d4becd0336"
+    },
+    {
+      "id": "mb-f6024c95-e01b-41be-abfb-3401a8ae5317",
+      "category": "music",
+      "title": "Havana — Camila Cabello feat. Young Thug",
+      "summary": "Single by Camila Cabello feat. Young Thug, first released 2017-08-03.",
+      "quality": "verified",
+      "date": "2017-08-03",
+      "facts": [
+        {
+          "label": "Artist",
+          "value": "Camila Cabello feat. Young Thug"
+        },
+        {
+          "label": "Released",
+          "value": "2017-08-03"
+        },
+        {
+          "label": "Type",
+          "value": "Single"
+        }
+      ],
+      "externalUrl": "https://musicbrainz.org/release-group/f6024c95-e01b-41be-abfb-3401a8ae5317",
+      "sources": [
+        {
+          "title": "Havana – MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f6024c95-e01b-41be-abfb-3401a8ae5317",
+          "publisher": "MusicBrainz",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-06T19:18:19.765Z"
+        },
+        {
+          "title": "Wikidata Q35282195",
+          "url": "https://www.wikidata.org/wiki/Q35282195",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0"
+        }
+      ],
+      "spotifyTrackId": "1rfofaqEpACxVEHIZBJe6W",
+      "spotifyAlbumId": "5chBPOVY2I0bG5V3igb5QL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02d93cf4d07ba50d7b32ca7c44"
+    }
+  ]
+}

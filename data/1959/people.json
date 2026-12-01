@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "year": 1959,
+  "topic": "people",
+  "contentVersion": "723a261008ae",
+  "generatedAt": "2026-11-07T19:13:21.640Z",
+  "artifacts": [
+    {
+      "id": "wd-q5604",
+      "category": "people",
+      "title": "Frank Lloyd Wright",
+      "summary": "Frank Lloyd Wright Sr. (June 8, 1867 – April 9, 1959) was an American architect, designer, writer, and educator. He designed more than 1,000 structures over a creative period of 70 years.",
+      "quality": "verified",
+      "date": "1959-04-09",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-04-09"
+        },
+        {
+          "label": "Born",
+          "value": "1867"
+        },
+        {
+          "label": "Known as",
+          "value": "American architect (1867-1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Frank_Lloyd_Wright_portrait.jpg/960px-Frank_Lloyd_Wright_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Frank Lloyd Wright",
+          "rights": "Public domain · New York World-Telegram and the Sun staff photographer: Al Ravenna",
+          "source": {
+            "title": "File:Frank_Lloyd_Wright_portrait.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AFrank_Lloyd_Wright_portrait.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Frank_Lloyd_Wright",
+      "sources": [
+        {
+          "title": "Wikidata Q5604",
+          "url": "https://www.wikidata.org/wiki/Q5604",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Frank Lloyd Wright – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frank_Lloyd_Wright",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q151414",
+      "category": "people",
+      "title": "George Marshall",
+      "summary": "General of the Army George Catlett Marshall Jr. (31 December 1880 – 16 October 1959) was an American military officer and diplomat. He rose through the United States Army to become Chief of Staff of the U.S. Army under presidents Franklin D. Roosevelt and Harry S. Truman, then served as Secretary of State and Secretary of Defense under Truman.",
+      "quality": "verified",
+      "date": "1959-10-16",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-10-16"
+        },
+        {
+          "label": "Born",
+          "value": "1880"
+        },
+        {
+          "label": "Known as",
+          "value": "American army officer and statesman (1880–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/General_George_C._Marshall%2C_official_military_photo%2C_1946_%28cropped%29%28c%29.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "George C. Marshall",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:General_George_C._Marshall,_official_military_photo,_1946_(cropped)(c).JPEG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AGeneral_George_C._Marshall%2C_official_military_photo%2C_1946_(cropped)(c).JPEG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/George_C._Marshall",
+      "sources": [
+        {
+          "title": "Wikidata Q151414",
+          "url": "https://www.wikidata.org/wiki/Q151414",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "George C. Marshall – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_C._Marshall",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q104358",
+      "category": "people",
+      "title": "Billie Holiday",
+      "summary": "Billie Holiday (born Eleanora Fagan; April 7, 1915 – July 17, 1959) was an American jazz and swing music singer. Nicknamed \"Lady Day\" by her friend and music partner, Lester Young, Holiday made significant contributions to jazz music and pop singing. Her vocal style, strongly influenced by jazz instrumentalists, inspired a new way of manipulating phrasing and tempo.",
+      "quality": "verified",
+      "date": "1959-07-17",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-07-17"
+        },
+        {
+          "label": "Born",
+          "value": "1915"
+        },
+        {
+          "label": "Known as",
+          "value": "American jazz singer (1915–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg/960px-Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Billie Holiday",
+          "rights": "Public domain · William P. Gottlieb",
+          "source": {
+            "title": "File:Portrait_of_Billie_Holiday_and_Mister,_Downbeat,_New_York,_N.Y.,_ca._Feb._1947_(LOC,_5020400274,_cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_(LOC%2C_5020400274%2C_cropped).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Billie_Holiday",
+      "sources": [
+        {
+          "title": "Wikidata Q104358",
+          "url": "https://www.wikidata.org/wiki/Q104358",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Billie Holiday – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Billie_Holiday",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q162900",
+      "category": "people",
+      "title": "Charles Thomson Rees Wilson",
+      "summary": "Charles Thomson Rees Wilson (14 February 1869 – 15 November 1959) was a British meteorologist and physicist who shared the 1927 Nobel Prize in Physics with Arthur Compton for his invention of the cloud chamber.",
+      "quality": "verified",
+      "date": "1959-11-15",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-11-15"
+        },
+        {
+          "label": "Born",
+          "value": "1869"
+        },
+        {
+          "label": "Known as",
+          "value": "Scottish physicist and meteorologist (1869-1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/CTR_Wilson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "C. T. R. Wilson",
+          "rights": "Public domain · The American Institute of Physics credits the photo [1] to AB Lagrelius Westphal , which is the Swedish company used by the Nobel Foundation for most photos of its book series Les Prix Nobel .",
+          "source": {
+            "title": "File:CTR_Wilson.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ACTR_Wilson.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/C._T._R._Wilson",
+      "sources": [
+        {
+          "title": "Wikidata Q162900",
+          "url": "https://www.wikidata.org/wiki/Q162900",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "C. T. R. Wilson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/C._T._R._Wilson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q180377",
+      "category": "people",
+      "title": "Raymond Chandler",
+      "summary": "Raymond Thornton Chandler (July 23, 1888 – March 26, 1959) was an American-British novelist and screenwriter. In 1932, at age 44, Chandler became a detective fiction writer after losing his job as an oil company executive during the Great Depression. His first short story, \"Blackmailers Don't Shoot\", was published in 1933 in Black Mask, a pulp magazine.",
+      "quality": "verified",
+      "date": "1959-03-26",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-03-26"
+        },
+        {
+          "label": "Born",
+          "value": "1888"
+        },
+        {
+          "label": "Known as",
+          "value": "American novelist and screenwriter (1888–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Raymond_Chandler_%28Lady_in_the_Lake_portrait%2C_1943%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Raymond Chandler",
+          "rights": "Public domain · Photographer uncredited. Published by Alfred A. Knopf .",
+          "source": {
+            "title": "File:Raymond_Chandler_(Lady_in_the_Lake_portrait,_1943).jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ARaymond_Chandler_(Lady_in_the_Lake_portrait%2C_1943).jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Raymond_Chandler",
+      "sources": [
+        {
+          "title": "Wikidata Q180377",
+          "url": "https://www.wikidata.org/wiki/Q180377",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Raymond Chandler – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raymond_Chandler",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q169330",
+      "category": "people",
+      "title": "Owen Willans Richardson",
+      "summary": "Sir Owen Willans Richardson (26 April 1879 – 15 February 1959) was a British physicist who received the 1928 Nobel Prize in Physics for his work on thermionic emission and for the discovery of Richardson's law.",
+      "quality": "verified",
+      "date": "1959-02-15",
+      "country": "GB",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-02-15"
+        },
+        {
+          "label": "Born",
+          "value": "1879"
+        },
+        {
+          "label": "Known as",
+          "value": "British physicist (1879–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Owen_Richardson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Owen Richardson",
+          "rights": "Public domain · Nobel foundation",
+          "source": {
+            "title": "File:Owen_Richardson.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AOwen_Richardson.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Owen_Richardson",
+      "sources": [
+        {
+          "title": "Wikidata Q169330",
+          "url": "https://www.wikidata.org/wiki/Q169330",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Owen Richardson – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Owen_Richardson",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q157280",
+      "category": "people",
+      "title": "Stepan Bandera",
+      "summary": "Stepan Andriiovych Bandera (1 January 1909 – 15 October 1959) was a Ukrainian far-right leader of the radical militant faction of the Organization of Ukrainian Nationalists, the OUN-B. Bandera was born into the family of a Ukrainian Greek Catholic priest in the Austro-Hungarian region of Galicia, which after World War I became part of Poland. Involved in nationalist organisations from a young age, he joined the Ukrainian Military Organisation in 1924. In 1931, he became head of propaganda of the Organisation of Ukrainian Nationalists (OUN), and later became head of the OUN for Poland in 1932.",
+      "quality": "verified",
+      "date": "1959-10-15",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-10-15"
+        },
+        {
+          "label": "Born",
+          "value": "1909"
+        },
+        {
+          "label": "Known as",
+          "value": "Ukrainian nationalist leader (1909–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Stepan_Bandera_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Stepan Bandera",
+          "rights": "Public domain · Unknown author Unknown author",
+          "source": {
+            "title": "File:Stepan_Bandera_photo.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AStepan_Bandera_photo.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Stepan_Bandera",
+      "sources": [
+        {
+          "title": "Wikidata Q157280",
+          "url": "https://www.wikidata.org/wiki/Q157280",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Stepan Bandera – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stepan_Bandera",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q93188",
+      "category": "people",
+      "title": "Errol Flynn",
+      "summary": "Errol Leslie Thomson Flynn (20 June 1909 – 14 October 1959) was an Australian and American actor who achieved worldwide fame during the Golden Age of Hollywood. He was known for his romantic swashbuckler roles, frequent partnerships with Olivia de Havilland, and reputation for his womanising and hedonistic personal life. Flynn's roles include Robin Hood in The Adventures of Robin Hood (1938), which was later named by the American Film Institute as the 18th-greatest hero in American film history; the lead role in Captain Blood (1935); Major Geoffrey Vickers in The Charge of the Light Brigade (1936); and as the hero in a number of Westerns such as Dodge City (1939), Santa Fe Trail, Virginia City (both 1940) and San Antonio (1945).",
+      "quality": "verified",
+      "date": "1959-10-14",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-10-14"
+        },
+        {
+          "label": "Born",
+          "value": "1909"
+        },
+        {
+          "label": "Known as",
+          "value": "Australian actor (1909–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Errol_Flynn_1936.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Errol Flynn",
+          "rights": "Public domain · Unknown photographer",
+          "source": {
+            "title": "File:Errol_Flynn_1936.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3AErrol_Flynn_1936.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Errol_Flynn",
+      "sources": [
+        {
+          "title": "Wikidata Q93188",
+          "url": "https://www.wikidata.org/wiki/Q93188",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Errol Flynn – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Errol_Flynn",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q5977",
+      "category": "people",
+      "title": "Buddy Holly",
+      "summary": "Charles Hardin Holley (September 7, 1936 – February 3, 1959), known professionally by his stage name Buddy Holly, was an American singer, songwriter, lead guitarist and co-founder of the Crickets, who was a central and pioneering figure of rock and roll. He was born to a musical family in Lubbock, Texas, during the Great Depression, and learned to play guitar and sing alongside his two siblings. Holly made his first appearance on local television in 1952, and the following year he formed the group Buddy and Bob with his friend Bob Montgomery.",
+      "quality": "verified",
+      "date": "1959-02-03",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-02-03"
+        },
+        {
+          "label": "Born",
+          "value": "1936"
+        },
+        {
+          "label": "Known as",
+          "value": "American rock and roll singer (1936–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Buddy_Holly_Brunswick_Records.jpg/960px-Buddy_Holly_Brunswick_Records.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Buddy Holly",
+          "rights": "Public domain · Brunswick Records (photographer: James J. Kriegsmann ); scan by Hulton Archive; restored by Hohum .",
+          "source": {
+            "title": "File:Buddy_Holly_Brunswick_Records.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABuddy_Holly_Brunswick_Records.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Buddy_Holly",
+      "sources": [
+        {
+          "title": "Wikidata Q5977",
+          "url": "https://www.wikidata.org/wiki/Q5977",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Buddy Holly – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Buddy_Holly",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q7833",
+      "category": "people",
+      "title": "Boris Vian",
+      "summary": "Boris Vian (10 March 1920 – 23 June 1959) was a French polymath who is primarily remembered for his novels. Those published under the pseudonym Vernon Sullivan were bizarre parodies of criminal fiction, highly controversial at the time of their release owing to their unconventional outlook. Vian's other fiction, published under his real name, featured a highly individual writing style with numerous made-up words, subtle wordplay and surrealistic plots.",
+      "quality": "verified",
+      "date": "1959-06-23",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-06-23"
+        },
+        {
+          "label": "Born",
+          "value": "1920"
+        },
+        {
+          "label": "Known as",
+          "value": "French writer and musician (1920–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Boris_Vian.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Boris Vian",
+          "rights": "Public domain · Studio Harcourt",
+          "source": {
+            "title": "File:Boris_Vian.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABoris_Vian.jpg",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Boris_Vian",
+      "sources": [
+        {
+          "title": "Wikidata Q7833",
+          "url": "https://www.wikidata.org/wiki/Q7833",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Boris Vian – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Boris_Vian",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q72267",
+      "category": "people",
+      "title": "Cecil B. DeMille",
+      "summary": "Cecil Blount DeMille (August 12, 1881 – January 21, 1959) was an American filmmaker and actor. Between 1914 and 1958, he created 70 features including silent and sound films. He is acknowledged as a founding father of American cinema and the most commercially successful producer-director in film history, with many films dominating the box office three or four at a time.",
+      "quality": "verified",
+      "date": "1959-01-21",
+      "country": "US",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-01-21"
+        },
+        {
+          "label": "Born",
+          "value": "1881"
+        },
+        {
+          "label": "Known as",
+          "value": "American film director, producer and actor (1881–1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Demille_-_c1920_%283x4_cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "alt": "Cecil B. DeMille",
+          "rights": "Public domain · Albert Witzel",
+          "source": {
+            "title": "File:Demille_-_c1920_(3x4_cropped).JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3ADemille_-_c1920_(3x4_cropped).JPG",
+            "publisher": "Wikimedia",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/Cecil_B._DeMille",
+      "sources": [
+        {
+          "title": "Wikidata Q72267",
+          "url": "https://www.wikidata.org/wiki/Q72267",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Cecil B. DeMille – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cecil_B._DeMille",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "wd-q150662",
+      "category": "people",
+      "title": "Gérard Philipe",
+      "summary": "Gérard Philipe (born Gérard Albert Philip; 4 December 1922 – 25 November 1959) was a prominent French actor who appeared in 32 films between 1944 and 1959 known for his outspoken communist views. He came to prominence during the later period of the poetic realism movement of French Cinema in the late 1940s. His best known credits include Such a Pretty Little Beach (1949), Beauty and the Devil (1950), Fan Fan the Tulip (1953), Montparnasse 19 (1958) and Les liaisons dangereuses (1959).",
+      "quality": "verified",
+      "date": "1959-11-25",
+      "country": "FR",
+      "facts": [
+        {
+          "label": "Died",
+          "value": "1959-11-25"
+        },
+        {
+          "label": "Born",
+          "value": "1922"
+        },
+        {
+          "label": "Known as",
+          "value": "French actor (1922-1959)"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/S.Kragujevic%2C_G%C3%A9rard_Philipe_1955.JPG/960px-S.Kragujevic%2C_G%C3%A9rard_Philipe_1955.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "alt": "Gérard Philipe",
+          "rights": "CC BY-SA 3.0 rs · Stevan Kragujević",
+          "source": {
+            "title": "File:S.Kragujevic,_Gérard_Philipe_1955.JPG",
+            "url": "https://commons.wikimedia.org/wiki/File%3AS.Kragujevic%2C_G%C3%A9rard_Philipe_1955.JPG",
+            "publisher": "Wikimedia",
+            "license": "CC BY-SA 3.0 rs"
+          }
+        }
+      ],
+      "externalUrl": "https://en.wikipedia.org/wiki/G%C3%A9rard_Philipe",
+      "sources": [
+        {
+          "title": "Wikidata Q150662",
+          "url": "https://www.wikidata.org/wiki/Q150662",
+          "publisher": "Wikidata",
+          "license": "CC0 1.0",
+          "retrievedAt": "2026-11-07T19:13:27.934Z"
+        },
+        {
+          "title": "Gérard Philipe – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/G%C3%A9rard_Philipe",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    }
+  ]
+}
